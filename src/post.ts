@@ -15,9 +15,15 @@ export class Post{
       float n=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))*6.2831,R=.42,s=0.;vec2 asp=vec2(px.x/px.y,1.);
       for(int i=0;i<14;i++){float k=(float(i)+.5)/14.,a=n+float(i)*2.39996;vec2 q=vUv+vec2(cos(a),sin(a))*asp*k*R*f/-P.z;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)continue;vec3 v=pos(q)-P;float vv=dot(v,v);s+=max(0.,dot(v,N)+P.z*.0012)/(vv+.004)*smoothstep(R*R*1.6,0.,vv);}
       float g=0.;/* geniş halka: büyük kütlenin zemine oturduğu yerdeki yumuşak gölge */if(ts.y>0.){float G=1.5;for(int i=0;i<12;i++){float k=(float(i)+.5)/12.,a=n+1.3+float(i)*2.39996;vec2 q=vUv+vec2(cos(a),sin(a))*asp*k*G*f/-P.z;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)continue;vec3 v=pos(q)-P;float vv=dot(v,v);g+=max(0.,dot(v,N)+P.z*.004)/(vv+.05)*smoothstep(G*G*1.6,0.,vv);}}
-      gl_FragColor=vec4(vec3(clamp((1.-s*.17*2./14.*R*3.2*ts.x)*(1.-min(.6,g*.075*ts.y)),0.,1.)),1.);}`);
+      /* güven: iki yandaki eğim uyuşmuyorsa taş piksele sığmıyordur, yüz yönü kareden kareye değişir */float ince=-P.z*px.y/f,gv=1./(1.+pow(max(abs(r.z-l.z),abs(u.z-e.z))/(ince*3.),2.));
+      gl_FragColor=vec4(vec3(clamp((1.-s*.17*2./14.*R*3.2*ts.x)*(1.-min(.6,g*.075*ts.y)),0.,1.)),gv);}`);
   private V={...this.U,tA:{value:null as T.Texture|null},dir:{value:new T.Vector2()}};
-  private bl=q(this.V,common+`uniform sampler2D tA;uniform vec2 dir;void main(){float z=pos(vUv).z,s=0.,w=0.;for(int i=-3;i<=3;i++){vec2 u=vUv+dir*px*float(i)*1.4;float k=exp(-float(i*i)/6.-abs(pos(u).z-z)*9.);s+=texture2D(tA,u).x*k;w+=k;}gl_FragColor=vec4(vec3(s/w),1.);}`);
+  private bl=q(this.V,common+`uniform sampler2D tA;uniform vec2 dir;void main(){float z=pos(vUv).z,s=0.,w=0.,g=0.,t=0.;for(int i=-3;i<=3;i++){vec2 u=vUv+dir*px*float(i)*1.4;float k=exp(-float(i*i)/6.-abs(pos(u).z-z)*9.);vec4 a=texture2D(tA,u);float q=k*(a.a+.02);s+=a.x*q;w+=q;g+=a.a*k;t+=k;}g/=t;gl_FragColor=vec4(vec3(mix(1.,s/w,dir.y>.5?smoothstep(.12,.7,g):1.)),g);}`);
+  /** Örtme kareler arasında ortalanır: her nokta önceki karedeki yerinden okunur, orada başka bir yüzey varsa eskisi atılır. Piksele sığmayan taş araları böylece kıpırdamaz */
+  private h1=hedef();private h2=hedef();/** önceki kare geçersiz: anlık atlama */kopuk=true;private oPV=new T.Matrix4();private oV=new T.Matrix4();
+  private Z={...this.U,tA:{value:null as T.Texture|null},tH:{value:null as T.Texture|null},gPV:{value:new T.Matrix4()},gV:{value:new T.Matrix4()},yeni:{value:1}};
+  private zm=q(this.Z,common+`uniform sampler2D tA,tH;uniform mat4 gPV,gV;uniform float yeni;void main(){vec4 a=texture2D(tA,vUv);float d=textureLod(tD,vUv,0.).x;if(d>=.99999){gl_FragColor=vec4(1.,0.,0.,1.);return;}vec4 P=vec4(pos(vUv),1.);float z=-P.z,ez=-(gV*P).z,k=1.;vec4 c=gPV*P;vec2 u=c.xy/c.w*.5+.5;
+    if(yeni<.5&&u.x>0.&&u.y>0.&&u.x<1.&&u.y<1.){vec4 h=texture2D(tH,u);float t=abs(h.y-ez)/(ez*.012+.03);k=mix(.12,1.,smoothstep(1.,3.,t));a.x=mix(h.x,a.x,k);}gl_FragColor=vec4(a.x,z,0.,1.);}`);
   /** yalnız doygun ve parlak renk taşar; beyaz metal ve nötr taş taşmaz */
   private E={tC:{value:this.rt.texture},stu:{value:0}};private es=q(this.E,`varying vec2 vUv;uniform sampler2D tC;uniform float stu;void main(){vec3 c=min(texture2D(tC,vUv).rgb,vec3(4.));float M=max(c.r,max(c.g,c.b)),m=min(c.r,min(c.g,c.b));gl_FragColor=vec4(c*(stu>.5?smoothstep(1.1,3.,M):smoothstep(.7,1.5,M)*smoothstep(.3,.65,(M-m)/(M+.001))),1.);}`);
   private G={tA:{value:null as T.Texture|null},dir:{value:new T.Vector2()}};
@@ -54,16 +60,17 @@ export class Post{
       else{vec2 w=o+g/N;c=z<.5?texture2D(tO,w).rgb:yeni(w);float e=min(.5-abs(g.x),.5-abs(g.y)),on=smoothstep(0.,.3,cr);c*=1.-.22*cr*step(z,.5)+.10*cr*step(.5,z);c=mix(c,mix(zem,vec3(1.)-zem,.35),on*.35*smoothstep(.0,.02,e)*(1.-smoothstep(.02,.055,e)));}}
     gl_FragColor=vec4(c,1.);
     #include <colorspace_fragment>
-    if(gren>0.)gl_FragColor.rgb+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233))+zm)*43758.5453)-.5)*gren;
+    if(gren>0.)gl_FragColor.rgb+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453)-.5)*gren;
   }`);
   constructor(){temada(()=>{this.C.zem.value.copy(LIGHT.bg);this.C.tint.value.set(TEMA.ao);this.U.ts.value.set(...TEMA.temas);this.C.gren.value=TEMA.gren})}
-  size(w:number,h:number){this.rt.setSize(w,h);this.a.setSize(w,h);this.eski.setSize(w,h);this.C.asp.value=w/h;this.b.setSize(w,h);for(const [t,d] of [[this.p1,2],[this.p2,2],[this.q1,8],[this.q2,8]] as const)t.setSize(Math.max(1,w/d|0),Math.max(1,h/d|0));this.U.px.value.set(1/w,1/h)}
+  size(w:number,h:number){this.rt.setSize(w,h);this.a.setSize(w,h);this.eski.setSize(w,h);this.C.asp.value=w/h;this.b.setSize(w,h);this.h1.setSize(w,h);this.h2.setSize(w,h);this.kopuk=true;for(const [t,d] of [[this.p1,2],[this.p2,2],[this.q1,8],[this.q2,8]] as const)t.setSize(Math.max(1,w/d|0),Math.max(1,h/d|0));this.U.px.value.set(1/w,1/h)}
   /** Ekrandaki son kareyi dondurur ve dalgayı başlatır. mer: dalganın merkezi (0–1) */
   yakala(r:T.WebGLRenderer,x:number,y:number,kip:boolean|number=false,dal=.1){this.C.kip.value=+kip;this.C.dal.value=dal;this.C.mz.value=1;r.setRenderTarget(this.eski);const g=this.C.gren.value;this.C.gren.value=0;(this.C.tO as any).value=null;this.out.render(r);this.C.tO.value=this.eski.texture;this.C.gren.value=g;r.setRenderTarget(null);this.C.mer.value.set(x,y);this.C.mz.value=0}
   set dalga(v:number){this.C.mz.value=v}
   /** kademe 2: tamamı · 1: alan derinliği kapalı */
   render(r:T.WebGLRenderer,s:T.Scene,c:T.PerspectiveCamera,odak:number,kademe:number,stu=0){this.C.stu.value=this.E.stu.value=stu?1:0;/* 2: taş sahnesi. Stüdyo tonlaması, taşlar için ortam örtmesi açık */const oy=stu===1;this.C.ort.value=oy?0:1;this.U.Pi.value.copy(c.projectionMatrixInverse);this.U.f.value=c.projectionMatrix.elements[5]/2;r.setRenderTarget(this.rt);r.render(s,c);
     if(!oy){r.setRenderTarget(this.a);this.ao.render(r)}if(!oy)for(const [src,dst,x] of [[this.a,this.b,1],[this.b,this.a,0]] as const){this.V.tA.value=src.texture;this.V.dir.value.set(x,1-x);r.setRenderTarget(dst);this.bl.render(r)}
+    if(!oy){const Z=this.Z;Z.tA.value=this.a.texture;Z.tH.value=this.h1.texture;Z.gPV.value.copy(this.oPV).multiply(c.matrixWorld);Z.gV.value.copy(this.oV).multiply(c.matrixWorld);Z.yeni.value=this.kopuk?1:0;r.setRenderTarget(this.h2);this.zm.render(r);[this.h1,this.h2]=[this.h2,this.h1];this.C.tA.value=this.h1.texture;this.oV.copy(c.matrixWorldInverse);this.oPV.multiplyMatrices(c.projectionMatrix,this.oV)}this.kopuk=oy;
     const B=stu?(TEMA.bloom?.30:.05):TEMA.bloom;if(B>0){r.setRenderTarget(this.p1);this.es.render(r);const g=(a:T.WebGLRenderTarget,b:T.WebGLRenderTarget,x:number,y:number)=>{this.G.tA.value=a.texture;this.G.dir.value.set(x/b.width,y/b.height);r.setRenderTarget(b);this.gs.render(r)};g(this.p1,this.q1,0,0);for(let i=0;i<3;i++){g(this.q1,this.q2,1,0);g(this.q2,this.q1,0,1)}for(let i=0;i<2;i++){g(this.p1,this.p2,1.6,0);g(this.p2,this.p1,0,1.6)}}
     this.C.bloom.value=B;this.C.odak.value=odak;this.C.bul.value=kademe>1?(stu?.32:TEMA.bulanik):0;this.C.zm.value=(this.C.zm.value+.37)%7;r.setRenderTarget(null);this.out.render(r)}
 }

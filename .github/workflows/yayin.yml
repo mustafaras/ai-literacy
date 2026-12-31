@@ -34,6 +34,25 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+  # gerçek ekran kartı: kare hızı, titreme ve kareler. Yayını bekletmez.
+  ekran-karti:
+    if: github.event_name != 'pull_request'
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci && npm run build
+      - run: node tools/ekran_karti.mjs _ekran
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ekran-karti
+          path: _ekran
+          if-no-files-found: ignore
   yayinla:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: derle
