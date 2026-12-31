@@ -2,7 +2,7 @@
 
 <sub><a href="README.md">Türkçe</a> &nbsp;·&nbsp; <a href="README.en.md">English</a> &nbsp;·&nbsp; <b>Deutsch</b></sub>
 
-<a href="https://mustafaras.github.io/ai-literacy/de/"><img src="yayin/gorsel/film.webp" alt="Die Steine einer Barcelona-Karte werden zu Nervenzelle, Lerntal und Aufmerksamkeitsbögen" width="100%"></a>
+<a href="https://mustafaras.github.io/ai-literacy/de/"><img src="yayin/gorsel/film.webp" alt="Fließende Steine: Aus einer Karte von Barcelona werden Gehirn, Nervenzelle, Aufmerksamkeitsbögen und Prüfungsblöcke" width="100%"></a>
 
 # KI-Kompetenz
 
@@ -18,7 +18,7 @@
 
 <p align="center"><img src="yayin/gorsel/rakamlar-de.svg" alt="" width="100%"></p>
 
-<p align="center"><sub>Dieselben 5.338 Steine: erst Stadt, dann Nervenzelle, Lerntal und Aufmerksamkeit. Aufgenommen aus dem Kurs selbst; die Bilder zeigen die englische Oberfläche.</sub></p>
+<p align="center"><sub>Stadt, Gehirn, Nervenzelle, Aufmerksamkeit, Prüfungsblöcke und Schloss. Aufgenommen aus dem Kurs selbst, ohne Text.</sub></p>
 
 Über KI gibt es viel Material. Das meiste bleibt bei Vergleichen oder beginnt gleich mit Formeln. Dieser Kurs bringt beides in dieselbe Szene. Zuerst steht eine Frage, dann ordnen sich die Steine auf dem Bildschirm zur Antwort, und darunter erscheint die Formel **mit ihren echten Zahlen**.
 
@@ -39,9 +39,9 @@ Szenen enthalten keine von Hand getippten Werte, sie lesen sie aus den Rechendat
 </td>
 <td width="50%" valign="top">
 
-**Nichts verschwindet**
+**Objekte gehen ineinander über**
 
-Durchgehend werden dieselben 5.338 Steine verwendet: einer für jeden Parameter des Modells. Aus der Stadt wird eine Nervenzelle, aus ihr ein Aufmerksamkeitsbogen.
+Es gibt keine Schnitte: Die Steine des alten Objekts fließen und bauen das neue. Die 5.338 Steine entsprechen den 5.338 Parametern des kleinen Kursmodells.
 
 </td>
 </tr>
@@ -61,6 +61,29 @@ Der Kurs nennt KI weder wunderbar noch gefährlich. Er zeigt, wann man ihr traue
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**Auch das Licht ist berechnet**
+
+Glas bricht das Licht wirklich, Metall und Stein spiegeln ihre Umgebung. Alle Szenen stehen im selben Fotostudio. Stadt, Gehirn und Nervenzelle stammen aus echten Daten; der Rest entsteht aus Formeln.
+
+</td>
+<td width="50%" valign="top">
+
+**Drei Sprachen, eine Datei**
+
+Türkisch, Englisch und Deutsch stecken in derselben Datei. Kein Konto, keine Installation, keine Datensammlung.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#23-1"><img src="yayin/gorsel/de/sinav.jpg" alt="Prüfungsfragen zur Seite gelegt: 534 von 5.338 Beispielen bleiben unter Glas verschlossen"></a><br><sub>Prüfungsfragen zur Seite gelegt: 534 von 5.338 Beispielen bleiben unter Glas verschlossen.</sub></td>
+<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#94-1"><img src="yayin/gorsel/de/ayir.jpg" alt="Eine große Aufgabe in vier Teilen; das leere Glas sind Kosten, die entfallen"></a><br><sub>Eine große Aufgabe in vier Teilen; das leere Glas sind Kosten, die entfallen.</sub></td>
+</tr>
 </table>
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
@@ -71,7 +94,7 @@ Ein Klick auf das Bild öffnet den Kurs an dieser Szene.
 
 <table>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#6-1"><img src="yayin/gorsel/noron.jpg" alt="Grundlagen"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#6-1"><img src="yayin/gorsel/de/noron.jpg" alt="Grundlagen"></a></td>
 <td width="46%" valign="middle">
 
 ### I · Grundlagen
@@ -92,10 +115,10 @@ Lernen heißt, in die Richtung zu gehen, die den Fehler verkleinert. Schrittweit
 <sub>Szenen 15–38</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#16-1"><img src="yayin/gorsel/vadi.jpg" alt="Lernen"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#16-1"><img src="yayin/gorsel/de/vadi.jpg" alt="Lernen"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#48-1"><img src="yayin/gorsel/dikkat.jpg" alt="Sprachmodell"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#48-1"><img src="yayin/gorsel/de/dikkat.jpg" alt="Sprachmodell"></a></td>
 <td width="46%" valign="middle">
 
 ### III · Sprachmodell
@@ -116,10 +139,10 @@ Eine flüssige, aber falsche Antwort, ein im Dokument versteckter Befehl, eine g
 <sub>Szenen 70–86</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#80-1"><img src="yayin/gorsel/risk.jpg" alt="Risiken"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#80-1"><img src="yayin/gorsel/de/risk.jpg" alt="Risiken"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#91-1"><img src="yayin/gorsel/eller.jpg" alt="Ein Modell wählen"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#91-1"><img src="yayin/gorsel/de/eller.jpg" alt="Ein Modell wählen"></a></td>
 <td width="46%" valign="middle">
 
 ### V · Ein Modell wählen
@@ -140,10 +163,10 @@ Claude, ChatGPT, Gemini und Copilot: welche App man lädt, wie man sie einrichte
 <sub>Szenen 102–118</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#112-1"><img src="yayin/gorsel/paket.jpg" alt="Einrichtung und Preise"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#112-1"><img src="yayin/gorsel/de/paket.jpg" alt="Einrichtung und Preise"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#145-1"><img src="yayin/gorsel/kilit.jpg" alt="Werkzeuge führen"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#144-1"><img src="yayin/gorsel/de/kilit.jpg" alt="Werkzeuge führen"></a></td>
 <td width="46%" valign="middle">
 
 ### VII · Werkzeuge führen
@@ -164,7 +187,7 @@ Offene Anträge filtern, die Summe finden, die nicht aufgeht, die Seite der Antw
 <sub>Szenen 160–181</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#180-1"><img src="yayin/gorsel/harita.jpg" alt="Am Arbeitsplatz"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#180-1"><img src="yayin/gorsel/de/harita.jpg" alt="Am Arbeitsplatz"></a></td>
 </tr>
 </table>
 
@@ -190,7 +213,7 @@ p_{k}=\frac{e^{s_k}}{\sum_j e^{s_j}}=\frac{1466}{3099}\approx 0.47
 P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
 ```
 
-<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#52-1"><img src="yayin/gorsel/kara-kutu.jpg" alt="" width="100%"></a></p>
+<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#52-1"><img src="yayin/gorsel/de/kara-kutu.jpg" alt="Die geöffnete Blackbox: echte Zwischenwerte des Modells" width="100%"></a></p>
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
@@ -207,7 +230,7 @@ Die Preise stammen vom 31.12.2026 von den offiziellen Seiten: US-Dollar, ohne St
 
 <table>
 <tr>
-<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#103-1"><img src="yayin/gorsel/sohbetler.jpg" alt=""></a></td><td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#115-1"><img src="yayin/gorsel/merdiven.jpg" alt=""></a></td>
+<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#103-1"><img src="yayin/gorsel/de/sohbetler.jpg" alt="Chatfenster von Claude und ChatGPT nebeneinander"></a></td><td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#115-1"><img src="yayin/gorsel/de/merdiven.jpg" alt="Stückkosten der Tarife Pro, Max und Ultra"></a></td>
 </tr>
 </table>
 
@@ -217,9 +240,9 @@ Die Preise stammen vom 31.12.2026 von den offiziellen Seiten: US-Dollar, ohne St
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de&tema=acik"><img src="yayin/gorsel/acik.jpg" alt="Hell · für helle Räume"></a><br><sub>Hell · für helle Räume</sub></td>
-<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de&tema=koyu"><img src="yayin/gorsel/paylasim-en.jpg" alt="Dunkel · für Abend und Bildschirm"></a><br><sub>Dunkel · für Abend und Bildschirm</sub></td>
-<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de&tema=forge"><img src="yayin/gorsel/forge.jpg" alt="Smaragd · tiefes Grün"></a><br><sub>Smaragd · tiefes Grün</sub></td>
+<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de&tema=acik"><img src="yayin/gorsel/de/acik.jpg" alt="Hell · für helle Räume"></a><br><sub>Hell · für helle Räume</sub></td>
+<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de&tema=koyu"><img src="yayin/gorsel/de/paylasim.jpg" alt="Dunkel · für Abend und Bildschirm"></a><br><sub>Dunkel · für Abend und Bildschirm</sub></td>
+<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de&tema=forge"><img src="yayin/gorsel/de/forge.jpg" alt="Smaragd · tiefes Grün"></a><br><sub>Smaragd · tiefes Grün</sub></td>
 </tr>
 </table>
 
@@ -272,7 +295,7 @@ Auch über die Adresse: `?dil=de` Sprache, `?tema=koyu` dunkles Thema, `?yol=her
 
 **Genesis Tiny Decoder** wurde für diesen Kurs von Grund auf trainiert: 5.338 Parameter, 26 Vokabelstücke, 2 Schichten, 2 Aufmerksamkeitsköpfe und 326 erfundene Sätze. Es rechnet wie große Modelle, ist aber klein genug, um jede Zahl zu zeigen. Die Ergebnisse werden gegen eine getrennte NumPy-Rechnung geprüft.
 
-<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#43-1"><img src="yayin/gorsel/adres.jpg" alt="" width="100%"></a></p>
+<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#43-1"><img src="yayin/gorsel/de/adres.jpg" alt="Die Lage der Wörter im Bedeutungsraum" width="100%"></a></p>
 
 ## Wie ist es gebaut?
 
@@ -334,6 +357,7 @@ Jede Änderung auf `main` wird getestet, gebaut, im Browser geprüft und veröff
 - Das Beispielmodell ist winzig. Es zeigt das Prinzip, nicht die Fähigkeiten heutiger großer Modelle.
 - Die Werkzeugbildschirme sind nachgestellt. Tarifpreise haben den Stand 31.12.2026, Modellpreise den 27.12.2026; beides veraltet.
 - Das Haushaltsbeispiel stammt aus einem echten Jahresbericht; Anträge, Bewerbungen und Personen sind erfunden.
+- Die 3D-Szenen brauchen eine Grafikkarte. Kommt der Rechner nicht mit, sinkt die Bildqualität von selbst; `?2d` läuft auf jedem Gerät.
 - Empfohlen werden Chrome und Edge. Safari, Firefox und echte Telefone sind noch nicht gründlich getestet.
 
 ## Lizenz

@@ -147,10 +147,10 @@ s: Cümlenin geri kalanı, bir sözcüğü ne kadar değiştirir?
 
 @sinama
 s: Bir kararın nedenini nasıl kanıtlarız?
-1: Terazide iki cevap var: {.45}soğuk ve sıcak. {.75}Soğuk az farkla ağır basıyor.
-2: Birinci deney. {.2}Tek bir sözcüğü değiştirip yarın diyoruz. {.7}Terazi öbür yana devriliyor.
+1: Yan yana iki cevap var: {.35}soğuk ve sıcak. {.6}Soğuk az farkla önde.
+2: Birinci deney. {.1}Tek bir sözcüğü değiştirip yarın diyoruz. {.5}Fark öbür yana geçiyor.
 3: İkinci deney: {.3}dikkat başlıklarından birini kapatıyoruz. {.8}Fark küçülüyor. Demek ki o başlık orada süs diye durmuyormuş.
-4: Üçüncüsü en sinsisi. {.25}Yarın cümlesinden tek bir ara değeri alıp {.5}bugün cümlesine takıyoruz. {.85}Terazi yine dönüyor. Bilgi oradaymış! Evde sigorta atınca cihazları bakışarak değil, fişten çekerek bulursunuz.
+4: Üçüncüsü en sinsisi. {.05}Yarın cümlesinden tek bir ara değeri alıp {.3}bugün cümlesine takıyoruz. {.62}Fark yine dönüyor. Bilgi oradaymış! Evde sigorta atınca cihazları bakışarak değil, fişten çekerek bulursunuz.
 
 @onbellek
 s: Uzun cevap neden daha pahalı?

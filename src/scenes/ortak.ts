@@ -1,4 +1,4 @@
-import {Scene,type State,type V3,type Giris} from '../engine.ts';import {N,type TileField} from '../tiles.ts';import {LIGHT,mix,hash,canli,type RGB} from '../theme.ts';
+import {Scene,type State,type V3,type Giris} from '../engine.ts';import {N,type TileField} from '../tiles.ts';import {LIGHT,mix,canli,type RGB} from '../theme.ts';
 export type KF=(b:number,a?:number,c?:number)=>number;
 /** poz: [kamera x y z, hedef x y z, fov, kaydırma x y] */
 export type Def={id:string;beats:number[];poses:number[][];dark?:boolean;wall?:number;camTime?:number;ozel?:boolean;giris?:Giris;hazir?:boolean;/** kadraj elle: ekran sahneleri */sabit?:boolean;kur?:(S:Basit)=>void;tiles:(f:TileField,K:KF,s:State,S:Basit)=>void;update?:(K:KF,s:State,S:Basit)=>void};
@@ -19,5 +19,5 @@ export const kure=(i:number,n:number):{d:V3;q:[number,number,number,number]}=>{c
 export function dok(text:string,cols:number,rows:number,font:string,x=0,y=rows*.78){const c=document.createElement('canvas');c.width=cols*4;c.height=rows*4;const g=c.getContext('2d',{willReadFrequently:true})!;g.fillStyle='#000';g.font=font;g.textBaseline='alphabetic';g.fillText(text,x*4,y*4);const d=g.getImageData(0,0,c.width,c.height).data,o=new Float32Array(cols*rows);for(let r=0;r<rows;r++)for(let q=0;q<cols;q++){let s=0;for(let a=0;a<4;a++)for(let b=0;b<4;b++)s+=d[((r*4+a)*c.width+q*4+b)*4+3];o[r*cols+q]=s/4080}return {o,w:g.measureText(text).width/4}}
 
 /** Görev almayan taşlar: sahnenin çevresinde ince, eş merkezli kakma halkalar. Yere serilip beklemezler. */
-export function halka(f:TileField,i0:number,R=5,yas=1,y=.004,cx=0,cz=0,son=N){const n=son-i0;if(n<=0)return;const K=Math.max(1,Math.round(Math.sqrt(n/120))),top=Array.from({length:K},(_,k)=>R+k*.17).reduce((a,b)=>a+b,0);let i=i0;for(let k=0;k<K;k++){const r=R+k*.17,m=k===K-1?son-i:Math.min(son-i,Math.round(n*r/top));for(let j=0;j<m;j++,i++){const a=(j+.5*(k%2))/m*6.283185,h=hash(i),q=-a/2;f.set(i,cx+Math.cos(a)*r,y,cz+Math.sin(a)*r*yas,.02+.012*h,.012,Math.min(.1,6.283*r/m*.62),[HAL[0]*(.96+.08*h),HAL[1]*(.96+.08*h),HAL[2]*(.96+.08*h)],0,Math.sin(q),0,Math.cos(q))}}}
+export function halka(f:TileField,i0:number,R=5,yas=1,y=.004,cx=0,cz=0,son=N){const n=son-i0;if(n<=0)return;/* tek kahraman: süs halkası yok. Görevsiz taş nesnenin altında, görünmeden bekler */for(let i=i0;i<son;i++){const a=i*2.39996,r=R*.5*Math.sqrt((i-i0+.5)/n);f.set(i,cx+Math.cos(a)*r,y-.05,cz+Math.sin(a)*r*yas,0,0,0,HAL)}}
 const HAL:RGB=canli(()=>mix(LIGHT.bg,LIGHT.ink,.16));

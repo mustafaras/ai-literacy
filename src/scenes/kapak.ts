@@ -1,4 +1,4 @@
-import * as T from 'three';import {TEMA,temada,sm,clamp} from '../theme.ts';import ALT from '../data/kent.json' with {type:'json'};
+import * as T from 'three';import {sm,clamp} from '../theme.ts';import ALT from '../data/kent.json' with {type:'json'};
 import {Scene,type Pose,type State} from '../engine.ts';import type {TileField} from '../tiles.ts';import {params} from '../model.ts';import {ramp,span,lerp,hash} from '../theme.ts';
 /** Barselona: Eixample, Gotik Mahalle ve Sagrada Família çevresinden 5.338 gerçek bina (Overture Maps, OpenStreetMap; ODbL). Yer, yön ve taban ölçüsü gerçektir; yükseklik = |ağırlık|.
  *  Hangi sayının hangi binaya düştüğü karışıktır; aradaki eşleme görseldir. */

@@ -20,3 +20,4 @@ export function figur(f:TileField,n:number,adet:number,x:number,z:number,h:numbe
 export const bit=(f:TileField,n:number,R=5.2,yas=.5)=>{if(n>N)throw Error('taş aşımı '+n);halka(f,n,R,yas)};
 export const toplar=(S:Basit,n:number,g=.5)=>{const b=(S as any).b=new Bars(n,g,true);S.group.add(b.mesh);return b};export const TP=(S:Basit)=>(S as any).b as Bars;
 export {FL,TAS,kar,hash,sm,lerp,clamp,N};
+export function yigin(n:number,b:number,R:number,egim=.42){const o:[number,number,number][]=[];for(let k=0;o.length<n&&k<60;k++){const r=Math.max(b*1.2,R-k*b*egim),m=Math.ceil(r/b),a=k*.61,c=Math.cos(a),s=Math.sin(a),L:[number,number,number][]=[];for(let i=-m;i<=m;i++)for(let j=-m;j<=m;j++){const x=i*b,z=j*b;if(x*x+z*z<=r*r)L.push([x*c-z*s,b*(k+.5),x*s+z*c])}L.sort((p,q)=>p[0]**2+p[2]**2-q[0]**2-q[2]**2);o.push(...L)}return o.slice(0,n)}

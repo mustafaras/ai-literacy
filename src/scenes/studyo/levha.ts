@@ -1,0 +1,22 @@
+import * as T from 'three';import type {Pose,State} from '../../engine.ts';import {BAKIR,PETROL,DURU,KIREC,BAZALT,type Tas} from '../../studyo/sahne.ts';import {isin,yon,type Par,type V3,type V4} from '../../studyo/studyo.ts';import {clamp,type RGB} from '../../theme.ts';import {kar,type Def} from '../ortak.ts';import {oynat} from '../../ekran.ts';import {Tasli,dondur} from './tasli.ts';
+type L1={e:HTMLElement;/** ekrandaki yeri, px */ox:number;oy:number;W:number;H:number;/** dünyadaki yeri */c:V3;w:number;h:number;yaw:number;s:number};
+const KAIDE=.075,KAL=.11,PAY=.075;
+/** Araç ekranları: kaidede duran buzlu cam levha. Yazılar HTML'dir; her karede levhanın ön yüzüne izdüşürülür. Dik telefonda ve 2B kipte eski düz pencere kalır. */
+export class Levha extends Tasli{readonly ekranli=true;id:string;beats:number[];poses:Pose[];adet=1;camTime=3;sabit=true;orta:[number,number]=[.16,.5];private L:L1[]=[];private olcu='';
+  constructor(d:Def){super();this.id=d.id;this.beats=d.beats;this.poses=d.beats.map((_,i)=>({p:[[-1.5,1.0,-.9,1.4][i%4],3.0,15],t:[0,1.6,0],fov:28,shift:[0,0]}))}
+  /** Pencerelerin yazı düzenindeki yerini dünyaya çevirir: levha tam o yeri kaplar */
+  olc(w:number,h:number){const k=w+'x'+h;if(k===this.olcu||!this.root)return;const F=this.root.querySelector<HTMLElement>('.ekr');if(!F)return;this.olcu=k;const f=F.getBoundingClientRect();if(w/h<1.05){this.L=[];return}
+    const A=w/h,cam=new T.PerspectiveCamera(T.MathUtils.radToDeg(2*Math.atan(Math.tan(T.MathUtils.degToRad(14))*Math.max(1,1.7778/A))),A,.5,100),C=[...F.querySelectorAll<HTMLElement>('.cam')].map(e=>{let x=0,y=0,o:HTMLElement|null=e;while(o&&o!==F){x+=o.offsetLeft;y+=o.offsetTop;o=o.offsetParent as HTMLElement|null}return {e,ox:f.left+x,oy:f.top+y,W:e.offsetWidth,H:e.offsetHeight}});
+    const at=(X:number,Y:number)=>{const v=new T.Vector3(X/w*2-1,1-Y/h*2,.5).unproject(cam).sub(cam.position);return cam.position.clone().addScaledVector(v,-cam.position.z/v.z)};
+    /* kamera yüksekliği: levhanın altı kaideye otursun */cam.position.set(0,1.4,15);cam.lookAt(0,0,0);cam.updateMatrixWorld();const alt=Math.max(...C.map(q=>q.oy+q.H)),ty=KAIDE*2+PAY-at(w/2,alt).y;
+    this.L=C.map((q,i)=>{const a=at(q.ox,q.oy+q.H/2),b=at(q.ox+q.W,q.oy+q.H/2),s=(b.x-a.x)/q.W,W=q.W*s,H=q.H*s;return {...q,c:[(a.x+b.x)/2,KAIDE*2+PAY+H/2,0],w:W/2,h:H/2,s,yaw:C.length>1?(i?-.055:.055):-.045}});
+    this.poses=this.poses.map((p,i)=>({...p,p:[p.p[0],ty+1.4+[0,.25,-.1,.15][i%4],15],t:[0,ty,0]}));const x=this.L.reduce((a,q)=>a+q.c[0],0)/this.L.length;this.orta=[.12,x*.5]}
+  taslar(_s:State):Tas[]{return []}
+  /** ilerleme: 0–1, bütün adımlar */private ile(s:State){const n=this.beats.length;return clamp((s.beat+(s.b[s.beat]??0))/n)}
+  parca(s:State):Par[]{this.s=s;const o:Par[]=[];if(!this.L.length)return o;const a=Math.min(...this.L.map(q=>q.c[0]-q.w)),b=Math.max(...this.L.map(q=>q.c[0]+q.w));o.push({k:'kaide',t:'tas',p:[(a+b)/2,KAIDE,0],h:[(b-a)/2+.22,KAIDE,.40],r:.016,c:BAZALT,pr:.30});
+    this.L.forEach((q,i)=>o.push({k:'levha'+i,t:'cam',p:q.c,h:[q.w+PAY,q.h+PAY,KAL],r:.035,q:yon('y',q.yaw),c:kar(DURU,PETROL,.16) as RGB,a:5,pr:.55,d:-1},/* cam kaplamalıdır, gölgesini ince bir gövde verir */{k:'golge'+i,t:'tas',p:[q.c[0],q.c[1]*.62,0],h:[q.w,q.h*.62,.03],q:yon('y',q.yaw),c:KIREC,golge:true}));const u=this.ile(s);if(u>.004)o.push(isin('adim',[a-.02,KAIDE*2+.012,.30],[a-.02+(b-a+.04)*u,KAIDE*2+.012,.30],BAKIR,1.5,.013));return o}
+  /** Yazıyı levhanın yüzüne oturtur. ek: geçişteki dönme açısı, kay: yatay kayma */
+  hizala(cam:T.PerspectiveCamera,w:number,h:number,ek=0,kay=0){const M=new T.Matrix4().multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse),v=new T.Vector4();for(const q of this.L){const Q:V4=yon('y',q.yaw+ek),X=dondur(Q,[1,0,0]),N=dondur(Q,[0,0,1]),z=KAL+.002;const kl=(a:V3,t:number)=>{v.set(a[0],a[1],a[2],t).applyMatrix4(M);return [w/2*(v.x+v.w)-q.ox*v.w,h/2*(v.w-v.y)-q.oy*v.w,v.w]};
+      const U=kl([X[0]*q.s,X[1]*q.s,X[2]*q.s],0),V=kl([0,-q.s,0],0),O=kl([q.c[0]+kay+N[0]*z-X[0]*q.w,q.c[1]+N[1]*z+q.h,q.c[2]+N[2]*z-X[2]*q.w],1),k=1/O[2];q.e.style.transformOrigin='0 0';q.e.style.transform=`matrix3d(${[U[0],U[1],0,U[2],V[0],V[1],0,V[2],0,0,O[2],0,O[0],O[1],0,O[2]].map(x=>(x*k).toFixed(8)).join()})`}}
+  /** 2B kip ve telefon: düz pencere */duz(d:boolean){const F=this.root?.querySelector('.ekr');F?.classList.toggle('lev',!d);if(d)for(const q of this.L)q.e.style.transform=''}
+  update(s:State){this.s=s;oynat(this.root,this.K0,s.b,s.beat)}private K0=(k:number,a=0,c=1)=>this.s?.P(k,a,c)??0}

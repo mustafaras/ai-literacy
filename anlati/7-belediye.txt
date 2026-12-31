@@ -10,7 +10,7 @@ s: İş yerinde bu kimin işine yarar?
 @istem
 s: İyi bir istek nasıl yazılır?
 1: Bu tabloyu düzenle. {.5}Tek ayaklı bir istek bu. {.85}Gerisini model tahmin ediyor.
-2: Bir ayak daha koyalım, hangi iş, hangi bilgi? {.6}Açık kayıtları tarihe göre sırala. {.9}Masa doğruldu, ama hâlâ sallanıyor.
+2: Bir ayak daha koyalım, hangi iş, hangi bilgi? {.6}Açık kayıtları tarihe göre sırala. {.9}Levha doğruldu, ama hâlâ sallanıyor.
 3: Dört ayak oldu: {.45}sınırı ve istediğimiz çıktıyı da yazdık. {.8}Artık sonucu denetleyebiliriz. Taksiye binip beni götür demezsiniz.
 
 @ofis

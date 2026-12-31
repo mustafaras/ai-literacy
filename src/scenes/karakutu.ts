@@ -1,4 +1,4 @@
-import * as T from 'three';import {Scene,type Pose,type State,type V3} from '../engine.ts';import {N,Bars,type TileField} from '../tiles.ts';import {DARK,signed,mix,sm,lerp,clamp,hash,type RGB,LIGHT,temada} from '../theme.ts';import {params,BUGUN} from '../model.ts';
+import * as T from 'three';import {Scene,type Pose,type State} from '../engine.ts';import {N,Bars,type TileField} from '../tiles.ts';import {DARK,signed,mix,sm,lerp,hash,type RGB,LIGHT,temada} from '../theme.ts';import {params,BUGUN} from '../model.ts';
 /** 40×30×21 hücrelik kutunun yüzeyi 5.340 taş; giriş ve çıkış için iki açıklık bırakılınca tam 5.338. */
 const c=.15,NX=40,NZ=30,NY=21,X=NX*c/2,Z=NZ*c/2,H=NY*c,Y=.06;type Face={k:'b'|'t'|'f'|'k'|'l'|'r';u:number;v:number};const faces:Face[]=[];
 for(const k of ['b','t'] as const)for(let u=0;u<NX;u++)for(let v=0;v<NZ;v++)faces.push({k,u:(u+.5)*c-X,v:(v+.5)*c-Z});for(const k of ['f','k'] as const)for(let u=0;u<NX;u++)for(let v=0;v<NY;v++)faces.push({k,u:(u+.5)*c-X,v:(v+.5)*c});

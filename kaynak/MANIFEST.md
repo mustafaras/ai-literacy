@@ -64,7 +64,7 @@
 ## 7. Yapay nöron
 - Öğrenme hedefi: Ağırlıklı toplamı elle hesaplayıp aktivasyonun ne yaptığını söyleyebilmek.
 - Ana kavram: Ağırlıklı toplam, kaydırma ve aktivasyon.
-- Görsel mekanizma: Her taş 0,001 birim. Artı ve eksi taşlar birebir götürür, kalan taş sayısı z’dir.
+- Görsel mekanizma: Her parçanın hacmi bir katkıdır. Eşit artı ile eksi birbirini götürür; kalan hacim z’dir.
 - Formül: `\begin{gathered}y=\sigma\Big(\sum_{i=1}^{3} w_i x_i+b\Big)\\[2pt] \sigma(z)=\frac{1}{1+e^{-z}}\end{gathered}` · semboller: `x_i` i. girdi (0–1); `w_i` o girdinin ağırlığı; `b` kaydırma: hiç bilgi yokken eğilim; `i` girdinin sırası: 1, 2, 3; `z` ağırlıklı toplam: parantezin içi; `\sigma` aktivasyon: z’yi 0–1 arasına taşır; `y` çıktı; `e` sabit sayı, yaklaşık 2,718
 - Günlük örnek: Evden çıkarken gökyüzüne bakar, tahmini hatırlar, arabayla gideceğinizi düşünürsünüz. Hepsini aynı ciddiyetle tartmazsınız.
 - Benzetmenin sınırı: Siz tecrübeyle tartarsınız. Yapay nöronun ağırlıkları ise öğrenmeyle bulunmuş sayılardır; ne yağmuru bilir ne şemsiyeyi.
@@ -75,7 +75,7 @@
 ## 8. Tek çizgi yetmez
 - Öğrenme hedefi: Tek bir nöronun çözemediği işi iki katmanın neden çözdüğünü gösterebilmek.
 - Ana kavram: Doğrusal ayrılamazlık.
-- Görsel mekanizma: Dört köşede dört direk. Düz bir levha hepsini doğru yana koyamaz; ortasından katlanınca koyar.
+- Görsel mekanizma: Dört köşede dört sütun. Düz bir cam hepsini doğru yana koyamaz; ortasından katlanınca koyar.
 - Formül: `\begin{aligned}y={}&\max(0,\,x_1+x_2)\\&-2\max(0,\,x_1+x_2-1)\end{aligned}` · semboller: `x_1` birinci anahtar: 0 ya da 1; `x_2` ikinci anahtar; `\max(0,\cdot)` ara nöron: eksiyse sıfır; `y` lamba: 1 yanar
 - Günlük örnek: Merdivenin altındaki ve üstündeki anahtar aynı lambayı yönetir: ikisinden birini çevirmek durumu değiştirir.
 - Benzetmenin sınırı: Elektrikçi devreyi bilerek kurar. Ağ aynı kıvrımı örneklerden kendisi bulmak zorundadır.
@@ -239,7 +239,7 @@
 ## 23. Sınav sorusunu önceden gösterme
 - Öğrenme hedefi: Eğitim, doğrulama ve sınav verisinin neden ayrıldığını açıklayabilmek.
 - Ana kavram: Veri bölme.
-- Görsel mekanizma: 5.338 taş üç kaba ayrılır. Sınav kabı kilitlidir; yalnız en sonda bir kez açılır.
+- Görsel mekanizma: 5.338 taş üç bloğa ayrılır. Sınav bloğu cam altında kilitlidir; yalnız en sonda bir kez açılır.
 - Günlük örnek: Direksiyon sınavının güzergâhı önceden söylenmez. Söylenirse yol değil, ezber ölçülür.
 - Benzetmenin sınırı: Sürücü adayı yeni yolu tanımadığını söyler. Model, sınav sorusunu daha önce gördüyse size haber vermez.
 - Bilimsel sınır: Yüzde 80, 10, 10 yaygın bir seçimdir, kural değildir. Zamanla değişen veride ayırma tarihe göre yapılır.
@@ -304,8 +304,8 @@
 ## 29. İki soruda karar
 - Öğrenme hedefi: Bir karar ağacının soruları nasıl seçtiğini ve neden açıklanabilir olduğunu söyleyebilmek.
 - Ana kavram: Karar ağacı.
-- Görsel mekanizma: 60 dosya bir oluktan akar. Her çatalda tek soru vardır; dosyalar üç kaba dökülür.
-- Formül: `G=2p(1-p)` · semboller: `G` karışıklık: 0 ise kap tertemiz; `p` kaptaki “uzadı” payı; `1-p` “uzamadı” payı; `2` iki sınıf olduğu için
+- Görsel mekanizma: 60 dosya tek bir düzlemde durur. Her soru düzlemi bir kez böler; iki kesikten sonra üç parça kalır.
+- Formül: `G=2p(1-p)` · semboller: `G` karışıklık: 0 ise grup tertemiz; `p` gruptaki “uzadı” payı; `1-p` “uzamadı” payı; `2` iki sınıf olduğu için
 - Günlük örnek: Eczacı önce “Kaç yaşında?” diye sorar, sonra “Alerjisi var mı?” Sorunun sırası boşuna değildir.
 - Benzetmenin sınırı: Eczacı ağacın dışına çıkıp doktora gönderebilir. Ağaç, hiç görmediği durumda da bir kaba atar.
 - Bilimsel sınır: Dosyalar kurgudur ve etiketlerin bir bölümü bilerek bozuldu. Aynı veriyle ölçülen başarı iyimserdir.
@@ -436,7 +436,7 @@
 - Öğrenme hedefi: Sözcük sıklığının dağılımını gerçek bir metinde gösterebilmek.
 - Ana kavram: Zipf yasası.
 - Görsel mekanizma: Merkezden uzaklık sıklık sırasının logaritması, yükseklik sözcüğün kaç kez geçtiğidir.
-- Formül: `f(r)\approx\frac{f(1)}{r^{s}}` · semboller: `f(r)` r. sıradaki sözcüğün sayısı; `r` sıklık sırası; `f(1)` en sık sözcük: 145; `s` düşüş hızı: çoğu dilde 1’e yakın
+- Formül: `f(r)\approx\frac{f(1)}{r^{s}}` · semboller: `f(r)` r. sıradaki sözcüğün sayısı; `r` sıklık sırası; `f(1)` en sık sözcük: 143; `s` düşüş hızı: çoğu dilde 1’e yakın
 - Günlük örnek: Mutfakta her gün aynı iki tencereyi kullanırsınız; dolabın arkasındakiler yılda bir çıkar.
 - Benzetmenin sınırı: Az kullandığınız tencereyi yine de tanırsınız. Model az gördüğü sözcükte belirgin biçimde zayıflar.
 - Bilimsel sınır: Küçük bir ders metni; oranlar başka metinde değişir. Türkçede ekler farklı sözcük sayısını artırır.
@@ -657,8 +657,8 @@
 ## 61. Kara kutuyu deneyle sınamak
 - Öğrenme hedefi: Tek şeyi değiştirip sonucu ölçmenin, dikkat haritasına bakmaktan neden güçlü olduğunu söyleyebilmek.
 - Ana kavram: Karşı-olgusal girdi, çıkarma ve ara durum nakli.
-- Görsel mekanizma: 1 taş 0,01 puan. Kefelere iki sözcüğün gerçek puanı kadar taş iner; kol aradaki farkla eğilir. Her deney tek bir parçayı değiştirir.
-- Formül: `\Delta=s_{\text{soğuk}}-s_{\text{sıcak}}` · semboller: `\Delta` terazinin eğimi: puan farkı; `s_{\text{soğuk}}` “soğuk”un ham puanı; `s_{\text{sıcak}}` “sıcak”ın ham puanı; `\Delta>0` “soğuk” önde
+- Görsel mekanizma: 1 taş 0,01 puan. İki çubuk, iki sözcüğün gerçek puanı kadar uzar; kısa çubuğu aşan taşlar farkın kendisidir. Her deney tek bir parçayı değiştirir.
+- Formül: `\Delta=s_{\text{soğuk}}-s_{\text{sıcak}}` · semboller: `\Delta` iki çubuk arasındaki puan farkı; `s_{\text{soğuk}}` “soğuk”un ham puanı; `s_{\text{sıcak}}` “sıcak”ın ham puanı; `\Delta>0` “soğuk” önde
 - Günlük örnek: Evde sigorta attığında cihazları teker teker çekersiniz. Sorunun kaynağını bakarak değil, deneyerek bulursunuz.
 - Benzetmenin sınırı: Evde sorumlu cihaz genellikle tektir. Modelde bir işi birçok parça birlikte yapar.
 - Bilimsel sınır: Küçük bir modelde dört ölçüm. Tek müdahale genel bir kural kanıtlamaz; büyük modellerde sonuç farklı olabilir.
@@ -808,7 +808,7 @@
 ## 75. Aynı sayı, iki ayrı izlenim
 - Öğrenme hedefi: Kesik eksenli grafiği fark edip doğru okuyabilmek.
 - Ana kavram: Grafik okuryazarlığı.
-- Görsel mekanizma: Aynı iki değer iki kez çizilir. Solda eksen 720’den, sağda sıfırdan başlar; fark kendiliğinden küçülür.
+- Görsel mekanizma: Aynı iki sütun iki kez ölçülür. Eksen önce 720’den, sonra sıfırdan başlar; fark kendiliğinden küçülür.
 - Formül: `\frac{b-k}{a-k}\;\neq\;\frac{b}{a}` · semboller: `a` birinci değer: 730; `b` ikinci değer: 750; `k` eksenin başladığı yer: 720; `\neq` eşit değil: göz soldakini, akıl sağdakini görmeli
 - Günlük örnek: İki çocuğu tabureye çıkarıp yalnız başlarını gösterirseniz biri dev gibi görünür.
 - Benzetmenin sınırı: Tabureyi fark edersiniz. Eksenin başındaki küçük sayıyı ise çoğu okur atlar.
@@ -830,7 +830,7 @@
 ## 77. Verideki haksızlık cevaba geçer
 - Öğrenme hedefi: Dengesiz örneklerin eşit adaylara farklı sonuç ürettiğini gösterebilmek.
 - Ana kavram: Öğrenilmiş önyargı.
-- Görsel mekanizma: 40 geçmiş kayıt, 40 figür. Bakır figürler “uygun” işaretlenmiş. Model yalnızca bu oranı öğrenir.
+- Görsel mekanizma: 40 geçmiş kayıt, 40 blok. Renkli bloklar “uygun” işaretlenmiş. Model yalnızca bu oranı öğrenir; küre o orana yükselir.
 - Formül: `p=\frac{k+1}{n+2}` · semboller: `p` modelin “uygun” tahmini; `k` grupta “uygun” işaretlenen sayısı; `n` gruptaki kayıt sayısı, 20; `+1,\;+2` az veride aşırı sonuca gitmeyi önleyen düzeltme
 - Günlük örnek: Hep aynı mahalleden müşteri gören esnaf, herkesin öyle alışveriş ettiğini sanır.
 - Benzetmenin sınırı: Esnaf uyarılınca durup düşünebilir. Model uyarılmaz; verisi ve ölçütü değiştirilir.
@@ -862,7 +862,7 @@
 ## 80. Belgenin içindeki emir
 - Öğrenme hedefi: Dış belgedeki metnin yetki vermediğini ve sınırın sistemde kurulması gerektiğini söyleyebilmek.
 - Ana kavram: Talimat enjeksiyonu (prompt injection).
-- Görsel mekanizma: Belgedeki gizli satır araçlara uzanır; yetki çiti onu keser.
+- Görsel mekanizma: Belgedeki gizli satır eylemlere uzanır; yetki sınırı onu keser, okuma geçer.
 - Günlük örnek: Kargo kutusundan “kasayı aç” yazan bir not çıksa kasayı açmazsınız.
 - Benzetmenin sınırı: Siz notu kimin yazdığını düşünürsünüz. Model bütün metni aynı masada görür; kimin söylediğini her zaman ayıramaz.
 - Bilimsel sınır: Kurgu bir durum. Hiçbir uyarı cümlesi tam koruma sağlamaz; asıl koruma, dar yetki ve onaydır.
@@ -935,7 +935,7 @@
 ## 87. Model motorsa, araba nerede?
 - Öğrenme hedefi: Model, arayüz, araç ve ajan arasındaki farkı bir iş üzerinden anlatabilmek.
 - Ana kavram: Model ve çevresindeki çalışma sistemi.
-- Görsel mekanizma: Ortada model; çevresinde araçlar, dışta izin çemberi. Taşlar istek, araç çağrısı ve sonuç arasında dolaşır.
+- Görsel mekanizma: Ortada model, çevresinde araçlar. Bakır taşlar isteği, petrol taşlar sonucu taşır. Dıştaki üç halka tek düzlemde kilitlenince izin çemberi olur.
 - Formül: `\text{ajan}=\text{model}+\text{araç}+\text{döngü}+\text{izin}` · semboller: `\text{model}` metni ve kararı üretir; `\text{araç}` işi gerçekten yapar; `\text{döngü}` sonuca bakıp yeniden dener; `\text{izin}` nereye kadar gidebileceğini belirler
 - Günlük örnek: Motor arabayı hareket ettirir; ama direksiyon, fren ve sürücü olmadan yola çıkmazsınız.
 - Benzetmenin sınırı: Arabada parçalar sabittir. Burada araçlar ve izinler her işte yeniden belirlenir.
@@ -968,7 +968,7 @@
 ## 90. Önce işi tart, sonra modeli seç
 - Öğrenme hedefi: Bir işi altı ölçüyle değerlendirip uygun model basamağını gerekçesiyle seçebilmek.
 - Ana kavram: Görev profili.
-- Görsel mekanizma: Üç iş, üç altıgen. Her köşe bir ölçüdür; taşlar altıgeni köşelerin puanı kadar doldurur.
+- Görsel mekanizma: Üç iş, üç altıgen. Her köşe bir ölçüdür; sütun, o köşenin puanı kadar yükselir.
 - Günlük örnek: Bir çiviye balyozla vurulmaz; duvarı da çekiç yıkmaz.
 - Benzetmenin sınırı: Çiviyle duvarı gözle ayırırsınız. İki yazılı istek ise aynı uzunlukta olup bambaşka risk taşıyabilir.
 - Bilimsel sınır: Puanlar kurgudur ve eşikler bizim önerimizdir; kurumunuz kendi eşiğini belirlemelidir.
@@ -978,7 +978,7 @@
 ## 91. Üç ayrı düğme
 - Öğrenme hedefi: Model büyüklüğü, düşünme düzeyi ve bağlamı birbirinden ayırabilmek.
 - Ana kavram: Ayar uzayı.
-- Görsel mekanizma: Üç pirinç kadran. Biri dönerken öbürleri yerinde kalır: üçü ayrı ayarlardır.
+- Görsel mekanizma: Üç taş ölçek. Birinin sürgüsü kayarken öbürleri yerinde kalır: üçü ayrı ayarlardır.
 - Günlük örnek: Fotoğraf makinesinde objektif, pozlama ve çerçeve ayrı ayarlardır; bulanık fotoğrafın çaresi her zaman pahalı makine değildir.
 - Benzetmenin sınırı: Fotoğrafın bulanık olduğunu hemen görürsünüz. Yanlış cevap ise düzgün cümlelerle gelir.
 - Bilimsel sınır: Beş düzey adı Claude belgelerindendir; her modelde hepsi bulunmaz. Düşünme düzeyi kesin bir bütçe değil, bir yönlendirmedir.
@@ -999,7 +999,7 @@
 ## 93. Önce ucuz, gerekirse pahalı
 - Öğrenme hedefi: İşleri modeller arasında kademelendirmenin maliyetini hesaplayabilmek.
 - Ana kavram: Model kademesi.
-- Görsel mekanizma: İki katlı bir elek. Kolay işler üstte kalır; beşte biri aşağıdaki büyük modele düşer. 1 taş 0,0001 dolar.
+- Görsel mekanizma: İki katlı bir düzlem. Kolay işler üstteki camda kalır; beşte biri aşağıdaki büyük modele düşer. 1 taş 0,0001 dolar.
 - Formül: `C=c_1+q\,c_2` · semboller: `c_1` küçük modelin bedeli: 0,002; `c_2` büyük modelin bedeli: 0,160; `q` büyüğe giden pay: 0,20; `C` iş başına ortalama bedel
 - Günlük örnek: Aile hekimi çoğu derdi çözer; gerekeni uzmana gönderir.
 - Benzetmenin sınırı: Hekim sınırını bilir ve sevk eder. Küçük model yanıldığını bilmez; sevk kararını sizin kontrolünüz verir.
@@ -1031,7 +1031,7 @@
 ## 96. Aynı fiyata daha iyisi var mı?
 - Öğrenme hedefi: Fiyat ile puanı birlikte okuyup başka modelin geride bıraktığı seçenekleri eleyebilmek.
 - Ana kavram: Pareto sınırı.
-- Görsel mekanizma: Sağa gittikçe pahalı, yukarı çıktıkça yüksek puan. Işıklı hat, kimsenin hem ucuz hem iyi olarak geçemediği modellerdir.
+- Görsel mekanizma: Sağa gittikçe pahalı, yukarı çıktıkça yüksek puan. Bakır kenar, kimsenin hem ucuz hem iyi olarak geçemediği modellerdir.
 - Günlük örnek: Pazarda aynı domatesi biri otuza, biri kırka satıyorsa kırka alan pazarı dolaşmamıştır.
 - Benzetmenin sınırı: Domatesi elinize alıp bakarsınız. Puan, sizin işinize benzemeyen bir sınavdan gelir.
 - Bilimsel sınır: Fiyat ve puanlar 27.12.2026 tarihlidir; birkaç puanlık fark ölçüm hatası olabilir. Puan en yüksek ayarda ölçüldü, bedel ise standart örnek içindir. Haiku’da başlangıç fiyatı alındı.
@@ -1264,7 +1264,7 @@
 ## 119. Dört kapı, aynı model
 - Öğrenme hedefi: Sohbet, masaüstü, IDE ve komut satırı arasında işe göre seçim yapabilmek.
 - Ana kavram: Çalışma yüzeyleri.
-- Görsel mekanizma: Ortada tek çekirdek, çevresinde dört kapı. Işık her kapıdan aynı çekirdeğe gider; kapıların eriştiği yer farklıdır.
+- Görsel mekanizma: Tek çekirdeğe açılan dört iç içe açıklık. Işık hepsinde aynıdır; açıklığın derinliği ve döşeli payı, dokunabildiği yeri gösterir.
 - Günlük örnek: Aynı bankaya şubeden, telefondan ve bilgisayardan girersiniz; her birinde yapabildikleriniz farklıdır.
 - Benzetmenin sınırı: Bankanın sınırlarını banka koyar. Burada klasör iznini ve kipi siz seçersiniz.
 - Bilimsel sınır: Yüzeyler giderek birbirine benziyor; bazı sohbetler de dosya açabilir. Kendi sürümünüzün iznine bakın.
@@ -1504,7 +1504,7 @@
 ## 143. Bir kez kur, her ay çalıştır
 - Öğrenme hedefi: Tekrarlanan bir işin kayıtlı komutla neden daha denetlenebilir olduğunu açıklayabilmek.
 - Ana kavram: Tekrarlanabilir betik.
-- Görsel mekanizma: Aynı baskı kafası iki ayın dosyasını basar. 1 taş 1 TL; her satır bir kayıttır.
+- Görsel mekanizma: Aynı cam çizgi iki ayın dosyasını işler. 1 taş 1 TL; her satır bir kayıttır.
 - Günlük örnek: Çamaşır makinesinin programı gibi: bir kez seçersiniz, her hafta aynı düğmeye basarsınız.
 - Benzetmenin sınırı: Makine yanlış programı da sadakatle uygular. Betik de öyle; önce ne yaptığını anlayın.
 - Bilimsel sınır: Betik ve kayıtlar kurgudur; çıktılar gerçekten çalıştırılmıştır. Yapay zekâ betiği yazıp açıklayabilir, hesabı Python yapar.
@@ -1514,9 +1514,9 @@
 ## 144. Yazılı kural başka, kilit başka
 - Öğrenme hedefi: Talimat dosyası ile teknik izin arasındaki farkı söyleyebilmek.
 - Ana kavram: AGENTS.md / CLAUDE.md, korumalı alan ve onay.
-- Görsel mekanizma: Dört klasör çimdir, ortadaki avlu 04 çıktılar. Tabela yalnızca söyler; çit gerçekten durdurur. Kapı her istekte ayrı onay bekler.
-- Günlük örnek: “Çimlere basmayınız” tabelası ile bahçe çiti aynı şey değildir.
-- Benzetmenin sınırı: Çitin yerini görürsünüz. Yazılımdaki sınır görünmez; ayarı açıp kontrol etmeniz gerekir.
+- Görsel mekanizma: Kural ince bir ışık çizgisidir, ajan içinden geçer. Kilit aynı yerde duran katı bir düzlemdir, durdurur. Açıklık her istekte ayrı onay bekler.
+- Günlük örnek: “Lütfen dokunmayın” yazısı ile müze camı aynı şey değildir.
+- Benzetmenin sınırı: Camın yerini görürsünüz. Yazılımdaki sınır görünmez; ayarı açıp kontrol etmeniz gerekir.
 - Bilimsel sınır: Korumalı alanın kapsamı ürüne göre değişir ve tek başına tam güvenlik sağlamaz. “Tam erişim” bir kalite ayarı değildir.
 - Çıkarım: Kuralı dosyaya yaz, sınırı sisteme koydur, onayı elinde tut.
 - Kaynak: [Codex korumalı alan](https://learn.chatgpt.com/docs/sandboxing) · [Claude Code korumalı alan](https://code.claude.com/docs/en/sandboxing)
@@ -1564,7 +1564,7 @@
 ## 149. Dört sözcük, dört ayrı iş
 - Öğrenme hedefi: Araç, beceri, MCP ve ajan sözcüklerini birer cümleyle tanımlayabilmek.
 - Ana kavram: Ajan altyapısının parçaları.
-- Görsel mekanizma: Dişli tek eylemi, liste yöntemi, iç içe halkalar bağlantıyı, yörüngeli küre yürütücüyü gösterir.
+- Görsel mekanizma: Tek blok bir eylemi, altı basamak yöntemi, cam köprü bağlantıyı, ışıklı küre yürütücüyü gösterir.
 - Günlük örnek: Mutfakta bıçak araçtır, tarif beceridir, priz bağlantıdır, aşçı da ajandır.
 - Benzetmenin sınırı: Aşçı yemeğin kötü olduğunu tadınca anlar. Ajan, siz ölçüt koymazsanız anlamaz.
 - Bilimsel sınır: Adlar ürünlere göre değişebilir. MCP bağlantısı güven garantisi değildir; bağlanan sistemin yetkisi ayrıca sınırlanır.
@@ -1675,7 +1675,7 @@
 ## 160. Beş ekip, benzer işler
 - Öğrenme hedefi: Kendi ekibinde yapay zekâya uygun bir işi seçebilmek.
 - Ana kavram: Kullanımı ekibin adı değil, işin türü belirler.
-- Görsel mekanizma: Beş yapı beş çalışma alanıdır. Tablo işi olan bölümler aynı anda aydınlanır.
+- Görsel mekanizma: Beş blok beş çalışma alanıdır; hepsi aynı sayıda taştır. Tablo işi olan bölümler aynı biçime dönüşür.
 - Günlük örnek: Terzi de marangoz da metre kullanır. İş farklı, alet aynıdır.
 - Benzetmenin sınırı: Metre herkes için aynı ölçer. Yapay zekâ ise her ekibin kendi örneğiyle ayrıca sınanmalıdır.
 - Bilimsel sınır: Beş ekip örnektir; her iş yerinin yapısı başkadır. Aynı tür iş, sizde başka bir ekipte olabilir.
@@ -1685,7 +1685,7 @@
 ## 161. İyi istek dört ayak üstünde durur
 - Öğrenme hedefi: Amaç, bağlam, sınır ve çıktı içeren bir istek yazabilmek.
 - Ana kavram: İstemin dört bileşeni.
-- Görsel mekanizma: Masa isteğinizdir. Eksik her ayak masayı eğer; üstündeki iş kayar.
+- Görsel mekanizma: Levha isteğinizdir. Eksik her ayak levhayı eğer; üstündeki iş kayar.
 - Günlük örnek: Taksiye binip “beni götür” demezsiniz: nereye, hangi yoldan, saat kaça kadar söylersiniz.
 - Benzetmenin sınırı: Şoför anlamazsa sorar. Model çoğu zaman sormaz, tahmin edip devam eder.
 - Bilimsel sınır: Dört bileşen bir hatırlatma çerçevesidir. İyi istek hatayı azaltır, sonucu kontrol etme gereğini kaldırmaz.
@@ -1728,7 +1728,7 @@
 ## 165. Temizlemek, silmek değildir
 - Öğrenme hedefi: Tekrar eden ve eksik kaydı silmeden ayırıp süreci durdurabilmek.
 - Ana kavram: Kontrol kapısı.
-- Görsel mekanizma: 3 taş 1 TL. İkiz yığın tekrarı, boş çerçeve eksik tutarı gösterir. Kapı, insan karar verene kadar inik kalır.
+- Görsel mekanizma: 1 taş 1 TL. İkiz sütun tekrarı, içi boş cam eksik tutarı gösterir. Onay düzlemi, insan karar verene kadar kapalı kalır.
 - Günlük örnek: Komşunun anahtarını bulsanız atmazsınız; sahibini sorarsınız.
 - Benzetmenin sınırı: Anahtarın sahibi bir kişidir. Bir kaydın doğrusunu bulmak için birkaç birime sormak gerekebilir.
 - Bilimsel sınır: Kayıtlar kurgudur (ornek-dosyalar/kalite_hatasi.csv). İşlem kaydı gösterim amaçlıdır.
@@ -1821,7 +1821,7 @@
 ## 174. Kuyruk neden birden patlar?
 - Öğrenme hedefi: Doluluk arttıkça beklemenin neden doğrusal değil, hızla arttığını gösterebilmek.
 - Ana kavram: Kuyruk kuramı.
-- Görsel mekanizma: Dört gişe, dört doluluk oranı. Önündeki figürler, içerideki ortalama kişi sayısıdır.
+- Görsel mekanizma: Dört gişe, dört doluluk oranı. Önündeki bloklar, içerideki ortalama kişi sayısıdır.
 - Formül: `L=\frac{\rho}{1-\rho}` · semboller: `\rho` doluluk: geliş hızı bölü hizmet hızı; `L` içerideki ortalama kişi; `1-\rho` boş kalan pay; `0{,}95` doluluk %95 ise L = 19
 - Günlük örnek: Otoyolda araç sayısı biraz artar, trafik birden durur.
 - Benzetmenin sınırı: Sürücü kalabalığı görüp başka yola sapar. Gişedeki müşterinin gidecek başka yeri olmayabilir.
@@ -1865,7 +1865,7 @@
 ## 178. İstekten onaya altı durak
 - Öğrenme hedefi: Bir ajan işinde nerede durulması gerektiğini gösterebilmek.
 - Ana kavram: Onay noktası olan iş akışı.
-- Görsel mekanizma: İş, altı duraktan geçer. Son durakta sizi bekler; kapı kendiliğinden açılmaz.
+- Görsel mekanizma: İş altı duraktan geçer, her durakta bir kat kazanır ve iz bırakır. Son durakta sizi bekler; açıklık kendiliğinden açılmaz.
 - Günlük örnek: Tansiyonunuzu cihaz ölçer, hemşire yazar; ilacı yalnızca doktor değiştirir.
 - Benzetmenin sınırı: Hastanede sorumlular bellidir. Yazılımda onay noktasını siz tanımlamazsanız sistem durmaz.
 - Bilimsel sınır: Akış temsilîdir. KVKK, etken yapay zekâ için ayrıca bir belge yayımlamıştır.

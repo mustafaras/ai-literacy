@@ -2,7 +2,7 @@
 
 <sub><a href="README.md">Türkçe</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a></sub>
 
-<a href="https://mustafaras.github.io/ai-literacy/en/"><img src="yayin/gorsel/film.webp" alt="The stones of a Barcelona map turn into a neuron, a learning valley and attention arcs" width="100%"></a>
+<a href="https://mustafaras.github.io/ai-literacy/en/"><img src="yayin/gorsel/film.webp" alt="Flowing stones: a map of Barcelona turns into a brain, a neuron, attention arcs and exam blocks" width="100%"></a>
 
 # AI Literacy
 
@@ -18,7 +18,7 @@
 
 <p align="center"><img src="yayin/gorsel/rakamlar-en.svg" alt="" width="100%"></p>
 
-<p align="center"><sub>The same 5,338 stones: first a city, then a neuron, a learning valley and attention. Recorded from the course itself.</sub></p>
+<p align="center"><sub>A city, a brain, a neuron, attention, exam blocks and a lock. Recorded from the course itself, without its text.</sub></p>
 
 There is plenty of material about AI. Most of it either stays with analogies or starts straight from formulas. This course puts both in the same scene. First comes a question, then the stones on screen rearrange themselves into the answer, and below it you see the formula **with its real numbers**.
 
@@ -39,9 +39,9 @@ Scenes do not carry hand-typed figures; they read them from the calculation file
 </td>
 <td width="50%" valign="top">
 
-**Nothing disappears**
+**Objects turn into each other**
 
-The same 5,338 stones are used throughout: one for every parameter of the model. A city becomes a neuron, a neuron becomes an arc of attention.
+There are no cuts: the stones of the outgoing object flow and build the next one. The 5,338 flowing stones match the 5,338 parameters of the course’s small model.
 
 </td>
 </tr>
@@ -61,6 +61,29 @@ The course calls AI neither wonderful nor dangerous. It teaches when to trust it
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**The light is computed too**
+
+Glass really refracts, metal and stone reflect their surroundings. Every scene stands in the same photo studio. The city, the brain and the neuron come from real data; the rest is drawn from formulas.
+
+</td>
+<td width="50%" valign="top">
+
+**Three languages, one file**
+
+Turkish, English and German live in the same file. No account, nothing to install, no data collected.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#23-1"><img src="yayin/gorsel/en/sinav.jpg" alt="Exam questions set aside: 534 of 5,338 examples stay locked under glass"></a><br><sub>Exam questions set aside: 534 of 5,338 examples stay locked under glass.</sub></td>
+<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#94-1"><img src="yayin/gorsel/en/ayir.jpg" alt="One big job split into four; the empty glass is the cost you no longer pay"></a><br><sub>One big job split into four; the empty glass is the cost you no longer pay.</sub></td>
+</tr>
 </table>
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
@@ -71,7 +94,7 @@ Click an image to open the course at that scene.
 
 <table>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#6-1"><img src="yayin/gorsel/noron.jpg" alt="Foundations"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#6-1"><img src="yayin/gorsel/en/noron.jpg" alt="Foundations"></a></td>
 <td width="46%" valign="middle">
 
 ### I · Foundations
@@ -92,10 +115,10 @@ Learning means stepping in the direction that shrinks the error. Step size, memo
 <sub>Scenes 15–38</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#16-1"><img src="yayin/gorsel/vadi.jpg" alt="Learning"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#16-1"><img src="yayin/gorsel/en/vadi.jpg" alt="Learning"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#48-1"><img src="yayin/gorsel/dikkat.jpg" alt="Language model"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#48-1"><img src="yayin/gorsel/en/dikkat.jpg" alt="Language model"></a></td>
 <td width="46%" valign="middle">
 
 ### III · Language model
@@ -116,10 +139,10 @@ A fluent but wrong answer, an instruction hidden in a document, a cloned voice, 
 <sub>Scenes 70–86</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#80-1"><img src="yayin/gorsel/risk.jpg" alt="Risks"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#80-1"><img src="yayin/gorsel/en/risk.jpg" alt="Risks"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#91-1"><img src="yayin/gorsel/eller.jpg" alt="Choosing a model"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#91-1"><img src="yayin/gorsel/en/eller.jpg" alt="Choosing a model"></a></td>
 <td width="46%" valign="middle">
 
 ### V · Choosing a model
@@ -140,10 +163,10 @@ Claude, ChatGPT, Gemini and Copilot: which app to download, how to install it an
 <sub>Scenes 102–118</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#112-1"><img src="yayin/gorsel/paket.jpg" alt="Setup and prices"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#112-1"><img src="yayin/gorsel/en/paket.jpg" alt="Setup and prices"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#145-1"><img src="yayin/gorsel/kilit.jpg" alt="Managing tools"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#144-1"><img src="yayin/gorsel/en/kilit.jpg" alt="Managing tools"></a></td>
 <td width="46%" valign="middle">
 
 ### VII · Managing tools
@@ -164,7 +187,7 @@ Filtering open requests, finding the total that does not add up, pointing to the
 <sub>Scenes 160–181</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#180-1"><img src="yayin/gorsel/harita.jpg" alt="At work"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#180-1"><img src="yayin/gorsel/en/harita.jpg" alt="At work"></a></td>
 </tr>
 </table>
 
@@ -190,7 +213,7 @@ p_{k}=\frac{e^{s_k}}{\sum_j e^{s_j}}=\frac{1466}{3099}\approx 0.47
 P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
 ```
 
-<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#52-1"><img src="yayin/gorsel/kara-kutu.jpg" alt="" width="100%"></a></p>
+<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#52-1"><img src="yayin/gorsel/en/kara-kutu.jpg" alt="The black box opened: the model’s real intermediate values" width="100%"></a></p>
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
@@ -207,7 +230,7 @@ Prices were read from the official pages on 31 December 2026: US dollars, withou
 
 <table>
 <tr>
-<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#103-1"><img src="yayin/gorsel/sohbetler.jpg" alt=""></a></td><td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#115-1"><img src="yayin/gorsel/merdiven.jpg" alt=""></a></td>
+<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#103-1"><img src="yayin/gorsel/en/sohbetler.jpg" alt="Claude and ChatGPT chat screens side by side"></a></td><td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#115-1"><img src="yayin/gorsel/en/merdiven.jpg" alt="Unit cost of the Pro, Max and Ultra plans"></a></td>
 </tr>
 </table>
 
@@ -217,9 +240,9 @@ Prices were read from the official pages on 31 December 2026: US dollars, withou
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en&tema=acik"><img src="yayin/gorsel/acik.jpg" alt="Light · for bright rooms"></a><br><sub>Light · for bright rooms</sub></td>
-<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en&tema=koyu"><img src="yayin/gorsel/paylasim-en.jpg" alt="Dark · for evenings and screens"></a><br><sub>Dark · for evenings and screens</sub></td>
-<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en&tema=forge"><img src="yayin/gorsel/forge.jpg" alt="Emerald · deep green"></a><br><sub>Emerald · deep green</sub></td>
+<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en&tema=acik"><img src="yayin/gorsel/en/acik.jpg" alt="Light · for bright rooms"></a><br><sub>Light · for bright rooms</sub></td>
+<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en&tema=koyu"><img src="yayin/gorsel/en/paylasim.jpg" alt="Dark · for evenings and screens"></a><br><sub>Dark · for evenings and screens</sub></td>
+<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en&tema=forge"><img src="yayin/gorsel/en/forge.jpg" alt="Emerald · deep green"></a><br><sub>Emerald · deep green</sub></td>
 </tr>
 </table>
 
@@ -272,7 +295,7 @@ The address works too: `?dil=en` language, `?tema=koyu` dark theme, `?yol=herkes
 
 **Genesis Tiny Decoder** was trained from scratch for this course: 5,338 parameters, a vocabulary of 26 pieces, 2 layers, 2 attention heads and 326 invented sentences. It performs the same operations as large models but is small enough to show every number. Its results are tested against a separate NumPy calculation.
 
-<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#43-1"><img src="yayin/gorsel/adres.jpg" alt="" width="100%"></a></p>
+<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#43-1"><img src="yayin/gorsel/en/adres.jpg" alt="Where words sit in the space of meaning" width="100%"></a></p>
 
 ## How is it built?
 
@@ -334,6 +357,7 @@ Every change on `main` is tested, built, tried in a browser and published. If a 
 - The example model is tiny. It shows the principle, not what today’s large models can do.
 - Tool screens are re-enactments. Plan prices are as of 31 December 2026, model prices as of 27 December; both will age.
 - The budget example comes from a real annual report; requests, applications and people are fictional.
+- The 3D scenes need a graphics card. If the computer cannot keep up, image quality drops by itself; `?2d` opens on any machine.
 - Chrome and Edge are recommended. Safari, Firefox and real phones have not been tested thoroughly yet.
 
 ## Licence

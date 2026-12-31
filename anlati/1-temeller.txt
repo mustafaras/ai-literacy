@@ -46,7 +46,7 @@ s: Peki o canlı hücre, kâğıda nasıl döküldü?
 y: Makinenin en küçük parçası nasıl karar veriyor?
 1: Gündelik bir dertle anlatalım: şemsiye alsam mı? {.4}Elimizde üç bilgi var. Hava bulutlu mu, tahmin ne diyor, {.7}arabayla mı gidiyorum? Yığın ne kadar yüksekse, o bilgi o kadar güçlü.
 2: Ama her bilginin sözü aynı geçmez. {.2}Yağmur tahminini iki kat sayıyoruz. {.6}Arabayla gitmek ise eksi yazıyor, çünkü arabada ıslanmazsınız. {.85}İşte bu çarpanlara ağırlık diyoruz.
-3: Şimdi bilgileri tartmaya geçiyoruz, {.18}terazi kuruluyor. {.28}Al diyenler bir kefeye, alma diyenler öbür kefeye.
+3: Şimdi bilgileri bir araya getiriyoruz. {.2}Al diyenler üst üste biniyor, {.5}alma diyenler yandaki oyukta toplanıyor.
 4: Bir artı taş, bir eksi taşı götürüyor. {.35}İkisi de sessizce sahneden çekiliyor. {.85}Geriye altı yüz elli taş, yani sıfır virgül altmış beş kalıyor.
 5: Son adımda {.1}bu toplamı sıfır ile bir arasına yerleştiriyoruz. {.75}Çıkan sonuç sıfır virgül altmış altı. Yani şemsiyeyi alın. Gördünüz mü, yapay nöron dediğimiz beyin kopyası değil, üç satırlık bir hesap.
 

@@ -1,5 +1,5 @@
 import {sayi} from '../dil.ts';import * as T from 'three';import {Bars,N} from '../tiles.ts';import {LIGHT,DARK,EMBER,mix,ramp,signed,hash,sm,lerp,clamp,span,tr,type RGB} from '../theme.ts';import {FL,TAS,kar,zemin,tug,dok,kure,type Def,type Basit} from './ortak.ts';import {params,BUGUN,model} from '../model.ts';
-import {KARAR as Q,MUD,GOMME,UZMAN,ONBELLEK,DAYANAK,COKKIP,DIFUZYON,nicem} from '../deney.ts';
+import {KARAR as Q,GOMME,UZMAN,ONBELLEK,DAYANAK,COKKIP,DIFUZYON,nicem} from '../deney.ts';
 type V=[number,number,number];const bars=(S:Basit,n:number,g=0,k='b')=>{const b=(S as any)[k]=new Bars(n,g);S.group.add(b.mesh);return b};const B=(S:Basit,k='b')=>(S as any)[k] as Bars;const RG=(c:T.Color):RGB=>[c.r,c.g,c.b];
 /* ---- token ---- */
 const TC=133,TR=40,tp=.108;let TX:any=null;const hazir=()=>{if(TX?.ok)return TX;const ok=typeof document!=='undefined'&&document.fonts.check('700 20px "Instrument Sans Variable"');const F='22px GSerif, serif',f='88px GSerif, serif';void F;

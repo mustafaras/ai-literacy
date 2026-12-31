@@ -1,4 +1,4 @@
-import {sayi} from '../dil.ts';import * as T from 'three';import {Bars,N} from '../tiles.ts';import {LIGHT,DARK,mix,ramp,signed,hash,sm,lerp,clamp,span,tr,type RGB} from '../theme.ts';import {Basit,FL,TAS,kar,zemin,tug,type Def} from './ortak.ts';import {params} from '../model.ts';
+import {sayi} from '../dil.ts';import * as T from 'three';import {Bars,N} from '../tiles.ts';import {LIGHT,DARK,mix,ramp,signed,hash,sm,lerp,clamp,span,tr,type RGB} from '../theme.ts';import {FL,TAS,kar,zemin,tug,type Def} from './ortak.ts';import {params} from '../model.ts';
 import {AYRIM as A,AG,HOP,BOZUK,HATIRA,IZ,GERI,GEN,mlp,UYAR} from '../deney.ts';
 /* ---- kural mı, öğrenme mi ---- */
 const HT=Float32Array.from({length:N},(_,i)=>.06+.95*Math.pow(hash(i+3),1.6)),sira=[...HT.keys()].sort((a,b)=>HT[a]-HT[b]),rank=new Int32Array(N);sira.forEach((i,r)=>rank[i]=r);

@@ -1,4 +1,4 @@
-import * as T from 'three';import {Scene,type Pose,type State,type V3} from '../engine.ts';import {N,Bars,type TileField} from '../tiles.ts';import {LIGHT,mix,ramp,sm,lerp,hash,type RGB} from '../theme.ts';import csv from '../../ornek-dosyalar/talepler.csv?raw';import {parseCsv,openTotal} from '../calc.ts';
+import {Scene,type Pose,type State,type V3} from '../engine.ts';import {N,Bars,type TileField} from '../tiles.ts';import {LIGHT,mix,ramp,sm,lerp,hash,type RGB} from '../theme.ts';import csv from '../../ornek-dosyalar/talepler.csv?raw';import {parseCsv,openTotal} from '../calc.ts';
 /** Her taş 1 TL. Beş kaydın toplam 960 TL'si 960 taştır; filtre ve toplam taşlar sayılarak görünür. */
 const recs=parseCsv(csv),res=openTotal(recs);const W=5,D=4,s=.17,hy=.078;const X0=recs.map((_,i)=>(i-2)*1.32);const rank=recs.map(r=>res.open.findIndex(o=>o.id===r.id));const XS=[-1.32,0,1.32];const base=recs.map((_,i)=>recs.slice(0,i).reduce((a,r)=>a+r.amount!,0));const sumBase=rank.map(k=>k<0?0:res.open.slice(0,k).reduce((a,r)=>a+r.amount!,0));const TX=-.6;
 const brick=(k:number,x:number,z:number):V3=>[x+(k%W-2)*s,.05+hy*(.5+Math.floor(k/(W*D))),z+(Math.floor(k/W)%D-1.5)*s];

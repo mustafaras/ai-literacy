@@ -1,4 +1,4 @@
-import * as T from 'three';import {Scene,type Pose,type State} from '../engine.ts';import {N,Bars,type TileField} from '../tiles.ts';import {LIGHT,signed,mix,hash,sm,clamp,lerp,span,type RGB} from '../theme.ts';import {params,BUGUN,YARIN} from '../model.ts';
+import {Scene,type Pose,type State} from '../engine.ts';import {N,Bars,type TileField} from '../tiles.ts';import {LIGHT,signed,hash,sm,clamp,lerp,span,type RGB} from '../theme.ts';import {params,BUGUN,YARIN} from '../model.ts';
 /** Parametre katları: her levha gerçek ağırlık matrisleri; içinden geçen sütun gerçek aktivasyon. */
 const p=.1,GAP=.98,Y0=.35;const slot=new Float32Array(N*3);const LV=['Sözcük tabloları','Dikkat · 1. blok','İleri besleme · 1. blok','Dikkat · 2. blok','İleri besleme · 2. blok','Sözcük skorları'];const width:number[]=[];
 {const row=(lv:number,groups:string[][])=>{const mats=groups.map(g=>g.map(n=>params.get(n)));const w=(n:string)=>{const m=params.get(n);return m.rows===16&&m.name!=='U'?m.cols:m.cols===16?m.rows:m.cols};

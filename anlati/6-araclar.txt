@@ -154,9 +154,9 @@ s: Her ay aynı işi yapıyoruz. Bir kez kursak olmaz mı?
 
 @izin
 s: Yazdığımız kural onu gerçekten durdurur mu?
-1: Önce bir tabela dikiyoruz: kaynağı değiştirme, önce plan göster. {.6}Yardımcı bunu her oturumun başında okuyor.
-2: Tabela uyarır ama durduramaz. {.35}O yüzden çit çekiyoruz. {.58}Yalnız izinli klasöre yazabiliyor, {.85}ötekine yönelince çitte duruyor.
-3: Çitte {.1}tek bir kapı var {.3}ve anahtarı sizde. Göndermek, silmek, kurmak için size gelecek. {.75}Onaylamazsanız olmuyor. Çimlere basmayınız tabelasını hepimiz gördük. Çimlerin hâlini de gördük.
+1: Önce bir kural yazıyoruz: kaynağı değiştirme, önce plan göster. {.6}Yardımcı bunu her oturumun başında okuyor.
+2: Kural uyarır ama durduramaz. {.04}O yüzden araya bir kilit koyuyoruz. {.42}Yalnız izinli klasöre yazabiliyor, {.72}ötekine yönelince kilitte duruyor.
+3: Kilitte {.1}tek bir açıklık var {.3}ve onu yalnız siz açıyorsunuz. Göndermek, silmek, kurmak için size gelecek. {.75}Onaylamazsanız olmuyor. Çimlere basmayınız tabelasını hepimiz gördük. Çimlerin hâlini de gördük.
 
 @kanca
 s: Kuralı unutmasını nasıl önleriz?

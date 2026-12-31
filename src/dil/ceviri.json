@@ -360,14 +360,14 @@
 "Das künstliche Neuron"
 ],
 [
-"Her taş 0,001 birim. Artı ve eksi taşlar birebir götürür, kalan taş sayısı z’dir.",
-"Each tile is 0.001 units. Positive and negative tiles cancel one for one; the tiles left over are z.",
-"Jeder Stein ist 0,001 Einheiten wert. Positive und negative Steine heben sich eins zu eins auf; was übrig bleibt, ist z."
+"Her parçanın hacmi bir katkıdır. Eşit artı ile eksi birbirini götürür; kalan hacim z’dir.",
+"The volume of each piece is one contribution. Equal plus and minus cancel; the volume left over is z.",
+"Das Volumen jedes Stücks ist ein Beitrag. Gleiches Plus und Minus heben sich auf; das übrige Volumen ist z."
 ],
 [
-"Şemsiye almalı mıyım? Üç bilgi geliyor. Yığının yüksekliği, bilginin gücü.",
-"Should I take an umbrella? Three pieces of information arrive. The height of each pile is its strength.",
-"Soll ich einen Schirm mitnehmen? Drei Informationen treffen ein. Die Höhe des Stapels ist ihre Stärke."
+"Şemsiye almalı mıyım? Üç bilgi geliyor. Parçanın yüksekliği, bilginin gücü.",
+"Should I take an umbrella? Three pieces of information arrive. The height of each piece is its strength.",
+"Soll ich einen Schirm mitnehmen? Drei Informationen treffen ein. Die Höhe des Stücks ist ihre Stärke."
 ],
 [
 "Her bilgi kendi ağırlığıyla çarpılır. Yağmur tahmini iki kat sayılır; arabayla gitmek eksi yazar.",
@@ -380,9 +380,9 @@
 "Auf der einen Seite sammelt sich „mitnehmen“, auf der anderen „dalassen“."
 ],
 [
-"Bir artı taş, bir eksi taşı götürür. Geriye 650 taş kalır: 0,65.",
-"One positive tile cancels one negative tile. 650 tiles remain: 0.65.",
-"Ein positiver Stein hebt einen negativen auf. 650 Steine bleiben übrig: 0,65."
+"Eşit artı ile eksi birbirini götürür. Geriye yalnız fark kalır: 0,65.",
+"Equal plus and minus cancel each other. Only the difference remains: 0.65.",
+"Gleiches Plus und Minus heben sich auf. Nur der Unterschied bleibt: 0,65."
 ],
 [
 "Aktivasyon bu toplamı 0 ile 1 arasına yerleştirir. Sonuç 0,66: şemsiyeyi almaya yakın.",
@@ -455,9 +455,9 @@
 "Konstante, etwa 2,718"
 ],
 [
-"Dört köşede dört direk. Düz bir levha hepsini doğru yana koyamaz; ortasından katlanınca koyar.",
-"Four posts at four corners. A flat sheet cannot put them all on the right side; folded down the middle, it can.",
-"Vier Pfosten an vier Ecken. Eine flache Platte bringt nicht alle auf die richtige Seite; in der Mitte gefaltet gelingt es."
+"Dört köşede dört sütun. Düz bir cam hepsini doğru yana koyamaz; ortasından katlanınca koyar.",
+"Four columns at four corners. A flat sheet of glass cannot put them all on the right side; folded down the middle, it can.",
+"Vier Säulen an vier Ecken. Eine flache Glasplatte bringt nicht alle auf die richtige Seite; in der Mitte gefaltet gelingt es."
 ],
 [
 "Ağırlıklar elle seçildi; eğitimle bulunmadı. Dört nokta bir ilkeyi gösterir.",
@@ -1655,9 +1655,9 @@
 "vorwärts 2, rückwärts 4 Operationen"
 ],
 [
-"5.338 taş üç kaba ayrılır. Sınav kabı kilitlidir; yalnız en sonda bir kez açılır.",
-"5,338 tiles are split into three bins. The exam bin is locked; it is opened once, at the very end.",
-"5.338 Steine werden auf drei Behälter verteilt. Der Prüfungsbehälter ist verschlossen und wird nur einmal ganz am Ende geöffnet."
+"5.338 taş üç bloğa ayrılır. Sınav bloğu cam altında kilitlidir; yalnız en sonda bir kez açılır.",
+"5,338 tiles are split into three blocks. The exam block is locked under glass; it is opened once, at the very end.",
+"5.338 Steine werden auf drei Blöcke verteilt. Der Prüfungsblock ist unter Glas verschlossen und wird nur einmal ganz am Ende geöffnet."
 ],
 [
 "Yüzde 80, 10, 10 yaygın bir seçimdir, kural değildir. Zamanla değişen veride ayırma tarihe göre yapılır.",
@@ -2140,9 +2140,9 @@
 "Wert des erreichten Ortes"
 ],
 [
-"60 dosya bir oluktan akar. Her çatalda tek soru vardır; dosyalar üç kaba dökülür.",
-"60 files flow down a chute. Each fork asks one question; the files fall into three bins.",
-"60 Akten rutschen durch eine Rinne. An jeder Gabelung steht eine Frage; die Akten fallen in drei Behälter."
+"60 dosya tek bir düzlemde durur. Her soru düzlemi bir kez böler; iki kesikten sonra üç parça kalır.",
+"60 files stand on one plane. Each question cuts the plane once; after two cuts, three pieces remain.",
+"60 Akten stehen auf einer Fläche. Jede Frage teilt sie einmal; nach zwei Schnitten bleiben drei Teile."
 ],
 [
 "Dosyalar kurgudur ve etiketlerin bir bölümü bilerek bozuldu. Aynı veriyle ölçülen başarı iyimserdir.",
@@ -2195,14 +2195,14 @@
 "Die Apothekerin kann vom Schema abweichen und zum Arzt schicken. Der Baum wirft auch Unbekanntes in einen Behälter."
 ],
 [
-"karışıklık: 0 ise kap tertemiz",
-"impurity: 0 means the bin is clean",
-"Unreinheit: 0 heißt, der Behälter ist sauber"
+"karışıklık: 0 ise grup tertemiz",
+"impurity: 0 means the group is clean",
+"Unreinheit: 0 heißt, die Gruppe ist sauber"
 ],
 [
-"kaptaki “uzadı” payı",
-"share of “took long” in the bin",
-"Anteil „dauerte lange“ im Behälter"
+"gruptaki “uzadı” payı",
+"share of “took long” in the group",
+"Anteil „dauerte lange“ in der Gruppe"
 ],
 [
 "“uzamadı” payı",
@@ -3070,19 +3070,19 @@
 "Zipf-Kurve"
 ],
 [
-"Bu dersin ilk 62 sahnesindeki 4.576 sözcüğü saydık. 2.192 farklı sözcük çıktı.",
-"We counted 4,576 words in the first 62 scenes of this course (Turkish version). There are 2,192 different words.",
-"Wir zählten in den ersten 62 Szenen dieses Kurses (türkische Fassung) 4.576 Wörter. Es sind 2.192 verschiedene."
+"Bu dersin ilk 62 sahnesindeki 4.577 sözcüğü saydık. 2.186 farklı sözcük çıktı.",
+"We counted 4,577 words in the first 62 scenes of this course (Turkish version). There are 2,186 different words.",
+"Wir zählten in den ersten 62 Szenen dieses Kurses (türkische Fassung) 4.577 Wörter. Es sind 2.186 verschiedene."
 ],
 [
-"En sık geçen “bir”: 145 kez. Sonra “her”, “model”, “ve”. Kuleler hızla alçalır.",
-"The most frequent is “bir” (a, one): 145 times. Then “her” (every), “model”, “ve” (and). The heights drop fast.",
-"Am häufigsten ist „bir“ (ein): 145-mal. Dann „her“ (jeder), „model“, „ve“ (und). Die Höhen fallen schnell."
+"En sık geçen “bir”: 143 kez. Sonra “her”, “model”, “ve”. Kuleler hızla alçalır.",
+"The most frequent is “bir” (a, one): 143 times. Then “her” (every), “model”, “ve” (and). The heights drop fast.",
+"Am häufigsten ist „bir“ (ein): 143-mal. Dann „her“ (jeder), „model“, „ve“ (und). Die Höhen fallen schnell."
 ],
 [
-"Yalnız 314 sözcük metnin yarısını kurar. 1.506 sözcük ise tek bir kez geçer: modelin en az örnek gördüğü yer orasıdır.",
-"Just 314 words make up half the text. 1,506 occur only once: that is where a model sees the fewest examples.",
-"Nur 314 Wörter bilden den halben Text. 1.506 kommen ein einziges Mal vor: Dort sieht ein Modell die wenigsten Beispiele."
+"Yalnız 312 sözcük metnin yarısını kurar. 1.498 sözcük ise tek bir kez geçer: modelin en az örnek gördüğü yer orasıdır.",
+"Just 312 words make up half the text. 1,498 occur only once: that is where a model sees the fewest examples.",
+"Nur 312 Wörter bilden den halben Text. 1.498 kommen ein einziges Mal vor: Dort sieht ein Modell die wenigsten Beispiele."
 ],
 [
 "Mutfakta her gün aynı iki tencereyi kullanırsınız; dolabın arkasındakiler yılda bir çıkar.",
@@ -3105,9 +3105,9 @@
 "Häufigkeitsrang"
 ],
 [
-"en sık sözcük: 145",
-"most frequent word: 145",
-"häufigstes Wort: 145"
+"en sık sözcük: 143",
+"most frequent word: 143",
+"häufigstes Wort: 143"
 ],
 [
 "düşüş hızı: çoğu dilde 1’e yakın",
@@ -4675,19 +4675,19 @@
 "Kontrolliertes Experiment"
 ],
 [
-"1 taş 0,01 puan. Kefelere iki sözcüğün gerçek puanı kadar taş iner; kol aradaki farkla eğilir. Her deney tek bir parçayı değiştirir.",
-"1 tile is 0.01 points. The pans get as many tiles as the two words’ real scores; the beam tilts by the difference. Each experiment changes one part.",
-"1 Stein ist 0,01 Punkte. In die Schalen kommen so viele Steine wie die echten Werte beider Wörter; der Balken neigt sich nach dem Unterschied. Jedes Experiment ändert nur ein Teil."
+"1 taş 0,01 puan. İki çubuk, iki sözcüğün gerçek puanı kadar uzar; kısa çubuğu aşan taşlar farkın kendisidir. Her deney tek bir parçayı değiştirir.",
+"1 tile is 0.01 points. The two bars grow to the real scores of the two words; the tiles beyond the shorter one are the difference. Each experiment changes one part.",
+"1 Stein sind 0,01 Punkte. Zwei Balken wachsen bis zum echten Wert der beiden Wörter; die Steine über den kürzeren hinaus sind der Abstand. Jedes Experiment ändert nur einen Teil."
 ],
 [
-"Terazide iki cevap: “soğuk” ve “sıcak”. Normal hâlde “soğuk” 0,67 puan ağır.",
-"Two answers on the scales: “cold” and “hot”. Normally “cold” is heavier by 0.67.",
-"Zwei Antworten auf der Waage: „kalt“ und „warm“. Normal wiegt „kalt“ 0,67 Punkte mehr."
+"Yan yana iki cevap: “soğuk” ve “sıcak”. Normal hâlde “soğuk” 0,67 puan önde.",
+"Two answers side by side: “cold” and “hot”. Normally “cold” leads by 0.67.",
+"Zwei Antworten nebeneinander: „kalt“ und „warm“. Normal liegt „kalt“ 0,67 Punkte vorn."
 ],
 [
-"Deney 1: yalnızca bir sözcüğü değiştir, “yarın” de. Terazi öbür yana döner.",
-"Experiment 1: change one word, say “tomorrow”. The scales tip the other way.",
-"Experiment 1: ein Wort ändern, „morgen“ sagen. Die Waage kippt zur anderen Seite."
+"Deney 1: yalnızca bir sözcüğü değiştir, “yarın” de. Fark öbür yana geçer.",
+"Experiment 1: change one word, say “tomorrow”. The lead passes to the other side.",
+"Experiment 1: ein Wort ändern, „morgen“ sagen. Der Vorsprung wechselt die Seite."
 ],
 [
 "Deney 2: birinci dikkat başlığını kapat. Fark 0,38’e iner; bu başlığın katkısı varmış.",
@@ -4695,9 +4695,9 @@
 "Experiment 2: den ersten Aufmerksamkeitskopf abschalten. Der Abstand sinkt auf 0,38; dieser Kopf trug also bei."
 ],
 [
-"Deney 3: “yarın” cümlesinden tek bir ara değeri “bugün” cümlesine aktar. Terazi yine döner: bilgi oradaymış.",
-"Experiment 3: copy one intermediate value from the “tomorrow” sentence into the “today” one. The scales tip again: the information was there.",
-"Experiment 3: einen Zwischenwert aus dem Satz „morgen“ in den Satz „heute“ übertragen. Die Waage kippt wieder: Dort steckte die Information."
+"Deney 3: “yarın” cümlesinden tek bir ara değeri “bugün” cümlesine aktar. Fark yine döner: bilgi oradaymış.",
+"Experiment 3: copy one intermediate value from the “tomorrow” sentence into the “today” one. The lead flips again: the information was there.",
+"Experiment 3: einen Zwischenwert aus dem Satz „morgen“ in den Satz „heute“ übertragen. Der Vorsprung wechselt wieder: Dort steckte die Information."
 ],
 [
 "Evde sigorta attığında cihazları teker teker çekersiniz. Sorunun kaynağını bakarak değil, deneyerek bulursunuz.",
@@ -4740,9 +4740,9 @@
 "warm"
 ],
 [
-"terazinin eğimi: puan farkı",
-"tilt of the scales: score difference",
-"Neigung der Waage: Punktabstand"
+"iki çubuk arasındaki puan farkı",
+"score difference between the two bars",
+"Punktabstand zwischen den beiden Balken"
 ],
 [
 "“soğuk”un ham puanı",
@@ -5720,9 +5720,9 @@
 "Lost in the Middle"
 ],
 [
-"Aynı iki değer iki kez çizilir. Solda eksen 720’den, sağda sıfırdan başlar; fark kendiliğinden küçülür.",
-"The same two values are drawn twice. On the left the axis starts at 720, on the right at zero, and the gap shrinks by itself.",
-"Dieselben zwei Werte, zweimal gezeichnet. Links beginnt die Achse bei 720, rechts bei null; der Unterschied schrumpft von selbst."
+"Aynı iki sütun iki kez ölçülür. Eksen önce 720’den, sonra sıfırdan başlar; fark kendiliğinden küçülür.",
+"The same two columns are measured twice. The axis first starts at 720, then at zero, and the gap shrinks by itself.",
+"Dieselben zwei Säulen, zweimal gemessen. Die Achse beginnt erst bei 720, dann bei null; der Unterschied schrumpft von selbst."
 ],
 [
 "Kesik eksen her zaman hile değildir; küçük değişimi göstermek için açıkça belirtilerek kullanılabilir.",
@@ -5880,9 +5880,9 @@
 "Voreingenommenheit"
 ],
 [
-"40 geçmiş kayıt, 40 figür. Bakır figürler “uygun” işaretlenmiş. Model yalnızca bu oranı öğrenir.",
-"40 past records, 40 figures. Copper figures were marked “suitable”. The model learns only this ratio.",
-"40 alte Datensätze, 40 Figuren. Kupferne wurden als „geeignet“ markiert. Das Modell lernt nur dieses Verhältnis."
+"40 geçmiş kayıt, 40 blok. Renkli bloklar “uygun” işaretlenmiş. Model yalnızca bu oranı öğrenir; küre o orana yükselir.",
+"40 past records, 40 blocks. Coloured blocks were marked “suitable”. The model learns only this ratio; the sphere rises to it.",
+"40 frühere Einträge, 40 Blöcke. Farbige Blöcke wurden als „geeignet“ markiert. Das Modell lernt nur dieses Verhältnis; die Kugel steigt entsprechend."
 ],
 [
 "Geçmiş kayıtlar: iki gruptan 20’şer aday. Birinde 16, ötekinde 4 kişi “uygun” işaretlenmiş.",
@@ -6090,9 +6090,9 @@
 "Prompt-Injektion"
 ],
 [
-"Belgedeki gizli satır araçlara uzanır; yetki çiti onu keser.",
-"A hidden line in the document reaches for the tools; the permission fence cuts it off.",
-"Eine versteckte Zeile im Dokument greift nach den Werkzeugen; der Rechtezaun kappt sie."
+"Belgedeki gizli satır eylemlere uzanır; yetki sınırı onu keser, okuma geçer.",
+"A hidden line in the document reaches for actions; the permission limit cuts it off, reading passes.",
+"Eine versteckte Zeile greift nach Aktionen; die Rechtegrenze kappt sie, Lesen geht durch."
 ],
 [
 "Dışarıdan gelen bir belgeyi özetletiyoruz. Aralarda bir satır farklı.",
@@ -6535,9 +6535,9 @@
 "Modell, Werkzeug, Agent"
 ],
 [
-"Ortada model; çevresinde araçlar, dışta izin çemberi. Taşlar istek, araç çağrısı ve sonuç arasında dolaşır.",
-"The model in the middle, tools around it, the ring of permissions outside. Tiles travel between request, tool call and result.",
-"In der Mitte das Modell, darum die Werkzeuge, außen der Ring der Rechte. Steine wandern zwischen Anfrage, Werkzeugaufruf und Ergebnis."
+"Ortada model, çevresinde araçlar. Bakır taşlar isteği, petrol taşlar sonucu taşır. Dıştaki üç halka tek düzlemde kilitlenince izin çemberi olur.",
+"The model in the middle, tools around it. Copper tiles carry the request, teal tiles the result. The three outer rings lock into one plane and become the permission circle.",
+"In der Mitte das Modell, darum die Werkzeuge. Kupfersteine tragen die Anfrage, blaugrüne das Ergebnis. Die drei äußeren Ringe rasten in einer Ebene ein und werden zum Rechtekreis."
 ],
 [
 "Ortadaki çekirdek modeldir. Tek başına yalnızca metin üretir; dosya açamaz, hesap yapamaz.",
@@ -6770,9 +6770,9 @@
 "Anteil, der nacheinander läuft"
 ],
 [
-"Üç iş, üç altıgen. Her köşe bir ölçüdür; taşlar altıgeni köşelerin puanı kadar doldurur.",
-"Three jobs, three hexagons. Each corner is a measure; tiles fill the hexagon up to its scores.",
-"Drei Aufgaben, drei Sechsecke. Jede Ecke ist ein Maß; die Steine füllen sie bis zur Punktzahl."
+"Üç iş, üç altıgen. Her köşe bir ölçüdür; sütun, o köşenin puanı kadar yükselir.",
+"Three jobs, three hexagons. Each corner is a measure; its column rises to that corner’s score.",
+"Drei Aufgaben, drei Sechsecke. Jede Ecke ist ein Maß; ihre Säule wächst bis zur Punktzahl."
 ],
 [
 "Puanlar kurgudur ve eşikler bizim önerimizdir; kurumunuz kendi eşiğini belirlemelidir.",
@@ -6825,9 +6825,9 @@
 "Nagel und Wand sieht man. Zwei schriftliche Anfragen können gleich lang und doch ganz unterschiedlich riskant sein."
 ],
 [
-"Üç pirinç kadran. Biri dönerken öbürleri yerinde kalır: üçü ayrı ayarlardır.",
-"Three brass dials. While one turns the others stay: they are separate settings.",
-"Drei Messingregler. Dreht sich einer, bleiben die anderen stehen: Es sind getrennte Einstellungen."
+"Üç taş ölçek. Birinin sürgüsü kayarken öbürleri yerinde kalır: üçü ayrı ayarlardır.",
+"Three stone scales. While one slider moves the others stay: they are separate settings.",
+"Drei Steinskalen. Gleitet ein Schieber, bleiben die anderen stehen: Es sind getrennte Einstellungen."
 ],
 [
 "Beş düzey adı Claude belgelerindendir; her modelde hepsi bulunmaz. Düşünme düzeyi kesin bir bütçe değil, bir yönlendirmedir.",
@@ -6960,9 +6960,9 @@
 "eine Million"
 ],
 [
-"İki katlı bir elek. Kolay işler üstte kalır; beşte biri aşağıdaki büyük modele düşer. 1 taş 0,0001 dolar.",
-"A two-tier sieve. Easy jobs stay on top; one fifth fall to the large model below. 1 tile is 0.0001 dollars.",
-"Ein zweistufiges Sieb. Leichtes bleibt oben; ein Fünftel fällt zum großen Modell. 1 Stein ist 0,0001 Dollar."
+"İki katlı bir düzlem. Kolay işler üstteki camda kalır; beşte biri aşağıdaki büyük modele düşer. 1 taş 0,0001 dolar.",
+"Two levels. Easy jobs stay on the glass above; one fifth fall to the large model below. 1 tile is 0.0001 dollars.",
+"Zwei Ebenen. Leichtes bleibt oben auf dem Glas; ein Fünftel fällt zum großen Modell. 1 Stein ist 0,0001 Dollar."
 ],
 [
 "Beşte bir payı varsayımdır, kendi işinizde ölçün. Fiyatlar 27.12.2026 tarihlidir ve kontrol bedeli eklenmemiştir.",
@@ -7165,9 +7165,9 @@
 "Methode"
 ],
 [
-"Sağa gittikçe pahalı, yukarı çıktıkça yüksek puan. Işıklı hat, kimsenin hem ucuz hem iyi olarak geçemediği modellerdir.",
-"Right is dearer, up is a higher score. The lit line holds the models nobody beats on both price and quality.",
-"Rechts ist teurer, oben mehr Punkte. Auf der hellen Linie liegen Modelle, die niemand in Preis und Güte zugleich schlägt."
+"Sağa gittikçe pahalı, yukarı çıktıkça yüksek puan. Bakır kenar, kimsenin hem ucuz hem iyi olarak geçemediği modellerdir.",
+"Right is dearer, up is a higher score. The copper edge holds the models nobody beats on both price and quality.",
+"Rechts ist teurer, oben mehr Punkte. Auf der Kupferkante liegen Modelle, die niemand in Preis und Güte zugleich schlägt."
 ],
 [
 "Fiyat ve puanlar 27.12.2026 tarihlidir; birkaç puanlık fark ölçüm hatası olabilir. Puan en yüksek ayarda ölçüldü, bedel ise standart örnek içindir. Haiku’da başlangıç fiyatı alındı.",
@@ -7515,9 +7515,9 @@
 "Unten beginnen. Eine Stufe höher, wenn es nicht reicht."
 ],
 [
-"Ortada tek çekirdek, çevresinde dört kapı. Işık her kapıdan aynı çekirdeğe gider; kapıların eriştiği yer farklıdır.",
-"One core in the middle, four doors around it. Light goes from each door to the same core; what each door reaches differs.",
-"In der Mitte ein Kern, ringsum vier Türen. Das Licht führt von jeder zum selben Kern; was jede erreicht, ist verschieden."
+"Tek çekirdeğe açılan dört iç içe açıklık. Işık hepsinde aynıdır; açıklığın derinliği ve döşeli payı, dokunabildiği yeri gösterir.",
+"Four nested openings lead to one core. The light is the same in all; the depth and tiled share of an opening show how far it can reach.",
+"Vier ineinanderliegende Öffnungen führen zu einem Kern. Das Licht ist überall gleich; Tiefe und gefliester Anteil zeigen die Reichweite."
 ],
 [
 "Yüzeyler giderek birbirine benziyor; bazı sohbetler de dosya açabilir. Kendi sürümünüzün iznine bakın.",
@@ -8825,9 +8825,9 @@
 "Kommandozeile"
 ],
 [
-"Aynı baskı kafası iki ayın dosyasını basar. 1 taş 1 TL; her satır bir kayıttır.",
-"The same print head prints two months’ files. 1 tile is 1 TL; each row is a record.",
-"Derselbe Druckkopf druckt die Dateien zweier Monate. 1 Stein ist 1 TL; jede Zeile ein Datensatz."
+"Aynı cam çizgi iki ayın dosyasını işler. 1 taş 1 TL; her satır bir kayıttır.",
+"The same glass line processes two months’ files. 1 tile is 1 TL; each row is a record.",
+"Dieselbe Glaslinie verarbeitet die Dateien zweier Monate. 1 Stein ist 1 TL; jede Zeile ein Datensatz."
 ],
 [
 "Komut satırı, bilgisayara yazıyla iş yaptırmaktır. Önce hangi klasörde olduğunuza bakın.",
@@ -8885,34 +8885,34 @@
 "Regel und Recht"
 ],
 [
-"Dört klasör çimdir, ortadaki avlu 04 çıktılar. Tabela yalnızca söyler; çit gerçekten durdurur. Kapı her istekte ayrı onay bekler.",
-"Four folders are lawn, the yard in the middle is 04 outputs. The sign only speaks; the fence really stops. The gate waits for approval each time.",
-"Vier Ordner sind Rasen, der Hof in der Mitte ist 04 Ergebnisse. Das Schild sagt nur etwas, der Zaun hält auf. Das Tor wartet jedes Mal auf Freigabe."
+"Kural ince bir ışık çizgisidir, ajan içinden geçer. Kilit aynı yerde duran katı bir düzlemdir, durdurur. Açıklık her istekte ayrı onay bekler.",
+"The rule is a thin line of light; the agent passes through it. The lock is a solid plane in the same place; it stops. The opening waits for approval each time.",
+"Die Regel ist eine dünne Lichtlinie; der Agent geht hindurch. Die Sperre ist eine feste Fläche an derselben Stelle; sie hält auf. Die Öffnung wartet jedes Mal auf Freigabe."
 ],
 [
-"Tabela: AGENTS.md ya da CLAUDE.md. “Kaynağı değiştirme, önce plan göster.” Ajan her oturumda okur.",
-"The sign: AGENTS.md or CLAUDE.md. “Do not change sources, show a plan first.” The agent reads it every session.",
-"Das Schild: AGENTS.md oder CLAUDE.md. „Quellen nicht ändern, erst Plan zeigen.“ Der Agent liest es in jeder Sitzung."
+"Kural: AGENTS.md ya da CLAUDE.md. “Kaynağı değiştirme, önce plan göster.” Ajan her oturumda okur.",
+"The rule: AGENTS.md or CLAUDE.md. “Do not change sources, show a plan first.” The agent reads it every session.",
+"Die Regel: AGENTS.md oder CLAUDE.md. „Quellen nicht ändern, erst Plan zeigen.“ Der Agent liest sie in jeder Sitzung."
 ],
 [
-"Tabela uyarır ama durduramaz. Çiti korumalı alan (sandbox) kurar: ajan yalnızca izinli klasöre yazabilir.",
-"A sign warns but cannot stop. The fence is a sandbox: the agent can write only to the allowed folder.",
-"Das Schild warnt, hält aber nicht auf. Der Zaun ist die Sandbox: Schreiben geht nur im erlaubten Ordner."
+"Kural uyarır ama durduramaz. Kilidi korumalı alan (sandbox) kurar: ajan yalnızca izinli klasöre yazabilir.",
+"A rule warns but cannot stop. The lock is a sandbox: the agent can write only to the allowed folder.",
+"Eine Regel warnt, hält aber nicht auf. Die Sperre ist die Sandbox: Schreiben geht nur im erlaubten Ordner."
 ],
 [
-"Çitte tek kapı var ve anahtarı sizde: silme, gönderme, kurulum için onay istenir.",
-"The fence has one gate and you hold the key: deleting, sending and installing need approval.",
-"Der Zaun hat ein Tor, den Schlüssel haben Sie: Löschen, Senden, Installieren brauchen Freigabe."
+"Kilitte tek açıklık var ve onayı sizde: silme, gönderme, kurulum için size sorulur.",
+"The lock has one opening and the approval is yours: you are asked before deleting, sending or installing.",
+"Die Sperre hat eine Öffnung, die Freigabe liegt bei Ihnen: Vor Löschen, Senden, Installieren werden Sie gefragt."
 ],
 [
-"“Çimlere basmayınız” tabelası ile bahçe çiti aynı şey değildir.",
-"A “keep off the grass” sign is not a garden fence.",
-"Ein Schild „Rasen nicht betreten“ ist kein Gartenzaun."
+"“Lütfen dokunmayın” yazısı ile müze camı aynı şey değildir.",
+"A “please do not touch” note is not the same as museum glass.",
+"Ein Hinweis „Bitte nicht berühren“ ist nicht dasselbe wie das Glas im Museum."
 ],
 [
-"Çitin yerini görürsünüz. Yazılımdaki sınır görünmez; ayarı açıp kontrol etmeniz gerekir.",
-"A fence you can see. A limit in software is invisible; open the settings and check.",
-"Den Zaun sehen Sie. Die Grenze in der Software ist unsichtbar; öffnen Sie die Einstellung und prüfen Sie."
+"Camın yerini görürsünüz. Yazılımdaki sınır görünmez; ayarı açıp kontrol etmeniz gerekir.",
+"You can see where the glass is. A limit in software is invisible; open the settings and check.",
+"Das Glas sehen Sie. Die Grenze in der Software ist unsichtbar; öffnen Sie die Einstellung und prüfen Sie."
 ],
 [
 "Korumalı alanın kapsamı ürüne göre değişir ve tek başına tam güvenlik sağlamaz. “Tam erişim” bir kalite ayarı değildir.",
@@ -9165,9 +9165,9 @@
 "Werkzeug, Skill, MCP, Agent"
 ],
 [
-"Dişli tek eylemi, liste yöntemi, iç içe halkalar bağlantıyı, yörüngeli küre yürütücüyü gösterir.",
-"A gear is the single action, a list the method, linked rings the connection, an orbiting sphere the one who carries it out.",
-"Zahnrad ist die einzelne Handlung, die Liste die Methode, verschlungene Ringe die Verbindung, die Kugel mit Bahn der Ausführende."
+"Tek blok bir eylemi, altı basamak yöntemi, cam köprü bağlantıyı, ışıklı küre yürütücüyü gösterir.",
+"A single block stands for one action, six steps for the method, a glass bridge for the connection, a glowing sphere for the executor.",
+"Ein einzelner Block steht für eine Aktion, sechs Stufen für die Methode, eine Glasbrücke für die Verbindung, eine leuchtende Kugel für die ausführende Instanz."
 ],
 [
 "Araç tek bir eylemdir: dosya aç, topla, ara.",
@@ -9805,9 +9805,9 @@
 "Nutzung im Betrieb"
 ],
 [
-"Beş yapı beş çalışma alanıdır. Tablo işi olan bölümler aynı anda aydınlanır.",
-"The five structures are five areas of work. Those with table work light up together.",
-"Die fünf Bauten sind fünf Arbeitsbereiche. Jene mit Tabellenarbeit leuchten gemeinsam auf."
+"Beş blok beş çalışma alanıdır; hepsi aynı sayıda taştır. Tablo işi olan bölümler aynı biçime dönüşür.",
+"Five blocks are five areas of work, each with the same number of tiles. Departments with table work turn into the same shape.",
+"Fünf Blöcke sind fünf Arbeitsbereiche mit gleich vielen Steinen. Bereiche mit Tabellenarbeit nehmen dieselbe Form an."
 ],
 [
 "Bir iş yerinde birbirinden çok farklı ekipler var: muhasebe, insan kaynakları, lojistik, eğitim ve saha.",
@@ -9860,9 +9860,9 @@
 "Einen Prompt schreiben"
 ],
 [
-"Masa isteğinizdir. Eksik her ayak masayı eğer; üstündeki iş kayar.",
-"The table is your request. Each missing leg tilts it, and the work slides off.",
-"Der Tisch ist Ihre Anfrage. Jedes fehlende Bein kippt ihn, die Arbeit rutscht herunter."
+"Levha isteğinizdir. Eksik her ayak levhayı eğer; üstündeki iş kayar.",
+"The slab is your request. Each missing leg tilts it, and the work slides off.",
+"Die Platte ist Ihre Anfrage. Jedes fehlende Bein kippt sie, die Arbeit rutscht herunter."
 ],
 [
 "“Bu tabloyu düzenle.” Tek ayaklı bir istek. Model gerisini tahmin eder.",
@@ -9870,9 +9870,9 @@
 "„Ordne diese Tabelle.“ Eine Anfrage auf einem Bein. Den Rest rät das Modell."
 ],
 [
-"İki ayak daha: hangi iş ve hangi bilgi? “Açık kayıtları tarihe göre sırala.” Masa doğruldu ama hâlâ sallanıyor.",
-"Two more legs: which job, which information? “Sort open records by date.” The table straightens but still wobbles.",
-"Zwei Beine mehr: welche Arbeit, welche Daten? „Sortiere offene Datensätze nach Datum.“ Der Tisch steht, wackelt aber noch."
+"İki ayak daha: hangi iş ve hangi bilgi? “Açık kayıtları tarihe göre sırala.” Levha doğruldu ama hâlâ sallanıyor.",
+"Two more legs: which job, which information? “Sort open records by date.” The slab levels but still wobbles.",
+"Zwei Beine mehr: welche Arbeit, welche Daten? „Sortiere offene Datensätze nach Datum.“ Die Platte liegt gerade, wackelt aber noch."
 ],
 [
 "Dört ayak: sınırı ve istediğiniz çıktıyı da yazın. Şimdi sonucu denetleyebilirsiniz.",
@@ -10150,9 +10150,9 @@
 "Zweifelhafte Datensätze"
 ],
 [
-"3 taş 1 TL. İkiz yığın tekrarı, boş çerçeve eksik tutarı gösterir. Kapı, insan karar verene kadar inik kalır.",
-"3 tiles are 1 TL. A twin pile shows a duplicate, an empty frame a missing amount. The gate stays down until a person decides.",
-"3 Steine sind 1 TL. Ein Zwillingsstapel zeigt die Dublette, ein leerer Rahmen den fehlenden Betrag. Die Schranke bleibt unten, bis ein Mensch entscheidet."
+"1 taş 1 TL. İkiz sütun tekrarı, içi boş cam eksik tutarı gösterir. Onay düzlemi, insan karar verene kadar kapalı kalır.",
+"1 tile is 1 TL. Twin columns show the duplicate, the empty glass the missing amount. The approval plane stays closed until a person decides.",
+"1 Stein ist 1 TL. Zwillingssäulen zeigen die Dublette, das leere Glas den fehlenden Betrag. Die Freigabefläche bleibt zu, bis ein Mensch entscheidet."
 ],
 [
 "Beş satırlık bir dosya. T-202 iki kez yazılmış, T-203’ün tutarı boş.",
@@ -10685,9 +10685,9 @@
 "Zahl der Halte; der letzte führt zum ersten"
 ],
 [
-"Dört gişe, dört doluluk oranı. Önündeki figürler, içerideki ortalama kişi sayısıdır.",
-"Four counters, four levels of load. The figures in front are the average number inside.",
-"Vier Schalter, vier Auslastungen. Die Figuren davor sind die mittlere Zahl der Wartenden."
+"Dört gişe, dört doluluk oranı. Önündeki bloklar, içerideki ortalama kişi sayısıdır.",
+"Four counters, four levels of load. The blocks in front are the average number inside.",
+"Vier Schalter, vier Auslastungen. Die Blöcke davor sind die mittlere Zahl der Wartenden."
 ],
 [
 "Tek gişeli, rastgele gelişli en yalın kuyruk modeli. Randevu ve çok gişe sonucu değiştirir.",
@@ -11000,9 +11000,9 @@
 "Ein prüfbarer Ablauf"
 ],
 [
-"İş, altı duraktan geçer. Son durakta sizi bekler; kapı kendiliğinden açılmaz.",
-"Work passes six stops. At the last it waits for you; the door does not open by itself.",
-"Die Arbeit durchläuft sechs Stationen. An der letzten wartet sie auf Sie; die Tür öffnet sich nicht von selbst."
+"İş altı duraktan geçer, her durakta bir kat kazanır ve iz bırakır. Son durakta sizi bekler; açıklık kendiliğinden açılmaz.",
+"The job passes six stops, gaining a layer and leaving a mark at each. At the last it waits for you; the opening does not open by itself.",
+"Die Arbeit durchläuft sechs Stationen, gewinnt je eine Schicht und hinterlässt eine Spur. An der letzten wartet sie auf Sie; die Öffnung geht nicht von selbst auf."
 ],
 [
 "Örnek iş: bir PDF ile bir tablodan haftalık bilgi notu. Önce istek ve kaynaklar.",
@@ -16700,14 +16700,14 @@
 "Verstoß"
 ],
 [
-"tabela",
-"sign",
-"Schild"
+"yazılı kural",
+"written rule",
+"geschriebene Regel"
 ],
 [
-"çit",
-"fence",
-"Zaun"
+"kilit",
+"lock",
+"Sperre"
 ],
 [
 "Yazılı kural olasılığı azaltır; teknik sınır eylemi olanaksız kılar.",
@@ -16725,9 +16725,9 @@
 "gewünscht"
 ],
 [
-"Çit, modelin niyetine bakmaz.",
-"The fence does not look at the model’s intention.",
-"Der Zaun fragt nicht nach der Absicht des Modells."
+"Kilit, modelin niyetine bakmaz.",
+"The lock does not look at the model’s intention.",
+"Die Sperre fragt nicht nach der Absicht des Modells."
 ],
 [
 "Kuralı unutmasını nasıl önlerim?",
@@ -19395,9 +19395,9 @@
 "W eingefroren"
 ],
 [
-"bir 144",
-"bir (a) 144",
-"bir (ein) 144"
+"bir 143",
+"bir (a) 143",
+"bir (ein) 143"
 ],
 [
 "her 58",
@@ -19405,9 +19405,9 @@
 "her (jeder) 58"
 ],
 [
-"ilk 314 sözcük",
-"first 314 words",
-"erste 314 Wörter"
+"ilk 312 sözcük",
+"first 312 words",
+"erste 312 Wörter"
 ],
 [
 "metnin yarısı",
@@ -20155,9 +20155,9 @@
 "„Dateien senden“"
 ],
 [
-"yetki çiti",
-"permission fence",
-"Rechtezaun"
+"yetki sınırı",
+"permission limit",
+"Rechtegrenze"
 ],
 [
 "gerçek ses",
@@ -24873,5 +24873,40 @@
 "sadeleştirilmiş çizim · resmî belgeler, 31.12.2026 · ikinci eklenti kurgu",
 "simplified drawing · official documentation, 31.12.2026 · second extension invented",
 "vereinfachte Zeichnung · offizielle Dokumentation, 31.12.2026 · zweite Erweiterung erfunden"
+],
+[
+"gizli satır",
+"hidden line",
+"versteckte Zeile"
+],
+[
+"yalnız okuma geçer",
+"only reading passes",
+"nur Lesen geht durch"
+],
+[
+"okuma geçer",
+"reading passes",
+"Lesen geht durch"
+],
+[
+"korumalı alan",
+"sandbox",
+"Sandbox"
+],
+[
+"sandbox",
+"isolated area",
+"abgeschirmter Bereich"
+],
+[
+"çıktı, 0 ile 1 arası",
+"output, between 0 and 1",
+"Ausgabe, zwischen 0 und 1"
+],
+[
+"yüzeyin üstünde kalan",
+"what stays above the surface",
+"was über der Fläche bleibt"
 ]
 ]
