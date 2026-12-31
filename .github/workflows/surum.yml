@@ -17,6 +17,9 @@ jobs:
           cache: npm
       - run: npm ci && npm test && npm run build
       - run: node tools/paketle.mjs && mv dist/anlaticili.html Genesis_V9_Sunum_anlaticili.html && mv dist/index.html Genesis_V9_Sunum_offline.html
-      - run: gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes Genesis_V9_Sunum_anlaticili.html Genesis_V9_Sunum_offline.html
+      - name: Sürüme ekle (sürüm sayfası GitHub'dan açıldıysa yalnız dosyalar yüklenir)
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes
+          gh release upload "$GITHUB_REF_NAME" Genesis_V9_Sunum_anlaticili.html Genesis_V9_Sunum_offline.html --clobber
         env:
           GH_TOKEN: ${{ github.token }}
