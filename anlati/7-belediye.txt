@@ -1,0 +1,139 @@
+@k6
+k: Son bölüm: iş yerinde uygulama. Öğrendiklerimizi şimdi kendi işimize uyguluyoruz.
+
+@birimler
+s: İş yerinde bu kimin işine yarar?
+1: Hepsinin işi başka. {.35}Muhasebe, {.45}insan kaynakları, {.55}lojistik, {.65}eğitim, {.75}saha.
+2: Ama her birinde yapay zekânın yardım edebileceği {.4}sıradan bir iş var: {.75}liste çıkarmak, özetlemek, taslak yazmak.
+3: Yakından bakınca {.4}benzerlik ortaya çıkıyor. {.8}Tahsilat listesi de, arıza listesi de sonuçta bir tablo. Terzi de marangoz da metre kullanır.
+
+@istem
+s: İyi bir istek nasıl yazılır?
+1: Bu tabloyu düzenle. {.5}Tek ayaklı bir istek bu. {.85}Gerisini model tahmin ediyor.
+2: Bir ayak daha koyalım, hangi iş, hangi bilgi? {.6}Açık kayıtları tarihe göre sırala. {.9}Masa doğruldu, ama hâlâ sallanıyor.
+3: Dört ayak oldu: {.45}sınırı ve istediğimiz çıktıyı da yazdık. {.8}Artık sonucu denetleyebiliriz. Taksiye binip beni götür demezsiniz.
+
+@ofis
+s: İlk işimiz: açık talepler toplam ne tutuyor?
+1: Beş talep var, sıraları karışık. {.5}Her taş bir lira.
+2: Yalnız açık olanlar kalsın. {.55}Kapalılar silinmiyor, {.85}kenara çekiliyor.
+3: Tarihe göre sıralıyoruz. {.4}Satır bütün olarak taşınıyor, {.8}tutar kendi kaydından kopmuyor.
+4: Şimdi topluyoruz. {.25}İki yüz yirmi, {.45}üç yüz elli, {.65}yüz seksen. {.92}Yedi yüz elli lira. İsterseniz siz de sayın, taşlar burada.
+5: Başka bir dosyada ise {.2}bir kaydın tutarı boş. {.55}Boş, sıfır demek değil. {.85}Toplamı kesinleştirmiyoruz, kaydın sahibine soruyoruz. Cüzdandaki silik fişi de sıfır lira saymazsınız.
+
+@mutabakat
+s: İki liste tutmuyor. İki yüz yetmiş lira nereye gitti?
+1: Altı makbuzumuz var, bir de bankadan gelen liste. Toplamlar tutmuyor. Satır satır bakacağız.
+2: Numaralarına göre eşleştiriyoruz. Dördü tam oturdu. Geriye iki satır kalıyor.
+3: Bin iki yüz elli ile bin beş yüz yirmi. Fark iki yüz yetmiş, dokuza da tam bölünüyor. Bu, iki rakamın yer değiştirdiğinin eski ve güvenilir izidir. Para kaybolmamış, parmak kaymış. Son satırın ise bankada karşılığı hiç yok, onu ayrıca soracağız.
+
+@aykiri
+s: Altmış ödeme var. Önce hangisine bakmalı?
+1: Hepsi önümüzde. Ortadaki değer dokuz yüz lira civarı. {.6}Gözle bakınca bir ikisi {.9}biraz sırıtıyor.
+2: Ortalamaya değil, tam ortadakine bakıyoruz. {.4}Çünkü tek bir dev kayıt ortalamayı kendine çeker. {.75}Şu kuşak, olağan aralık. Odaya bir milyarder girince, ortalamada hepimiz zengin oluruz.
+3: Kuşağın dışında {.45}iki kayıt var. {.8}Bunlar suçlu değil, yalnız ilk bakılacak olanlar. Aykırı kayıt hüküm değildir, sorudur.
+
+@temizlik
+s: Bozuk bir tabloyu silmeden nasıl düzeltiriz?
+1: Beş satırlık bir dosya. {.4}Biri iki kez yazılmış, {.6}birinin tutarı boş.
+2: Kolay yol belli: {.3}ikizi sil, {.5}boşa sıfır yaz. {.85}Ama ikisi de gerçek kayıt olabilir. Kolay yol, yanlış yol.
+3: Doğrusu durmak. {.35}Şüpheliler ayrı listeye geçiyor, {.65}hiçbir satır silinmiyor, {.9}toplam açıklanmıyor. Komşunun anahtarını bulunca çöpe atmazsınız.
+
+@pdf
+s: Cevabı bulsun, ama hangi sayfada olduğunu da söylesin. Olur mu?
+1: On iki sayfalık bir duyuru. {.5}Sorumuz: erişilebilirlik desteğine son başvuru ne zaman?
+2: Yalnız son gün ne diye sorsaydık {.55}üçüncü sayfadaki genel tarihi alırdık: {.9}yirmi Ocak.
+3: Doğru soru istisnayı da istiyor. {.55}Dokuzuncu sayfada bambaşka bir tarih var: {.9}yirmi yedi Ocak.
+4: Peki teslim adresi nerede? {.55}Son sayfa dürüst: belirtilmemiş. {.9}Doğru cevap da bu: belgede yok. İlaç kutusunda günde iki yazar. Hariç olanları ise o kimsenin açmadığı kâğıt söyler.
+
+@yonetmelik-farki
+s: İki sürüm arasında ne değişmiş?
+1: Bir iç yönergenin eski ve yeni hâli. Modele soruyoruz: ne değişti?
+2: Beşinci madde hemen bulundu: başvuru artık internetten de yapılabiliyor. Güzel haber.
+3: Asıl tuzak altıncı maddede. On gün, on iş günü olmuş. Tek bir sözcük, ama takvimde neredeyse bir hafta. Özet bunu atlayabilir. Onun için özet istemeyin, madde madde fark isteyin.
+
+@sade-dil
+s: Okuyan, bu yazıdan ne anlar?
+1: Bir cevap yazısı. {.35}Tek cümlede {.75}yirmi dört sözcük. Sonuna gelen, başını unutuyor.
+2: Modele üç şey dedik: {.45}anlamı koru, kısa cümle kur, {.85}söz verme.
+3: Ve işte yenisi: {.4}başvurunuzu aldık. {.6}Ekibimiz inceliyor. {.8}Sonucu size yazıyla bildireceğiz. Bilgi aynı kaldı mı, ona da siz bakın. Büyükanneye yol tarif eder gibi yazın, kimse kaybolmaz.
+
+@yazi
+s: Resmî yazıyı ona bırakabilir miyiz?
+1: Elimizde üç bilgi var: {.4}dönem, tablo ve son tarih. {.85}Konu satırı hazır.
+2: Model bunlardan düzgün bir paragraf yazıyor.
+3: Ama bilmediklerini uydurmamalı. {.35}Sayı boş, ilgi boş, {.6}muhatap ve imza boş. {.8}Üstünde de kocaman bir taslak yazısı. Onları siz tamamlıyorsunuz. Davetiyede tarihi bilmiyorsanız boş bırakırsınız.
+
+@dagitim
+s: Mesajı doğru ekibe o yollasın mı?
+1: Bir sabah {.5}kırk müşteri mesajı geldi. {.85}Her biri doğru masaya gitmeli.
+2: Model her birine bir adres öneriyor. {.6}Desteğe on iki, {.7}teslimata dokuz, {.8}faturaya sekiz, {.9}satışa altı.
+3: Kalan beşinde {.35}emin değil. {.7}Onları rastgele dağıtmıyor, görevliye bırakıyor. En değerli kutu da bu. Postacı okuyamadığı zarfı ilk kapıya bırakmaz.
+
+@butce
+s: Gerçek bir bütçeden ne okuyabiliriz?
+1: Bu kez veri kurgu değil. Bir belediyenin yayımladığı iki bin yirmi beş faaliyet raporu, sayfa elli dokuz. {.65}Bütçe gideri {.9}iki milyar sekiz yüz altı milyon lira.
+2: İki finansman kalemi var. {.45}Yüzde doksan biri mahallî idare bütçesi, {.8}yüzde dokuzu bağış ve yardımlar.
+3: Bilgi notuna yalnız bunu yazıyoruz. {.45}Başarılı oldu demiyoruz, {.8}şu yüzden arttı hiç demiyoruz. Bu iki sayı onu söylemiyor. Ölçüleni yazın, yorumu ayırın.
+
+@tahmin
+s: Gelecek ay kaç talep gelir, bilebilir miyiz?
+1: Önümüzde iki yılın talepleri. {.45}Yazın yükseliyor, {.75}kışın iniyor, genel gidiş yukarı.
+2: En yalın tahmin şu: {.35}geçen yılın aynı ayı, {.75}artı yıllık artış.
+3: Sonuç üç yüz elli sekiz. {.4}Ama tek sayı eksik bilgi. {.75}Doğrusu, kırk bir aşağı ya da yukarı. Aralığı olmayan tahmin, tahmin değil temennidir.
+
+@rota
+s: Aynı duraklar, daha kısa yoldan gezilebilir mi?
+1: Yirmi iki teslimat durağı. {.35}Listedeki sırayla gidersek {.8}yol kendi üstünden defalarca geçiyor.
+2: Basit bir kural koyalım: {.35}her seferinde en yakına git. {.8}Yol neredeyse üçte bire indi.
+3: Kesişen yerleri de çözünce {.45}biraz daha kısalıyor. {.8}Bunu bulan dil modeli değil, elli yıldan eski bir hesap yöntemi. Yani her sorunun cevabı sohbet değil. Bazen düpedüz matematik.
+
+@kuyruk
+s: Gişe daha demin sakindi. Bir anda ne oldu?
+1: Gişe zamanının yarısında dolu, {.5}içeride ortalama bir kişi var.
+2: Doluluk yüzde seksen olunca {.45}dört kişi, {.72}yüzde doksanda dokuz kişi. Yük azıcık arttı, kuyruk ikiye katlandı.
+3: Yüzde doksan beşte {.45}on dokuz kişi. Yapay zekâ işi hızlandırıp başvuruyu da artırırsa, kuyruk kısalmaz. Her dakikayı doldurmak verim değil, kapıya kadar uzanan sıradır.
+
+@esik
+s: Alarm eşiğini kim koyacak, neye göre?
+1: Eşiği sağa sola oynatıyoruz. {.4}Yükseklik, {.7}ödeyeceğimiz toplam bedel. En çukur yeri arıyoruz.
+2: Kaçırmak ucuzsa {.4}eşik yüksek durabilir. {.75}Az alarm, az telaş.
+3: Ama kaçırmanın bedeli on katına çıkarsa {.4}çukur yer değiştiriyor, {.8}eşik aşağı iniyor. Daha çok alarm, daha az pişmanlık. Hava biraz bulutluysa şemsiye almazsınız. Saçınız yapılıysa alırsınız.
+
+@kazanc
+s: Gerçekten zaman kazandık mı?
+1: Bir yazı eskiden altmış dakika sürüyordu. {.6}Model taslağı on dakikada hazırlıyor. {.9}Elli dakika kâr! Yoksa değil mi?
+q: Size soralım. Kontrol ve düzeltme de sayılınca, gerçek kazanç kaç dakika? Elli mi, otuz mu, yoksa on mu?
+2: Değil. Kontrol on beş, {.45}düzeltme beş dakika. {.7}Toplam otuz. {.9}Kazanç yarı yarıya, ama gerçek.
+3: Peki kontrolü atlasak? {.4}Beş yazıdan biri başımıza iş açarsa {.65}beklenen süre yirmi sekiz dakika. {.85}İki dakika için yanlış yazıya imza attınız. Son kullanma tarihine bakmamak da iki saniye kazandırır, sonra akşamı kaybettirir.
+
+@onay-karari
+s: Her çıktıyı tek tek okumak şart mı?
+1: Okumak zaman alıyor, okumamak risk taşıyor. {.5}Bir kenarda hatanın olasılığı, {.8}öbür kenarda bedeli.
+2: İkisini çarpın. {.35}Çarpım, kontrolün zahmetini aşıyorsa {.8}oturup okuyun. Hepsi bu.
+3: Kontrol beş dakika, hata doksan dakikaya patlıyorsa {.45}sınır yüzde altı. {.85}Bundan sık yanılan her işi okuyoruz. Kalemi denemeden alırsınız. İkinci el arabayı ustaya gösterirsiniz.
+
+@akis
+s: Bütün bu adımlar bir araya gelince nasıl akıyor?
+1: Örnek işimiz haftalık bilgi notu. {.35}İlk durak istek, {.68}ikinci durak kaynaklar: bir belge, bir tablo.
+2: Model belgeyi inceliyor, {.5}hesabı araç yapıyor, {.75}sonuç dayanağıyla karşılaştırılıyor. {.95}Her durak iz bırakıyor.
+3: Son durak {.4}onay. {.75}Göndermek, silmek, yayımlamak sizin elinizde. İş burada durup sizi bekliyor. Tansiyonu cihaz ölçer, hemşire yazar, ilacı doktor değiştirir.
+
+@gorev
+s: Sıra sizde. On dakikada bir iş çözmeye var mısınız?
+1: Dosyamız talepler. İlk üç dakika {.45}isteğinizi yazıyorsunuz. {.85}Amaç, bağlam, sınır, çıktı. Dört ayak, unutmayın.
+2: Sonraki dört dakika Eksel. {.45}Açık olanları süzün, {.7}tarihe göre dizin, {.9}tutarları toplayın.
+3: Son üç dakika {.45}karşılaştırma. {.85}Üç kayıt, yedi yüz elli lira. Tutmuyorsa üzülmeyin, nedenini bulan daha çok öğrenir.
+4: Erken bitirenlere bir iş daha. {.45}Hatalı dosyayı açın, iki şüpheliyi bulun. {.85}Toplamı da kimseye söylemeyin, çünkü henüz bir toplam yok.
+
+@harita
+s: Bugün hangi yollardan geçtik?
+1: Tek bir nöronla {.45}yola çıktık. {.75}Şemsiye alsak mı diye düşünüyorduk, hatırladınız mı?
+2: Sonra öğrenme geldi, {.35}dil geldi, {.47}riskler, {.57}modeller, {.67}araçlar {.8}ve iş yerinin gündelik işleri. Her bölüm, bir öncekinin taşlarıyla kuruldu.
+3: Şimdi bu haritadan üç sahne seçin {.5}ve yarın bir iş arkadaşınıza anlatın. {.85}Anlatabildiğiniz kadarını öğrendiniz.
+
+@kapanis
+s: Peki son söz kimin?
+1: Başladığımız yere döndük. {.4}Aynı sokaklar, aynı kuleler, aynı beş bin üç yüz otuz sekiz sayı. |2.8| {.9}Ama siz aynı değilsiniz. Artık her birinin ne iş yaptığını biliyorsunuz.
+2: Bugünden üç alışkanlık kalsın yeter. {.3}Açık sorun. {.55}Hesabı araca yaptırın. {.8}Sonucu kaynağından doğrulayın.
+3: Yapay zekâ iyi bir yardımcı. {.4}Ama sorumluluk ona devredilmiyor. {.75}Haritayı öğrenen, yolunu kendi seçer. Dinlediğiniz için teşekkür ederiz. Şimdi sorularınızı alalım.

@@ -1,0 +1,14 @@
+{
+  "kaynak": "01_kaynaklar/talepler.csv",
+  "kaynak_sha256": "15a5c836c6502383c0e216a4fcffeaa38c48e04ee50de477595942882e29c8c6",
+  "kaynak_korundu": true,
+  "girdi_kayit": 5,
+  "acik_kayit": 3,
+  "toplam_tl": "750",
+  "id_sirasi": [
+    "T-102",
+    "T-103",
+    "T-104"
+  ],
+  "cikti_sha256": "834c370323471462b0a64818cd5890e987fcd95936152b87f525316acf2d20ac"
+}

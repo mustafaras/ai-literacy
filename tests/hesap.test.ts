@@ -1,0 +1,13 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+import * as C from '../src/calc.ts';import {forwardTiny,distribution} from '../src/data/tiny-transformer.mjs';
+const J=(p:string)=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8')),T=(p:string)=>readFileSync(new URL(p,import.meta.url),'utf8');
+const model=J('../src/data/tiny-model.json');const near=(a:number,b:number,e=1e-9)=>assert.ok(Math.abs(a-b)<e,`${a} ≠ ${b}`);
+test('model tam 5.338 parametre; kutu yüzeyi 5.340 − 2 açıklık',()=>{const p=C.parameters(model);assert.equal(p.values.length,5338);assert.equal(2*(40*30+40*21+30*21)-2,5338);assert.ok(73*73<=5338)});
+test('dikkat satırları 1 eder, gelecek maskelidir, olasılıklar 1 eder',()=>{const f:any=forwardTiny(model,['<BOS>','bugün','hava','çok']);for(const b of f.blocks)for(const h of b.attention)h.forEach((r:number[],i:number)=>{near(r.reduce((a,v)=>a+v),1);r.forEach((v,j)=>{if(j>i)assert.equal(v,0)})});near(f.prob.at(-1).reduce((a:number,v:number)=>a+v),1)});
+test('aynı ağırlıklar, farklı girdi, farklı dağılım',()=>{const d=(w:string)=>distribution(model,forwardTiny(model,['<BOS>',w,'hava','çok']));assert.equal(d('bugün')[0].token,'soğuk');assert.equal(d('yarın')[0].token,'sıcak')});
+test('nöron: 0,90 + 1,40 − 0,45 − 1,20 = 0,65; tuğla sayıları tam',()=>{const n=C.neuron();near(n.z,.65);near(n.y,1/(1+Math.exp(-.65)));for(const c of n.c)near(Math.round(c*1000)/1000,c)});
+test('LIF: seyrek girdiler ateşletmez, üç sık girdi bir kez ateşletir',()=>{const r=C.lif();assert.equal(r.spikes.length,1);near(r.spikes[0],98,.06);const q=Math.exp(-4/12);assert.ok(7*(1+q)<15&&7*(1+q+q*q)>15)});
+test('gradyan sonlu farkla uyuşur; iniş kaybı azaltır; analitik minimuma yaklaşır',()=>{const e=1e-5;for(const [w,b] of [[-.6,-1.6],[2,1],[.3,3]]){const g=C.grad(w,b);near(g[0],(C.loss(w+e,b)-C.loss(w-e,b))/2/e,1e-6);near(g[1],(C.loss(w,b+e)-C.loss(w,b-e))/2/e,1e-6)}
+ const s=C.descend(...C.START,C.ETA,C.STEPS);for(let i=1;i<s.length;i++)assert.ok(s[i].L<s[i-1].L);const o=C.optimum();const g=C.grad(...o);near(g[0],0);near(g[1],0);assert.ok(s.at(-1)!.L<C.loss(...o)+.05);
+ const z=C.descend(...C.START,C.ETA_BIG,12);assert.ok(z[12].L>s[12].L)});
+test('ofis: 3 açık kayıt, 750 TL; eksik tutar kesin toplamı engeller',()=>{const a=C.openTotal(C.parseCsv(T('../ornek-dosyalar/talepler.csv')));assert.deepEqual(a.open.map(r=>r.id),['T-102','T-103','T-104']);assert.equal(a.total,750);assert.ok(a.final);const q=C.openTotal(C.parseCsv(T('../ornek-dosyalar/kalite_hatasi.csv')));assert.deepEqual(q.missing,['T-203']);assert.ok(!q.final)});

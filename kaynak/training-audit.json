@@ -1,0 +1,220 @@
+{
+  "steps": 850,
+  "batch": 32,
+  "sequences": 326,
+  "uniqueTemplates": 16,
+  "templates": [
+    {
+      "sentence": "bugün hava çok soğuk .",
+      "count": 45
+    },
+    {
+      "sentence": "bugün hava çok sıcak .",
+      "count": 30
+    },
+    {
+      "sentence": "bugün hava çok güzel .",
+      "count": 15
+    },
+    {
+      "sentence": "bugün hava çok rüzgarlı .",
+      "count": 10
+    },
+    {
+      "sentence": "yarın hava çok sıcak .",
+      "count": 44
+    },
+    {
+      "sentence": "yarın hava çok soğuk .",
+      "count": 20
+    },
+    {
+      "sentence": "yarın hava çok güzel .",
+      "count": 26
+    },
+    {
+      "sentence": "yarın hava çok rüzgarlı .",
+      "count": 10
+    },
+    {
+      "sentence": "ankara bugün soğuk .",
+      "count": 20
+    },
+    {
+      "sentence": "izmir bugün sıcak .",
+      "count": 20
+    },
+    {
+      "sentence": "öğrenci kitabı okudu .",
+      "count": 20
+    },
+    {
+      "sentence": "öğrenci metni okudu .",
+      "count": 10
+    },
+    {
+      "sentence": "memur raporu hazırladı .",
+      "count": 20
+    },
+    {
+      "sentence": "memur raporu inceledi .",
+      "count": 14
+    },
+    {
+      "sentence": "memur tabloyu düzenledi .",
+      "count": 12
+    },
+    {
+      "sentence": "belediye raporu yayımladı .",
+      "count": 10
+    }
+  ],
+  "loss": [
+    [
+      0,
+      3.3312975053595286
+    ],
+    [
+      25,
+      0.7235706508918786
+    ],
+    [
+      50,
+      0.5277140709157998
+    ],
+    [
+      75,
+      0.5053287667259624
+    ],
+    [
+      100,
+      0.496605222225402
+    ],
+    [
+      125,
+      0.4885984684587345
+    ],
+    [
+      150,
+      0.4892172338726069
+    ],
+    [
+      175,
+      0.4921118259794639
+    ],
+    [
+      200,
+      0.4863306183457118
+    ],
+    [
+      225,
+      0.4820438562241556
+    ],
+    [
+      250,
+      0.4878944577212056
+    ],
+    [
+      275,
+      0.4868649433774937
+    ],
+    [
+      300,
+      0.4813907527684182
+    ],
+    [
+      325,
+      0.47937821582287116
+    ],
+    [
+      350,
+      0.48233469896114173
+    ],
+    [
+      375,
+      0.4809504876812278
+    ],
+    [
+      400,
+      0.4835120167098197
+    ],
+    [
+      425,
+      0.4823835937997785
+    ],
+    [
+      450,
+      0.4804094578898891
+    ],
+    [
+      475,
+      0.4819731646792946
+    ],
+    [
+      500,
+      0.4806153473775744
+    ],
+    [
+      525,
+      0.4761742241128879
+    ],
+    [
+      550,
+      0.47960402312679706
+    ],
+    [
+      575,
+      0.475098620137306
+    ],
+    [
+      600,
+      0.47663735862913315
+    ],
+    [
+      625,
+      0.47517407408688017
+    ],
+    [
+      650,
+      0.47569339928480975
+    ],
+    [
+      675,
+      0.47600715624176615
+    ],
+    [
+      700,
+      0.47492005845051766
+    ],
+    [
+      725,
+      0.47499513585085174
+    ],
+    [
+      750,
+      0.47443430805793335
+    ],
+    [
+      775,
+      0.4782022877351919
+    ],
+    [
+      800,
+      0.47650769057933273
+    ],
+    [
+      825,
+      0.47742171477757567
+    ],
+    [
+      850,
+      0.47691596118781227
+    ]
+  ],
+  "initialLoss": 3.3312975053595286,
+  "finalLoss": 0.47691596118781227,
+  "parameterCount": 5338,
+  "gradientCheckMaxAbs": 7.825989856158344e-11,
+  "optimizer": "Adam, clipped global norm 1, lr 0.008 → 0.0035",
+  "objective": "Mean next-token cross-entropy over non-padding training targets (nats). No validation/generalization claim."
+}

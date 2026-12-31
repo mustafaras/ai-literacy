@@ -1,0 +1,95 @@
+@k4
+k: Beşinci bölüm: model seçmek. Seçenek çok, isimler birbirine benziyor. Bu bölümde vitrine değil, işimize bakacağız.
+
+@motor
+s: Kullandığımız şey model mi, yoksa araç mı?
+1: Ortadaki çekirdek, model. {.5}Tek başına yalnızca yazı üretir. {.85}Dosya açamaz, hesap makinesine basamaz.
+2: Çevresine araçlar koyunca {.3}iş değişiyor: {.45}dosya okuyor, hesap yapıyor, {.68}arama yapıyor, belge açıyor.
+3: Ajan dediğimiz de bu döngü. {.35}İstek geliyor, model araç seçiyor, {.65}sonucu okuyor, {.9}yeniden karar veriyor. Biri dur diyene ya da iş bitene kadar.
+4: Dıştaki çember ise {.55}izinler. {.85}Aynı motoru yarış arabasına da takarsınız, çim biçme makinesine de.
+
+@paralel
+s: Bu kadar hesap, nasıl oluyor da bir anda bitiyor?
+1: Küçük modelimizde bile {.55}beş bin üç yüz otuz sekiz çarpma var. {.9}Tek bir adım için.
+2: Tek bir el sırayla yapsa {.45}bir, iki, üç, {.75}beş bin küsur tur. İşlemci böyledir: az sayıda ama çok becerikli el.
+3: Altmış dört el {.3}aynı anda çalışsa {.6}seksen dört turda {.85}bitiyor. Düğün pilavını düşünün. Dünyanın en iyi aşçısı bile, pirinci ayıklayan kırk teyzeye yetişemez.
+
+@amdahl
+s: Öyleyse bin işlemci alalım, bin kat hızlansın. Olur mu?
+1: Bir yanda işlemci sayısı, {.45}öbür yanda işin ne kadarının bölünebildiği. {.85}Sır ikincisinde.
+2: İşin yarısı sırayla yapılmak zorundaysa, {.45}altmış dört işlemci bile {.8}ancak iki kat hız veriyor.
+3: Yüzde doksan dokuzu bölünebiliyorsa {.45}otuz dokuz kat. {.85}Yapay zekâ işte bu şanslı gruptan. Kuyu kazmak öyle değil: dokuz kişi tutsanız da, çukura bir kişi giriyor.
+
+@gorev-rontgeni
+s: Model seçmeye nereden başlayacağız? Modelden değil.
+1: İşten başlıyoruz, altı soruyla. {.25}Ne kadar zor, ne kadar uzun, {.42}hata neye mal olur? {.55}Kaç kez tekrarlanacak, {.7}veri gizli mi, acelesi var mı?
+2: Duyuru etiketlemek {.25}sık ve ucuz bir iş, küçük model yeter. {.65}Sözleşme notunda ise hata pahalıya patlar. {.9}Orada büyük model ve insan onayı.
+3: Sağlık dosyasında {.45}gizlilik köşesi en uçta. {.85}Burada ilk soru hangi model değil: bu veri oraya girilebilir mi?
+
+@uc-dugme
+s: Seçerken elimizde hangi ayarlar var?
+1: Birinci düğme model. {.3}Küçüğü hızlı ve ucuz, {.6}büyüğü zor işlerde daha güçlü.
+2: İkinci düğme, düşünme düzeyi. {.3}Aynı model az da uğraşabilir, {.65}çok da.
+3: Üçüncü düğme bağlam: {.3}masaya ne koydunuz? {.6}Yanlış belge masadaysa, ilk iki düğmeyi istediğiniz kadar çevirin. Bulanık fotoğrafın çaresi her zaman pahalı makine değildir. Bazen kapağı çıkarmak yeter.
+
+@maliyet
+s: Aynı işin bedeli ne kadar oynar dersiniz?
+1: Örnek işimiz: uzun bir rapor okutup {.55}iki sayfalık özet yazdırmak. {.9}Hepsinde aynı iş.
+q: Tahmin edin bakalım. En pahalı model, en ucuzunun kaç katı? Beş mi, yirmi mi, seksen mi?
+2: En ucuzu {.4}bir sentin beşte biri. {.65}Sağa gittikçe küreler şişiyor. {.95}En pahalısı on altı sent. Tam seksen kat!
+3: Pahalı model bu işi seksen kat iyi yapmıyor ama. {.5}Önce ucuzunu kendi örneğinizle deneyin, {.85}yetmezse bir üste çıkın. Bir mektup için kargo uçağı kiralamak şık durur, muhasebeye anlatması zordur.
+
+@kademe
+s: Hem ucuz hem iyi olmak mümkün mü?
+1: Her işi en pahalı modele verirsek {.65}iş başına on altı sent.
+2: Önce hepsini {.3}küçük modele verelim. {.55}Kontrolden geçemeyen beşte biri {.8}büyüğe gitsin.
+3: Ortalama maliyet {.65}neredeyse beşte bire indi. {.9}Tek şartı var: geçti mi kontrolü sağlam olacak. Aile hekimi gibi: çoğu derdi çözer, gerekeni uzmana yollar.
+
+@ayristirma
+s: Tek bir işi, birkaç modele bölüştürebilir miyiz?
+1: Bütün iş en pahalı modelde. {.55}Ayıklama, toplama, yorum, {.85}hepsi aynı elde.
+2: Şimdi dağıtalım. {.3}Ayıklama küçük modele, {.55}toplama betiğe, {.72}yorum büyük modele, {.9}imza da size.
+3: Bedel {.4}iki buçuk kat düştü. {.75}Ama asıl kazanç şu: toplamı artık model tahmin etmiyor, betik hesaplıyor. Düğünde pilavı aşçı yapar, hesabı muhasebeci tutar.
+
+@endeks
+s: Puan tablosu bize gerçekte ne söylüyor?
+1: Aynı sınav, yirmi bir model. {.35}Çubuk ne kadar uzunsa puan o kadar yüksek. {.75}Dikkat, bunlar yüzde değil. Altmış beş alan, soruların yüzde altmış beşini bildi demek değil.
+2: Mavi olanlar {.4}açık ağırlıklı, yani indirilebilenler. {.8}En iyileri kırk üç, kapalıların en iyisi altmış beş.
+3: Yalnız sınav {.35}çoğunlukla İngilizce. {.75}Sizin Türkçe resmî yazınızı ölçmüyor. Otomobil testinin birincisi, sizin dar sokağa sığmayabilir.
+
+@pareto
+s: Aynı paraya daha iyisi var mı?
+1: On iki model, {.25}iki ölçü. {.45}Sağa gittikçe pahalı, {.7}yukarı çıktıkça başarılı.
+2: Hem daha pahalı hem daha düşük puanlı olanları {.4}eliyoruz. {.8}Geriye beş model kaldı.
+3: Bu harita seçimi {.4}daraltır, bitirmez. {.8}Son söz kendi işinizde. Aynı domatesi biri otuza, biri kırka satıyorsa, kırka alan pazarı dolaşmamıştır.
+
+@surum
+s: Yeni sürüm çıktı. Bizim işte de daha iyi mi?
+1: Kendi işinizden on iki soru hazırladınız. {.5}Eski sürüm {.8}dokuzunu biliyordu.
+2: Yeni sürüm geldi: {.4}on bir doğru! {.8}Ortalama yükseldi, herkes memnun.
+3: Ama altıncı soruya bakın: {.4}eskiden doğruydu, şimdi yanlış. {.8}O soru sizin her günkü işinizse, bu güncelleme size göre geriye gidiş.
+
+@sans-mi
+s: Dokuzdan on bire çıktı. Ya sadece şanssa?
+y: Yeni sürüm on iki soruda dokuzdan on bire çıktı. Ya sadece şanssa?
+1: İyi bakarsak yalnız dört sorunun sonucu değişmiş. {.55}Üçü düzeldi, {.85}biri bozuldu.
+2: İki sürüm eşit olsaydı, her değişim {.25}yazı tura gibi olurdu. {.55}Dört atışın on altı farklı sonucu var, {.85}hepsi önünüzde.
+3: Bunların onu, {.4}en az bizimki kadar dengesiz. {.75}Yani bu fark kolayca şans olabilir. Dört atışta üç tura geldi diye para hileli demezsiniz. Daha çok atarsınız.
+
+@acik-agirlik
+s: Modeli kendi bilgisayarımızda çalıştırabilir miyiz?
+1: Bazı modellerin ağırlıkları {.45}herkese açık. {.8}Dosyayı indirip kendi makinenizde çalıştırabiliyorsunuz.
+2: Ama boyları çok farklı. {.35}En küçüğü on dokuz gigabayt, {.6}tek ekran kartına sığıyor. {.9}En büyüğü beş yüz on bir.
+3: Bir de şu açık sözcüğü. {.4}Ücretsiz demek değil, {.7}sınırsız demek hiç değil. Lisansını okuyun. Komşu börek tarifini verdi diye, fırınla malzeme de birlikte gelmiyor.
+
+@yerel-bulut
+s: Peki yazdıklarımız nereye gidiyor?
+1: Program bilgisayarınızda açık, dosyalar da orada. {.75}Peki model nerede?
+2: Çoğu zaman uzakta. {.4}Yazdığınız metin köprüden karşıya gidiyor, {.65}cevap geri geliyor. {.9}Okuttuğunuz dosya parçaları da o köprüden geçiyor.
+3: Model gerçekten sizin makinenizde çalışıyorsa {.45}ve ağ kapalıysa, köprü yok. {.8}Ama güçlü donanım ister. Hava durumu uygulaması cebinizdedir, bulutlar değildir.
+
+@is-model
+s: Sonuç olarak, hangi işe hangisi?
+1: Birinci basamak model bile istemiyor: {.65}süz, sırala, topla. {.9}Bunu Eksel yapar, üstelik yıllardır yapıyor.
+2: İkinci basamak küçük model: {.45}duyuru, kısa özet. {.75}Üçüncüsü orta model: birkaç belgeyi karşılaştırmak.
+3: En üstte {.35}büyük model, {.65}uzun ve çok adımlı işler. {.85}Çıktıkça masraf da artıyor, denetim ihtiyacı da. Ampul değiştirmek için iskele kurulmaz.

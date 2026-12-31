@@ -1,0 +1,26 @@
+import * as T from 'three';import {Scene,type Pose,type State} from '../engine.ts';import {N,type TileField} from '../tiles.ts';import {LIGHT,mix,ramp,hash,sm,lerp,clamp,tr} from '../theme.ts';import {NEURON,neuron} from '../calc.ts';import {halka,kar,FL,TAS} from './ortak.ts';import {TeraziModel,kefeIci,sal,ACI,yigin} from './parca/terazi.ts';import {malzeme,mesh,torna} from './parca/malzeme.ts';
+/** Her taş 0,001 birimdir. Bilgiler cam kavanozlarda ölçülür, ağırlıkla çarpılır, sonra terazinin iki kefesine iner. */
+const R=neuron(),U=1000;const cx=NEURON.x.map(v=>Math.round(v*U)),cw=R.c.map(v=>Math.round(Math.abs(v)*U)),bias=Math.round(Math.abs(NEURON.b)*U),X=[-3.15,-1.05,1.05,3.15];
+const POS=cw[0]+cw[1],NEG=cw[2]+bias,Z=POS-NEG,O={yari:2.35,h:3.35,ip:1.75,kefe:1.22,kadran:1.05};
+const b=.092,KR=.56,kav=(()=>{const L:[number,number][]=[],m=Math.ceil(KR/b);for(let i=-m;i<=m;i++)for(let j=-m;j<=m;j++)if((i*i+j*j)*b*b<=KR*KR)L.push([i*b,j*b]);return L})();const KY=(n:number)=>.06+Math.ceil(n/kav.length)*b;
+const kb=.083,YG=[yigin(POS,kb,1.08,.2),yigin(NEG,kb,1.08,.2)];const ham=(s:State|undefined,k:number,a=0,c=1)=>clamp(((s?.b[k]??0)-a)/(c-a));
+export class Terazi extends Scene{id='yapay-noron';beats=[5,7,8,8,5];camTime=3.4;giris='esle' as const;hazir=true;
+  poses:Pose[]=[{p:[-3.4,3.6,14.6],t:[0,1.35,0],fov:28,shift:[.185,.13]},{p:[-1.6,3.7,14.6],t:[0,1.4,0],fov:28,shift:[.185,.13]},{p:[1.8,3.2,15.8],t:[0,2.4,0],fov:28,shift:[.185,.11]},{p:[2.6,3.0,15.2],t:[0,2.4,0],fov:28,shift:[.185,.115]},{p:[4.4,3.5,23],t:[0,2.4,0],fov:28,shift:[.025,.1]}];
+  private s!:State;private K=(k:number,a=0,c=1)=>this.s?.P(k,a,c)??0;private M=new TeraziModel(O);private kg=new T.Group();private kac={value:99};
+  private aci=()=>R.z*ACI*sal(ham(this.s,2,.3,1));
+  constructor(){super();this.group.add(this.M.g,this.kg);const cam=malzeme('cam',this.kac),mt=malzeme('metal',this.kac),r=KR+.07;for(const x of X){this.kg.add(mesh(torna([[0,.02],[r,.02],[r,1.92],[r+.04,1.96]],56),cam,x),mesh(torna([[0,0],[r+.09,0],[r+.09,.04],[r+.02,.075],[0,.075]],56),mt,x));const h=mesh(new T.TorusGeometry(r+.03,.016,10,64),mt,x,1.96,0);h.rotation.x=Math.PI/2;this.kg.add(h)}
+    const nm=['Hava ne kadar bulutlu?','Yağmur tahmini','Arabayla mı gidiyorum?'];nm.forEach((n,i)=>{this.label(`<b>x<sub>${i+1}</sub> = ${tr(NEURON.x[i],2)}</b><small>${n}</small>`,'c dn',()=>[X[i],-.02,.7],()=>1-this.K(2,0,.15));
+      this.label(`<b class="${NEURON.w[i]>0?'pos':'neg'}">× ${tr(NEURON.w[i],1)} = ${R.c[i]>0?'+':''}${tr(R.c[i],2)}</b>`,'c up',()=>[X[i],2.1,0],()=>this.K(1,.55,.8)*(1-this.K(2,0,.12)))});
+    this.label(`<b class="neg">b = ${tr(NEURON.b,2)}</b><small>başlangıç eğilimi</small>`,'c dn',()=>[X[3],-.02,.7],()=>this.K(1,.6,.85)*(1-this.K(2,0,.15)));
+    const uc=(sg:number)=>()=>kefeIci(O,sg,this.aci(),0,0,-.14,1.15);const sil=()=>this.K(2,.7,.95)*(1-this.K(3,0,.12));this.label(`<b class="pos">+${tr(POS/U,2)}</b><small>şemsiyeyi al</small>`,'c dn',uc(-1),sil);this.label(`<b class="neg">−${tr(NEG/U,2)}</b><small>alma</small>`,'c dn',uc(1),sil);
+    this.label(`<b class="pos">z = ${tr(R.z,2)}</b><small>${Z} taş kaldı</small>`,'c dn',uc(-1),()=>this.K(3,.85,1));this.label('<small>eşit taşlar eksildi, ibre kıpırdamadı</small>','c up',()=>[0,O.h+O.kadran+.42,0],()=>this.K(3,.35,.55)*(1-this.K(4,0,.2)))}
+  tiles(f:TileField,s:State){this.s=s;const own=[cw[0],cw[1],cw[2],bias],a=this.aci();let i=0;const L=kav.length;
+    own.forEach((n,g)=>{const neg=g>1,bas=g<3?cx[g]:0;for(let k=0;k<n;k++,i++){const h=hash(i),[jx,jz]=kav[k%L],kat=Math.floor(k/L),ilk=k<bas,j=sm(clamp((ham(s,1)*1.5-(ilk?.05:.15+.55*k/n)-.1*h)/.35)),v=ilk?1:j;
+      /* huniye giriş: ağırlıkla gelen taş kavanozun ağzından düşer */const p0x=X[g]+jx,p0z=jz,p0y=.12+(kat+.5)*b,dus=(1-v)*(2.6+.9*h);
+      const m=neg?(g===2?k:cw[2]+k):(g===0?k:cw[0]+k),q=YG[neg?1:0][m],top=neg?NEG:POS,t=sm(clamp((ham(s,2,0,.62)*1.55-.1-.75*(1-kat*L/n)*.5-.4*m/top*.5-.08*h)/.42)),P=kefeIci(O,neg?1:-1,a,0,q[0],q[1],q[2]);
+      let x=lerp(p0x,P[0],t),y=lerp(p0y+dus,P[1],t)+Math.sin(Math.PI*t)*1.5,z=lerp(p0z,P[2],t)+Math.sin(Math.PI*t)*.5,e=v,c=kar(ilk?TAS:FL,ramp(.74+.2*h,!neg),Math.max(j*.999,t));
+      /* bir artı + bir eksi: mafsalın üstünde buluşur ve söner */const o=top-1-m;if(o<NEG){const u=ham(s,3,.02,.9)*1.3-o/NEG,u1=sm(clamp(u/.13)),u2=sm(clamp((u-.12)/.16));if(u1>0){x=lerp(x,(neg?.05:-.05)+(hash(o)-.5)*.3,u1);y=lerp(y,O.h+.75+(hash(o+5)-.5)*.3,u1)+Math.sin(Math.PI*u1)*.5;z=lerp(z,.35+(hash(o+9)-.5)*.3,u1);e*=1-u2;c=kar(c,FL,u2)}}
+      const S=b*.92*lerp(1,kb/b,t)*e+.0004;f.set(i,x,y,z,S,S,S,c)}});halka(f,i,4.9,.6)}
+  update(s:State){this.s=s;const g2=s.P(2,0,.3);this.M.g.visible=g2>.005;this.M.acil.value=g2>=1?(s.vis>=1?99:s.vis*5.4):g2*5.4;this.M.poz(this.aci(),clamp((sal(ham(s,2,.3,1)+.01)-sal(ham(s,2,.3,1)))*1.5,-.1,.1));this.kac.value=g2>0?2.2*(1-s.P(2,.18,.45)):s.vis>=1?99:s.vis*2.3;this.kg.visible=this.kac.value>.01;
+    const z=R.z*s.P(4,.1,.75),X0=(v:number)=>(v+4)/8*420,Y0=(v:number)=>200-v*180;const y=1/(1+Math.exp(-z));const g=this.root.querySelector('g.dot') as SVGGElement;if(g){g.setAttribute('transform',`translate(${X0(z)} ${Y0(y)})`);const l=this.root.querySelector('path.drop')!;l.setAttribute('d',`M${X0(z)} 200V${Y0(y)}H0`)}this.text('y','y = '+tr(y,2))}
+}

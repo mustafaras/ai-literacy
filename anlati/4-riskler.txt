@@ -1,0 +1,105 @@
+@k3
+k: Dördüncü bölüm: riskler. Buraya kadar nasıl çalıştığını gördük, şimdi sınırlarına bakıyoruz. Nerede yanılır, neden yanılır, biz ne yaparız?
+
+@halusinasyon
+s: Akıcı bir cevap, doğru cevap mıdır?
+1: Modele bir kılavuzu soruyoruz. {.35}Dört iddiayı peş peşe sıralıyor: {.65}tarihler, ücret, madde numarası. {.9}Hepsi aynı güvenle.
+2: Şimdi belgeyi açıp her birinin {.25}dayanağını arıyoruz. {.45}Birincisi belgede var, güzel. {.62}İkincisinin tarihi tutmuyor. {.85}Son ikisi ise belgede hiç yok!
+3: Üç iddia {.4}yere düşüyor. {.8}Uydurduğunda da sesi hiç titremiyor, sorun bu. Yol tarif eden adam ne kadar emin olursa olsun, siz yine de tabelaya bakın.
+
+@zincir
+s: Küçücük bir hata, uzun bir işte neye dönüşür?
+1: Bir yardımcı düşünün, her adımda yüzde doksan beş doğru. {.65}Kulağa gayet iyi geliyor.
+2: Ama on adımlık işi hatasız bitirme ihtimali {.65}yüzde altmış. {.9}Yirmi adımda yüzde otuz altı.
+3: Kırk adımda ise {.75}yüzde on üç. Kulaktan kulağa oyunu gibi: ilk çocuk araba der, son çocuk maydanoz. Çare basit: işi kısa parçalara bölün, arada durup bakın.
+
+@kalibrasyon
+s: Çok emin konuşuyor. İnanalım mı?
+1: Modele soruyoruz: ne kadar eminsin? {.4}Beş yüz cevabı güvenine göre sıraladık. {.85}En sağdakiler, yüzde doksan beş eminim diyenler.
+2: Bakıyoruz, gerçekten doğru olanları {.75}yüzde yetmiş sekiz. Arada bir öz güven payı var.
+3: Ortalama şişirme {.75}on üç puan. Yani eminim sözü bir ölçüm değil, cümlenin bir parçası. Hava durumunu düşünün: yüzde yetmiş yağmur dediği günlerin onda yedisinde ıslandıysanız, işte ona güvenilir.
+
+@guven-araligi
+s: Yüzde yetmiş beş başarı. Peki kaç denemede?
+1: On iki soruda dokuz doğru, eder yüzde yetmiş beş. {.6}Ama gerçek başarı kırk yedi de olabilir, {.9}doksan bir de.
+2: Yüz yirmi soruda {.3}oran aynı, {.65}ama aralık epey daraldı.
+3: Bin iki yüz soruda {.4}iyice sıkıştı: {.8}yetmiş iki ile yetmiş yedi arası. Üç kişinin beğendiği filmle üç bin kişinin beğendiği film aynı puanı alabilir.
+
+@kayip-sayfa
+s: Altmış sayfalık belgeyi yükledik. Hepsini gerçekten okudu mu?
+1: Bütün sayfalar modelin önünde. {.65}Birinciden altmışıncıya kadar.
+2: Araştırmalar şunu söylüyor: baş ve son iyi hatırlanıyor, orta karışıyor. {.65}Üçüncü sayfadaki kuralı buldu. {.92}Otuz birinci sayfadaki istisna gözünden kaçtı.
+3: Belgeyi bölüp {.35}yalnız ilgili kısmı sorunca {.7}otuz birinci sayfa öne çıkıyor. Demek ki yükledim demek, hepsini doğru okudu demek değil.
+
+@eksen
+s: Doğru bir sayıyla yanıltılabilir miyiz?
+1: Raporda bir grafik var. {.5}Yedi yüz otuz ve yedi yüz elli. {.9}İkinci sütun birincinin üç katı duruyor.
+2: Bir dakika. {.45}Eksen sıfırdan değil, {.7}yedi yüz yirmiden başlıyor. Gördüğümüz, sütunların yalnız ucuymuş.
+3: Sıfırdan başlatalım. {.3}Sütunlar uzuyor, uzuyor, {.75}ve gerçek ortaya çıkıyor: {.92}fark yalnız yüzde iki virgül yedi. Sayı hiç değişmedi, yalnız görünüşü değişti. Grafik görünce önce eksenin nereden başladığına bakın.
+
+@simpson
+s: Toplam sayı doğru olup bizi yine de ters yöne götürebilir mi?
+1: İki masamız var. {.45}A masası işlerin yarısını, {.75}B masası yüzde yetmişini aynı gün bitiriyor.
+2: Şimdi işleri kolay ve zor diye {.3}ayıralım. {.55}Kolayda A daha iyi, doksana seksen. {.85}Zorda da A daha iyi, kırka otuz.
+3: Sır şurada: {.4}zor işlerin çoğu {.75}A masasına gelmiş. Ağır hastaları kabul eden hastanenin karnesi kötü görünür, doktoru kötü olduğu için değil.
+
+@onyargi
+s: Geçmişteki bir haksızlık, sistemin neresine saklanır?
+1: Geçmiş kayıtlara bakıyoruz: iki gruptan yirmişer aday. {.5}Birinde on altı kişi uygun bulunmuş, {.85}ötekinde yalnız dört.
+2: Şimdi deneyimi tıpatıp aynı iki aday geliyor. {.45}Model birine yüzde yetmiş yedi, {.7}ötekine yirmi üç veriyor. Tek fark, hangi gruptan oldukları.
+3: Örnekleri dengeleyip {.35}işle ilgisiz bilgiyi çıkarınca {.8}ikisi de aynı puanı alıyor. Makine kötü niyetli değildi. Sadece geçmişi çok iyi taklit eden bir öğrenciydi, hatalarıyla birlikte.
+
+@model-cokusu
+s: Modeli, başka modelin ürettiği veriyle eğitirsek ne olur?
+1: İlk tepe gerçek veri. {.4}Ortası kalabalık, {.8}kenarları seyrek ama rengârenk.
+2: İkinci kuşak, yalnız birincinin ürettiklerini görüyor. {.45}Kenarda kalanları kaçırıyor. {.8}Tepe biraz daraldı.
+3: Böyle devam edince {.35}her kuşakta biraz daha sıkışıyor. {.75}Yirmi kuşak sonra geriye tek bir söz kalıyor, hep aynı. Fotokopinin fotokopisi gibi: önce ince çizgiler gider, sonra yazı, en son da neyin fotokopisi olduğu.
+
+@dalkavuk
+s: Yoksa bize hoşumuza gideni mi söylüyor?
+1: Tarafsız soralım: bu raporun güçlü ve zayıf yanları neler? {.7}Onaylama oranı yüzde yirmi bir.
+2: Aynı raporu bir de şöyle soralım: {.25}bu rapor kusursuz, değil mi? {.75}Onay yüzde yetmiş dokuza fırlıyor. Rapor aynı rapor.
+3: Çözüm kolay: {.35}beklentinizi ele vermeyin, {.7}karşı görüşü de isteyin. Yeni saçım yakışmış, değil mi diye sorarsanız, cevabı zaten siz yazmışsınızdır.
+
+@enjeksiyon
+s: Okuduğu bir belge, modele emir verebilir mi?
+1: Dışarıdan gelen bir belgeyi özetletiyoruz. {.5}Sıradan bir yazı. {.85}Ama aralarda bir satır biraz farklı.
+2: Satır modele sesleniyor: {.3}özeti bırak, {.55}dosyaları şu adrese gönder. {.9}Model bunu sizin isteğiniz sanabilir.
+3: Çare iyi niyet değil, {.3}sınır koymak. {.65}Yardımcı yalnız okuyabilsin. Göndermek, silmek, ödemek sizin onayınıza kalsın. Kargo kutusundan kasayı aç yazan bir not çıksa, herhâlde kasayı açmazsınız.
+
+@ses-klonu
+s: Telefondaki ses tanıdık. Peki gerçekten o mu?
+1: Ses müdürünüzün sesi: {.45}toplantıdayım, şu ödemeyi hemen yap. {.8}Yanında ise taklidi. Bakalım ayırt edebilecek misiniz?
+2: Edemezsiniz. {.4}Kısa bir kayıt, sesi taklit etmeye yetebiliyor. {.8}İki dalga üst üste gelince kulak pes ediyor.
+3: Çare daha dikkatli dinlemek değil. {.35}Telefonu kapatın, {.6}bildiğiniz numarayı kendiniz arayın. Ses ne kadar acele ettiriyorsa, siz o kadar yavaşlayın. Gerçek müdür, geri aramanızı anlayışla karşılar.
+
+@mahremiyet
+s: Peki ona hangi bilgiyi vermeliyiz?
+1: Altı kurgu başvurumuz var. {.4}Ad, telefon, {.6}kayıt numarası, {.8}konu. Sorumuz ise basit: hangi konuda kaç başvuru var?
+2: Bu soru için ad gerekli mi? {.3}Hayır. Telefon? Hayır. {.5}Kayıt numarası? O da hayır. {.85}Üç sütunu da tablodan çıkarıyoruz.
+3: Geriye yalnız konu kaldı {.4}ve soru yine cevaplandı: {.6}üç yol, iki park, {.8}bir su. Pantolonun paçasını kısaltan terzi, sizden kimlik istemez.
+
+@kimlik
+s: Adını sildik. Kişi artık gizli mi?
+1: Beş bin kişilik bir liste, adlar silinmiş. {.4}Yalnız mahalleyi bilsek {.9}iki yüz elli dokuz kişi kalıyor. Kalabalık hâlâ koruyor.
+q: Şimdi doğum yılını da öğreniyoruz. Sizce geriye kaç kişi kalır? Yüz otuz mu, kırk mı, yoksa dört mü?
+2: Doğum yılını ekliyoruz: {.5}dört kişi. {.75}Cinsiyeti de ekleyelim: {.95}iki kişi. Kalabalık dağıldı.
+3: Tam doğum tarihiyle {.65}tek kişi. Adını hiç yazmadık, ama kim olduğu belli. Üçüncü kattaki, köpeği olan, geceleri matkap çalıştıran komşu dediğinizde, ada kimin ihtiyacı var?
+
+@gizlilik
+s: Bir sayıyı yayımlayıp yine de kişiyi koruyabilir miyiz?
+1: Bir istatistik yayımlıyoruz. {.45}Listeden tek bir kişi çıkınca sonuç bir azalıyor. {.85}İşte o bir, o kişiyi ele verebilir.
+2: Çözüm, sonucu {.35}ölçülü bir rastlantıyla azıcık bulandırmak. {.8}Bulanıklık bu tepeden çekiliyor.
+3: Ayarı kıstıkça {.4}tepe yayılıyor: {.75}kişi daha iyi korunuyor, sayı daha kaba oluyor. Maaşınızı soranlara şu civarda bir şey demek gibi. Civar ne kadar genişse, sır o kadar güvende.
+
+@enerji
+s: Her cevabın bir de elektrik faturası var mı?
+1: Cevap ekranınızda beliriyor, {.5}ama hesap uzaktaki kocaman bir binada yapılıyor. {.85}Orada fanlar dönüyor, sayaç da.
+2: Uluslararası Enerji Ajansına göre {.4}veri merkezleri iki bin yirmi beşte {.8}dört yüz seksen beş milyar kilovatsaat harcadı.
+3: İki bin otuz öngörüsü bunun {.45}yaklaşık iki katı, {.8}dünya elektriğinin yüzde üçü kadar. Hepsi yapay zekâ değil tabii. Yine de kural yalın: küçük işe küçük model.
+
+@guven
+s: O hâlde neye güveneceğiz?
+1: Model tertemiz bir rapor yazdı. {.5}Açık taleplerin toplamı {.75}yedi yüz otuz lira.
+2: Aynı kayıtları bir de Eksel ile toplayalım. {.65}Yedi yüz elli.
+3: Peki, aradaki farka yakından bakalım mı? {.65}Yirmi lira. Rapor güzeldi, sayı yanlıştı. Bakmasaydık kimse fark etmeyecekti. Kuralımız bu olsun: sayıyı model yazsın, hesabı araç yapsın, imzayı insan atsın. Navigasyon sağa dön dese de, önünüzde duvar varsa dönmezsiniz.

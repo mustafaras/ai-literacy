@@ -1,0 +1,55 @@
+import * as T from 'three';import {FullScreenQuad} from 'three/examples/jsm/postprocessing/Pass.js';import {TEMA,LIGHT,temada} from './theme.ts';
+/** Ortam örtmesi (Alchemy AO, McGuire vd. 2011) + derinlik duyarlı bulanıklık + parlama + alan derinliği + ton eşleme. */
+const vs='varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,1.,1.);}';
+const common='varying vec2 vUv;uniform sampler2D tD;uniform mat4 Pi;uniform vec2 px;vec3 pos(vec2 u){vec4 p=Pi*vec4(u*2.-1.,textureLod(tD,u,0.).x*2.-1.,1.);return p.xyz/p.w;}\n';
+const hedef=(h=true)=>new T.WebGLRenderTarget(4,4,{depthBuffer:false,...(h?{type:T.HalfFloatType}:{})});
+const q=(uniforms:any,fragmentShader:string)=>new FullScreenQuad(new T.ShaderMaterial({uniforms,vertexShader:vs,depthTest:false,fragmentShader}));
+export class Post{
+  rt=new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,samples:4,depthTexture:new T.DepthTexture(4,4,T.UnsignedIntType)});a=hedef(false);b=hedef(false);
+  /** parlama: yarım ve sekizde bir çözünürlükte iki halka */private p1=hedef();private p2=hedef();private q1=hedef();private q2=hedef();
+  private U={tD:{value:this.rt.depthTexture},Pi:{value:new T.Matrix4()},px:{value:new T.Vector2()},f:{value:1}};
+  private ao=q(this.U,common+`uniform float f;
+    void main(){float d=textureLod(tD,vUv,0.).x;if(d>=.99999||min(vUv.x,vUv.y)<.002||max(vUv.x,vUv.y)>.998){gl_FragColor=vec4(1.);return;}vec3 P=pos(vUv);
+      vec3 r=pos(vUv+vec2(px.x,0.))-P,l=P-pos(vUv-vec2(px.x,0.)),u=pos(vUv+vec2(0.,px.y))-P,e=P-pos(vUv-vec2(0.,px.y));
+      vec3 N=normalize(cross(abs(r.z)<abs(l.z)?r:l,abs(u.z)<abs(e.z)?u:e));
+      float n=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))*6.2831,R=.42,s=0.;vec2 asp=vec2(px.x/px.y,1.);
+      for(int i=0;i<14;i++){float k=(float(i)+.5)/14.,a=n+float(i)*2.39996;vec2 q=vUv+vec2(cos(a),sin(a))*asp*k*R*f/-P.z;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)continue;vec3 v=pos(q)-P;float vv=dot(v,v);s+=max(0.,dot(v,N)+P.z*.0012)/(vv+.004)*smoothstep(R*R*1.6,0.,vv);}
+      gl_FragColor=vec4(vec3(clamp(1.-s*.17*2./14.*R*3.2,0.,1.)),1.);}`);
+  private V={...this.U,tA:{value:null as T.Texture|null},dir:{value:new T.Vector2()}};
+  private bl=q(this.V,common+`uniform sampler2D tA;uniform vec2 dir;void main(){float z=pos(vUv).z,s=0.,w=0.;for(int i=-3;i<=3;i++){vec2 u=vUv+dir*px*float(i)*1.4;float k=exp(-float(i*i)/6.-abs(pos(u).z-z)*9.);s+=texture2D(tA,u).x*k;w+=k;}gl_FragColor=vec4(vec3(s/w),1.);}`);
+  /** yalnız doygun ve parlak renk taşar; beyaz metal ve nötr taş taşmaz */
+  private E={tC:{value:this.rt.texture}};private es=q(this.E,`varying vec2 vUv;uniform sampler2D tC;void main(){vec3 c=min(texture2D(tC,vUv).rgb,vec3(4.));float M=max(c.r,max(c.g,c.b)),m=min(c.r,min(c.g,c.b));gl_FragColor=vec4(c*smoothstep(.7,1.5,M)*smoothstep(.3,.65,(M-m)/(M+.001)),1.);}`);
+  private G={tA:{value:null as T.Texture|null},dir:{value:new T.Vector2()}};
+  private gs=q(this.G,`varying vec2 vUv;uniform sampler2D tA;uniform vec2 dir;void main(){vec3 c=texture2D(tA,vUv).rgb*.227;c+=(texture2D(tA,vUv+dir*1.385).rgb+texture2D(tA,vUv-dir*1.385).rgb)*.316;c+=(texture2D(tA,vUv+dir*3.231).rgb+texture2D(tA,vUv-dir*3.231).rgb)*.07;gl_FragColor=vec4(c,1.);}`);
+  /** Geçişte eski kare burada donar */private eski=hedef();
+  private C={...this.U,tC:{value:this.rt.texture},tA:{value:this.a.texture},t1:{value:this.p1.texture},t2:{value:this.q1.texture},tint:{value:new T.Color()},bloom:{value:0},odak:{value:15},bul:{value:0},gren:{value:0},zm:{value:0},tO:{value:this.eski.texture},mz:{value:1},kip:{value:0},mer:{value:new T.Vector2(.5,.5)},zem:{value:new T.Color()},asp:{value:1.78}};
+  private out=q(this.C,common+`uniform sampler2D tC,tA,t1,t2;uniform vec3 tint;uniform sampler2D tO;uniform float bloom,odak,bul,gren,zm,mz,asp,kip;uniform vec2 mer;uniform vec3 zem;float hs(vec2 p){return fract(sin(dot(p,vec2(41.37,289.13)))*15731.743);}
+    float coc(vec2 u){if(textureLod(tD,u,0.).x>=.99999)return 0.;float z=-pos(u).z;return clamp((abs(z-odak)-odak*.3)/(odak*.75),0.,1.)*bul;}
+    vec3 yeni(vec2 w){vec3 c=texture2D(tC,w).rgb;float a=texture2D(tA,w).x,k=bul>0.?coc(w):0.;
+    if(k>.03){vec3 s=c;float t=1.;for(int i=0;i<12;i++){float an=float(i)*2.39996,r=sqrt((float(i)+.5)/12.);vec2 u=w+vec2(cos(an),sin(an))*r*k*7.*px;float q=max(coc(u),.02)/max(bul,.01);s+=texture2D(tC,u).rgb*q;t+=q;}c=s/t;}
+    c*=mix(tint,vec3(1.),a);if(bloom>0.)c+=(texture2D(t1,w).rgb*.55+texture2D(t2,w).rgb*.8)*bloom;
+    float p=max(c.r,max(c.g,c.b)),q=.93;if(p>q){float n=1.-(1.-q)*(1.-q)/(p+1.-2.*q);c=mix(c*n/p,vec3(n),.12*(1.-1./(.4*(p-n)+1.)));}
+    return c;}
+    /* odak: eski görüntü netliğini yitirip geri çekilir, yenisi aynı merkezden netleşir */
+    vec3 bula(sampler2D t,vec2 w,float r,float yn){float n=6.2831*fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));vec3 s=vec3(0.);for(int i=0;i<18;i++){float a=n+float(i)*2.39996,k=sqrt((float(i)+.5)/18.);vec2 u=clamp(w+vec2(cos(a)/asp,sin(a))*k*r,.001,.999);vec3 c=texture2D(t,u).rgb;s+=yn>.5?c*mix(tint,vec3(1.),texture2D(tA,u).x):c;}return s/18.;}
+    vec3 odakG(){float e=mz*mz*(3.-2.*mz),g=smoothstep(.22,.66,mz);vec3 c=vec3(0.);if(g<1.)c+=(1.-g)*bula(tO,mer+(vUv-mer)*(1.-.045*e),.0015+.030*smoothstep(0.,.62,mz),0.);if(g>0.){float r=.024*(1.-smoothstep(.3,.98,mz));vec2 w=mer+(vUv-mer)*(1.+.035*(1.-e));c+=g*(r>.0012?bula(tC,w,r,1.):yeni(w));}return c;}
+    /* mozaik: her karo kendi ekseninde döner; önü eski kare, arkası yeni sahne */
+    void main(){vec3 c;if(mz>=1.)c=yeni(vUv);else if(kip<.5)c=odakG();else{vec2 N=vec2(floor(20.*asp+.5),20.),h=floor(vUv*N),o=(h+.5)/N,f=fract(vUv*N)-.5;float d=length((o-mer)*vec2(asp,1.)),z=clamp((mz*2.75-d*1.12-hs(h)*.16)/.52,0.,1.),q=3.14159265*z,cs=abs(cos(q)),cr=sin(q);
+      float kalk=1.+.10*cr;vec2 g=f/kalk;g.x/=max(cs,.02);bool ic=abs(g.x)<.5&&abs(g.y)<.5;
+      if(z<=0.)c=texture2D(tO,vUv).rgb;else if(z>=1.)c=yeni(vUv);else if(!ic)c=zem*(1.-.10*cr);
+      else{vec2 w=o+g/N;c=z<.5?texture2D(tO,w).rgb:yeni(w);float e=min(.5-abs(g.x),.5-abs(g.y)),on=smoothstep(0.,.3,cr);c*=1.-.22*cr*step(z,.5)+.10*cr*step(.5,z);c=mix(c,mix(zem,vec3(1.)-zem,.35),on*.35*smoothstep(.0,.02,e)*(1.-smoothstep(.02,.055,e)));}}
+    gl_FragColor=vec4(c,1.);
+    #include <colorspace_fragment>
+    if(gren>0.)gl_FragColor.rgb+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233))+zm)*43758.5453)-.5)*gren;
+  }`);
+  constructor(){temada(()=>{this.C.zem.value.copy(LIGHT.bg);this.C.tint.value.set(TEMA.ao);this.C.gren.value=TEMA.gren})}
+  size(w:number,h:number){this.rt.setSize(w,h);this.a.setSize(w,h);this.eski.setSize(w,h);this.C.asp.value=w/h;this.b.setSize(w,h);for(const [t,d] of [[this.p1,2],[this.p2,2],[this.q1,8],[this.q2,8]] as const)t.setSize(Math.max(1,w/d|0),Math.max(1,h/d|0));this.U.px.value.set(1/w,1/h)}
+  /** Ekrandaki son kareyi dondurur ve dalgayı başlatır. mer: dalganın merkezi (0–1) */
+  yakala(r:T.WebGLRenderer,x:number,y:number,mozaik=false){this.C.kip.value=mozaik?1:0;this.C.mz.value=1;r.setRenderTarget(this.eski);const g=this.C.gren.value;this.C.gren.value=0;(this.C.tO as any).value=null;this.out.render(r);this.C.tO.value=this.eski.texture;this.C.gren.value=g;r.setRenderTarget(null);this.C.mer.value.set(x,y);this.C.mz.value=0}
+  set dalga(v:number){this.C.mz.value=v}
+  /** kademe 2: tamamı · 1: alan derinliği kapalı */
+  render(r:T.WebGLRenderer,s:T.Scene,c:T.PerspectiveCamera,odak:number,kademe:number){this.U.Pi.value.copy(c.projectionMatrixInverse);this.U.f.value=c.projectionMatrix.elements[5]/2;r.setRenderTarget(this.rt);r.render(s,c);
+    r.setRenderTarget(this.a);this.ao.render(r);for(const [src,dst,x] of [[this.a,this.b,1],[this.b,this.a,0]] as const){this.V.tA.value=src.texture;this.V.dir.value.set(x,1-x);r.setRenderTarget(dst);this.bl.render(r)}
+    const B=TEMA.bloom;if(B>0){r.setRenderTarget(this.p1);this.es.render(r);const g=(a:T.WebGLRenderTarget,b:T.WebGLRenderTarget,x:number,y:number)=>{this.G.tA.value=a.texture;this.G.dir.value.set(x/b.width,y/b.height);r.setRenderTarget(b);this.gs.render(r)};g(this.p1,this.q1,0,0);for(let i=0;i<3;i++){g(this.q1,this.q2,1,0);g(this.q2,this.q1,0,1)}for(let i=0;i<2;i++){g(this.p1,this.p2,1.6,0);g(this.p2,this.p1,0,1.6)}}
+    this.C.bloom.value=B;this.C.odak.value=odak;this.C.bul.value=kademe>1?TEMA.bulanik:0;this.C.zm.value=(this.C.zm.value+.37)%7;r.setRenderTarget(null);this.out.render(r)}
+}

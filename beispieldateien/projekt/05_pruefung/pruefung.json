@@ -1,0 +1,14 @@
+{
+  "quelle": "01_quellen/antraege.csv",
+  "quelle_sha256": "3f23ac63f1c5dc1ab241b59b55dd684fcdcdf601d075ce26cb706ed262846e42",
+  "quelle_unveraendert": true,
+  "eingabe_datensaetze": 5,
+  "offene_datensaetze": 3,
+  "summe_tl": "750",
+  "id_reihenfolge": [
+    "T-102",
+    "T-103",
+    "T-104"
+  ],
+  "ergebnis_sha256": "889927ac19df8d79061d777126ade74c7a93f2f75dd358d8a43b50657e998514"
+}

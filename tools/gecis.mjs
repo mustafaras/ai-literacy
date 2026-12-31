@@ -1,0 +1,9 @@
+// Sahne geçişleri: görüntü yere çöküyor mu, yeni biçim ne zaman okunuyor, etiket erken mi: node tools/gecis.mjs [ilk] [son]
+// “ekran” girişinde eski kare yeni sahne görünene dek ekranda kalır; orada yalnız okunma süresine (sn) bakılır.
+// Ölçü: taş üst yüzlerinin 97. yüzdeliği, 0,05 sn adımla. Dip, eski ve yeni yüksekliğin küçüğünün %30'unun altına inerse çökme sayılır.
+import {pathToFileURL} from 'node:url';import {ac} from './tarayici.mjs';
+const [a='2',z='164']=process.argv.slice(2);const b=await ac(),p=await b.newPage({viewport:{width:640,height:360}});await p.goto(pathToFileURL('dist/index.html').href+'?kayit&hizli&2d');await p.waitForFunction(()=>window.genesis);
+const R=await p.evaluate(([a,z])=>{const E=genesis.E,S=13,N=5338,o=[];E.render=()=>{};const h=()=>{const c=E.field.cur,y=[];for(let i=0;i<N;i++)if(c[i*S+3]>.004)y.push(c[i*S+1]+c[i*S+4]/2);y.sort((x,w)=>x-w);return y[Math.floor(y.length*.97)]??0};
+ for(let s=a;s<=z;s++){genesis.seek(s-2,E.scenes[s-2].beats.length-1,1);const h0=h();E.go(s-1);let t=0,L=0;const q=[];while(t<9){E.step(.05);t+=.05;q.push(h());if(Math.abs(t-1.5)<.026)L=E.cur.labels.filter(l=>+l.el.style.opacity>.5).length}
+  const son=q.at(-1),d=Math.min(...q.slice(0,90)),k=q.indexOf(d),i80=q.findIndex((v,i)=>i>=k&&Math.abs(v-son)<=.2*Math.max(son,.4));o.push({n:s,id:E.cur.id,giris:E.cur.giris,once:+h0.toFixed(2),dip:+d.toFixed(2),son:+son.toFixed(2),sn:+(i80*.05).toFixed(1),coker:E.cur.giris!=='ekran'&&Math.min(h0,son)>.4&&d<.3*Math.min(h0,son),erken:L})}return o},[+a,+z]);
+console.table(R.filter(r=>r.coker||r.sn>3||r.erken));const q=R.map(r=>r.sn).sort((x,y)=>x-y);console.log('okunma süresi ortanca',q[q.length>>1],'sn, en uzun',q.at(-1));const c=R.filter(r=>r.coker);console.log('çöken geçiş:',c.length,'/',R.length,c.map(r=>r.n+' '+r.id).join(', ')||'');await b.close();

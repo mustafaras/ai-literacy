@@ -1,0 +1,14 @@
+{
+  "source": "01_sources/requests.csv",
+  "source_sha256": "73ae3e93acd49cf37bf9101d1f7f585893b1043aaa1e3feedebf97f9987b3fac",
+  "source_unchanged": true,
+  "input_records": 5,
+  "open_records": 3,
+  "total_tl": "750",
+  "id_order": [
+    "T-102",
+    "T-103",
+    "T-104"
+  ],
+  "output_sha256": "86b9fc252502ae0ebc07dadeeb81a6c002e1a18728812c8602f403ead40bc9ba"
+}

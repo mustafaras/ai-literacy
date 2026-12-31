@@ -1,0 +1,14 @@
+/** Dinleyiciye sorular: bölüm başına bir. k. adımdan sonra sahne durur, salon tahmin eder; cevabı sonraki adım gösterir. */
+export type Tahmin={id:string;/** bu adımdan sonra sorulur (1’den başlar) */k:number;soru:string;sec:[string,string,string];/** doğru seçeneğin sırası */d:number};
+export const TAHMIN:Tahmin[]=[
+ {id:'xor',k:1,soru:'Tek bir çizgi, dört köşenin en çok kaçını doğru ayırabilir?',sec:['iki','üç','dördünü de'],d:1},
+ {id:'yanlis-alarm',k:2,soru:'117 alarm çaldı. Sizce kaçı gerçek?',sec:['105','62','18'],d:2},
+ {id:'dikkat',k:2,soru:'“çok” sözcüğü en çok hangisine bakacak?',sec:['başla','bugün','hava'],d:1},
+ {id:'kimlik',k:1,soru:'Doğum yılını da öğrendik. Geriye kaç kişi kalır?',sec:['130','40','4'],d:2},
+ {id:'maliyet',k:1,soru:'En pahalı model, en ucuzunun kaç katı?',sec:['5 kat','20 kat','80 kat'],d:2},
+ {id:'fark-oku',k:1,soru:'İki değişiklikten hangisini reddetmeli?',sec:['birinciyi','ikinciyi','ikisini de'],d:1},
+ {id:'kazanc',k:1,soru:'Kontrol ve düzeltme de sayılınca gerçek kazanç kaç dakika?',sec:['50','30','10'],d:1}];
+/** Doruk anlar: anlatıcı susar, müzik yükselir, kamera ağır ağır yaklaşır. [adım, animasyonun neresinde başlar, süre (sn)] */
+export const DORUK:Record<string,[number,number,number]>={kapak:[1,.55,7],'yanlis-alarm':[3,.32,6],dikkat:[4,.36,6],'kara-kutu':[2,.12,6.5],kapanis:[1,.42,7]};
+/** Anlam taşıyan sesler: [adım, animasyonun neresinde, tür]. Yalnız gerçekten bir sonuç, hata, tehlike ya da karar görünen anda. */
+export const ISARET:Record<string,[number,number,'dogru'|'yanlis'|'uyari'|'karar']>={ofis:[4,.9,'dogru'],mutabakat:[2,.8,'dogru'],nobel:[3,.92,'dogru'],xor:[3,.8,'dogru'],halusinasyon:[3,.35,'yanlis'],guven:[3,.6,'yanlis'],ezber:[4,.7,'yanlis'],eksen:[3,.9,'yanlis'],enjeksiyon:[2,.55,'uyari'],'ses-klonu':[1,.45,'uyari'],kimlik:[3,.65,'uyari'],'hangi-komut':[3,.4,'uyari'],izin:[3,.5,'karar'],akis:[3,.6,'karar'],'onay-karari':[3,.6,'karar'],kapanis:[3,.7,'karar']};

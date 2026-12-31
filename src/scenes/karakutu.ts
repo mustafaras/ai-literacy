@@ -1,0 +1,36 @@
+import * as T from 'three';import {Scene,type Pose,type State,type V3} from '../engine.ts';import {N,Bars,type TileField} from '../tiles.ts';import {DARK,signed,mix,sm,lerp,clamp,hash,type RGB,LIGHT,temada} from '../theme.ts';import {params,BUGUN} from '../model.ts';
+/** 40×30×21 hücrelik kutunun yüzeyi 5.340 taş; giriş ve çıkış için iki açıklık bırakılınca tam 5.338. */
+const c=.15,NX=40,NZ=30,NY=21,X=NX*c/2,Z=NZ*c/2,H=NY*c,Y=.06;type Face={k:'b'|'t'|'f'|'k'|'l'|'r';u:number;v:number};const faces:Face[]=[];
+for(const k of ['b','t'] as const)for(let u=0;u<NX;u++)for(let v=0;v<NZ;v++)faces.push({k,u:(u+.5)*c-X,v:(v+.5)*c-Z});for(const k of ['f','k'] as const)for(let u=0;u<NX;u++)for(let v=0;v<NY;v++)faces.push({k,u:(u+.5)*c-X,v:(v+.5)*c});
+for(const k of ['l','r'] as const)for(let u=0;u<NZ;u++)for(let v=0;v<NY;v++){if(u===15&&v===10)continue;faces.push({k,u:(u+.5)*c-Z,v:(v+.5)*c})}
+const F=BUGUN,TOK=['başla','bugün','hava','çok'],LZ=[-1.62,-.54,.54,1.62],RY=.62;const VX=[-4.9,-2.35,-.15,2.0,4.0],VEC:number[][][]=[F.initial,F.blocks[0].residual,F.blocks[0].out,F.blocks[1].residual,F.blocks[1].out],FX=[-1.25,3.0],OX=5.45;
+const HOT=new T.Color(),SON=new T.Color();temada(()=>{HOT.copy(LIGHT.pos);SON.setRGB(...mix(DARK.tile,LIGHT.ink,.3))});
+type Arc={m:T.Mesh;b:number;i:number;j:number;w:number;n:number};
+export class KaraKutu extends Scene{id='kara-kutu';beats=[6,6,6,8,7,8,6];camTime=3.4;private s!:State;private K=(b:number,a=0,c=1)=>this.s?.P(b,a,c)??0;private act=new Bars(320,.5);private ffn=new Bars(256,.55);private out=new Bars(26,.5);private rail=new Bars(4);private io=new Bars(2,1.1);private arcs:Arc[]=[];
+  poses:Pose[]=[{p:[-6.6,4.8,14.4],t:[0,1.35,0],fov:29,shift:[.175,.11]},{p:[-3.6,13.5,19],t:[0,.2,-2.6],fov:30,shift:[.17,.12]},{p:[-8.0,4.1,8.6],t:[-4.3,.35,.1],fov:31,shift:[.17,.11]},{p:[-6.3,3.9,8.8],t:[-3.5,.75,.1],fov:31,shift:[.09,.12]},{p:[-2.0,4.3,9],t:[-.7,.5,.1],fov:31,shift:[.2,.12]},{p:[7.4,4.6,11.6],t:[3.5,.9,-.1],fov:31,shift:[.2,.12]},{p:[-1.4,9.2,22],t:[.3,.6,.2],fov:30,shift:[.16,.13]}];
+  constructor(){super();const g=this.group;for(const b of [this.act,this.ffn,this.out,this.rail,this.io]){g.add(b.mesh)}
+    for(const b of [0,1])for(const h of [0,1])for(let i=0;i<4;i++)for(let j=0;j<=i;j++){const w=F.blocks[b].attention[h][i][j],x0=VX[b*2]+.14,x1=VX[b*2+1]-.14,l=Math.abs(i-j),off=(h-.5)*.1;const cv=new T.CubicBezierCurve3(new T.Vector3(x0,RY,LZ[j]+off),new T.Vector3(x0+.75,RY+.55+l*.5,LZ[j]+off),new T.Vector3(x1-.75,RY+.55+l*.5,LZ[i]+off),new T.Vector3(x1,RY,LZ[i]+off));
+        const last=i===3,geo=new T.TubeGeometry(cv,48,.004+w*(last?.034:.014),8),mt=new T.MeshStandardMaterial({emissiveIntensity:last?.12:.02,roughness:.5,transparent:!last,opacity:last?1:.45});temada(()=>{mt.color.copy(last?HOT:SON);mt.emissive.copy(mt.color)});const m=new T.Mesh(geo,mt);m.frustumCulled=false;m.castShadow=last;g.add(m);this.arcs.push({m,b,i,j,w,n:geo.index!.count})}
+    this.label('“bugün hava çok”','r in',()=>[-X-1.55+1.2*this.K(0,.05,.4),H/2+Y+.35,.1],()=>1-this.K(0,.38,.5));this.label('“soğuk”','l in',()=>[X+.35+1.5*this.K(0,.72,.98),H/2+Y+.3,.1],()=>this.K(0,.7,.85)*(1-this.K(1,0,.2)));
+    TOK.forEach((t,i)=>this.label(i?t:'‹'+t+'›','l tk',()=>[VX[0]-.32,RY,LZ[i]],()=>this.K(2,.1+i*.08,.3+i*.08)*(1-this.K(4,0,.15)+this.K(6,.4,.7))));
+    this.label('<b>0,43</b>','c up hot',()=>[-3.6,RY+1.2,.54],()=>this.K(3,.6,.8)*(1-this.K(4,0,.2)));
+    const st:[string,number,number,number][]=[['Vektörler',VX[0],2,.5],['Dikkat',-3.6,3,.5],['İleri besleme',FX[0],4,.5],['Dikkat',.93,5,.15],['İleri besleme',FX[1],5,.3],['Olasılıklar',OX,5,.6]];
+    st.forEach(([n,x])=>this.label(n,'c dn st',()=>[x,.02,2.55],()=>this.K(6,.4,.7)));
+    this.top=F.dist.slice(0,4).map((d:any)=>d.i);this.top.forEach((id,n)=>this.label(`${F.dist[n].token} <b>%${(F.dist[n].p*100).toFixed(0)}</b>`,n?'r sm':'r hot',()=>[OX+.12,RY-.35+F.dist[n].p*4.2+.1,this.oz(id)],()=>this.K(5,.66,.85)*(n&&this.K(6,.2,.5)?1-.0:1)))}
+  private top:number[]=[];private oz(i:number){return (i-12.5)*.165}
+  tiles(f:TileField,s:State){this.s=s;const V=params.values,r2=Math.SQRT1_2;for(let i=0;i<N;i++){const q=faces[i],o=(d:number)=>sm(s.b[1]*1.5-d-hash(i)*.05);const v=V[i],n=.045+Math.abs(v)*.05;let x=0,y=0,z=0,ax=0,az=0;const th=c*.93;
+      if(q.k==='b'){x=q.u;y=Y;z=q.v}
+      else if(q.k==='f'){const a=o(.18)*Math.PI/2;x=q.u;y=Y+q.v*Math.cos(a);z=Z+q.v*Math.sin(a);ax=-(Math.PI/2-a)}
+      else if(q.k==='k'||q.k==='t'){x=q.u;const a=o(.12)*Math.PI/2,a2=o(0)*Math.PI/2;const h=q.k==='k'?q.v:H,w=q.k==='t'?q.v+Z:0;/* üst kapak arka duvarın üst kenarına menteşeli */const py=h+w*Math.sin(a2),pz=w*Math.cos(a2);y=Y+py*Math.cos(a)+pz*Math.sin(a);z=-Z-py*Math.sin(a)+pz*Math.cos(a);ax=q.k==='k'?Math.PI/2-a:-(a+a2)}
+      else{const a=o(.24)*Math.PI/2,sg=q.k==='l'?-1:1;z=q.u;y=Y+q.v*Math.cos(a);x=sg*(X+q.v*Math.sin(a));az=sg*(Math.PI/2-a)}
+      const dim=.75+.35*hash(i),op=s.b[1];const tc:RGB=mix(DARK.tile,DARK.bg,.25*op+(1-dim)*.4);const hint=signed(v,.8,DARK),/* kapak açılınca içteki sayılar görünür; sonra sahne vektörlere kalır */ic=.07+.6*op*(1-sm(s.b[2]*3));f.set(i,x,y,z,th,n,th,[lerp(tc[0],hint[0],ic),lerp(tc[1],hint[1],ic),lerp(tc[2],hint[2],ic)],Math.sin(ax/2),0,Math.sin(az/2),ax?Math.cos(ax/2):Math.cos(az/2))}}
+  update(s:State){this.s=s;const K=this.K,v=s.vis;const show=[K(2,.15,.75),K(3,.72,.95),K(4,.72,.95),K(5,.1,.28),K(5,.36,.5)];const tail=1;
+    for(let k=0;k<5;k++)for(let t=0;t<4;t++)for(let d=0;d<16;d++){const val=VEC[k][t][d],e=sm(show[k]*1.5-d/16*.5)*v,mx=[.55,1.6,2,2.6,3][k],h=(.025+Math.min(1,Math.abs(val)/mx)*.4)*e;this.act.set(k*64+t*16+d,VX[k],RY+(val>=0?h/2:-h/2),LZ[t]+(d-7.5)*.054,.15*e*tail,h,.043*e,signed(val,mx,DARK,.22))}
+    [0,1].forEach(b=>{const g=b?K(5,.24,.36):K(4,.1,.6);for(let t=0;t<4;t++)for(let n=0;n<32;n++){const val=F.blocks[b].activation[t][n],e=sm(g*1.5-(n%16)/16*.5)*v,h=.02+Math.max(0,val)*.42;this.ffn.set(b*128+t*32+n,FX[b]+(n<16?-.12:.12),RY+h*e/2-.02,LZ[t]+(n%16-7.5)*.056,.13*e,h*e,.045*e,val>.15?signed(val,1.6,DARK,.35):mix(DARK.tile,DARK.bg,.1))}});
+    F.dist.forEach((d:any)=>{const e=K(5,.5,.78)*v;const h=.03+d.p*4.2;this.out.set(d.i,OX,RY-.35+h*e/2,this.oz(d.i),.16*e,h*e,.12*e,d.i===F.dist[0].i?[HOT.r,HOT.g*.75,HOT.b*.5]:mix(DARK.tile,DARK.pos,Math.min(.7,.2+d.p*1.6)))});
+    const reach=lerp(VX[0],OX-.2,Math.max(0,K(2,.3,.9)*.06,K(3,.3,.95)*.26,K(4,.2,.9)*.47,K(5,0,.6)));for(let t=0;t<4;t++){const e=K(2,.2,.5)*v,L=reach-VX[0];this.rail.set(t,VX[0]+L/2,RY,LZ[t],L*e,.009*e,.009*e,[.35,.34,.32])}
+    for(const a of this.arcs){const g=(a.b?K(5,.06+a.j*.02,.2+a.j*.02):K(3,.08+a.j*.12,.42+a.j*.12))*v;a.m.visible=g>0;a.m.geometry.setDrawRange(0,Math.floor(a.n*g/48)*48)}
+    const a=K(0,.1,.45),b=K(0,.62,.95),cl=1-K(1,0,.15);this.io.set(0,lerp(-X-1.6,-X+.2,a),H/2+Y,.07,.3*v*(1-K(0,.42,.5)),.09*v*(1-K(0,.42,.5)),.09*v*(1-K(0,.42,.5)),[HOT.r,HOT.g,HOT.b]);this.io.set(1,lerp(X-.2,X+1.7,b),H/2+Y,.07,.3*v*b*cl,.09*v*b*cl,.09*v*b*cl,[HOT.r,HOT.g,HOT.b]);
+    for(const q of [this.act,this.ffn,this.out,this.rail,this.io])q.done();
+    this.root.querySelectorAll<HTMLElement>('.am td').forEach((td,i)=>{const r=Math.floor(i/4),cc=i%4;td.style.setProperty('--k',String(K(3,.1+cc*.12+(3-r)*0,.45+cc*.12)))})}
+}

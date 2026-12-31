@@ -1,0 +1,204 @@
+@k2
+k: Üçüncü bölüm: dil modeli. Sayılarımız öğrenmeyi öğrendi, şimdi sıra konuşmaya geldi.
+
+@token
+s: Model bir cümleyi nasıl görür dersiniz?
+1: Siz bu yazıyı bir bakışta okudunuz. {.6}Model ise harfleri görmüyor, {.9}parçaları görüyor.
+2: Metin önce tokın denen parçalara bölünüyor. {.4}Bir parça bazen koca bir sözcük, {.75}bazen de sondaki minicik bir ek.
+3: Bizim küçük modelin cümlesi şu: {.5}bugün, hava, çok. {.85}Üç parça.
+4: Her parçanın sözlükte bir numarası var: {.5}altı, dokuz, yirmi dört. {.85}Hesaba giren bu. Vestiyere paltoyu verip fiş almak gibi. Görevli paltonuzu tanımaz, numaranızı bilir.
+
+@bayt
+s: Peki harfler makinenin içinde nasıl saklanıyor?
+1: Çağrı. Beş harflik bir sözcük. {.6}Ama bilgisayarda harf koyacak çekmece yok, {.9}yalnız sayı koyacak yer var.
+2: A ve r harfi tek sayıyla kurtarıyor. {.4}Ama ç, ğ ve ı {.7}ikişer sayı istiyor. {.95}Çünkü ilk tabloda bu harflere yer ayrılmamıştı.
+3: Beş harf, sekiz sayı, {.45}altmış dört küçük anahtar. {.8}Hani bazen dosyayı açınca Türkçe harflerin yerinde anlamsız işaretler çıkar ya, işte o, doğru anahtarların yanlış tabloyla okunması. Dosya bozuk değil, gözlük yanlış.
+
+@zipf
+s: Her sözcük aynı sıklıkta mı geçiyor?
+1: Bu dersin sözcüklerini saydık. {.4}Dört bin beş yüz küsur sözcük, {.75}iki bin iki yüz kadar farklı çeşit.
+2: En sık geçen sözcük ne dersiniz? {.4}Bir. {.75}Yüz kırk küsur kez. {.9}Sonra kuleler hızla alçalıyor.
+3: Yalnız üç yüz küsur sözcük, {.45}metnin yarısını kuruyor. {.75}Bin beş yüzü ise tek bir kez geçiyor. Modelin en az örnek gördüğü yer orası. Yani konu nadirse, siz de kuşkunuzu biraz artırın.
+
+@ikili
+s: Sonraki sözcüğü, sayarak bulabilir miyiz?
+1: Basit bir sayaç yapalım, yalnız son sözcüğe baksın. {.45}Çok sözcüğünden sonra {.65}ne geliyor? {.85}Sıcak, diyor. Yüzde otuz yedi.
+2: Şimdi cümlenin başına da bakalım. {.4}Bugün ile başlıyorsa {.65}iş değişiyor: {.9}soğuk öne geçiyor, yüzde kırk beş.
+3: Bizim model de {.4}soğuk diyor, {.7}yüzde kırk yedi. {.9}Çünkü o cümlenin bütününü görüyor. Lafa ortasından giren biri ise son sözcüğü duyar, ve büyük bir özgüvenle yanlış cevap verir.
+
+@gomme
+s: Bir sözcüğün anlamı sayıyla anlatılabilir mi?
+1: Vestiyer numarası tek başına bir şey anlatmaz. {.5}Onun için model, her parçaya {.85}on altı sayılık bir liste öğreniyor.
+2: Bu listeyi adres gibi düşünün. {.45}Her sözcük {.65}uzayda bir noktaya taşınıyor.
+3: Bakın, soğuk sözcüğünün kapı komşusu {.45}okudu çıktı. {.8}Anlamları yakın olduğu için değil, ikisi de cümle sonunda oturduğu için. Küçük modelimiz henüz anlamı değil, oturma düzenini öğrenmiş.
+
+@kosinus
+s: İki sözcüğün yakınlığını nasıl ölçeriz? Cetvelle değil.
+1: Açıyla. {.35}İki ok, iki yön düşünün. {.65}Yüzeyin kenarları bu yönleri gösteriyor.
+2: Aynı yöne bakıyorlarsa {.4}benzerlik bir. {.65}Birbirine sırt çevirmişlerse eksi bir. Dik duruyorlarsa sıfır: birbirleriyle ilgileri yok.
+3: Okun uzunluğu hiç önemli değil. {.5}Arama sistemleri de {.85}belgeleri bu açıyla sıralıyor. Aynı yöne yürüyen iki kişiden biri koşsa da, yol aynı yol.
+
+@konum
+s: Peki sözcüklerin sırası nereden belli oluyor?
+1: Kedi köpeği kovaladı. {.5}Köpek kediyi kovaladı. {.85}Sözcükler neredeyse aynı, ama anlam bambaşka.
+2: Model sırayı kendiliğinden bilmiyor. {.45}O yüzden her sıraya {.65}dalgalardan yapılmış bir imza ekliyoruz.
+3: Soldaki dalgalar hızlı, {.3}sağdakiler ağır. {.6}İki satır asla aynı olmuyor. {.9}Saatteki akrep, yelkovan ve saniye gibi: üçü birlikte her anı ele veriyor.
+
+@konum-benzerlik
+s: Bu imzalar, iki sözcüğün uzaklığını da söyleyebilir mi?
+1: Denedik. Altmış dört sıranın imzasını {.35}ikişer ikişer karşılaştırdık. {.7}Her kare bir çift.
+2: Köşegendeki sırt, {.4}sıranın kendisiyle buluşması: bir. {.75}On adım öteye gidince altmış altıya düşüyor.
+3: Güzel olan şu: {.4}sırt her yerde aynı biçimde. {.8}Demek ki benzerlik adrese değil, yalnız aradaki mesafeye bağlı. On iki numarayla on dördün komşu olduğunu, haritaya bakmadan bilirsiniz.
+
+@matris
+s: Bu sayılar birbirini nasıl etkiliyor?
+1: Üç tablo görüyorsunuz. {.45}Solda sözcüklerin sayıları, {.65}ortada öğrenilmiş ağırlıklar, {.9}sağda da sonuç.
+2: Çok sözcüğünün satırı {.35}yerinden kalkıyor, {.65}ağırlık tablosunun üçüncü sütununun yanına oturuyor.
+3: Karşılıklı on altı çift {.35}çarpılıyor, {.6}hepsi toplanıyor. {.9}Sonuç bir virgül otuz altı. Bir hücre doldu. Market fişinden farkı yok: miktar çarpı fiyat, altta tek toplam.
+4: Sonra aynısı {.35}altmış dört hücre için tekrarlanıyor. {.8}Ekran kartları bunları aynı anda yaptığı için hızlı.
+
+@dikkat
+s: Geldik işin kalbine. Bir sözcük, hangi sözcüğe kulak vermeli?
+1: Sahnede dört sözcük var. {.5}Sıra çok sözcüğünde. {.75}Ötekilere dönüp soruyor: bana kim yardımcı olur?
+2: Her sözcük kendini tanıtan bir etiket gösteriyor. {.45}Soruya uyan yüksek puan alıyor, {.75}uymayan eksi yazıyor. {.95}Sonrakilere bakmak yasak.
+q: Tahmin zamanı. Çok sözcüğü en çok hangisine bakacak? Başla işaretine mi, bugün sözcüğüne mi, hava sözcüğüne mi?
+3: Puanlar paya çevriliyor, {.45}toplamı hep bir. {.65}En büyük pay bugün sözcüğünün: {.85}yüzde kırk üç.
+4: Sonra herkes bildiğini, {.35}payı kadar veriyor. |3| {.75}Ve çok sözcüğünün yeni bilgisi doğuyor. Karar verirken herkesi dinlersiniz, ama annenizin payı biraz daha yüksektir.
+
+@cok-baslik
+s: Tek bir bakış yeter mi?
+1: Modelimizde dört ayrı bakış var, {.45}adlarına başlık deniyor. {.75}Dördü de aynı cümleyi okuyor.
+2: Birincisi en çok {.45}bugüne bakıyor. {.7}İkincisi de öyle, hatta daha ısrarla.
+3: Ama ikinci kattakiler {.45}bambaşka yerlere bakıyor. {.85}Kimse görev dağıtmadı, eğitimde kendi aralarında paylaşmışlar. Ev gezen dört kişi gibi: biri tavana bakar, biri tesisata, biri manzaraya.
+
+@dikkat-maliyeti
+s: Herkes herkese bakarsa, bunun faturası ne olur?
+1: Her sözcük ötekilerin hepsine bakıyor. {.45}Metin iki kat uzarsa {.85}bakışların sayısı dört kat artıyor.
+2: Bin parça için bir milyon bakış, {.45}on bin parça için {.85}yüz milyon bakış. Bayramda herkes herkesle tokalaşırsa, kalabalık iki katına çıkınca tokalaşma dört katına çıkar.
+3: O yüzden modele bütün klasörü vermeyin. {.5}İlgili bölümü verin. {.85}Hem daha hızlı, hem daha isabetli.
+
+@blok
+s: Peki bu bakıştan sonra bilgi nereye gidiyor?
+1: Her sözcüğün sayıları {.45}bir şeritte akıyor. {.85}Bu ana yol hiç kesilmiyor.
+2: Birinci sapak, {.45}dikkat. {.75}Şeritler birbirinden bilgi alıyor, sonuç ana yola ekleniyor.
+3: İkinci sapak, {.45}ileri besleme. {.75}Burada her şerit kendi içine dönüp düşünüyor, sonra yine ekliyor.
+4: Bu düzen {.45}üst üste tekrarlanıyor. {.85}Bizde iki kat, büyüklerde onlarca. Önemli olan şu: eski bilgi silinmiyor, kenarına not düşülüyor.
+
+@kara-kutu
+s: Şu meşhur kara kutuyu açsak, bütün parçaları bir arada görebilir miyiz?
+1: Dışarıdan görünen bu kadar: {.45}cümle giriyor, {.8}sözcük çıkıyor.
+2: Ve kapağı kaldırıyoruz. |3.2| {.85}İçeride sihir yok. Sırayla yapılan hesap var.
+3: Her sözcük {.4}on altı sayıya dönüşüyor. {.75}Bakır renkliler artı, maviler eksi.
+4: Dikkat devreye giriyor. {.35}Çok sözcüğü geriye bakıyor {.75}ve en çok bugünden bilgi alıyor. İleriye bakmak hâlâ yasak.
+5: Sonra ileri besleme. {.4}Her sözcük kendi şeridinde otuz iki sayıya açılıyor, {.85}yeniden on altıya iniyor. Derin bir nefes alıp vermek gibi.
+6: Aynı iki işlem bir kez daha. {.4}Sonunda sözlükteki yirmi altı parçanın her birine {.8}bir olasılık düşüyor. Soğuk en önde.
+7: İşte zincirin tamamı. {.5}En olası parça seçiliyor, cümleye ekleniyor, {.9}her şey baştan başlıyor. Kutunun içini gördük. Neden böyle karar verdiğini kanıtlamak ise ayrı mesele, ona da geleceğiz.
+
+@skor
+s: Son karar hangi sayılardan çıkıyor?
+1: Son adımda sözlükteki her parça {.5}bir puan alıyor. {.85}O puan da on altı küçük katkının toplamı.
+2: Soğuk sözcüğünü izleyelim. {.4}Katkılar üst üste biniyor, {.6}bazısı itiyor, bazısı çekiyor, {.9}yedi virgül yirmi dokuz.
+3: Sıcak da aynı yoldan yürüyor. {.5}O da fena değil: {.9}altı virgül altmış iki. Aralarında kıl payı fark var. Üstelik bunlar henüz yüzde değil, ham puan.
+
+@softmax-yuzey
+s: Ham puan, nasıl oluyor da yüzdeye dönüyor?
+1: İki aday düşünün, {.4}puanları iki kenarda. {.8}Yükseklik, birincinin kaptığı pay.
+2: Puanlar eşitse {.35}yarı yarıya. {.6}Fark açıldıkça {.85}pay hızla bire koşuyor.
+3: Önemli olan yalnız aradaki fark. {.5}İkisine de beşer puan ekleseniz, {.85}sonuç kıpırdamaz. Herkese zam yapınca sıralamanın değişmemesi gibi.
+
+@secim
+s: Hep en yüksek puan mı kazanıyor?
+1: Her sözcüğün şeritte payı kadar yeri var. {.5}Model hep en genişini almıyor, {.85}çoğu zaman çekiliş yapıyor.
+2: Sıcaklık ayarını düşürürsek {.45}güçlü daha da genişliyor. {.85}İğne soğukta kaldı.
+3: Sıcaklığı yükseltirsek {.45}paylar birbirine yaklaşıyor. {.85}Aynı iğne bu kez güzeli buldu.
+4: Başka bir ayar: {.45}yalnız ilk iki aday kalsın. {.8}Ötekiler eleniyor, şerit ikisi arasında yeniden bölünüyor.
+5: Ya da şöyle diyelim: {.45}toplamı yüzde seksen beşi bulan en kısa liste kalsın. {.85}Üç aday kaldı. Dondurmacıda çoğu gün sade alırsınız. Keyfiniz yerindeyse, başka bir tat denersiniz.
+
+@cekirdek
+s: Peki saçma sözcükler nasıl eleniyor?
+1: Modelin gerçek listesi bu, {.4}büyükten küçüğe. {.65}İlk dörtten sonrası neredeyse sıfır, {.9}ama tam sıfır değil. Tehlike orada.
+2: Payları toplayarak ilerliyoruz. {.5}Yüzde sekseni bulunca duruyoruz. {.85}Elimizde üç aday var.
+3: Çekiliş yalnız {.4}bunların arasında. {.8}Kuyruktaki tuhaf sözcüklere sıra gelmiyor. Mülakata her başvuranı değil, kısa listeyi çağırmak gibi.
+
+@belirsizlik
+s: Model, içinden kaç seçenek arasında kaldı acaba?
+1: Belirsizliği bitle ölçmüştük. {.4}Şimdi onu daha insanca okuyalım: {.85}kaç eşit seçenek arasında kaldı?
+2: Bizim model, son sözcükte {.55}bir virgül seksen iki bit kararsız.
+3: Bu da {.4}üç buçuk seçenek demek. {.8}Sözlükte yirmi altı parça vardı, çoğunu elemiş bile.
+
+@uretim
+s: Tek bir sözcükten koca bir cümleye nasıl geçiyoruz?
+1: Cümlemiz {.4}bugün hava çok. {.8}Üç boncuk, halkanın önünde sırada.
+2: Hepsi halkadan geçiyor, {.5}sona yeni bir boncuk düşüyor: {.85}soğuk.
+3: Uzayan cümle {.4}yeniden baştan geçiyor. {.85}Bu kez nokta geliyor, modelin bundan hiç kuşkusu yok.
+4: Bir tur daha, {.45}ve bitti işareti. {.85}Gördünüz mü, cümleyi baştan planlamadı, parça parça kurdu. Sırayla hikâye anlatma oyunu gibi. Biri araya yanlış bir cümle sokarsa, sonrakiler onu taşımak zorunda kalır.
+
+@oylama
+s: Aynı soruyu beş kez sormak bir işe yarar mı?
+1: Diyelim model bir hesap sorusunu {.5}on denemenin yedisinde bulsun. {.9}Tek seferde şansınız yüzde yetmiş.
+2: Üç kez sorup çoğunluğa uyarsanız {.55}yüzde yetmiş sekiz. {.75}Beşte seksen dört, {.95}dokuzda doksan.
+3: Ama bir şartı var: {.4}hatalar birbirinden bağımsız olmalı. {.8}Hep aynı yerde yanılıyorsa, oylama da yanılır. Yolu üç esnafa sorarsınız. Üçü de aynı yanlış tarifi verdiyse, siz de yanlış yere gidersiniz.
+
+@temsil
+s: Cümlenin geri kalanı, bir sözcüğü ne kadar değiştirir?
+1: İki cümle: {.3}bugün hava çok, {.55}yarın hava çok. {.85}Son sözcük ikisinde de aynı.
+2: Başta ikisinin sayıları birebir aynı. {.6}Tek noktadan yola çıkıyorlar, {.9}el ele.
+3: İlk kattan sonra {.35}yolları ayrılıyor. {.6}Çok, artık önündeki sözcüğün izini taşıyor. {.9}Yüz sözcüğü gibi: yüz lira derseniz para, yüzünü yıka derseniz surat.
+
+@sinama
+s: Bir kararın nedenini nasıl kanıtlarız?
+1: Terazide iki cevap var: {.45}soğuk ve sıcak. {.75}Soğuk az farkla ağır basıyor.
+2: Birinci deney. {.2}Tek bir sözcüğü değiştirip yarın diyoruz. {.7}Terazi öbür yana devriliyor.
+3: İkinci deney: {.3}dikkat başlıklarından birini kapatıyoruz. {.8}Fark küçülüyor. Demek ki o başlık orada süs diye durmuyormuş.
+4: Üçüncüsü en sinsisi. {.25}Yarın cümlesinden tek bir ara değeri alıp {.5}bugün cümlesine takıyoruz. {.85}Terazi yine dönüyor. Bilgi oradaymış! Evde sigorta atınca cihazları bakışarak değil, fişten çekerek bulursunuz.
+
+@onbellek
+s: Uzun cevap neden daha pahalı?
+1: Yedi parçalık bir cümle yazılıyor. {.4}Her adımda bütün geçmişi yeniden hesaplarsak {.85}yığın büyüyor da büyüyor: yüz on iki satır.
+2: Oysa eskiler hiç değişmiyor. {.4}Bir kenara yazsak {.85}yirmi sekiz satır yetiyor.
+3: Sonuç aynı, iş dörtte bir. {.55}Bedeli de bellek: {.85}sohbet uzadıkça saklanan yer büyüyor. Ara toplamı kâğıda yazan esnaf, bunu zaten biliyordu.
+
+@uzmanlar
+s: Her soruda modelin tamamı mı çalışıyor?
+1: Bir soru geldi. {.5}Karşısında dört uzman oturuyor, {.8}bir de yönlendirici.
+2: Yönlendirici hepsine {.45}birer pay biçiyor. {.8}Kimine kırk dört, kimine dokuz.
+3: Yalnız ilk ikisi {.4}çalışıyor, {.75}payları yeniden yüze tamamlanıyor.
+4: Otuz altı sayıdan {.4}yirmi dördü kullanıldı. {.85}Büyük modeller de böyle büyüyor ama her soruda küçük bir bölümünü uyandırıyor. Hastane danışması gibi: sizi on doktora değil, iki polikliniğe yollarlar.
+
+@nicemleme
+s: Kocaman bir model, küçücük bir makineye sığar mı?
+1: Modelin bütün sayıları karşınızda, {.4}eksiden artıya dizili. {.75}Hepsi virgülden sonra uzun uzun yazılmış.
+2: Biraz yuvarlayalım. {.5}Basamaklar var, ama göz seçemiyor. {.85}Boyut dörtte bire indi.
+3: Daha da yuvarlayalım: {.45}en çok on beş basamak. {.85}Yer sekizde bir, hata ise ufacık. Boyunuzu soran birine bir virgül yetmiş üç bin iki yüz kırk demezsiniz.
+
+@dayanak
+s: Model, bizim belgemizi nasıl kullanıyor?
+1: Soru şu: kültür merkezi rezervasyonu kaç gün tutuluyor? {.7}Elimizde dört kısa kurgu belge var.
+2: Soruyu her belgeyle {.45}karşılaştırıyoruz. {.75}Birinci belge açık ara önde.
+3: Cevap o belgeden yazılıyor, {.5}kaynağıyla birlikte: {.85}üç gün, birinci belge. Nereden biliyorsun sorusuna hazır cevap.
+4: Şimdi zor soru: otopark ne kadar? {.45}Hiçbir belge eşiği geçemiyor. {.8}Doğru davranış şu: dayanak bulunamadı. İyi kütüphaneci uydurmaz, rafa gider. Rafta yoksa, yok der.
+
+@cokkip
+s: Aynı makine, resim de okuyabilir mi?
+1: Küçücük bir resim. {.45}Sekize sekiz kare, {.8}kimi dolu, kimi boş.
+2: Resmi dört parçaya {.4}bölüyoruz. {.75}Her birinde on altı kare var.
+3: Her parça ağırlıklarla çarpılıp {.45}dört sayılık bir listeye dönüşüyor. {.85}Artık resim parçası da bir sözcük kadar okunaklı.
+4: İki sözcük, {.35}dört resim parçası, {.7}yan yana, aynı masada. Model altısını birlikte işliyor. Metin, resim, ses: hepsi içeride sayıya dönüşüyor.
+
+@dif-ileri
+s: Resim üretmeyi öğrenmek için neden önce resmi bozuyoruz?
+1: En önde {.4}verinin gerçek biçimi duruyor: {.75}iki tepeli, tertemiz.
+2: Her adımda azıcık gürültü ekliyoruz. {.65}İki yüz ellinci adımda sinyalin yarısı kaldı. {.9}Radyoda frekansın kaçması gibi.
+3: En sonunda {.35}biçimden iz yok, yalnız cızırtı. {.8}Model işte bu yolu geriye yürümeyi öğreniyor. Rüzgârın düzlediği kumdan kaleyi, filmi ters sararak yeniden kurmak.
+
+@difuzyon
+s: Peki resmi nasıl üretiyor?
+1: Başlangıçta yalnız {.45}rastgele gürültü var. {.8}İçinde saklı bir resim yok.
+2: Her adımda gürültünün birazını siliyor. {.35}Bildiği şekillerden birine {.6}usul usul yaklaşıyor. {.85}Buğulu camı silmek gibi: önce lekeler, sonra manzara.
+3: Altıncı adımda {.5}bir baklava dilimi çıktı! {.85}Bu bir fotoğraf değil, yeni üretilmiş bir örnek.
+
+@baglam
+s: Model bir oturumda ne kadarını aklında tutabiliyor?
+1: Modelin bir çalışma masası var. {.4}Talimat, geçmiş, {.6}belge ve sorunuz, hepsi bu masada. {.88}Adı bağlam penceresi.
+2: Konuşma uzadıkça {.35}yeni kâğıtlar geliyor, {.6}en eskiler masadan düşüyor. {.85}İlk verdiğiniz talimat da gidebilir.
+3: Bazı araçlar eskiyi {.45}kısa bir özete çeviriyor. {.75}Yer açılıyor ama ayrıntı kayboluyor. Yani model unutmuyor, masada olmayanı hiç görmüyor. Önemli kuralı yeniden yazın, ya da bir dosyada tutun.

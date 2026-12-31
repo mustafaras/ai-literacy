@@ -1,0 +1,250 @@
+@k5
+k: Altıncı bölüm: araçları yönetmek. Modeli seçtik, şimdi direksiyona geçiyoruz. Buradaki ekranlar canlı değil, her aracın nasıl çalıştığını gösteriyor.
+
+@dort-kapi
+s: Modele kaç kapıdan girilir?
+1: Dört kapı var. {.2}Sohbet, {.35}masaüstü uygulaması, {.48}ay di i, yani tümleşik geliştirme ortamı, {.63}bir de komut satırı. {.85}Dördünün arkasında aynı model oturuyor olabilir.
+2: Fark, elinin nereye yetiştiğinde. {.4}Sohbet yalnız verdiğinizi görür. {.8}Ötekiler, izin verdiğiniz klasörde okur ve yazar.
+3: Kendinize üç soru sorun. Dosyayla mı çalışacağım? {.4}Tekrarlanacak mı? {.75}Değişikliği nereden denetleyeceğim? Ünlü olanı değil, işinize yetişeni seçin.
+
+@sohbet
+s: Her iş için yeni bir sohbet mi açmalı?
+1: Kısa bir metni özetletmek için {.65}düz sohbet yeter. Sorarsınız, alırsınız, biter.
+2: Ama iş haftalarca sürünce {.4}sohbetler birikiyor. {.75}Hangi karar hangisindeydi?
+3: Proje alanı talimatı, kaynakları {.75}ve sohbetleri {.88}bir arada tutuyor. Yine de her cevapta her belgeyi okur sanmayın. Akşam alışverişine poşet yeter, düğün hazırlığına dosya açılır.
+
+@masaustu
+s: Uygulamayı kurarken neye karar vereceğiz?
+1: Üç bölüm var. Çet, soru ve yazı için. Kovörk, uzun ofis işleri için. Kod ise bir klasörün içinde çalışmak için. Adı kod olsa da, dosyası olan herkese açık.
+2: Kod bölümünde önce yeri ve klasörü seçiyoruz. Bütün belgeleriniz değil, yalnız bu işin klasörü.
+3: Sonra kipi seçiyoruz. Menyuıl kipinde her değişikliği size soruyor. İsteğinizi ancak bundan sonra yazın. Eve usta gelince önce odayı gösterirsiniz, derdi sonra anlatırsınız.
+
+@yerel-oturum
+s: Bilgisayarın kapağını kapattık. İş sürer mi?
+1: Aynı işi iki yerde açabiliyorsunuz: kendi bilgisayarınızda, ya da sağlayıcının makinesinde.
+2: Yerelde komutlar sizin makinenizde çalışıyor. Bulutta ise dosyaların bir kopyası uzakta açılıyor.
+3: Şimdi kapağı kapatın. Yerel iş uyuyor, bulut devam ediyor. Bedeli şu: dosyanın kopyası artık dışarıda. Buna siz değil, kurumunuz karar verir. Kuru temizlemeci gece de çalışır, ama elbise dükkândadır.
+
+@yan-yana
+s: İki işi aynı anda yürütebilir miyiz?
+1: Talep notu sürerken bir de yazışma taslağı geldi. Aynı sohbete yazarsanız iki iş birbirine karışır.
+2: Kontrol ve en tuşu yeni oturum açıyor. Alt tuşuyla tıklayınca ikisi yan yana duruyor. Aralarında gezmek de bir tuş.
+3: Peki ikisi aynı dosyaya dokunacaksa? O zaman her birine ayrı kopya veriyoruz, adı vörktri. İşler bitince karşılaştırıyoruz. Aynı kâğıda iki kişinin birden yazmasından iyidir.
+
+@zamanli
+s: Biz daha gelmeden iş başlayabilir mi?
+1: Başlayabilir. Kod bölümünde zamanlanmış görevler sayfası var: ad, talimat, saat. Örneğin her iş günü, sekiz buçuk.
+2: Kurar kurmaz bir kez hemen çalıştırın. İzin isteyeceği yerleri siz başındayken görürsünüz, dar bir onay verirsiniz.
+3: Yalnız bilgisayar uykudaysa görev atlanıyor. Uyanınca da yalnız en son kaçan, bir kez çalışıyor. Onun için talimata tarihi yazdırın. Fırıncı hamuru geceden kurar, ama fırını açacak biri lazım.
+
+@ekran-kullanimi
+s: Ekranı bizim gibi, tıklaya tıklaya kullanabilir mi?
+1: Bir uygulamaya dört yoldan ulaşılıyor: bağlayıcı, komut, tarayıcı, en son da ekranın kendisi. En kesin olandan başlayın.
+2: Ekran yolunda her uygulama ayrı izin istiyor. Tarayıcıya yalnız bakabiliyor, komut satırına yalnız tıklayabiliyor. Misafire salonu gösterip yatak odasını kapalı tutmak gibi.
+3: Eski bir masaüstü programında çok işe yarıyor. Ama ekranda ne açıksa görüntüye giriyor. Önce gizli olanı kapatın.
+
+@klasor
+s: Yardımcımız dosyalarımızı nasıl bulacak?
+1: Rapor. {.5}Rapor yeni. {.65}Rapor son. {.85}Rapor son iki. Tanıdık geldi mi? Hangisi geçerli, model de bilemez, siz de.
+2: Tek bir geçerli dosya seçiyoruz, {.4}adında tarih ve sürüm var. {.8}Ötekiler arşive gidiyor. Silmiyoruz, saklıyoruz.
+3: Sonra beş çekmece: {.5}kaynaklar, {.6}veriler, {.7}şablonlar, {.8}çıktılar, {.9}denetim. Kaynağa kimse yazmıyor. Evde tapuyla market fişi aynı çekmecede durmaz.
+
+@kural-dosyasi
+s: Kurallarımızı ona nasıl anlatacağız?
+1: Zayıf bir kural dosyası dileklerle dolu olur: dikkatli ol, güzel yaz, hata yapma. Annemizin evden çıkarken söyledikleri gibi. Uyuldu mu, belli değil.
+2: İyi dosya ise nereye yazacağını, neye izni olduğunu, nerede duracağını ve hangi sonucu beklediğinizi söyler. Yedi satır yetiyor.
+3: Sınaması kolay. Her satıra sorun: uyuldu mu? Evet ya da hayır diyemiyorsanız, satırı değiştirin.
+
+@ide
+s: Belgeyi ve yardımcıyı aynı ekranda görebilir miyiz?
+1: Görebiliriz, adı ay di i. {.4}Solda dosyalar, {.53}ortada açık belge, {.65}altta komut satırı, {.8}sağda da yardımcımız.
+2: Önce plan istiyoruz: {.25}neyi okuyacaksın, neyi değiştireceksin? {.6}Sonra dar bir izin: yalnız çıktı klasörü.
+3: Değişen her satır görünüyor. {.4}Eskisi mavi, {.6}yenisi bakır. {.85}Beğenmezseniz geri alıyorsunuz. Terzi provası gibi, önce iğne, sonra dikiş.
+
+@plan-kipi
+s: Başlamadan önce ne yapacağını görebilir miyiz?
+1: Plan kipinde yardımcı okuyor, araştırıyor ve bir plan yazıyor. Dosyalarınıza dokunmuyor.
+2: Plan bir belge gibi açılıyor. Okuyoruz, üçüncü satırda bir tuhaflık var: boş tutarı sıfır saymak istiyor. Hemen yanına not düşüyoruz.
+3: Plan düzeldi. Yanlışı iş başlamadan, tek cümleyle yakaladık. Mimarın çiziminde kapıyı kaydırmak bir çizgi, inşaatta kaydırmak bir duvardır.
+
+@satir-goster
+s: Tam olarak nereyi kastettiğimizi nasıl göstereceğiz?
+1: Uzun bir dosyada şuraya bak derseniz, yardımcı neresi olduğunu tahmin ediyor.
+2: Onun yerine satırları seçin, Alt ve ka tuşuna basın. Sorunuza dosyanın adı ve satır numaraları kendiliğinden ekleniyor.
+3: Artık cevap yalnız o üç satırdan geliyor. Siz de aynı üç satıra bakıp denetliyorsunuz. Doktora bir yerim ağrıyor değil, burası dersiniz.
+
+@terminal-etiketi
+s: Çıkan hatayı ona nasıl anlatacağız?
+1: Betik hata verdi. Çalışmadı derseniz, yardımcı tahmin yürütmeye başlıyor.
+2: Anlatmayın, gösterin. Sorunuza terminalin adını ekleyince, hatanın tamamı satır numarasıyla birlikte önüne geliyor.
+3: Ve suçlu bulundu: sütunun adında, sonda unutulmuş bir boşluk. Önce nedeni söyletin, düzeltmeyi ondan sonra isteyin.
+
+@miras-makro
+s: Kimsenin dokunmaya cesaret edemediği o eski makro ne olacak?
+1: Yıllar önce yazılmış, yazan emekli olmuş. İlk isteğimiz değiştir değil. Ne yaptığını satır satır anlat, koda dokunma.
+2: Sonra sonucunu bildiğimiz üç örnek veriyoruz: olağan bir ay, boş bir ay, bir de eksi tutar. Bakalım eski makro ne buluyor?
+3: Ancak şimdi değiştirip aynı üçünü yeniden çalıştırıyoruz. Eksi tutar düzeldi, öteki ikisi aynı kaldı. Eski evde duvar yıkmadan önce, hangisinin evi ayakta tuttuğuna bakılır.
+
+@fark-oku
+s: Neyi değiştirdiğini nasıl denetleyeceğiz?
+1: Yardımcı iki değişiklik öneriyor. Eski satırın üstü çizili, yenisi hemen altında.
+q: Karar sizin. İki değişiklikten hangisini reddetmeliyiz? Birinciyi mi, ikinciyi mi, yoksa ikisini de mi?
+2: Birincisi doğru. Toplamı biz de yedi yüz elli bulmuştuk. Kabul.
+3: İkincisi sinsi. Sahibine sorulacak notunu silmiş, yerine sıfır lira yazmış. Reddediyoruz. Hepsini kabul et düğmesine bassaydık kaçacaktı.
+
+@satira-yorum
+s: Üç düzeltmemiz var. Nasıl iletelim?
+1: Sohbete üçüncü paragrafın sonundaki cümlenin başındaki diye başlayabilirsiniz. Ama ikiniz de yorulursunuz.
+2: Onun yerine değişiklik görünümünde satırın yanındaki artıya basın, notu oraya bırakın. Üç satır, üç not. Öğretmen de düzeltmeyi yanlış sözcüğün üstüne yazardı.
+3: Tek tuşla üçü birden gidiyor. Yeni fark geliyor. Şimdi sayıyoruz: üç not, üç değişiklik. Dördüncüsü varsa, sormadan yapılmış demektir.
+
+@izin-kipleri
+s: Ona ne kadar serbestlik vermeli?
+1: Menyuıl kipinde okumak serbest, gerisi size soruluyor. Bu örnekte altı soru. Yeni gelen stajyer gibi, her şeyi soruyor, iyi de ediyor.
+2: Bir üst kip düzenlemeyi de serbest bırakıyor, soru üçe iniyor. Plan kipi ise hiçbir şeyi değiştirmiyor, yalnız yazıyor.
+3: Oto kipinde kararı arka plandaki bir denetçi model veriyor. Hızlı, ama sormadığı şeyi siz görmüyorsunuz. İşe başlamadan ekranın altındaki kip adına bir bakın.
+
+@geri-sar
+s: İşler sarpa sararsa geri dönebilir miyiz?
+1: Her isteğinizde bir denetim noktası oluşuyor. Dördüncü adımda bir şeyler ters gitti.
+2: Rivaynd yazın, ya da boş satırda iki kez Eskeyp tuşuna basın. Dosyaları, konuşmayı ya da ikisini birden eski hâline döndürüyorsunuz.
+3: Ama her şey geri gelmiyor. Komutla silinen dosya da, gönderilmiş e-posta da gitti gider. Yazdığınız mektubu yırtabilirsiniz. Postaya verdiğinizin arkasından ancak koşarsınız.
+
+@cli-ilk
+s: Şu siyah ekran nasıl açılıyor?
+1: Önce doğru klasöre giriyoruz, sonra aracı başlatıyoruz. İsteğimizin sonunda iki sihirli sözcük var: önce plan.
+2: Yardımcı okuyor, planını yazıyor, dosya oluşturmadan önce de soruyor. Okuyoruz, onaylıyoruz.
+3: İş bitince dosyayı kendimiz açıyoruz: üç kayıt, yedi yüz elli lira. Yazdım demesi kanıt değil, dosyanın kendisi kanıt.
+
+@alti-komut
+s: Kaç komut bilmek yeter? Altı.
+1: Eğik çizgiyle başlayan sözler modele değil, araca gidiyor. Help hepsini gösteriyor, model de modeli değiştiriyor.
+2: Kontekst, masanın ne kadar dolduğunu çiziyor. Kompakt ise konuşmayı özetleyip aynı işte kalıyor.
+3: Kılir yeni iş için boş sayfa açıyor, rivaynd yanlış adımı geri alıyor. Yalnız birini ezberleyecekseniz, help olsun. Gerisini o söyler.
+
+@kisayollar
+s: Çalışırken araya nasıl gireceğiz?
+1: Et işareti bir dosyayı adıyla gösteriyor. Ünlem ise komutu doğrudan çalıştırıp çıktısını konuşmaya ekliyor.
+2: Eskeyp yanlış yola giren işi durduruyor. Bir de araya küçük soru sokmanın yolu var, ana iş hiç bölünmüyor. Toplantıda yandakine fısıldamak gibi.
+3: Dif, o ana kadarki değişiklikleri gösteriyor. Rizyum ise dünkü konuşmayı kaldığı yerden açıyor. Yanlış gittiğini görünce sonunu beklemeyin, durdurun.
+
+@resimden
+s: Tablo yok, yalnız ekran görüntüsü var. Şimdi ne olacak?
+1: Görüntüyü yapıştırıyoruz, satırda küçük bir etiket beliriyor.
+2: İsteğimiz şu: bunu tabloya çevir, okuyamadığın yere soru işareti koy. Dört satır saniyeler içinde çıkıyor.
+3: Ama toplam tutmuyor. İki yüz yetmiş lira fark var. Bin iki yüz elliyi, bin beş yüz yirmi okumuş. Altta toplam olmasaydı kimse fark etmeyecekti. Görüntüden gelen sayı, toplamı tutana kadar taslaktır.
+
+@baglam-temizle
+s: Oturum doldu. Şimdi ne yapmalı?
+1: Uzun bir oturum, masanın yüzde seksen ikisi dolu. Eski denemeler yeni işe karışmaya başladı.
+2: Aynı işe devam edecekseniz özetleyin, komutu kompakt. Kararları koru diye de tembihleyebilirsiniz.
+3: Yeni bir işe geçiyorsanız temizleyin, komutu kılir. Özet bile kalmasın, kurallar dosyadan yeniden okunur. Aynı iş, özetle. Yeni iş, temizle.
+
+@hangi-komut
+s: Hangi izne gönül rahatlığıyla evet denir?
+1: Klasörü listelemek yalnız okumak demek. Yanlışlıkla evet deseniz de bir şey bozulmaz.
+2: Betik çalıştırmak dosya yazabilir. Önce ne yaptığına bakın, sonra evet deyin.
+3: Kaynak klasörünü silmek mi? Dur! Dışarı göndermek mi? Dur ve sor. Bu ikisinin dönüşü yok. Çocuk bakabilir miyim derse evet. Kesebilir miyim derse, önce neyi diye sorarsınız.
+
+@terminal
+s: Her ay aynı işi yapıyoruz. Bir kez kursak olmaz mı?
+1: Olur. Komut satırı, bilgisayara yazıyla iş yaptırmaktır. Önce hangi klasörde olduğumuza bakıyoruz.
+2: Kayıtlı betik Aralık dosyasını okuyor, {.35}süzüyor, {.6}topluyor. {.88}Üç kayıt, yedi yüz elli lira.
+3: Ocak gelince {.05}aynı betik, yeni dosya. {.5}Kural değişmedi. {.88}İki kayıt, dört yüz yirmi lira. Çamaşır makinesi gibi, her hafta aynı düğme.
+
+@izin
+s: Yazdığımız kural onu gerçekten durdurur mu?
+1: Önce bir tabela dikiyoruz: kaynağı değiştirme, önce plan göster. {.6}Yardımcı bunu her oturumun başında okuyor.
+2: Tabela uyarır ama durduramaz. {.35}O yüzden çit çekiyoruz. {.58}Yalnız izinli klasöre yazabiliyor, {.85}ötekine yönelince çitte duruyor.
+3: Çitte {.1}tek bir kapı var {.3}ve anahtarı sizde. Göndermek, silmek, kurmak için size gelecek. {.75}Onaylamazsanız olmuyor. Çimlere basmayınız tabelasını hepimiz gördük. Çimlerin hâlini de gördük.
+
+@kanca
+s: Kuralı unutmasını nasıl önleriz?
+1: Kural dosyasında kaynağa yazma diyor. Ama uzun bir oturumda model bunu unutabiliyor.
+2: Çözümün adı kanca. Düzenleme aracı çalışmadan hemen önce devreye giren küçük bir betik. Yasak klasöre mi yöneldi? İstek orada duruyor, tartışma yok.
+3: Yalnız bu kanca düzenleme araçlarına bakıyor. Komutla yazmayı da durdurmak için klasörü salt okunur yapın. Kapıyı kilitleyip pencereyi açık bırakmak olmaz.
+
+@tek-komut
+s: Biz başında durmadan da çalışabilir mi?
+1: Her ay aynı iş tekrarlanıyorsa tek satır yetiyor. Bu kip kısaca şunu diyor: soru sorma, yap, sonucu yaz.
+2: Ama ekranda onaylayacak kimse yok. O yüzden yetkiyi baştan daraltıyoruz. Evi çocuklara bırakırken ocağın vanasını kapatmak gibi.
+3: Sonucu ikinci bir betik sınıyor: üç kayıt, yedi yüz elli lira tutuyor mu? Tutmuyorsa hiçbir şey gönderilmiyor. İnsan aradan çıkıyorsa, yerine bir kontrol koyun.
+
+@toplu-is
+s: Aynı işi kırk dosyaya birden yaptırabilir miyiz?
+1: Kırk müşteri mesajı, konularına göre ayrılacak. Hepsini tek sohbete yığmıyoruz. Her dosyaya ayrı, kısa bir çalıştırma.
+2: Önce üç dosyada deniyoruz ve cevabı biz okuyoruz. Üçü de doğruysa kırka çıkıyoruz. Boyacı da önce köşede küçük bir kare dener.
+3: Her çalıştırmanın sınırı baştan belli. Sonuç: otuz yedi etiket, üç tane de emin değilim. O üçü bize kalıyor. Emin değilim diyebilen bir yardımcı, altın değerindedir.
+
+@beceri
+s: Aynı şeyi her ay yeniden mi anlatacağız?
+1: Üçüncü kez anlatıyorsanız durun ve yazın. Dosyanın başına, bu yöntemin ne zaman kullanılacağını not ediyoruz.
+2: Altına da adımları: oku, sırala, topla, boş tutarda dur, yaz. Bir yemek tarifi kadar açık. Göz kararı yok.
+3: Artık tek sözcük yetiyor. Yöntem değişince konuşmayı değil, dosyayı düzeltiyorsunuz. Büyükannenin tarifi deftere geçince, börek herkesin elinden aynı çıkar.
+
+@dort-kavram
+s: Araç, beceri, bağlantı, ajan. Bunların farkı ne?
+1: Araç tek bir eylem. {.5}Dosya aç, topla, ara. Mutfaktaki bıçak.
+2: Beceri bir işin {.5}yazılı yöntemi. Mutfaktaki tarif.
+3: Em si pi, yani model bağlam protokolü, bir {.45}bağlantı standardı. Başka bir sisteme takılmanın yolu. Mutfaktaki priz.
+4: Ajan ise {.45}bunları sırayla kullanan yürütücü. {.85}Yani aşçı. Ama unutmayın, hiçbiri kendi başına yetki vermiyor. Mutfağın anahtarı hâlâ sizde.
+
+@arac-cagrisi
+s: Model, bir aracı nasıl kullanıyor?
+1: Soru: açık taleplerin toplamı ne? {.35}Model hesap makinesi değil. {.6}O yüzden tahmin etmek yerine bir form dolduruyor.
+2: Formda aracın adı ve sayılar yazıyor. {.5}Formu işleten model değil, program. {.9}Sayılar toplanıyor.
+3: Program sonucu geri veriyor: {.4}yedi yüz elli. {.8}Model de cümleyi kuruyor. Lokantadaki garson gibi: siparişi yazar, mutfağa verir, tabağı getirir.
+
+@dongu
+s: İlk denemede olmazsa ne yapıyor?
+1: Yardımcımız tek atış yapmıyor. {.2}Planlıyor, {.35}yapıyor, {.5}bakıyor, {.65}düzeltiyor. {.9}İlk turda başarı yüzde altmış.
+2: İkinci turda {.25}yüzde seksen dörde çıkıyor, {.65}üçüncüde doksan dörde.
+3: Dördüncü turun kazancı {.45}küçücük, {.8}ücreti ise aynı. O yüzden baştan bir üst sınır koyuyoruz. Çorbanın tuzuna onuncu kez baktığınızda, çorba soğumuştur.
+
+@alt-ajan
+s: Büyük bir işi yardımcılara bölelim mi?
+1: Üç uzun belge taranacak. {.4}Hepsini aynı masaya koyarsanız {.8}masa doluyor.
+2: Her belgeyi ayrı bir yardımcıya veriyoruz. {.6}Kendi masasında okuyor, {.88}ana masaya yalnız özetini getiriyor.
+3: Ama adımlar birbirine bağlıysa {.45}bölmeyin. {.8}Yardımcılar birbirini görmüyor, üstelik her biri ayrı ücret yazıyor. Tek mektubu üç kişi yazarsa, başında sayın, sonunda canım çıkar.
+
+@ariza
+s: Takıldığında nereye bakacağız?
+1: Dosya bulunamadı diyor. Çoğu zaman dosya kayıp değildir, siz yanlış klasördesinizdir.
+2: Aynı hatayı tekrar tekrar deniyorsa durdurun. Baştaki kuralı unuttuysa, bağlamı dolmuştur. Israr, her zaman azim değildir.
+3: Bitti diyor ama ortada dosya yok. Yolunu ve farkı görmeden bitti saymayın. Televizyon açılmayınca önce fişe bakarsınız, tamirciyi sonra ararsınız.
+
+@kanit
+s: Yaptım dedi. İnanalım mı?
+1: Rapor güncellendi diyor. {.6}Neyin değiştiğini söylemiyor.
+2: Eski sayfayla yenisini {.35}üst üste koyuyoruz. {.7}Bir satır gitmiş, {.88}iki satır gelmiş. İşte bu, konuşmak.
+3: Git gibi araçlar her sürümü saklıyor. {.6}Yoksa tarihli bir kopya da iş görür. Tamirci hallettim deyince değişen parçayı istersiniz.
+
+@iki-arac
+s: İki aracı birlikte nasıl kullanırız?
+1: Klod Kod ve Kodeks aynı mantıkla çalışıyor. Birini öğrenen, ötekinde yabancılık çekmiyor.
+2: Plan, izin, tek seferlik çalıştırma, kaldığı yerden sürdürme: hepsi ikisinde de var. Yalnız yazılışları değişiyor.
+3: Asıl kazanç denetimde. Birinin yazdığını öteki okusun. Yine de ikisinin birden kaçırdığı şey olur, son söz sizde. Muhasebede ödemeyi hazırlayanla onaylayan, boşuna ayrı kişi değildir.
+
+@devam
+s: Oturum kapanınca elimizde ne kalıyor?
+1: Epey iş yapıldı. {.5}Kararlar, dosyalar, sonuç, {.85}hepsi sohbetin içinde.
+2: Oturum kapandı, {.25}sohbet dağıldı. {.6}Geriye yalnız yazıya dökülen kaldı: durum dosyası.
+3: Yeni oturum önce bu notu okuyor, {.65}dosyaları doğruluyor, {.9}kaldığı yerden sürdürüyor. Hastanede nöbeti devralan hemşire, hastayı uyandırıp en baştan anlat demez. Deftere bakar.
+
+@tarif-masaustu
+s: Yarın sabah masaüstünde neyle başlayalım?
+1: İki kolay iş: dağınık klasörü toplatmak ve toplantı hazırlığı. İkisinde de asıl belgeler yerinde kalıyor. Yani deneyip vazgeçmek serbest.
+2: On iki aylık tabloyu birleştirmek, rapordan sunum taslağı çıkarmak. Şunu mutlaka ekleyin: eksik olanı atlama, listele. Sessizce atlanan mart ayı, aralıkta karşınıza çıkar.
+3: İki şartnameyi karşılaştırmak, bir de her sabah kısa özet. Kartların altındaki denetim satırına dikkat. Nasıl denetleyeceğinizi bilmediğiniz işi, vermeyin.
+
+@tarif-ide
+s: Kod yazmıyoruz ki. Bu ekran bizim işimize yarar mı?
+1: Yarar. Eski makroyu anlattırın, tablodaki bozuk kayıtları aratın. İkisi de yalnız okuyor, hiçbir şeyi değiştirmiyor.
+2: Sonra yönergeyi sadeleştirin, duyuru sayfasını telefona uydurun. Değişen her satırı önünüzde görüyorsunuz.
+3: Betiğe sınama yazdırın, sürüm notu çıkarttırın. Sınamayı bir kez bilerek bozup deneyin. Hiç ötmeyen alarmın sağlam olduğunu nereden bileceksiniz?
+
+@tarif-cli
+s: Peki komut satırında ilk neyi deneyelim?
+1: Kayıt dosyasındaki hataları gruplatın, klasörü denetletin. Kodeks bu biçimde çalışınca yalnız okuyor.
+2: Sonra sonucu programların anlayacağı biçimde alın, dünkü işi kaldığı yerden sürdürün.
+3: Son olarak yarım saatte bir yoklatın ve harcamaya üst sınır koyun. Başında durmadığınız her işin bir sınırı olsun. Taksimetre açık bırakılıp alışverişe gidilmez.

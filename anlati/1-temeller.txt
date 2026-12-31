@@ -1,0 +1,98 @@
+# Anlatıcı metni. Sahne adı @ ile başlar; s: soru, k: bölüm kapağı, y: ders yolunda önceki sahne atlandıysa s yerine okunan soru, 1: 2: 3: adımlar, q: o adımdan sonra dinleyiciye sorulan soru (src/tahmin.ts).
+# {.6} = bu sözcük söylenirken animasyon yüzde 60’ta olsun.  |2.6| = yalnız doruk anlarda uzun sessizlik (en az 1 sn). Kısa duraklar noktalamayla verilir; metin kesilirse ses tonu sıfırlanır.
+# Espri kuralı: bölüm başına en çok iki; konunun kendisinden doğar, dersi anlatır, ardından açıklama gelmez.
+# Yabancı adlar okunduğu gibi yazılır. Sesi yeniden üretmek için: tools/ses.py
+
+@kapak
+1: Merhaba, hoş geldiniz! {.04}Şu tek taşa iyi bakın. {.12}Birazdan bütün akrabalarını çağıracak. {.36}İşte geldiler: tam beş bin üç yüz otuz sekiz taş. {.42}Şimdi yere yayılıp bir şehir kuruyorlar. |2.6| {.88}Tanıdınız mı? Sagrada Familya, Kasa Mila, dümdüz uzanan caddeler. {1}Burası Barselona. Sokaklar gerçek, binaların yeri gerçek. Yalnız yükseklikleri başka: her biri, küçük bir dil modelinin gerçek bir sayısı. Ders boyunca bu taşlar nöron olacak, tartıya çıkacak, öğrenecek, en sonunda da konuşacak. Hazırsanız başlıyoruz.
+
+@k0
+k: Birinci bölüm: temeller. Yapay zekâ neyden yapılır? İçinde sihir yok, hesap var.
+
+@tarih
+s: Peki bu fikir ne zaman doğdu?
+1: Bin dokuz yüz kırk üç. {.3}İki bilim insanı, kâğıt üzerinde bir yapay nöron çiziyor. Ortada bilgisayar bile yok sayılır. {.5}Yedi yıl sonra Alan Tüyring o meşhur soruyu soruyor: {.8}makineler düşünebilir mi? Hâlâ tartışıyoruz.
+2: Bin dokuz yüz elli altıda {.3}bebeğe bir ad konuyor: yapay zekâ. {.55}Seksenlerde hatasından öğrenmenin yolu yayılıyor. {.8}Doksan yedide ise bir bilgisayar, dünya satranç şampiyonunu yeniyor.
+3: İki bin on ikiden sonra {.35}işler hızlanıyor: önce görüntü, {.55}sonra dikkat, {.8}sonra da sohbet. Yani bu iş bir gecede çıkmadı. Sadece biz bir sabah fark ettik.
+
+@ic-ice
+s: Yapay zekâ, makine öğrenmesi, derin öğrenme. Bunlar aynı şeyin takma adları mı?
+1: Hayır, iç içe duran kutular gibi düşünün. {.4}En dıştaki yapay zekâ. {.8}İnsan aklı isteyen bir işi makineye yaptırma çabasının tamamı bu kürenin içinde.
+2: Kapağı açalım, bakalım içinden ne çıkacak. {.45}Makine öğrenmesi! {.85}Burada kuralı biz yazmıyoruz; makine örneklere baka baka kendisi buluyor.
+3: Bir kat daha içeride {.3}derin öğrenme, yani çok katmanlı ağlar. {.65}En içte de dil modelleri: Çet ci pi ti, Klod, Ceminay. {.95}Kısacası her dil modeli yapay zekâdır, ama her yapay zekâ dil modeli değildir. Her kedi hayvandır, her hayvan kedi değildir.
+
+@kural
+s: İyi de, makine ne yapacağını nereden biliyor?
+1: İki yolu var. {.5}Önümüzde karmakarışık beş bin küsur taş duruyor. Bunları nasıl düzene sokarız?
+2: Birinci yol, kural yazmak. {.15}Boyuna göre diz, diyoruz, {.4}o da diziyor. {.8}Kısalar sola, uzunlar sağa. Kuralı insan yazar, bilgisayar uygular. Hiç şaşmaz.
+3: İkinci yolda kuralı kimse yazmıyor. {.1}Sadece örnek gösteriyoruz: bunlar A grubu, bunlar B grubu. {.3}Ayıran çizgiyi makine kendisi arıyor. {.5}Biraz sağa, olmadı, biraz sola. {.75}Tıpkı duvara tablo asarken yaptığımız gibi. {.96}Altmışıncı denemede yerini buluyor.
+4: Sonuç fena değil: taşların yüzde doksan dördü {.1}doğru tarafta. {.4}Ama şu havaya kalkanlar yanlış yere düşmüş. {.7}Öğrenen sistem iyi olabilir, kusursuz olmaz. O yüzden kuralı yazabiliyorsanız yazın. Yazamıyorsanız örnekten öğretin, sonra mutlaka sınayın.
+
+@eliza
+s: Sadece kuralla sohbet eden bir program olabilir mi? Oldu bile, hem de altmışlarda.
+1: Bin dokuz yüz altmış altı. {.4}Cozıf Vayzınbaum bir program yazıyor, {.7}adı da Elayza. Karşınıza bir terapist gibi geçip size soru soruyor.
+2: Numarası çok basit. {.1}Siz bugün yorgunum yazıyorsunuz, {.4}cümle kalıptan geçiyor, {.75}karşınıza neden yorgunsunuz diye çıkıyor. {.95}Hepsi bu. Anladığı bir şey yok, cümleyi ters çevirip size geri veriyor.
+3: Ama insanlar {.2}ona içini döktü. {.5}Bağ kuran program değildi, karşısındaki insandı. {.85}Papağan günaydın deyince gülümseriz, ama saati ona sormayız. Aklınızda kalsın: anlaşıldığını hissetmek, anlaşıldığının kanıtı değildir.
+
+@noron
+s: Öğrenen makinenin ilhamı neydi dersiniz?
+1: Beynimiz. {.6}Gördüğünüz, beynin en dıştaki kabuğu. {.95}Burada milyarlarca sinir hücresi sürekli birbiriyle konuşuyor.
+2: İçinden tek bir hücreyi {.2}çıkarıp büyütelim. Bu bir çizim değil, {.5}insan beyninden alınmış gerçek bir nöronun ölçülmüş hâli. {.75}Üstte sinyali toplayan dallar, ortada gövde, aşağıda da haberi ileten uzun kablo: akson.
+3: Şimdi hücreye {.1}bir sinyal geliyor. {.4}Biraz sonra bir tane daha. {.7}Arası uzun olunca birikim sızıp kayboluyor. Hücre susuyor.
+4: Ama üç sinyal {.15}peş peşe gelince iş değişiyor. {.45}Birikiyor, birikiyor, {.6}ve eşik aşılıyor! {.75}Karar kablodan yola çıktı bile. Çocuklar bunu iyi bilir: bir kez istersen olmaz, üç kez üst üste istersen dondurma alınır.
+
+@yapay-noron
+s: Peki o canlı hücre, kâğıda nasıl döküldü?
+y: Makinenin en küçük parçası nasıl karar veriyor?
+1: Gündelik bir dertle anlatalım: şemsiye alsam mı? {.4}Elimizde üç bilgi var. Hava bulutlu mu, tahmin ne diyor, {.7}arabayla mı gidiyorum? Yığın ne kadar yüksekse, o bilgi o kadar güçlü.
+2: Ama her bilginin sözü aynı geçmez. {.2}Yağmur tahminini iki kat sayıyoruz. {.6}Arabayla gitmek ise eksi yazıyor, çünkü arabada ıslanmazsınız. {.85}İşte bu çarpanlara ağırlık diyoruz.
+3: Şimdi bilgileri tartmaya geçiyoruz, {.18}terazi kuruluyor. {.28}Al diyenler bir kefeye, alma diyenler öbür kefeye.
+4: Bir artı taş, bir eksi taşı götürüyor. {.35}İkisi de sessizce sahneden çekiliyor. {.85}Geriye altı yüz elli taş, yani sıfır virgül altmış beş kalıyor.
+5: Son adımda {.1}bu toplamı sıfır ile bir arasına yerleştiriyoruz. {.75}Çıkan sonuç sıfır virgül altmış altı. Yani şemsiyeyi alın. Gördünüz mü, yapay nöron dediğimiz beyin kopyası değil, üç satırlık bir hesap.
+
+@xor
+s: Tek bir nöron her soruyu çözer mi?
+1: Evdeki merdiveni düşünün, {.15}altta bir anahtar, üstte bir anahtar. {.4}İkisinden yalnız biri açıksa lamba yanıyor. {.75}Dört durum var, onları dört köşeye koyduk.
+q: Şimdi size soralım. Tek bir düz çizgi, bu dört köşenin en çok kaçını doğru ayırabilir? İki mi, üç mü, yoksa dördünü de mi? Birkaç saniyeniz var.
+2: Tek nöron sadece {.15}düz bir sınır çizebiliyor. {.4}Tam altmış sekiz bin dokuz yüz yirmi bir ayrı çizgi denedik. {.75}En iyisi bile dört köşenin üçünü bildi.
+3: Çözüm şu: araya bir katman {.15}daha koyuyoruz, yüzey katlanıyor. {.75}İki kıvrım, dört köşe, hepsi yerli yerinde. Demek ki derinlik süs değilmiş. Bazı sorular, kâğıdı katlamadan çözülmüyor.
+
+@aktivasyon
+s: Katmanları üst üste koymak neden işe yarıyor? Cevap, bir eğride saklı.
+1: Nöron önce topluyor, {.25}sonra sonucu bir eğriden geçiriyor. {.6}Karşınızdaki üç sırt, bu eğrilerin en ünlüleri: {.75}sigmoid, relu ve gelu.
+2: Peki eğriyi atsak ne olur? {.4}Yüz katı üst üste koysanız bile, {.7}elinizde yine tek bir düz çizgi kalır. Yüz katlı bina yapıp zemin katta oturmak gibi.
+3: Eğri araya girince {.3}her katman uzayı azıcık büküyor, {.6}bükülmeler birikiyor. {.9}Düz kâğıttan kutu olmaz; katlarsanız olur.
+
+@ag
+s: Peki bir sürü nöron bir araya gelirse ne olur?
+1: Tek başına bir nöron pek iş görmüyor. {.5}O yüzden kadroyu kuralım: sekiz sayı girecek, karşısında üç katman bekliyor.
+2: Her nöron, {.15}bir önceki katmandaki herkese bağlanıyor. {.45}Kimse kimseyi atlamıyor. {.85}Toplam iki yüz on altı bağlantı, iki yüz on altı ağırlık.
+3: Şimdi hesap {.05}soldan sağa akıyor. {.35}Birinci katman bitiriyor, ikinciye veriyor. {.65}İkinci bitiriyor, üçüncüye. {.95}Bir katın çıktısı, ötekinin girdisi.
+4: Peki {.1}bunca hesaptan sonra elimizde ne kalıyor? {.7}Üç sayı. Yalnızca üç. Beyinle ortak yanı bu bağlantı fikri, o kadar. Gücü tek nöronda değil, dizilişinde.
+
+@piksel
+s: Ağa bir resim vereceğiz. İyi de, resim nasıl sayı olur?
+1: Karşımızda bir resim var. {.7}Elle yazılmış bir dört. {.95}Siz bir bakışta tanıdınız.
+2: Bilgisayar ise dördü görmüyor. {.15}Onun gördüğü, {.35}on altıya on altı karelik bir tablo. {.6}Her karede sıfırla iki yüz elli beş arası bir sayı.
+3: Tabloyu yatırıp {.1}sayıları yükseklik yaparsak, {.4}dört rakamı bir dağa dönüşüyor. {.8}Tanımak dediğimiz de bu dağın hangi rakama benzediğini hesaplamak. Kısacası bilgisayar bakmaz, okur.
+
+@evrisim
+s: Bu kadar sayının içinde bir kenar nasıl bulunur? Küçük bir pencereyle.
+1: Yine bizim dört. {.2}Üzerinde üçe üçlük küçücük bir pencere geziyor. {.6}Satır satır, hiç atlamadan.
+2: Pencere her durakta {.2}tek bir şey soruyor: {.4}sağım solumdan farklı mı? {.7}Düz yerde cevap sıfır. Dik bir kenara gelince sayı birden büyüyor.
+3: Gezinti bitince {.15}elimizde yeni bir harita oluyor. {.6}En güçlü kenar dokuz yüz doksan altı, {.85}ters yöndeki eksi bin yirmi. Karanlıkta duvarı elle yoklarken parmağınız nerede duruyorsa, harita da orada parlıyor.
+4: Ağ bu pencerelerden {.2}yüzlercesini kendisi öğreniyor. {.5}Önce kenarı buluyor, sonra köşeyi, {.8}sonra bir bakmışsınız yüzü. Görmek dediğimiz, küçük farkları toplaya toplaya kuruluyor.
+
+@nobel
+s: Ağ, bozulmuş bir şekli hatırlayıp tamamlayabilir mi? Bu sorunun ucunda bir Nobel var.
+1: Kırk dokuz levhalık bir ağ. {.5}Karşınızda A harfi. Harfin kendisi hiçbir levhada yazmıyor; {.8}aralarındaki bağlantılarda saklı.
+2: Şimdi harfi bozalım. {.1}Bir, {.3}iki, {.5}üç derken {.9}altı levhayı ters çevirdik.
+3: Bakın ne oluyor. {.08}Her levha sırayla ötekilere danışıyor: {.35}ben doğru muyum? {.55}Çoğunluğa uymuyorsa dönüyor. {.95}Altı dönüşte harf geri geldi. Kimse merkezden talimat vermedi.
+4: Bu fikrin arkasındaki {.2}Con Hopfild ile Cefri Hintın, {.6}iki bin yirmi dörtte Nobel Fizik Ödülü'nü aldı. {.9}Hafıza tek bir yerde durmayabiliyor. Bir şarkının iki notasını duyup gerisini mırıldanmanız da böyle bir şey.
+
+@model
+s: Şimdi asıl soruya geldik: model dediğimiz şey tam olarak ne?
+1: Cevap düşündüğünüzden yalın: {.3}bir dosya. {.6}İçinde beş bin üç yüz otuz sekiz sayı var, eğitimi de bitmiş.
+2: Dosyayı açınca {.15}sayılar katlara ayrılıyor. {.5}Her katın görevi ayrı: {.7}kimi sözcüğü sayıya çeviriyor, kimi dikkat ediyor, kimi de karar aşamasını hazırlıyor.
+3: Şimdi içine {.05}bugün hava çok, diye bir cümle bırakıyoruz. {.35}Cümle kat kat yukarı çıkıyor. {.84}Tepede de sıradaki sözcük için olasılıklar beliriyor.
+4: Küçük bir deney: {.1}bugün yerine yarın diyoruz, {.3}gerisi aynı. {.55}Taşların hiçbiri kımıldamadı, {.85}ama sonuç değişti. Piyano gibi: teller yerinde, tuş değişince ses değişiyor. İşte model bu. Bilgi deposu değil, girdiyi çıktıya çeviren sabit bir hesap.

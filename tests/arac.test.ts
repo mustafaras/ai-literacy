@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+import * as A from '../src/arac-hesap.ts';import {EKRAN} from '../src/ekran.ts';import {LESSONS as L} from '../src/sira.ts';import {EK} from '../src/icerik/6.ts';import {parseCsv,openTotal} from '../src/calc.ts';
+test('şans sınaması: 3 düzelme, 1 bozulma, p = 0,625',()=>{assert.deepEqual([A.SANS.duzelen,A.SANS.bozulan,A.SANS.uc,A.SANS.top],[3,1,10,16]);assert.equal(A.SANS.yol.reduce((a,b)=>a+b),16)});
+test('ayrıştırma: parçaların toplamı bütünden ucuz; taş sayısı bedelle aynı',()=>{const y=A.AYIR;assert.ok(Math.abs(y.top-(y.ayik+y.yorum))<1e-12);assert.equal(Math.round(y.tek*1e4),1600);assert.equal(Math.round(y.yorum*1e4),640);assert.equal(Math.round(y.ayik*1e4),14)});
+test('fiyat–puan sınırı: elenen her modeli geçen biri var, sınırdakini geçen yok',()=>{for(const m of A.PARETO){const g=A.PARETO.some(q=>q!==m&&q.bedel<=m.bedel&&q.puan>=m.puan&&(q.bedel<m.bedel||q.puan>m.puan));assert.equal(g,!m.on,m.ad)}});
+test('aykırı ödeme: yalnız yerleştirilen iki kayıt çıkar',()=>assert.deepEqual(A.AYKIRI.sec,[17,41]));
+test('ekranlar: her parçanın evresi sahnede var; ekrandaki 750 TL dosyadan',()=>{for(const [id,f] of Object.entries(EKRAN)){const l=L.find(q=>q.id===id);assert.ok(l,id);const h=f();for(const m of h.matchAll(/data-[zyc]="(\d+),([\d.]+),([\d.]+)"/g)){assert.ok(+m[1]<l!.say.length,id);assert.ok(+m[2]<+m[3]&&+m[3]<=1.001,id+' '+m[0])}}assert.equal(openTotal(parseCsv(readFileSync('ornek-dosyalar/talepler.csv','utf8'))).total,750)});
+test('ekranda gösterilen beş satır gerçek dosyayla aynı',()=>{const h=EKRAN['satir-goster']();for(const r of readFileSync('ornek-dosyalar/talepler.csv','utf8').replace(/^\uFEFF/,'').trim().split(/\r?\n/))assert.ok(h.includes(r),r)});
+test('25 yeni ders; araç derslerinde resmî belge ya da örnek dosya kaynağı var',()=>{assert.equal(EK.length,25);for(const l of EK)assert.ok(l.links.length||l.source,l.id)});

@@ -1,0 +1,1 @@
+Onaylı şablonları burada tut.
