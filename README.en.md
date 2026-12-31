@@ -119,7 +119,7 @@ A fluent but wrong answer, an instruction hidden in a document, a cloned voice, 
 <td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#80-1"><img src="yayin/gorsel/risk.jpg" alt="Risks"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#88-1"><img src="yayin/gorsel/eller.jpg" alt="Choosing a model"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#91-1"><img src="yayin/gorsel/eller.jpg" alt="Choosing a model"></a></td>
 <td width="46%" valign="middle">
 
 ### V · Choosing a model

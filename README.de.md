@@ -119,7 +119,7 @@ Eine flüssige, aber falsche Antwort, ein im Dokument versteckter Befehl, eine g
 <td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#80-1"><img src="yayin/gorsel/risk.jpg" alt="Risiken"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#88-1"><img src="yayin/gorsel/eller.jpg" alt="Ein Modell wählen"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#91-1"><img src="yayin/gorsel/eller.jpg" alt="Ein Modell wählen"></a></td>
 <td width="46%" valign="middle">
 
 ### V · Ein Modell wählen

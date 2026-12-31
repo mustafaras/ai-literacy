@@ -119,7 +119,7 @@ Akıcı ama yanlış cevap, belgenin içine gizlenmiş emir, taklit edilen ses, 
 <td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#80-1"><img src="yayin/gorsel/risk.jpg" alt="Riskler"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#88-1"><img src="yayin/gorsel/eller.jpg" alt="Model seçmek"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#91-1"><img src="yayin/gorsel/eller.jpg" alt="Model seçmek"></a></td>
 <td width="46%" valign="middle">
 
 ### V · Model seçmek

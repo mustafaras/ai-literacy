@@ -20641,7 +20641,7 @@
 ],
 [
 "süz, sırala, topla",
-"filter, sort, add up",
+"filter, sort, add",
 "filtern, addieren"
 ],
 [
@@ -20651,7 +20651,7 @@
 ],
 [
 "duyuru, kısa özet",
-"announcements, short summaries",
+"notices, summaries",
 "Mitteilungen"
 ],
 [
@@ -24868,5 +24868,10 @@
 "claude, codex, copilot",
 "claude, codex, copilot",
 "claude, codex, copilot"
+],
+[
+"sadeleştirilmiş çizim · resmî belgeler, 31.12.2026 · ikinci eklenti kurgu",
+"simplified drawing · official documentation, 31.12.2026 · second extension invented",
+"vereinfachte Zeichnung · offizielle Dokumentation, 31.12.2026 · zweite Erweiterung erfunden"
 ]
 ]
