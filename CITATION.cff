@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Bu dersi kullanırsanız lütfen aşağıdaki gibi atıf verin. / If you use this course, please cite it as below."
+title: "AI Literacy · Yapay Zekâ Okuryazarlığı"
+type: software
+authors:
+  - given-names: "Mustafa Raşit"
+    family-names: "Şahin"
+    orcid: "https://orcid.org/0009-0001-4809-3950"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+url: "https://mustafaras.github.io/ai-literacy/"
+repository-code: "https://github.com/mustafaras/ai-literacy"

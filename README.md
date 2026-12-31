@@ -1,79 +1,354 @@
 <div align="center">
 
-[![AI Literacy](yayin/gorsel/paylasim-en.jpg)](https://mustafaras.github.io/ai-literacy/en/)
+<sub><b>Türkçe</b> &nbsp;·&nbsp; <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a></sub>
 
-# AI Literacy · Yapay Zekâ Okuryazarlığı · KI-Kompetenz
+<a href="https://mustafaras.github.io/ai-literacy/"><img src="yayin/gorsel/film.webp" alt="Barselona haritasındaki taşlar sinir hücresine, öğrenme vadisine ve dikkat yaylarına dönüşüyor" width="100%"></a>
+
+# Yapay Zekâ Okuryazarlığı
+
+### Yapay zekânın içini açıp gösteren, sayıları gerçek, 3B bir ders.
 
 **Dr. Mustafa Raşit Şahin**
 
-[**Dersi aç (TR)**](https://mustafaras.github.io/ai-literacy/) · [**Open the course (EN)**](https://mustafaras.github.io/ai-literacy/en/) · [**Kurs öffnen (DE)**](https://mustafaras.github.io/ai-literacy/de/)
+[**Dersi aç →**](https://mustafaras.github.io/ai-literacy/) &nbsp;&nbsp;·&nbsp;&nbsp; [İnternetsiz indir](https://github.com/mustafaras/ai-literacy/releases/latest) &nbsp;&nbsp;·&nbsp;&nbsp; [Kılavuz](KILAVUZ.md)
 
-[![Yayın](https://github.com/mustafaras/ai-literacy/actions/workflows/yayin.yml/badge.svg)](https://github.com/mustafaras/ai-literacy/actions/workflows/yayin.yml)
+[![Yayın](https://github.com/mustafaras/ai-literacy/actions/workflows/yayin.yml/badge.svg)](https://github.com/mustafaras/ai-literacy/actions/workflows/yayin.yml) [![MIT](https://img.shields.io/badge/lisans-MIT-e0885a?style=flat-square&labelColor=0b0c10)](LICENSE) [![TR EN DE](https://img.shields.io/badge/TR-EN_·_DE-4f8797?style=flat-square&labelColor=0b0c10)](https://mustafaras.github.io/ai-literacy/)
 
 </div>
 
-**TR** · Yapay zekânın nasıl öğrendiğini, nerede yanıldığını ve işte nasıl güvenle kullanılacağını 164 etkileşimli 3B sahnede anlatan ücretsiz ders. Sahnelerdeki sayılar gerçek hesaplardan gelir; içinde bu ders için eğitilmiş 5.338 parametrelik küçük bir dil modeli çalışır. Türkçe sesli anlatım vardır.
+<p align="center"><img src="yayin/gorsel/rakamlar-tr.svg" alt="" width="100%"></p>
 
-**EN** · A free course in 164 interactive 3D scenes: how AI learns, where it goes wrong and how to use it safely at work. The numbers on screen come from real calculations, including a 5,338-parameter language model trained for this course. Narration is in Turkish only.
+<p align="center"><sub>Aynı 5.338 taş: önce şehir, sonra sinir hücresi, öğrenme vadisi ve dikkat. Kayıt sunumun kendisindendir; görsellerde İngilizce arayüz görülüyor.</sub></p>
 
-**DE** · Ein kostenloser Kurs in 164 interaktiven 3D-Szenen: wie KI lernt, wo sie irrt und wie man sie bei der Arbeit sicher nutzt. Die Zahlen stammen aus echten Berechnungen, darunter ein eigens trainiertes Sprachmodell mit 5.338 Parametern. Gesprochener Text nur auf Türkisch.
+Yapay zekâyı anlatan çok kaynak var; çoğu ya yalnız benzetme yapar ya da doğrudan formülle başlar. Bu ders ikisini aynı sahnede buluşturur. Önce bir soru sorulur, sonra ekrandaki taşlar yer değiştirip cevabı kurar, en altta da o cevabın formülü **gerçek sayılarıyla** görünür.
+
+Yeni başlayanlar içindir: ön bilgi istemez. Merak eden için her sahnenin arkasında, birbirine dayanan ifadelerden oluşan bir bilim sayfası vardır. Belediye çalışanı, öğretmen, yönetici ya da öğrenci; herkes aynı kapıdan girer, istediği derinlikte durur.
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
+## Neyi farklı yapıyor?
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Sayılar uydurma değil**
+
+Sahneler sayıyı elle yazmaz, hesap dosyalarından alır. Bu ders için eğitilen küçük dil modeli tarayıcınızda çalışır; ekrandaki olasılıklar onun gerçek çıktısıdır.
+
+</td>
+<td width="50%" valign="top">
+
+**Hiçbir şey yok olmaz**
+
+Sunum boyunca aynı 5.338 taş kullanılır: modelin her ayarı için bir taş. Şehir sinir hücresine, sinir hücresi dikkat yayına dönüşür.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Benzetmenin sınırı yazılıdır**
+
+Her sahne, günlük hayattan bir örnek verir ve o örneğin nerede bittiğini söyler.
+
+</td>
+<td width="50%" valign="top">
+
+**Karar insanda kalır**
+
+Ders “yapay zekâ harika” ya da “tehlikeli” demez. Ne zaman güvenileceğini ve nasıl denetleneceğini öğretir.
+
+</td>
+</tr>
+</table>
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
+## Yedi bölüm, tek hikâye
+
+Görsele tıklayınca ders o sahneden açılır.
+
+<table>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#6-1"><img src="yayin/gorsel/noron.jpg" alt="Temeller"></a></td>
+<td width="46%" valign="middle">
+
+### I · Temeller
+
+Seksen yıllık yolculuk, kural ile öğrenmenin farkı, sinir hücresi ve ondan esinlenen yapay nöron. Neden tek çizgi yetmez, neden nöronlar ağ olunca güçlenir?
+
+<sub>Sahne 1–14</sub>
+
+</td>
+</tr>
+<tr>
+<td width="46%" valign="middle">
+
+### II · Öğrenme
+
+Öğrenmek, hatayı küçülten yönde adım atmaktır. Adım boyu, ezber ile öğrenme arasındaki fark, yetersiz örnek ve %90 doğru görünen sistemin neden çoğu alarmda yanıldığı.
+
+<sub>Sahne 15–38</sub>
+
+</td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#16-1"><img src="yayin/gorsel/vadi.jpg" alt="Öğrenme"></a></td>
+</tr>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#48-1"><img src="yayin/gorsel/dikkat.jpg" alt="Dil modeli"></a></td>
+<td width="46%" valign="middle">
+
+### III · Dil modeli
+
+Metin parçalara, parçalar sayılara dönüşür. Sözcükler birbirine kulak verir, puanlar olasılık olur, cümle parça parça yazılır. Sonunda kara kutunun içi açılır.
+
+<sub>Sahne 39–69</sub>
+
+</td>
+</tr>
+<tr>
+<td width="46%" valign="middle">
+
+### IV · Riskler
+
+Akıcı ama yanlış cevap, belgenin içine gizlenmiş emir, taklit edilen ses, kimliği ele veren üç küçük bilgi, verideki haksızlık. Her riskin yanında ne yapılacağı da yazar.
+
+<sub>Sahne 70–86</sub>
+
+</td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#80-1"><img src="yayin/gorsel/risk.jpg" alt="Riskler"></a></td>
+</tr>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#88-1"><img src="yayin/gorsel/eller.jpg" alt="Model seçmek"></a></td>
+<td width="46%" valign="middle">
+
+### V · Model seçmek
+
+Önce işi tart, sonra modeli seç. Aynı işte kat kat değişen maliyet, puan tablosunu okumak, indirilebilir modeller ve yeni sürümü eski sınavla denemek.
+
+<sub>Sahne 87–101</sub>
+
+</td>
+</tr>
+<tr>
+<td width="46%" valign="middle">
+
+### VI · Araçları yönetmek
+
+Masaüstü uygulaması, IDE ve komut satırı, animasyonlu ekranlarla. Önce plan, sonra izin. Yazılı kural ile gerçek kilit arasındaki fark ve “yaptım” sözünün neden kanıt olmadığı.
+
+<sub>Sahne 102–142</sub>
+
+</td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#128-1"><img src="yayin/gorsel/kilit.jpg" alt="Araçları yönetmek"></a></td>
+</tr>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#163-1"><img src="yayin/gorsel/harita.jpg" alt="İş yerinde uygulama"></a></td>
+<td width="46%" valign="middle">
+
+### VII · İş yerinde uygulama
+
+Açık talepleri süzmek, tutmayan toplamı bulmak, cevabın sayfasını göstermek, taslağı yazdırıp imzayı insanda tutmak. Ders, on dakikada yapılacak bir görev ve bütün sahnelerin haritasıyla kapanır.
+
+<sub>Sahne 143–164</sub>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
+## Formüller gerçek sayılarla konuşur
+
+**Dikkat.** Model “çok” sözcüğünü işlerken en çok “bugün” sözcüğüne bakar: payı 0,43. [Sahneyi aç →](https://mustafaras.github.io/ai-literacy/?dil=tr#48-1)
+
+```math
+z=\sum_j a_j v_j,\qquad a=\mathrm{softmax}\!\left(\frac{q\cdot k_j}{\sqrt{8}}\right)=(0.20,\ 0.43,\ 0.12,\ 0.25)
+```
+
+**Seçim.** Küçük modelin sıradaki sözcük için “soğuk”a verdiği olasılık. [Sahneyi aç →](https://mustafaras.github.io/ai-literacy/?dil=tr#52-1)
+
+```math
+p_{k}=\frac{e^{s_k}}{\sum_j e^{s_j}}=\frac{1466}{3099}\approx 0.47
+```
+
+**Yanlış alarm.** Sistem %90 doğru, ama 117 alarmın yalnız 18’i gerçek. [Sahneyi aç →](https://mustafaras.github.io/ai-literacy/?dil=tr#33-1)
+
+```math
+P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
+```
+
+<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#52-1"><img src="yayin/gorsel/kara-kutu.jpg" alt="" width="100%"></a></p>
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
+## Üç tema
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr&tema=acik"><img src="yayin/gorsel/acik.jpg" alt="Açık · aydınlık salon için"></a><br><sub>Açık · aydınlık salon için</sub></td>
+<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr&tema=koyu"><img src="yayin/gorsel/paylasim-en.jpg" alt="Koyu · akşam ve ekran için"></a><br><sub>Koyu · akşam ve ekran için</sub></td>
+<td width="33%" align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr&tema=forge"><img src="yayin/gorsel/forge.jpg" alt="Zümrüt · derin yeşil"></a><br><sub>Zümrüt · derin yeşil</sub></td>
+</tr>
+</table>
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
+## Hemen başlayın
+
+- **[Tarayıcıda](https://mustafaras.github.io/ai-literacy/):** Adresi açın, yeter. Bir kez açılan sayfa internetsiz de çalışır.
+- **[İnternetsiz](https://github.com/mustafaras/ai-literacy/releases/latest):** Sürümler sayfasından tek dosyayı indirip Chrome ya da Edge ile açın. Sesli sürüm 106 MB, sessiz sürüm 6 MB.
+- **Uygulama olarak:** Chrome ya da Edge adres çubuğundaki “Yükle” simgesiyle kurulur.
+
+### Hazır ders yolları
+
+164 sahne tek oturum için uzundur. Yol seçince ileri ve geri tuşları yalnız o sahnelerde gezer.
+
+| Yol | Süre (tahmini) | İçerik |
+|---|---|---|
+| [**Herkes için**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=herkes) | 45 dk | Temel fikirler, riskler, ilk uygulama |
+| [**Yöneticiler için**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=yonetici) | 40 dk | Risk, maliyet, onay ve sorumluluk |
+| [**Araç dersi**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=arac) | 60 dk | Masaüstü, IDE ve komut satırı |
+| [**Bilim dersi**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=bilim) | 90 dk | Formüller ve bilim sayfaları açık |
+
+### Klavyeden yönetin
+
+| Tuş | İşlev | Tuş | İşlev |
+|:-:|---|:-:|---|
+| <kbd>→</kbd> <kbd>←</kbd> | İleri, geri | <kbd>N</kbd> | Sahne bul, yol seç |
+| <kbd>S</kbd> | Anlatıcı | <kbd>V</kbd> | Erkek ya da kadın ses |
+| <kbd>M</kbd> | Müzik ve efektler | <kbd>P</kbd> | Durdur, sürdür |
+| <kbd>B</kbd> | Bilim sayfaları | <kbd>T</kbd> | Tema |
+| <kbd>W</kbd> | Sunucu ekranı | <kbd>G</kbd> | Ara ve soru ekranı |
+| <kbd>F</kbd> | Tam ekran | <kbd>O</kbd> | Otomatik akış |
+
+Adresle de yönetilir: `?dil=en` dil, `?tema=koyu` tema, `?yol=herkes` yol, `#48-1` belirli sahne. Yavaş bilgisayarda `?az-hareket`, 3B açılmıyorsa `?2d` ekleyin.
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
+## Eğitmenler için
+
+- **Sunucu ekranı** (`W`): konuşma notu, sıradaki sahne ve kalan süre ikinci monitörde.
+- **Salona sorular:** her bölümde bir kez, sekiz saniye geri sayımlı üç seçenekli soru.
+- **Ders dosyaları:** [`ornek-dosyalar/`](ornek-dosyalar) klasöründe uydurma talepler, belgeler ve hazır istekler. [Hepsini ZIP olarak indir](https://mustafaras.github.io/ai-literacy/dosyalar/Kurs_dosyalari_TR.zip).
+- **Elde kalan kart:** [Üç alışkanlık](kart/kart.pdf), A5, yazdırılabilir.
+- **Ayrıntılı kılavuz:** [KILAVUZ.md](KILAVUZ.md).
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
+## İçindeki küçük model
+
+**Genesis Tiny Decoder** bu ders için sıfırdan eğitildi: 5.338 ayar, 26 parçalık sözlük, 2 katman, 2 dikkat başı ve 326 uydurma cümle. Büyük modellerle aynı işlemleri yapar, ama her sayısı tek tek gösterilebilecek kadar küçüktür. Sonuçları ayrı bir NumPy hesabıyla karşılaştırılarak sınanır.
+
+<p align="center"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#43-1"><img src="yayin/gorsel/adres.jpg" alt="" width="100%"></a></p>
+
+## Nasıl yapıldı?
+
+```mermaid
+flowchart LR
+  A["İçerik<br/>164 sahne"] --> D["Sahneler<br/>5.338 taş"]
+  B["Hesap<br/>küçük model"] --> D
+  C["Harita ve anatomi<br/>gerçek veri"] --> D
+  D --> E["Üç dil"] --> F["Tek HTML dosyası"]
+  F --> G["Site"]
+  F --> H["İnternetsiz sürüm"]
+  classDef k fill:#0b0c10,stroke:#e0885a,color:#f3f1ea
+  classDef m fill:#0b0c10,stroke:#7fb8c9,color:#f3f1ea
+  class A,B,C,D k
+  class E,F,G,H m
+```
+
+TypeScript, Three.js, KaTeX ve Vite. Çatı kütüphanesi, takip kodu ve sunucu yoktur. Müzik ve efektler tarayıcıda canlı bestelenir.
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
+## Geliştirmek
+
+Node 22 ya da üstü gerekir.
+
+```bash
+npm ci
+npm run dev                  # geliştirme sunucusu
+npm test                     # hesap, içerik ve çeviri testleri
+npm run build                # tek dosyalık sunum: dist/index.html
+npm run site                 # yayın klasörü: _site/
+node tools/site_dene.mjs     # siteyi tarayıcıda dener
+node tools/paketle.mjs       # iki sesli internetsiz dosya
+```
+
+`main` dalına giden her değişiklik test edilir, derlenir, tarayıcıda denenir ve yayınlanır. Bir adım başarısız olursa eski sürüm yayında kalır.
+
+<details>
+<summary><b>Klasör haritası</b></summary>
 
 | | |
 |---|---|
-| ![Neuron](yayin/gorsel/noron.jpg) | ![Gradient descent](yayin/gorsel/vadi.jpg) |
-| ![Attention](yayin/gorsel/dikkat.jpg) | ![Inside a transformer](yayin/gorsel/kara-kutu.jpg) |
+| `src/icerik/, src/sira.ts` | sahnelerin metni ve sırası |
+| `src/scenes/, src/engine.ts` | 3B sahneler ve çizim motoru |
+| `src/calc.ts, src/data/` | hesaplar, küçük model, harita |
+| `src/dil/ceviri.json` | üç dilin sözlüğü |
+| `anlati/, src/ses/` | anlatıcı metni ve sesleri |
+| `tests/` | otomatik testler |
+| `tools/` | ses, harita, denetim ve yayın araçları |
+| `kaynak/` | kaynak listesi ve üçüncü taraf lisansları |
 
-## Kullanım
-- `→` `←` ilerler ve geri gider. `S` anlatıcı, `V` anlatıcı sesi, `M` müzik, `N` ders yolları ve sahne arama, `W` sunucu ekranı, `B` bilim sayfaları.
-- Hazır yol: [`?yol=herkes`](https://mustafaras.github.io/ai-literacy/?yol=herkes). Tema: `?tema=acik`, `koyu` ya da `forge`.
-- Sayfa bir kez açıldıktan sonra internetsiz de açılır; anlatıcı sesinin yalnız dinlenen bölümleri saklanır.
-- Kılavuz: [Türkçe](KILAVUZ.md) · [English](GUIDE.md) · [Deutsch](LEITFADEN.md). Ders dosyaları: [`ornek-dosyalar/`](ornek-dosyalar), [`sample-files/`](sample-files), [`beispieldateien/`](beispieldateien).
+**Öteki araçlar**
 
-## Yayın
-`main` dalına giden her değişiklikte `.github/workflows/yayin.yml` testleri çalıştırır, siteyi derler, tarayıcıda dener ve GitHub Pages'e koyar. Bir adım başarısızsa eski sürüm yayında kalır. `v1.0.0` gibi bir etiket gönderilince `surum.yml` internetsiz tek dosyayı sürüm sayfasına ekler.
+| Komut | İşi |
+|---|---|
+| `node tools/belge.mjs` | `kaynak/MANIFEST.md`, kapsam envanteri ve kılavuzdaki tablolar |
+| `node tools/denetle.mjs` | bütün adımlarda yazı çakışması, çevrimdışı ve az hareket denetimi |
+| `node tools/dil.mjs en` | çevrilmemiş metinler (`en` ya da `de`) |
+| `node tools/kadraj.mjs` | kamerayı yeniden ölçer; ardından yeniden derleyin |
+| `node tools/gecis.mjs`, `node tools/olc.mjs` | geçiş ve kare süresi |
+| `node tools/baglanti.mjs` | kaynak bağlantıları |
+| `node tools/canli.mjs <adres>` | yayındaki sayfa: sesler, diller, indirmeler |
+| `python tools/egitim_izi.py` | küçük modeli yeniden eğitir |
+| `python tools/anatomi.py` | anatomi verisini yeniden kurar |
+| `python yayin/readme.py` | README'deki rakam şeridi ve ayraç |
 
-## Yeniden üretmek
-Node 22+ gerekir.
-```
-npm ci
-npm test                       # hesap, kapsam ve içerik testleri
-npm run build                  # dist/index.html, tek dosya
-node tools/paketle.mjs           # dist/anlaticili.html: iki anlatıcı sesi gömülü tek dosya (yalnız erkek için: paketle.mjs erkek). Sitede ses/<erkek|kadin>/ istenince iner
-node tools/belge.mjs           # kaynak/MANIFEST.md ve kapsam envanteri
-node tools/denetle.mjs         # bütün evrelerde çakışma, çevrimdışı ve düşük hareket
-node tools/dil.mjs en           # çevrilmemiş metinler (en ya da de)
-node tools/kadraj.mjs          # kamerayı yeniden ölçer; ardından yeniden derleyin
-node tools/gecis.mjs           # geçişte çökme ve okunma süresi
-node tools/olc.mjs             # kare süresi
-node tools/baglanti.mjs        # kaynak bağlantıları (internet ister)
-npm run site                   # _site/: yayın klasörü
-node tools/site_dene.mjs       # yayın klasörünü tarayıcıda dener: diller, ses, indirmeler, çevrimdışı
-node tools/canli.mjs <adres>    # yayındaki sayfa: sesler, diller, indirmeler
-python tools/egitim_izi.py     # modeli yeniden eğitir, ara ağırlıkları ve gradyanı yazar
-python tools/anatomi.py        # anatomi verisini yeniden kurar
-```
-Tarayıcı araçları Windows'ta yüklü Google Chrome'u, başka yerde `CHROMIUM` değişkenindeki tarayıcıyı kullanır (`tools/tarayici.mjs`). `TEMA=koyu` ile tema seçilir.
+Tarayıcı araçları Windows'ta yüklü Chrome'u, başka yerde `CHROMIUM` değişkenindeki tarayıcıyı kullanır.
 
-## Yapı
-- `src/sira.ts`: sahne sırası. `src/icerik/`, `src/content.ts`: içerik manifestosu.
-- `src/calc.ts`, `src/deney.ts`, `src/data/`: bütün hesaplar. Sahneler sayı uydurmaz, buradan alır.
-- `src/theme.ts`: üç tema; renk, malzeme ve ışık tek tablodadır. `src/scenes/parca/`: terazi, çit, tabela gibi gerçek modeller.
-- `src/yol.ts`: hazır ders yolları (`?yol=herkes`) ve sahne arama. `src/kisaltma.ts`: kısaltmaların uzun hâlleri, üç dilde.
-- `src/ses.ts`: anlatıcı; metin `anlati/`, üretim `tools/ses_uret.py` ve `tools/ses_hizala.py`. `src/sunucu.ts`: sunucu ekranı.
-- `src/dil.ts`, `src/dil/ceviri.json`: İngilizce ve Almanca metinler.
-- `src/ekran.ts`: animasyonlu uygulama ekranları; komut ve kip adları yalnız burada durur. `src/arac-hesap.ts`: model seçimi hesapları.
-- `src/yeni-hesap.ts`: 38 yeni sahnenin hesapları. `src/kabartma.ts`: yaşayan zemin. `src/post.ts`: mozaik geçiş.
-- `src/iz.ts`: yalnız harekette görünen 26.690 iz tanesi; duran sahnede sayılan taş yine 5.338'dir.
-- `src/tiles.ts`: sunum boyunca yok edilmeyen 5.338 taş. `src/scenes/`: sahne mekanizmaları.
-- `kaynak/`: manifest, kapsam, lisanslar. `ornek-dosyalar/`, `sample-files/`, `beispieldateien/`: üç dilde uygulama dosyaları.
+</details>
 
-## Veri ve lisans
-- Kapaktaki şehir: Barselona’dan 5.338 gerçek bina, çevrede 10.218 bina daha. Overture Maps, © OpenStreetMap katkıcıları, Microsoft, IGN España; ODbL 1.0 (`kaynak/lisans/harita-verisi.txt`, `tools/harita/`).
-- Ses: piyano Salamander (Alexander Holm), çello ve arp tonejs-instruments; CC BY 3.0. Anlatıcı sesleri yapaydır: erkek Trendyol-TTS (MIT, VoxCPM2 tabanlı), kadın EMA Lightning (Apache 2.0). Ayrıntı: `kaynak/lisans/ses-kaynaklari.txt`.
-- Nöron: Allen Institute, hücre 508378649. Lisansı **ticari olmayan kullanım** koşulludur (`kaynak/lisans`).
-- Beyin yüzeyi: FreeSurfer fsaverage5.
-- Dil modeli: Genesis Tiny Decoder, 5.338 parametre, 326 kurgu cümle.
-- Bütçe verisi gerçektir (Altındağ Belediyesi 2025 Faaliyet Raporu, s. 59). Talep, başvuru, önyargı ve onay kayıtları kurgudur.
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
-## Telif
-© 2026 Mustafa Raşit Şahin. Bu depoda açık kaynak lisansı yoktur; kod ve içeriğin yeniden kullanımı için izin gerekir. Yukarıdaki üçüncü taraf verileri, sesleri ve yazı tipleri kendi lisanslarına bağlıdır (`kaynak/lisans/`).
+## Açıkça söyleyelim
+
+- Anlatıcı yalnız Türkçedir ve iki ses de yapay zekâ ile üretilmiştir.
+- Örnek model çok küçüktür; ilkeyi gösterir, bugünün büyük modellerinin yeteneğini göstermez.
+- Araç ekranları canlandırmadır. Fiyatlar ve özellikler 27.12.2026 tarihlidir, zamanla eskir.
+- Bütçe örneği gerçek bir faaliyet raporundandır; talepler, başvurular ve kişiler kurgudur.
+- Chrome ve Edge önerilir. Safari, Firefox ve gerçek telefonlarda henüz kapsamlı denenmedi.
+
+## Lisans
+
+Bu projenin kendi kodu ve ders içeriği [MIT lisansı](LICENSE) ile açıktır: telif notunu koruyarak kullanabilir, değiştirebilir ve paylaşabilirsiniz. İçindeki üçüncü taraf malzemesi MIT kapsamında **değildir**, kendi koşullarını korur:
+
+| Malzeme | Kaynak | Koşul |
+|---|---|---|
+| Sinir hücresi | Allen Institute, 508378649 | [**ticari olmayan kullanım**](kaynak/lisans/allen-license.txt) |
+| Beyin yüzeyi | FreeSurfer fsaverage5 | [FreeSurfer](kaynak/lisans/freesurfer-license.txt) |
+| Barselona haritası | Overture Maps, © OpenStreetMap contributors, Microsoft, IGN España | [ODbL 1.0, CC BY 4.0](kaynak/lisans/harita-verisi.txt) |
+| Piyano, çello, arp | Alexander Holm, Nicholaus Brosowsky | [CC BY 3.0](kaynak/lisans/ses-kaynaklari.txt) |
+| Anlatıcı sesleri | Trendyol-TTS, EMA Lightning | [MIT, Apache 2.0; model notlarına bakın](kaynak/lisans/ses-kaynaklari.txt) |
+| Yazı tipleri | Instrument Serif, Instrument Sans, JetBrains Mono | [SIL OFL 1.1](kaynak/lisans/) |
+
+> [!IMPORTANT]
+> Projeyi ücretli bir üründe kullanacaksanız sinir hücresi verisini çıkarın ya da Allen Institute’tan izin alın.
+
+## Atıf ve katkı
+
+Derste ya da yayında kullanırsanız sağ üstteki **Cite this repository** düğmesi hazır atıf verir. Hata, çeviri düzeltmesi ya da öneri için [kayıt açın](https://github.com/mustafaras/ai-literacy/issues).
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
+<div align="center">
+
+*Açık sor. Araçla hesapla. Kaynağından doğrula.*
+
+[**Dersi aç →**](https://mustafaras.github.io/ai-literacy/)
+
+<sub>© 2026 Mustafa Raşit Şahin · [mustafaras.github.io](https://mustafaras.github.io/)</sub>
+
+</div>

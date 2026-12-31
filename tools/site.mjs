@@ -12,7 +12,7 @@ const bas=(d,u)=>{const x=DIL[d],g=`${SITE}gorsel/paylasim-${d==="tr"?"tr":"en"}
 rmSync(S,{recursive:true,force:true});for(const k of ['ses','dosyalar','gorsel','lisans','en','de'])mkdirSync(S+k,{recursive:true});
 
 // Ana sayfa
-const ders={'@context':'https://schema.org','@type':'Course',name:DIL.tr.ad,alternateName:[DIL.en.ad,DIL.de.ad],description:DIL.tr.a,url:SITE,inLanguage:['tr','en','de'],isAccessibleForFree:true,educationalLevel:'Beginner',image:SITE+'gorsel/paylasim-tr.jpg',author:{'@type':'Person',name:'Mustafa Raşit Şahin',url:'https://mustafaras.github.io/'},provider:{'@type':'Person',name:'Mustafa Raşit Şahin',url:'https://mustafaras.github.io/'}};
+const ders={'@context':'https://schema.org','@type':'Course',name:DIL.tr.ad,alternateName:[DIL.en.ad,DIL.de.ad],description:DIL.tr.a,url:SITE,inLanguage:['tr','en','de'],isAccessibleForFree:true,license:'https://opensource.org/license/mit',educationalLevel:'Beginner',image:SITE+'gorsel/paylasim-tr.jpg',author:{'@type':'Person',name:'Mustafa Raşit Şahin',url:'https://mustafaras.github.io/'},provider:{'@type':'Person',name:'Mustafa Raşit Şahin',url:'https://mustafaras.github.io/'}};
 const h=oku('dist/index.html'),i=h.indexOf('</title>')+8,j=h.lastIndexOf('</body>');if(i<8||j<0)throw Error('dist/index.html beklenen biçimde değil');
 yaz('index.html',h.slice(0,i)+bas('tr',SITE)+`<script type="application/ld+json">${JSON.stringify(ders)}</script>`+h.slice(i,j)+`<script>if('serviceWorker'in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>`+h.slice(j));
 
@@ -20,7 +20,7 @@ yaz('index.html',h.slice(0,i)+bas('tr',SITE)+`<script type="application/ld+json"
 for(const d of ['en','de'])yaz(d+'/index.html',`<!DOCTYPE html><html lang="${d}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${DIL[d].t}</title>${bas(d,`${SITE}${d}/`)}<script>{const q=new URLSearchParams(location.search);q.set('dil','${d}');location.replace('../?'+q+location.hash)}</script><style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;background:#0b0c10;color:#f3f1ea;font:22px Georgia,serif}a{color:#e0a070}</style></head><body><h1>${DIL[d].ad}</h1><a href="../?dil=${d}">${DIL[d].ac}</a></body></html>`);
 
 // Kartlar, sesler, görseller, lisanslar
-cpSync('kart',S+'kart',{recursive:true});cpSync('src/ses',S+'ses',{recursive:true});cpSync('yayin/gorsel',S+'gorsel',{recursive:true});cpSync('kaynak/lisans',S+'lisans',{recursive:true});
+cpSync('kart',S+'kart',{recursive:true});cpSync('src/ses',S+'ses',{recursive:true});for(const f of readdirSync('yayin/gorsel').filter(f=>/^(paylasim|simge)/.test(f)))cpSync('yayin/gorsel/'+f,S+'gorsel/'+f);cpSync('LICENSE',S+'lisans/LICENSE.txt');cpSync('kaynak/lisans',S+'lisans',{recursive:true});
 
 // Ders dosyaları
 for(const [ad,k,kil,kart,kartAd] of [['Kurs_dosyalari_TR','ornek-dosyalar','KILAVUZ.md','kart/kart.pdf','uc-aliskanlik-karti.pdf'],['Course_files_EN','sample-files','GUIDE.md','kart/en/kart.pdf','three-habits-card.pdf'],['Kursdateien_DE','beispieldateien','LEITFADEN.md','kart/de/kart.pdf','karte-drei-gewohnheiten.pdf']]){const g=join(tmpdir(),`site-${process.pid}-${ad}`);mkdirSync(g);cpSync(k,join(g,k),{recursive:true});cpSync(kil,join(g,kil));cpSync(kart,join(g,kartAd));execFileSync('zip',['-qrX',`${process.cwd()}/${S}dosyalar/${ad}.zip`,'.'],{cwd:g});rmSync(g,{recursive:true})}

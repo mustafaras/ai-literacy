@@ -1,6 +1,6 @@
 // Elde kalan kart: kart/ (tr), kart/en, kart/de → sayfa, A5 PDF ve karekod (src/data/karekod.json). Karekod: npm pack qrcode-generator (MIT)
 // Kullanım: node tools/kart.cjs <qrcode-generator yolu>
-const q=require(process.argv[2]),fs=require('fs');const U='https://mustafaras.github.io/yapay-zeka/kart/';
+const q=require(process.argv[2]),fs=require('fs');const U='https://mustafaras.github.io/ai-literacy/kart/';
 const kod=u=>{const c=q(0,'M');c.addData(u);c.make();const n=c.getModuleCount();let d='';for(let r=0;r<n;r++)for(let k=0;k<n;k++)if(c.isDark(r,k)){let w=1;while(k+w<n&&c.isDark(r,k+w))w++;d+=`M${k} ${r}h${w}v1h-${w}z`;k+=w-1}return [n,d]};
 const R='/home/user/genesis-yapay-zeka-okuryazarligi/';const O={};for(const d of ['tr','en','de'])O[d]=kod(U+(d==='tr'?'':d+'/'));fs.writeFileSync(R+'src/data/karekod.json',JSON.stringify(O)+'\n');
 const T={
