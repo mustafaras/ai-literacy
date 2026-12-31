@@ -1,7 +1,7 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
 import * as Y from '../src/yeni-hesap.ts';import {LESSONS as L,SIRA,BOLUM} from '../src/sira.ts';
 const says=(id:string)=>L.find(l=>l.id===id)!.say.join(' ');
-test('164 sahne, yedi bölüm; eşleme isteyen sahneler komşu',()=>{assert.equal(SIRA.length,164);assert.equal(new Set(SIRA).size,164);for(const b of BOLUM)assert.ok(SIRA.includes(b.ilk));for(const [a,b] of [['noron','yapay-noron'],['temsil','sinama'],['terminal','izin']])assert.equal(SIRA.indexOf(b)-SIRA.indexOf(a),1)});
+test('181 sahne, sekiz bölüm; eşleme isteyen sahneler komşu',()=>{assert.equal(SIRA.length,181);assert.equal(new Set(SIRA).size,181);for(const b of BOLUM)assert.ok(SIRA.includes(b.ilk));for(const [a,b] of [['noron','yapay-noron'],['temsil','sinama'],['terminal','izin']])assert.equal(SIRA.indexOf(b)-SIRA.indexOf(a),1)});
 test('XOR: tek doğru en çok 3 köşe; iki kıvrım dördünü bilir',()=>{assert.equal(Y.XOR.en,3);Y.XOR.P.forEach((p,i)=>assert.equal(Y.XOR.f(p[0],p[1]),Y.XOR.y[i]))});
 test('piksel ve evrişim: 256 değer 0–255; harita bağımsız yeniden hesaplandı',()=>{assert.equal(Y.PIKSEL.a.length,256);assert.ok(Y.PIKSEL.a.every(v=>v>=0&&v<=255));const {a,K,C}=Y.PIKSEL;for(const [r,c] of [[0,0],[7,5],[13,13]]){let s=0;for(let i=0;i<3;i++)for(let j=0;j<3;j++)s+=K[i*3+j]*a[(r+i)*16+c+j];assert.equal(C[r*14+c],s)}});
 test('veri bölme, bayt ve koşut hesap toplamları',()=>{assert.equal(Y.BOLME.egitim+Y.BOLME.dogrulama+Y.BOLME.sinav,5338);assert.equal(Y.BAYT.reduce((s,c)=>s+c.b.length,0),Buffer.byteLength('çağrı','utf8'));assert.equal(Y.PARALEL.tur,84)});

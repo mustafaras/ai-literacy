@@ -20,7 +20,7 @@ export const temaUygula=(a:TemaAd)=>{temaAd=a;TEMA=TEMALAR[a];boya();for(const f
 /** Temayla birlikte yerinde yenilenen sabit renk. */
 export const canli=(f:()=>RGB):RGB=>{const o:RGB=[0,0,0];temada(()=>{const v=f();o[0]=v[0];o[1]=v[1];o[2]=v[2]});return o};
 /** Dolgu ışığı: bölümler arasında yalnız sezilecek kadar değişen soğuk beyaz */
-export const IKLIM=['#d8e4f0','#d8e4f0','#d3e6ee','#e3e2ec','#dcdff2','#d3e4f2','#d8eae6'].map(c);
+export const IKLIM=['#d8e4f0','#d8e4f0','#d3e6ee','#e3e2ec','#dcdff2','#e6e2da','#d3e4f2','#d8eae6'].map(c);
 export type RGB=[number,number,number];
 export const mix=(a:Color,b:Color,t:number):RGB=>[a.r+(b.r-a.r)*t,a.g+(b.g-a.g)*t,a.b+(b.b-a.b)*t];
 /** kemik → kum → bakır / kemik → adaçayı → petrol: ara tonlar pembeleşmez */

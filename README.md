@@ -65,7 +65,7 @@ Ders “yapay zekâ harika” ya da “tehlikeli” demez. Ne zaman güvenilece�
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
-## Yedi bölüm, tek hikâye
+## Sekiz bölüm, tek hikâye
 
 Görsele tıklayınca ders o sahneden açılır.
 
@@ -133,26 +133,38 @@ Akıcı ama yanlış cevap, belgenin içine gizlenmiş emir, taklit edilen ses, 
 <tr>
 <td width="46%" valign="middle">
 
-### VI · Araçları yönetmek
+### VI · Kurulum ve fiyatlar
+
+Claude, ChatGPT, Gemini ve Copilot: hangi uygulama nereden iner, nasıl kurulur, ayda ne kadar tutar? Sohbet, VS Code ve komut satırı ekranlarıyla adım adım; sonunda işinize yeten en küçük paket.
+
+<sub>Sahne 102–118</sub>
+
+</td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#112-1"><img src="yayin/gorsel/paket.jpg" alt="Kurulum ve fiyatlar"></a></td>
+</tr>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#145-1"><img src="yayin/gorsel/kilit.jpg" alt="Araçları yönetmek"></a></td>
+<td width="46%" valign="middle">
+
+### VII · Araçları yönetmek
 
 Masaüstü uygulaması, IDE ve komut satırı, animasyonlu ekranlarla. Önce plan, sonra izin. Yazılı kural ile gerçek kilit arasındaki fark ve “yaptım” sözünün neden kanıt olmadığı.
 
-<sub>Sahne 102–142</sub>
+<sub>Sahne 119–159</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#128-1"><img src="yayin/gorsel/kilit.jpg" alt="Araçları yönetmek"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#163-1"><img src="yayin/gorsel/harita.jpg" alt="İş yerinde uygulama"></a></td>
 <td width="46%" valign="middle">
 
-### VII · İş yerinde uygulama
+### VIII · İş yerinde uygulama
 
 Açık talepleri süzmek, tutmayan toplamı bulmak, cevabın sayfasını göstermek, taslağı yazdırıp imzayı insanda tutmak. Ders, on dakikada yapılacak bir görev ve bütün sahnelerin haritasıyla kapanır.
 
-<sub>Sahne 143–164</sub>
+<sub>Sahne 160–181</sub>
 
 </td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#180-1"><img src="yayin/gorsel/harita.jpg" alt="İş yerinde uygulama"></a></td>
 </tr>
 </table>
 
@@ -182,6 +194,25 @@ P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
+## Neyi indireceğim, ne ödeyeceğim?
+
+Fiyatlar 31.12.2026’da resmî sayfalardan okundu; ABD doları, vergi hariç, kişi başına ay. Değişebilir: satın almadan önce bağlantıdan bakın.
+
+| | Sohbet ve masaüstü | IDE | Komut satırı | Bireysel | Ekip koltuğu |
+|---|---|---|---|---|---|
+| **Anthropic** | [Claude](https://claude.com/download) | [Claude Code](https://code.claude.com/docs/en/vs-code) | `claude` | [$0 · 20 · 100 · 200](https://claude.com/pricing) | $20–25 |
+| **OpenAI** | [ChatGPT](https://chatgpt.com/download/) | [Codex](https://learn.chatgpt.com/docs/codex/ide) | `codex` | [$0 · 8 · 20 · 100+](https://learn.chatgpt.com/docs/pricing) | $20–25 |
+| **Google** | [Gemini](https://gemini.google/subscriptions/) | [Antigravity](https://antigravity.google/download) | `agy` | [$0 · 4.99 · 19.99 · 99.99+](https://gemini.google/subscriptions/) | $20–25 |
+| **GitHub** | [Copilot](https://github.com/features/copilot/plans) | GitHub Copilot | `copilot` | [$0 · 10 · 39 · 100](https://github.com/features/copilot/plans) | $19 |
+
+<table>
+<tr>
+<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#103-1"><img src="yayin/gorsel/sohbetler.jpg" alt=""></a></td><td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#115-1"><img src="yayin/gorsel/merdiven.jpg" alt=""></a></td>
+</tr>
+</table>
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
 ## Üç tema
 
 <table>
@@ -202,10 +233,11 @@ P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
 
 ### Hazır ders yolları
 
-164 sahne tek oturum için uzundur. Yol seçince ileri ve geri tuşları yalnız o sahnelerde gezer.
+181 sahne tek oturum için uzundur. Yol seçince ileri ve geri tuşları yalnız o sahnelerde gezer.
 
 | Yol | Süre (tahmini) | İçerik |
 |---|---|---|
+| [**Kurulum ve fiyat**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=kurulum) | 30 dk | İndirme, kurulum, paket seçimi |
 | [**Herkes için**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=herkes) | 45 dk | Temel fikirler, riskler, ilk uygulama |
 | [**Yöneticiler için**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=yonetici) | 40 dk | Risk, maliyet, onay ve sorumluluk |
 | [**Araç dersi**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=arac) | 60 dk | Masaüstü, IDE ve komut satırı |
@@ -246,7 +278,7 @@ Adresle de yönetilir: `?dil=en` dil, `?tema=koyu` tema, `?yol=herkes` yol, `#48
 
 ```mermaid
 flowchart LR
-  A["İçerik<br/>164 sahne"] --> D["Sahneler<br/>5.338 taş"]
+  A["İçerik<br/>181 sahne"] --> D["Sahneler<br/>5.338 taş"]
   B["Hesap<br/>küçük model"] --> D
   C["Harita ve anatomi<br/>gerçek veri"] --> D
   D --> E["Üç dil"] --> F["Tek HTML dosyası"]
@@ -317,7 +349,7 @@ Tarayıcı araçları Windows'ta yüklü Chrome'u, başka yerde `CHROMIUM` deği
 
 - Anlatıcı yalnız Türkçedir ve iki ses de yapay zekâ ile üretilmiştir.
 - Örnek model çok küçüktür; ilkeyi gösterir, bugünün büyük modellerinin yeteneğini göstermez.
-- Araç ekranları canlandırmadır. Fiyatlar ve özellikler 27.12.2026 tarihlidir, zamanla eskir.
+- Araç ekranları canlandırmadır. Paket fiyatları 31.12.2026, model fiyatları 27.12.2026 tarihlidir, zamanla eskir.
 - Bütçe örneği gerçek bir faaliyet raporundandır; talepler, başvurular ve kişiler kurgudur.
 - Chrome ve Edge önerilir. Safari, Firefox ve gerçek telefonlarda henüz kapsamlı denenmedi.
 

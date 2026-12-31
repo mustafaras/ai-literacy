@@ -10,9 +10,9 @@ def yazi(s,x,y,b,renk,tur='Regular',orta=True):
         g=c[ord(h)];p=SVGPathPen(gs);gs[g].draw(p);d.append(f'<path transform="translate({w})" d="{p.getCommands()}"/>');w+=gs[g].width
     x0=x-w*o/2 if orta else x
     return f'<g fill="{renk}" transform="translate({x0:.1f} {y}) scale({o:.5f} {-o:.5f})">{"".join(d)}</g>'
-S={'tr':[('164','etkileşimli sahne'),('5.338','gerçek model ayarı'),('77 dk','sesli anlatım'),('3','dil'),('0','kurulum')],
-   'en':[('164','interactive scenes'),('5,338','real model parameters'),('77 min','narration (Turkish)'),('3','languages'),('0','things to install')],
-   'de':[('164','interaktive Szenen'),('5.338','echte Modellparameter'),('77 min','Erzählung (Türkisch)'),('3','Sprachen'),('0','Installationen')]}
+S={'tr':[('181','etkileşimli sahne'),('5.338','gerçek model ayarı'),('85 dk','sesli anlatım'),('3','dil'),('0','kurulum')],
+   'en':[('181','interactive scenes'),('5,338','real model parameters'),('85 min','narration (Turkish)'),('3','languages'),('0','things to install')],
+   'de':[('181','interaktive Szenen'),('5.338','echte Modellparameter'),('85 min','Erzählung (Türkisch)'),('3','Sprachen'),('0','Installationen')]}
 for d,L in S.items():
     g=''.join(yazi(a,120+i*240,92,68,'#e0885a' if i%2==0 else '#7fb8c9')+yazi(b,120+i*240,132,23,'#b9b5aa','Italic')+(f'<path d="M{i*240} 44v90" stroke="#33353c"/>' if i else '') for i,(a,b) in enumerate(L))
     (G/f'rakamlar-{d}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" role="img" aria-label="{" · ".join(a+" "+b for a,b in L)}"><rect width="1200" height="176" rx="10" fill="#0b0c10"/><path d="M16 30V16h14M1170 16h14v14M16 146v14h14M1170 160h14v-14" fill="none" stroke="#565862"/>{g}</svg>\n',encoding='utf8')

@@ -65,7 +65,7 @@ The course calls AI neither wonderful nor dangerous. It teaches when to trust it
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
-## Seven chapters, one story
+## Eight chapters, one story
 
 Click an image to open the course at that scene.
 
@@ -133,26 +133,38 @@ Weigh the task first, then choose the model. Costs that differ many times over f
 <tr>
 <td width="46%" valign="middle">
 
-### VI · Managing tools
+### VI · Setup and prices
+
+Claude, ChatGPT, Gemini and Copilot: which app to download, how to install it and what it costs a month. Step by step with chat, VS Code and command-line screens, ending with the smallest plan that is enough for you.
+
+<sub>Scenes 102–118</sub>
+
+</td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#112-1"><img src="yayin/gorsel/paket.jpg" alt="Setup and prices"></a></td>
+</tr>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#145-1"><img src="yayin/gorsel/kilit.jpg" alt="Managing tools"></a></td>
+<td width="46%" valign="middle">
+
+### VII · Managing tools
 
 Desktop app, IDE and command line, shown on animated screens. Plan first, permission second. The difference between a written rule and a real lock, and why “done” is not evidence.
 
-<sub>Scenes 102–142</sub>
+<sub>Scenes 119–159</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#128-1"><img src="yayin/gorsel/kilit.jpg" alt="Managing tools"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#163-1"><img src="yayin/gorsel/harita.jpg" alt="At work"></a></td>
 <td width="46%" valign="middle">
 
-### VII · At work
+### VIII · At work
 
 Filtering open requests, finding the total that does not add up, pointing to the page of the answer, letting the model draft while a person signs. The course closes with a ten-minute task and a map of every scene.
 
-<sub>Scenes 143–164</sub>
+<sub>Scenes 160–181</sub>
 
 </td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#180-1"><img src="yayin/gorsel/harita.jpg" alt="At work"></a></td>
 </tr>
 </table>
 
@@ -182,6 +194,25 @@ P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
+## What do I download, and what do I pay?
+
+Prices were read from the official pages on 31 December 2026: US dollars, without tax, per person a month. They can change, so check the link before buying.
+
+| | Chat and desktop | IDE | Command line | Personal | Team seat |
+|---|---|---|---|---|---|
+| **Anthropic** | [Claude](https://claude.com/download) | [Claude Code](https://code.claude.com/docs/en/vs-code) | `claude` | [$0 · 20 · 100 · 200](https://claude.com/pricing) | $20–25 |
+| **OpenAI** | [ChatGPT](https://chatgpt.com/download/) | [Codex](https://learn.chatgpt.com/docs/codex/ide) | `codex` | [$0 · 8 · 20 · 100+](https://learn.chatgpt.com/docs/pricing) | $20–25 |
+| **Google** | [Gemini](https://gemini.google/subscriptions/) | [Antigravity](https://antigravity.google/download) | `agy` | [$0 · 4.99 · 19.99 · 99.99+](https://gemini.google/subscriptions/) | $20–25 |
+| **GitHub** | [Copilot](https://github.com/features/copilot/plans) | GitHub Copilot | `copilot` | [$0 · 10 · 39 · 100](https://github.com/features/copilot/plans) | $19 |
+
+<table>
+<tr>
+<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#103-1"><img src="yayin/gorsel/sohbetler.jpg" alt=""></a></td><td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#115-1"><img src="yayin/gorsel/merdiven.jpg" alt=""></a></td>
+</tr>
+</table>
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
 ## Three themes
 
 <table>
@@ -202,10 +233,11 @@ P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
 
 ### Ready-made paths
 
-164 scenes are too many for one sitting. Pick a path and the arrow keys visit only its scenes.
+181 scenes are too many for one sitting. Pick a path and the arrow keys visit only its scenes.
 
 | Path | Time (estimate) | Content |
 |---|---|---|
+| [**Setup and prices**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=kurulum) | 30 min | Download, setup, choosing a plan |
 | [**For everyone**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=herkes) | 45 min | Core ideas, risks, first practice |
 | [**For managers**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=yonetici) | 40 min | Risk, cost, approval and responsibility |
 | [**Tools**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=arac) | 60 min | Desktop, IDE and command line |
@@ -246,7 +278,7 @@ The address works too: `?dil=en` language, `?tema=koyu` dark theme, `?yol=herkes
 
 ```mermaid
 flowchart LR
-  A["Content<br/>164 scenes"] --> D["Scenes<br/>5,338 stones"]
+  A["Content<br/>181 scenes"] --> D["Scenes<br/>5,338 stones"]
   B["Calculations<br/>small model"] --> D
   C["Map and anatomy<br/>real data"] --> D
   D --> E["Three languages"] --> F["One HTML file"]
@@ -300,7 +332,7 @@ Every change on `main` is tested, built, tried in a browser and published. If a 
 
 - Narration is in Turkish only, and both voices are AI-generated.
 - The example model is tiny. It shows the principle, not what today’s large models can do.
-- Tool screens are re-enactments. Prices and features are as of 27 December 2026 and will age.
+- Tool screens are re-enactments. Plan prices are as of 31 December 2026, model prices as of 27 December; both will age.
 - The budget example comes from a real annual report; requests, applications and people are fictional.
 - Chrome and Edge are recommended. Safari, Firefox and real phones have not been tested thoroughly yet.
 

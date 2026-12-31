@@ -49,7 +49,7 @@ Sağ üstteki **TR · EN · DE** düğmeleri dili değiştirir; sayfa aynı sahn
 - Bu kılavuzun İngilizcesi `GUIDE.md`, Almancası `LEITFADEN.md`.
 
 ## Anlatıcı
-Alttaki **Anlatıcı** düğmesi ya da `S` tuşu bütün dersi seslendirir: 164 sahne, yaklaşık 77 dakika konuşma. Sahneler sözle birlikte ilerler; bilim sayfaları atlanır.
+Alttaki **Anlatıcı** düğmesi ya da `S` tuşu bütün dersi seslendirir: 181 sahne, yaklaşık 85 dakika konuşma. Sahneler sözle birlikte ilerler; bilim sayfaları atlanır.
 
 - **Ses seçimi:** Yanındaki “Erkek ses” düğmesine basın ya da `V` tuşunu kullanın; kadın sese geçer. Erkek ses varsayılandır, seçiminiz hatırlanır. İki ses de yapay zekâ ile üretilmiştir; dinleyicilere söyleyin.
 - Ders yolu seçiliyse anlatıcı yalnız o yolun sahnelerini okur.
@@ -65,10 +65,10 @@ Alttaki **Anlatıcı** düğmesi ya da `S` tuşu bütün dersi seslendirir: 164 
 - Oklar ve `P` o pencerede de çalışır. Pencere açılmazsa tarayıcıda açılır pencereye izin verin.
 
 ## Dinleyiciye sorular
-Her bölümde bir kez sahne durur ve salona üç seçenekli bir soru sorulur (8, 33, 48, 83, 92, 116 ve 159. sahneler). Sekiz saniyelik geri sayım akar; `→` cevabı gösteren adıma geçer, `←` soruyu kapatır. Anlatıcı açıkken soruyu o sorar ve sonra kendi ilerler.
+Her bölümde bir kez sahne durur ve salona üç seçenekli bir soru sorulur (8, 33, 48, 83, 92, 111, 133 ve 176. sahneler). Sekiz saniyelik geri sayım akar; `→` cevabı gösteren adıma geçer, `←` soruyu kapatır. Anlatıcı açıkken soruyu o sorar ve sonra kendi ilerler.
 
 ## Doruk anlar
-Beş yerde (1, 33, 48, 52 ve 164. sahneler) ikincil yazılar çekilir, kamera ağır ağır yaklaşır, müzik yükselir. Bu birkaç saniyede siz de susun.
+Beş yerde (1, 33, 48, 52 ve 181. sahneler) ikincil yazılar çekilir, kamera ağır ağır yaklaşır, müzik yükselir. Bu birkaç saniyede siz de susun.
 
 ## Elde kalan kart
 “Üç alışkanlık” kartı `kart/kart.pdf` dosyasındadır (A5, yazdırılabilir). Son “Sorularınız” ekranındaki karekod aynı kartı ve ders dosyalarını telefonda açar.
@@ -95,19 +95,21 @@ Beş yerde (1, 33, 48, 52 ve 164. sahneler) ikincil yazılar çekilir, kamera a�
 | Dil modeli | 39–69 |
 | Riskler | 70–86 |
 | Model seçmek | 87–101 |
-| Araçları yönetmek | 102–142 |
-| İş yerinde uygulama | 143–164 |
+| Kurulum ve fiyatlar | 102–118 |
+| Araçları yönetmek | 119–159 |
+| İş yerinde uygulama | 160–181 |
 
 ## Hazır yollar
-164 sahne tek oturum için uzundur.
+181 sahne tek oturum için uzundur.
 
-- **Herkes için, 45 dakika** (bilim sayfaları kapalı): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 144, 145, 149, 159, 162, 164.
-- **Yöneticiler için, 40 dakika** (bilim sayfaları kapalı): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 158, 159, 160, 161, 164.
-- **Araç dersi, 60 dakika:** 1, 87, 90, 91, 94, 164 ve 102–139.
-- **Bilim dersi, 90 dakika** (bilim sayfaları açık): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 157, 158, 160, 164.
-- **Tam eğitim, 7 oturum:** her bölüm bir oturum.
+- **Herkes için, 45 dakika** (bilim sayfaları kapalı): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 161, 162, 166, 176, 179, 181.
+- **Yöneticiler için, 40 dakika** (bilim sayfaları kapalı): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 175, 176, 177, 178, 181.
+- **Kurulum ve fiyat, 30 dakika** (bilim sayfaları kapalı): 1, 14, 90, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 181.
+- **Araç dersi, 60 dakika:** 1, 87, 90, 91, 94, 181 ve 119–156.
+- **Bilim dersi, 90 dakika** (bilim sayfaları açık): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 174, 175, 177, 181.
+- **Tam eğitim, 8 oturum:** her bölüm bir oturum.
 
-Yolu sunumda seçmek için `N` tuşuna basın ya da adresin sonuna `?yol=herkes`, `?yol=yonetici`, `?yol=arac`, `?yol=bilim` ekleyin; ileri ve geri tuşları yalnız o sahnelerde gezer.
+Yolu sunumda seçmek için `N` tuşuna basın ya da adresin sonuna `?yol=herkes`, `?yol=yonetici`, `?yol=kurulum`, `?yol=arac`, `?yol=bilim` ekleyin; ileri ve geri tuşları yalnız o sahnelerde gezer.
 
 Süreler tahminidir; ilk dersten sonra kendi hızınıza göre düzeltin.
 
@@ -235,76 +237,97 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 100 | Verim nereye gidiyor? | Yazdıklarım nereye gidiyor? |
 | 101 | Hangi işe hangi araç? | Sonuç: hangi işe hangisi? |
 
+### Kurulum ve fiyatlar
+| No | Sahne | Cevapladığı soru |
+|---|---|---|
+| 102 | Kapıların gerçek adları | Hangi uygulamayı indireceğim? |
+| 103 | İki sohbet ekranı, aynı üç düğme | Sohbet ekranında nereye bakmalıyım? |
+| 104 | İndirmeden önce adresi okuyun | İndirdiğim sayfa gerçekten onların mı? |
+| 105 | Claude’u bilgisayara kurmak | Claude bilgisayara nasıl kurulur? |
+| 106 | ChatGPT’yi bilgisayara kurmak | ChatGPT’nin masaüstü uygulaması nerede? |
+| 107 | Önce boş bir çalışma masası: VS Code | IDE için önce neyi kurarım? |
+| 108 | Eklentiyi adından değil yayıncısından tanıyın | Bu ekrana ajan nasıl eklenir? |
+| 109 | Claude Code: tek satırla kurulum | Claude Code komut satırına nasıl kurulur? |
+| 110 | Codex CLI: aynı yol, başka anahtar | Codex için hangi komutu yazarım? |
+| 111 | Üç kapıya bir abonelik | Her kapı için ayrı mı ödeyeceğim? |
+| 112 | Claude: sıfırdan iki yüz dolara dört basamak | Claude ayda ne kadar? |
+| 113 | ChatGPT: Codex’in açıldığı basamak | ChatGPT ayda ne kadar? |
+| 114 | Google ve GitHub’ın basamakları | Google ve GitHub ne sunuyor? |
+| 115 | Büyük paket ucuz değildir, yalnızca büyüktür | Üst pakete ne zaman geçmeli? |
+| 116 | On kişilik ekibin aylık faturası | On kişilik ekip ayda ne öder? |
+| 117 | Kime hangi paket? | Öyleyse hangisiyle başlamalıyım? |
+| 118 | İlk yirmi dakika | İlk yirmi dakikada ne yapmalı? |
+
 ### Araçları yönetmek
 | No | Sahne | Cevapladığı soru |
 |---|---|---|
-| 102 | Dört kapı, aynı model | Modele nereden ulaşırım? |
-| 103 | Sohbet mi, proje mi? | Her iş için yeni sohbet mi açmalı? |
-| 104 | Masaüstü uygulamasını kurmadan önce üç seçim | Uygulamayı kurarken neye karar veririm? |
-| 105 | Kapağı kapatınca iş durur mu? | Kapağı kapatınca iş sürer mi? |
-| 106 | İki iş, iki oturum | Aynı anda iki iş yürütebilir miyim? |
-| 107 | Siz gelmeden hazır olan özet | Ben gelmeden iş başlayabilir mi? |
-| 108 | Ekranı kullanmak son çaredir | Ajan ekranımı benim gibi kullanabilir mi? |
-| 109 | Bir klasör, bir işin hafızası | Ajan dosyalarımı nasıl bulur? |
-| 110 | “Dikkatli ol” bir kural değildir | Kurallarımı ona nasıl anlatırım? |
-| 111 | Dosyalarınla aynı ekranda | Belgeyi ve ajanı birlikte görebilir miyim? |
-| 112 | Önce planı okuyun, sonra “başla” deyin | Başlamadan önce ne yapacağını görebilir miyim? |
-| 113 | “Şuraya bak” yerine satırı göster | Tam olarak nereyi kastettiğimi nasıl gösteririm? |
-| 114 | Hatayı anlatmayın, gösterin | Çıkan hatayı ona nasıl anlatırım? |
-| 115 | Kimsenin dokunmadığı eski makro | Eski makroyu bozmadan nasıl devralırım? |
-| 116 | Kabul etmeden önce iki satırı okuyun | Neyi değiştirdiğini nasıl denetlerim? |
-| 117 | Düzeltmeyi satırın üstüne yazın | Birden çok düzeltmeyi nasıl iletirim? |
-| 118 | Aynı iş, dört ayrı serbestlik | Ona ne kadar serbestlik vermeliyim? |
-| 119 | Geri almanın da bir sınırı var | Yanlış giderse geri dönebilir miyim? |
-| 120 | Komut satırında ilk oturum | Komut satırı nasıl açılır? |
-| 121 | Altı komut işin çoğunu görür | Hangi komutları bilmem yeter? |
-| 122 | Akışı bozmayan altı kısayol | Çalışırken araya nasıl girerim? |
-| 123 | Ekran görüntüsünden tabloya | Elimde yalnız ekran görüntüsü varsa ne yaparım? |
-| 124 | Özetlemek başka, temizlemek başka | Oturum dolunca ne yapmalı? |
-| 125 | Hangi komuta “evet” dersiniz? | Hangi izne “evet” denir? |
-| 126 | Bir kez kur, her ay çalıştır | Her ay yinelenen işi nasıl kurarım? |
-| 127 | Yazılı kural başka, kilit başka | Yazdığım kural onu gerçekten durdurur mu? |
-| 128 | Rica değil, kilit: kanca | Kuralı unutmasını nasıl önlerim? |
-| 129 | Soru sormadan çalışan kip | Başında durmadan çalışabilir mi? |
-| 130 | Kırk dosya, tek satır | Aynı işi kırk dosyaya nasıl yaptırırım? |
-| 131 | Üçüncü kez anlatıyorsan yaz | Aynı şeyi hep yeniden mi anlatacağım? |
-| 132 | Dört sözcük, dört ayrı iş | Araç, beceri, ajan: fark ne? |
-| 133 | Model istemez, form doldurur | Model bir aracı nasıl kullanır? |
-| 134 | Dene, bak, düzelt | İlk denemede olmazsa ne yapar? |
-| 135 | İşi bölmek ne zaman işe yarar? | Büyük iş yardımcılara bölünür mü? |
-| 136 | Takıldığında dört soru | Takıldığında nereye bakmalı? |
-| 137 | “Yaptım” bir kanıt değildir | “Yaptım” deyince inanmalı mıyım? |
-| 138 | Biri yazsın, öteki denetlesin | İki aracı birlikte nasıl kullanırım? |
-| 139 | Sohbet biter, iş kalır | Oturum kapanınca ne kalır? |
-| 140 | Masaüstü için altı hazır iş | Yarın masaüstünde neyle başlayabilirim? |
-| 141 | IDE için altı hazır iş | Kod yazmıyorum; IDE işime yarar mı? |
-| 142 | Komut satırı için altı hazır iş | Komut satırında ilk neyi denemeliyim? |
+| 119 | Dört kapı, aynı model | Modele nereden ulaşırım? |
+| 120 | Sohbet mi, proje mi? | Her iş için yeni sohbet mi açmalı? |
+| 121 | Masaüstü uygulamasını kurmadan önce üç seçim | Uygulamayı kurarken neye karar veririm? |
+| 122 | Kapağı kapatınca iş durur mu? | Kapağı kapatınca iş sürer mi? |
+| 123 | İki iş, iki oturum | Aynı anda iki iş yürütebilir miyim? |
+| 124 | Siz gelmeden hazır olan özet | Ben gelmeden iş başlayabilir mi? |
+| 125 | Ekranı kullanmak son çaredir | Ajan ekranımı benim gibi kullanabilir mi? |
+| 126 | Bir klasör, bir işin hafızası | Ajan dosyalarımı nasıl bulur? |
+| 127 | “Dikkatli ol” bir kural değildir | Kurallarımı ona nasıl anlatırım? |
+| 128 | Dosyalarınla aynı ekranda | Belgeyi ve ajanı birlikte görebilir miyim? |
+| 129 | Önce planı okuyun, sonra “başla” deyin | Başlamadan önce ne yapacağını görebilir miyim? |
+| 130 | “Şuraya bak” yerine satırı göster | Tam olarak nereyi kastettiğimi nasıl gösteririm? |
+| 131 | Hatayı anlatmayın, gösterin | Çıkan hatayı ona nasıl anlatırım? |
+| 132 | Kimsenin dokunmadığı eski makro | Eski makroyu bozmadan nasıl devralırım? |
+| 133 | Kabul etmeden önce iki satırı okuyun | Neyi değiştirdiğini nasıl denetlerim? |
+| 134 | Düzeltmeyi satırın üstüne yazın | Birden çok düzeltmeyi nasıl iletirim? |
+| 135 | Aynı iş, dört ayrı serbestlik | Ona ne kadar serbestlik vermeliyim? |
+| 136 | Geri almanın da bir sınırı var | Yanlış giderse geri dönebilir miyim? |
+| 137 | Komut satırında ilk oturum | Komut satırı nasıl açılır? |
+| 138 | Altı komut işin çoğunu görür | Hangi komutları bilmem yeter? |
+| 139 | Akışı bozmayan altı kısayol | Çalışırken araya nasıl girerim? |
+| 140 | Ekran görüntüsünden tabloya | Elimde yalnız ekran görüntüsü varsa ne yaparım? |
+| 141 | Özetlemek başka, temizlemek başka | Oturum dolunca ne yapmalı? |
+| 142 | Hangi komuta “evet” dersiniz? | Hangi izne “evet” denir? |
+| 143 | Bir kez kur, her ay çalıştır | Her ay yinelenen işi nasıl kurarım? |
+| 144 | Yazılı kural başka, kilit başka | Yazdığım kural onu gerçekten durdurur mu? |
+| 145 | Rica değil, kilit: kanca | Kuralı unutmasını nasıl önlerim? |
+| 146 | Soru sormadan çalışan kip | Başında durmadan çalışabilir mi? |
+| 147 | Kırk dosya, tek satır | Aynı işi kırk dosyaya nasıl yaptırırım? |
+| 148 | Üçüncü kez anlatıyorsan yaz | Aynı şeyi hep yeniden mi anlatacağım? |
+| 149 | Dört sözcük, dört ayrı iş | Araç, beceri, ajan: fark ne? |
+| 150 | Model istemez, form doldurur | Model bir aracı nasıl kullanır? |
+| 151 | Dene, bak, düzelt | İlk denemede olmazsa ne yapar? |
+| 152 | İşi bölmek ne zaman işe yarar? | Büyük iş yardımcılara bölünür mü? |
+| 153 | Takıldığında dört soru | Takıldığında nereye bakmalı? |
+| 154 | “Yaptım” bir kanıt değildir | “Yaptım” deyince inanmalı mıyım? |
+| 155 | Biri yazsın, öteki denetlesin | İki aracı birlikte nasıl kullanırım? |
+| 156 | Sohbet biter, iş kalır | Oturum kapanınca ne kalır? |
+| 157 | Masaüstü için altı hazır iş | Yarın masaüstünde neyle başlayabilirim? |
+| 158 | IDE için altı hazır iş | Kod yazmıyorum; IDE işime yarar mı? |
+| 159 | Komut satırı için altı hazır iş | Komut satırında ilk neyi denemeliyim? |
 
 ### İş yerinde uygulama
 | No | Sahne | Cevapladığı soru |
 |---|---|---|
-| 143 | Beş ekip, benzer işler | İş yerinde bu kimin işine yarar? |
-| 144 | İyi istek dört ayak üstünde durur | İyi bir istek nasıl yazılır? |
-| 145 | Açık talepleri süz, sırala, doğrula | İlk işimiz: açık talepler ne tutuyor? |
-| 146 | Tutmayan 270 lira nerede? | İki liste neden tutmuyor? |
-| 147 | Altmış ödemeden hangisine bakmalı? | Hangi ödemeye önce bakmalıyım? |
-| 148 | Temizlemek, silmek değildir | Bozuk tabloyu silmeden nasıl düzeltirim? |
-| 149 | Cevabın hangi sayfada? | Cevabın yerini de gösterebilir mi? |
-| 150 | Tek sözcük süreyi değiştirir | İki sürüm arasında ne değişti? |
-| 151 | Bir cümleyi üçe böl | Okuyan bu yazıyı anlar mı? |
-| 152 | Taslak modelden, imza sizden | Resmî yazıyı ona bırakabilir miyim? |
-| 153 | Mesaj doğru masaya | Mesajı doğru ekibe o yollasın mı? |
-| 154 | Gerçek veriden bilgi notu | Gerçek bütçeden ne okuyabilirim? |
-| 155 | Gelecek ay kaç talep gelir? | Gelecek ayı öngörebilir miyim? |
-| 156 | Aynı duraklar, üçte bir yol | Aynı duraklar daha kısa gezilir mi? |
-| 157 | Kuyruk neden birden patlar? | Gişe neden birden tıkanır? |
-| 158 | Eşiği bedel belirler | Alarm eşiğini kim, neye göre koyar? |
-| 159 | Kazancı kontrolle birlikte hesapla | Gerçekten zaman kazandım mı? |
-| 160 | Hangi işi tek tek kontrol etmeli? | Her çıktıyı tek tek okumalı mıyım? |
-| 161 | İstekten onaya altı durak | Bütün adımlar birlikte nasıl akar? |
-| 162 | On dakikada bir iş çöz | Şimdi siz yapabilir misiniz? |
-| 163 | Dersin gökyüzü haritası | Bugün hangi yoldan geçtik? |
-| 164 | Karar sizde kalsın | Son söz kimin? |
+| 160 | Beş ekip, benzer işler | İş yerinde bu kimin işine yarar? |
+| 161 | İyi istek dört ayak üstünde durur | İyi bir istek nasıl yazılır? |
+| 162 | Açık talepleri süz, sırala, doğrula | İlk işimiz: açık talepler ne tutuyor? |
+| 163 | Tutmayan 270 lira nerede? | İki liste neden tutmuyor? |
+| 164 | Altmış ödemeden hangisine bakmalı? | Hangi ödemeye önce bakmalıyım? |
+| 165 | Temizlemek, silmek değildir | Bozuk tabloyu silmeden nasıl düzeltirim? |
+| 166 | Cevabın hangi sayfada? | Cevabın yerini de gösterebilir mi? |
+| 167 | Tek sözcük süreyi değiştirir | İki sürüm arasında ne değişti? |
+| 168 | Bir cümleyi üçe böl | Okuyan bu yazıyı anlar mı? |
+| 169 | Taslak modelden, imza sizden | Resmî yazıyı ona bırakabilir miyim? |
+| 170 | Mesaj doğru masaya | Mesajı doğru ekibe o yollasın mı? |
+| 171 | Gerçek veriden bilgi notu | Gerçek bütçeden ne okuyabilirim? |
+| 172 | Gelecek ay kaç talep gelir? | Gelecek ayı öngörebilir miyim? |
+| 173 | Aynı duraklar, üçte bir yol | Aynı duraklar daha kısa gezilir mi? |
+| 174 | Kuyruk neden birden patlar? | Gişe neden birden tıkanır? |
+| 175 | Eşiği bedel belirler | Alarm eşiğini kim, neye göre koyar? |
+| 176 | Kazancı kontrolle birlikte hesapla | Gerçekten zaman kazandım mı? |
+| 177 | Hangi işi tek tek kontrol etmeli? | Her çıktıyı tek tek okumalı mıyım? |
+| 178 | İstekten onaya altı durak | Bütün adımlar birlikte nasıl akar? |
+| 179 | On dakikada bir iş çöz | Şimdi siz yapabilir misiniz? |
+| 180 | Dersin gökyüzü haritası | Bugün hangi yoldan geçtik? |
+| 181 | Karar sizde kalsın | Son söz kimin? |
 
 ## Kısaltmalar
 | Kısaltma | Uzun hâli | Anlamı |
@@ -354,7 +377,8 @@ Gerçek ya da kişisel veri kullandırmayın.
 Masaüstü, IDE ve komut satırı için on sekiz kopyalanabilir istek: `ornek-dosyalar/hazir-istekler.md`. Katılımcılara dağıtabilirsiniz.
 
 ## Güncel tutmak
+- **Paket fiyatları** (Claude, ChatGPT, Google, Copilot) 31.12.2026 tarihlidir ve yalnız `src/fiyatlar.ts` içindedir. Sayıyı ve `TARIH` satırını değiştirin; `src/icerik/9.ts` ile `anlati/kurulum.txt` metnini düzeltin; `npm test` tutmayan yeri söyler. Dersten önce resmî sayfalara bir kez bakın.
 - **Model adları, fiyatlar, puanlar** 27.12.2026 tarihlidir. Değişince `src/deney.ts` içindeki `FIYAT`, `ENDEKS` ve `BOYUT` tablolarını güncelleyip yeniden derleyin.
 - **Bir metin** değişirse İngilizce ve Almancası `src/dil/ceviri.json` içinde güncellenir; `node tools/dil.mjs en` eksikleri listeler, test de uyarır.
-- **Anlatıcının metni** `anlati/` klasöründedir. Değişince `tools/ses_uret.py` ham sesi üretir, `tools/ses_hizala.py` derse hazırlar, `node tools/paketle.mjs` anlatıcılı dosyayı yazar. Kaynaklar ve koşullar: `kaynak/lisans/ses-kaynaklari.txt`.
+- **Anlatıcının metni** `anlati/` klasöründedir. Değişince `tools/ses_uret.py` ham sesi üretir, `tools/ses_hizala.py` derse hazırlar (yalnız değişen parçayı üretmek yeter, ötekiler eski kayıttan alınır), `node tools/paketle.mjs` anlatıcılı dosyayı yazar. Kaynaklar ve koşullar: `kaynak/lisans/ses-kaynaklari.txt`.
 - **Sahne sırası** değişirse `node tools/belge.mjs` bu kılavuzdaki bütün numaraları yeniler.

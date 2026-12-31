@@ -1,12 +1,13 @@
 /** Hazır ders yolları: ileri ve geri yalnız bu sahnelerde gezer. Adres: ?yol=herkes · seçim ekranı: N tuşu. Kılavuzdaki listeler de buradan yazılır (tools/belge.mjs). */
 import {SIRA} from './sira.ts';
-export type YolAd='herkes'|'yonetici'|'arac'|'bilim';
+export type YolAd='herkes'|'yonetici'|'kurulum'|'arac'|'bilim';
 export type Yol={ad:string;dk:number;/** bilim sayfaları açık mı */bilim:boolean;sahne:string[]};
 const ara=(a:string,b:string)=>SIRA.slice(SIRA.indexOf(a),SIRA.indexOf(b)+1);
 const sirala=(a:string[])=>[...a].sort((x,y)=>SIRA.indexOf(x)-SIRA.indexOf(y));
 export const YOL:Record<YolAd,Yol>={
  herkes:{ad:'Herkes için',dk:45,bilim:false,sahne:sirala(['kapak','ic-ice','kural','yapay-noron','model','token','ikili','dikkat','secim','halusinasyon','eksen','enjeksiyon','ses-klonu','kimlik','guven','gorev-rontgeni','istem','ofis','pdf','kazanc','gorev','kapanis'])},
  yonetici:{ad:'Yöneticiler için',dk:40,bilim:false,sahne:sirala(['kapak','model','halusinasyon','kalibrasyon','guven-araligi','simpson','onyargi','mahremiyet','kimlik','gorev-rontgeni','maliyet','sans-mi','yerel-bulut','esik','onay-karari','kazanc','akis','kapanis'])},
+ kurulum:{ad:'Kurulum ve fiyat',dk:30,bilim:false,sahne:sirala(['kapak','model','gorev-rontgeni',...ara('kapi-adlari','ilk-gun'),'masaustu','kapanis'])},
  arac:{ad:'Araç dersi',dk:60,bilim:false,sahne:['kapak','motor','gorev-rontgeni','uc-dugme','ayristirma',...ara('dort-kapi','devam'),'kapanis']},
  bilim:{ad:'Bilim dersi',dk:90,bilim:true,sahne:sirala(['kapak','yapay-noron','xor','aktivasyon','kayip','adim-boyu','momentum','geri-yayilim','yanlilik-varyans','duzenlilestirme','bayes','yanlis-alarm','roc','entropi','kl-sapma','gomme','kosinus','dikkat','blok','softmax-yuzey','secim','belirsizlik','nicemleme','dif-ileri','guven-araligi','simpson','gizlilik','amdahl','kuyruk','esik','onay-karari','kapanis'])}};
 export const YOL_SIRA=Object.keys(YOL) as YolAd[];

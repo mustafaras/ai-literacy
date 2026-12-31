@@ -1089,7 +1089,179 @@
 - Çıkarım: Aşağıdan başla. Yetmediğini gördüğünde bir basamak çık.
 - Kaynak: Sağlayıcıların model seçme kılavuzları. · [OpenAI](https://developers.openai.com/api/docs/guides/model-selection) · [Google](https://aistudio.google.com/docs/choosing-a-model) · [Anthropic](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)
 
-## 102. Dört kapı, aynı model
+## 102. Kapıların gerçek adları
+- Öğrenme hedefi: Dört sağlayıcının sohbet, IDE ve komut satırı araçlarını adıyla eşleştirebilmek.
+- Ana kavram: Sağlayıcı, uygulama ve model ayrımı.
+- Görsel mekanizma: Satırlar sağlayıcı, sütunlar kapıdır; tablo sütun sütun dolar.
+- Günlük örnek: Telefon hattı alırken önce operatörü, sonra tarifeyi seçersiniz; üç hattı birden almazsınız.
+- Benzetmenin sınırı: Numaranızı başka operatöre taşıyabilirsiniz. Sohbet geçmişi ise kendiliğinden taşınmaz.
+- Bilimsel sınır: Tablo en çok bilinen dört sağlayıcıyı gösterir; bir öneri sırası değildir. Kurumunuzun onayladığını kullanın.
+- Çıkarım: Bir sağlayıcı, bir kapı, bir iş.
+- Kaynak: [Claude indirme](https://claude.com/download) · [ChatGPT masaüstü](https://learn.chatgpt.com/docs/app) · [Copilot CLI](https://github.com/github/copilot-cli) · [Google araçları](https://github.com/google-gemini/gemini-cli)
+
+## 103. İki sohbet ekranı, aynı üç düğme
+- Öğrenme hedefi: Claude ve ChatGPT ekranında dosya ekleme, model seçme ve veri ayarının yerini bulabilmek.
+- Ana kavram: Sohbet arayüzünün ortak düzeni.
+- Görsel mekanizma: İki pencere yan yana durur; aynı işi yapan düğmeler aynı anda parlar.
+- Günlük örnek: Kiralık arabaya binince önce aynayı ayarlarsınız; marka değişse de aynanın yeri aynıdır.
+- Benzetmenin sınırı: Arabada aynanın yeri yıllarca değişmez. Bu ekranlar birkaç ayda bir yenilenir.
+- Bilimsel sınır: Çizimler sadeleştirilmiştir, ekran görüntüsü değildir. Düğmelerin yeri sürüme, dile ve pakete göre değişebilir.
+- Çıkarım: Önce veri ayarı, sonra ilk soru.
+- Kaynak: [Claude fiyatları](https://claude.com/pricing) · [ChatGPT masaüstü](https://learn.chatgpt.com/docs/app)
+
+## 104. İndirmeden önce adresi okuyun
+- Öğrenme hedefi: Resmî indirme adresini taklitten ayırabilmek.
+- Ana kavram: Alan adının okunuşu.
+- Görsel mekanizma: Üç arama sonucu belirir; adresin sahibi olan parça tek tek işaretlenir.
+- Günlük örnek: Bankanızı, kapıdaki tabelaya değil elinizdeki karttaki numaraya bakarak ararsınız.
+- Benzetmenin sınırı: Sahte şubeyi kurmak pahalıdır. Sahte sayfayı kurmak ise birkaç dakikalık iştir.
+- Bilimsel sınır: Sahte adres kurgudur. .com.tr gibi iki parçalı uzantılarda sahibin adı bir önceki parçadadır.
+- Çıkarım: Ada değil, adrese bakın.
+- Kaynak: [Claude indirme](https://claude.com/download) · [Codex kurulumu](https://learn.chatgpt.com/docs/codex/cli)
+
+## 105. Claude’u bilgisayara kurmak
+- Öğrenme hedefi: Claude masaüstü uygulamasını resmî adresten kurup üç bölümünü tanıyabilmek.
+- Ana kavram: Masaüstü uygulamasının kurulumu.
+- Görsel mekanizma: İndirme sayfası, giriş ve uygulamanın üç bölümü art arda açılır.
+- Günlük örnek: Ayakkabıyı almadan önce ayağınıza geçirip birkaç adım yürürsünüz.
+- Benzetmenin sınırı: Mağazada bütün ayakkabı denenir. Ücretsiz pakette ise uygulamanın yalnız bir bölümü açıktır.
+- Bilimsel sınır: Linux sürümü beta aşamasındadır. Kurum bilgisayarında kurulum izni gerekebilir.
+- Çıkarım: Resmî adres, giriş, önce Chat.
+- Kaynak: [Claude indirme](https://claude.com/download) · [Masaüstüne başlangıç](https://code.claude.com/docs/en/desktop-quickstart)
+
+## 106. ChatGPT’yi bilgisayara kurmak
+- Öğrenme hedefi: ChatGPT masaüstü uygulamasını kurup sohbet ile Codex’i ayırt edebilmek.
+- Ana kavram: Tek uygulamada sohbet ve ajan.
+- Görsel mekanizma: İndirme, kenar çubuğundaki iki ad ve izin kipi sırayla görünür.
+- Günlük örnek: Yeni gelen stajyere masasını gösterirsiniz, kasanın anahtarını ilk gün vermezsiniz.
+- Benzetmenin sınırı: Stajyer zamanla tanınır. Ajan ise her yeni işte aynı dikkatle sınanmalıdır.
+- Bilimsel sınır: Codex’in ücretsiz ve Go paketlerindeki kapsamı sınırlıdır ve kademeli açılmaktadır.
+- Çıkarım: Yazı için ChatGPT, klasör için Codex.
+- Kaynak: [ChatGPT masaüstü](https://learn.chatgpt.com/docs/app) · [Windows uygulaması](https://learn.chatgpt.com/docs/windows/windows-app)
+
+## 107. Önce boş bir çalışma masası: VS Code
+- Öğrenme hedefi: VS Code’u uygun kurulum türüyle kurup bir iş klasörü açabilmek.
+- Ana kavram: Düzenleyici ile ajanın ayrı kurulması.
+- Görsel mekanizma: Kurulum türü seçilir, klasör açılır; ajan bölmesi henüz boştur.
+- Günlük örnek: Mutfağı kurarsınız, aşçı sonra gelir; aşçı değişse de tezgâh yerinde kalır.
+- Benzetmenin sınırı: Mutfakta bir aşçı çalışır. Burada birkaç eklenti yan yana durabilir ve aynı dosyaya dokunabilir.
+- Bilimsel sınır: VS Code tek IDE değildir; JetBrains ürünleri ve Cursor da ajan eklentilerini çalıştırır.
+- Çıkarım: Önce klasör açılır, sonra ajan çağrılır.
+- Kaynak: [VS Code, Windows kurulumu](https://code.visualstudio.com/docs/setup/windows)
+
+## 108. Eklentiyi adından değil yayıncısından tanıyın
+- Öğrenme hedefi: Claude Code ve Codex eklentisini doğru yayıncıdan kurabilmek.
+- Ana kavram: Yayıncı denetimi.
+- Görsel mekanizma: Eklenti listesi süzülür, yayıncı adı işaretlenir, ajan bölmesi açılır.
+- Günlük örnek: Kapıya gelenin yeleğine değil, kimliğine bakarsınız.
+- Benzetmenin sınırı: Kimliği bir kez görmek yeter. Eklenti ise güncellendikçe değişir; yetkisine arada yeniden bakın.
+- Bilimsel sınır: Listedeki ikinci eklenti kurgudur. Kurum bilgisayarında eklenti kurmak izne bağlı olabilir.
+- Çıkarım: Önce yayıncı, sonra Install.
+- Kaynak: [Claude Code eklentisi](https://code.claude.com/docs/en/vs-code) · [Codex eklentisi](https://learn.chatgpt.com/docs/codex/ide)
+
+## 109. Claude Code: tek satırla kurulum
+- Öğrenme hedefi: Claude Code’u PowerShell’den kurup kurulumu sınayabilmek.
+- Ana kavram: Komut satırı aracının kurulumu.
+- Görsel mekanizma: Terminal kendi kendine yazar: kurulum, sürüm denetimi, iş klasörü ve giriş.
+- Günlük örnek: Kontağı çevirmeden önce doğru arabaya bindiğinize bakarsınız.
+- Benzetmenin sınırı: Yanlış araba çalışmaz. Komut ise yanlış klasörde de sessizce çalışır.
+- Bilimsel sınır: macOS ve Linux’ta komut farklıdır. API hesabıyla da girilebilir; o zaman kullandıkça ödenir.
+- Çıkarım: Kur, sürümü sor, klasöre geç, başla.
+- Kaynak: [Kurulum](https://code.claude.com/docs/en/setup) · [Başlangıç](https://code.claude.com/docs/en/quickstart)
+
+## 110. Codex CLI: aynı yol, başka anahtar
+- Öğrenme hedefi: Codex CLI’yi kurup ChatGPT hesabıyla güvenli bir ilk istek verebilmek.
+- Ana kavram: Abonelikle giriş ve okuyan ilk istek.
+- Görsel mekanizma: Kurulum satırı, giriş seçimi ve yalnız okuyan bir istek art arda oynar.
+- Günlük örnek: Yeni eve girince önce odaları gezersiniz; duvarı ilk gün yıkmazsınız.
+- Benzetmenin sınırı: Ev siz bakarken değişmez. Klasörü başkaları da kullanıyorsa okuduğunuz sürüm az sonra eskiyebilir.
+- Bilimsel sınır: Komut satırı ve IDE eklentisi Plus ve üstü paketlerde yer alır. API anahtarıyla giriş ayrıca ücretlendirilir.
+- Çıkarım: İlk istek okusun, ikincisi yazsın.
+- Kaynak: [Codex CLI](https://learn.chatgpt.com/docs/codex/cli) · [Kaynak kodu](https://github.com/openai/codex)
+
+## 111. Üç kapıya bir abonelik
+- Öğrenme hedefi: Bir paketin hangi kapıları açtığını tablodan okuyabilmek.
+- Ana kavram: Aboneliğin kapsamı.
+- Görsel mekanizma: Satırlar paket, sütunlar kapıdır; açılan her kapı bir işaret alır.
+- Günlük örnek: Spor salonuna bir kez üye olunur; her alete ayrı bilet kesilmez.
+- Benzetmenin sınırı: Salonda alet kullanımı sayılmaz. Burada her kapı aynı kullanım hakkından yer.
+- Bilimsel sınır: Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Paket içerikleri sık değişir.
+- Çıkarım: Kapı başına değil, hesap başına ödersiniz.
+- Kaynak: [Claude fiyatları](https://claude.com/pricing) · [ChatGPT ve Codex fiyatları](https://learn.chatgpt.com/docs/pricing) · [Copilot paketleri](https://github.com/features/copilot/plans)
+
+## 112. Claude: sıfırdan iki yüz dolara dört basamak
+- Öğrenme hedefi: Claude’un bireysel paketlerini fiyat ve kullanım farkıyla sıralayabilmek.
+- Ana kavram: Abonelik basamakları.
+- Görsel mekanizma: Dört kart soldan sağa açılır; altta haftalık kullanım çubuğu büyür.
+- Günlük örnek: Açık büfede tabağınız bir kerede dolar; ikincisi için sıraya girersiniz.
+- Benzetmenin sınırı: Büfede kaç tabak yediğinizi görürsünüz. Burada uzun belge ve büyük model hakkı daha hızlı tüketir.
+- Bilimsel sınır: Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Yıllık Pro 200 doları peşin ister. Ultra’da beş saatlik sınır doğrulanmış hesaplarda yoktur.
+- Çıkarım: Claude Code için başlangıç basamağı Pro’dur.
+- Kaynak: [Claude fiyatları](https://claude.com/pricing)
+
+## 113. ChatGPT: Codex’in açıldığı basamak
+- Öğrenme hedefi: ChatGPT paketlerini ve Codex’in hangisinde bütünüyle açıldığını söyleyebilmek.
+- Ana kavram: Paket ve araç kapsamı.
+- Görsel mekanizma: Dört kart açılır; Codex’in kapıları Plus’ta yanar.
+- Günlük örnek: Mahalle bakkalına kamyonla gidilmez.
+- Benzetmenin sınırı: Kamyon boş da gitse yakıt yakar. Kullanılmayan paket de her ay aynı parayı çeker.
+- Bilimsel sınır: Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Ücretsiz ve Go paketlerinde Codex kademeli açılmaktadır.
+- Çıkarım: Codex için başlangıç basamağı Plus’tır.
+- Kaynak: [ChatGPT ve Codex fiyatları](https://learn.chatgpt.com/docs/pricing)
+
+## 114. Google ve GitHub’ın basamakları
+- Öğrenme hedefi: Google AI ve GitHub Copilot paketlerini fiyatı ve asıl kullanım yeriyle ayırt edebilmek.
+- Ana kavram: Ortama uyan sağlayıcı.
+- Görsel mekanizma: Üstte Google, altta Copilot; sonunda her birinin rahat ettiği iş yeri belirir.
+- Günlük örnek: Şarj aletini, elinizdeki telefonun girişine göre alırsınız.
+- Benzetmenin sınırı: Giriş tutmazsa alet çalışmaz. Burada her araç her belgeyle çalışır, yalnız biri daha az adım ister.
+- Bilimsel sınır: Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Google paketleri her ülkede aynı kapsamda değildir; dolar fiyatları ABD içindir.
+- Çıkarım: Belgeniz neredeyse, aracınız oraya yakın olsun.
+- Kaynak: [Google AI paketleri](https://gemini.google/subscriptions/) · [Antigravity fiyatları](https://antigravity.google/pricing) · [Copilot paketleri](https://github.com/features/copilot/plans)
+
+## 115. Büyük paket ucuz değildir, yalnızca büyüktür
+- Öğrenme hedefi: Paketin fiyatını gerçekten kullanılan miktara bölebilmek.
+- Ana kavram: Kullanıma göre birim fiyat.
+- Görsel mekanizma: 1 taş 10 sent. Yığının boyu ödenen para, bakır bölüm gerçekten kullanılan paydır.
+- Formül: `u=\frac{F}{\min(k,\,g)}` · semboller: `u` bir Pro’luk kullanımın bedeli; `F` paketin aylık fiyatı; `k` paketin kullanım katı; `g` size gereken kullanım
+- Günlük örnek: Yarısı çöpe giden büyük boy şampuan, küçüğünden pahalıya gelir.
+- Benzetmenin sınırı: Şampuan gelecek aya kalır. Kullanılmayan haftalık hak kalmaz.
+- Bilimsel sınır: Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Karşılaştırma haftalık kullanıma göredir; beş saatlik sınırlar ve ek özellikler paketten pakete değişir.
+- Çıkarım: Sınıra gerçekten takılmadan yükseltmeyin.
+- Kaynak: [Claude fiyatları](https://claude.com/pricing)
+
+## 116. On kişilik ekibin aylık faturası
+- Öğrenme hedefi: Koltuk fiyatından ekip bütçesi çıkarıp yıllık sözün bedelini tartabilmek.
+- Ana kavram: Koltuk başına fiyat ve yıllık bağlılık.
+- Görsel mekanizma: 1 taş 25 sent. Üç yığın üç ekip paketinin on kişilik aylık bedelidir.
+- Formül: `T=n\cdot f\cdot m` · semboller: `T` ödenen toplam (dolar); `n` kişi sayısı; `f` koltuk başına aylık fiyat; `m` ay sayısı
+- Günlük örnek: Şirket evrakını eve taşımazsınız; kişisel hesapla kurum işi yapmak da ona benzer.
+- Benzetmenin sınırı: Evrakın nerede olduğunu görürsünüz. Kişisel hesaba yazılanı ise kurum göremez ve geri alamaz.
+- Bilimsel sınır: Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Standart koltuklar karşılaştırıldı. Copilot Business geliştirme odaklıdır; ötekilerle aynı ürün değildir.
+- Çıkarım: Kurum işi, kurum hesabıyla yapılır.
+- Kaynak: [Claude fiyatları](https://claude.com/pricing) · [ChatGPT ve Codex fiyatları](https://learn.chatgpt.com/docs/pricing) · [Copilot paket belgesi](https://docs.github.com/en/copilot/get-started/plans)
+
+## 117. Kime hangi paket?
+- Öğrenme hedefi: Kullanım sıklığına ve veri türüne göre başlangıç paketini seçebilmek.
+- Ana kavram: En küçük yeterli paket.
+- Görsel mekanizma: Üç kişi, üç kullanım; her birinin karşısına en küçük yeterli paket gelir.
+- Günlük örnek: Herkese aynı beden ceket alınmaz; önce ölçü alınır.
+- Benzetmenin sınırı: Beden kolay değişmez. Kullanım ise değişir; paketi üç ayda bir yeniden tartın.
+- Bilimsel sınır: Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Öneriler genel bir başlangıçtır; kurumunuzun satın alma ve veri kuralları önce gelir.
+- Çıkarım: En küçük yeten paket, bir ay deneme.
+- Kaynak: [Claude fiyatları](https://claude.com/pricing) · [ChatGPT ve Codex fiyatları](https://learn.chatgpt.com/docs/pricing)
+
+## 118. İlk yirmi dakika
+- Öğrenme hedefi: Kurulumdan sonraki ilk oturumu güvenli bir sırayla yapabilmek.
+- Ana kavram: Güvenli başlangıç listesi.
+- Görsel mekanizma: Dokuz satırlık liste üç zaman diliminde işaretlenir.
+- Günlük örnek: Deneme üyeliğinin bittiği günü takvime yazmayan, bir yıllık dergi okur.
+- Benzetmenin sınırı: Dergi postayla gelince hatırlarsınız. Abonelik sessizce yenilenir.
+- Bilimsel sınır: Süreler tahminidir. Kurum hesabında bu adımların bir bölümünü bilgi işlem yapar.
+- Çıkarım: Güvenlik, deneme, takvim.
+- Kaynak: [Claude indirme](https://claude.com/download) · [ChatGPT masaüstü](https://learn.chatgpt.com/docs/app)
+
+## 119. Dört kapı, aynı model
 - Öğrenme hedefi: Sohbet, masaüstü, IDE ve komut satırı arasında işe göre seçim yapabilmek.
 - Ana kavram: Çalışma yüzeyleri.
 - Görsel mekanizma: Ortada tek çekirdek, çevresinde dört kapı. Işık her kapıdan aynı çekirdeğe gider; kapıların eriştiği yer farklıdır.
@@ -1099,7 +1271,7 @@
 - Çıkarım: Aracı ünüyle değil, dokunabildiği yerle seçin.
 - Kaynak: [Claude Code belgeleri](https://code.claude.com/docs/en/desktop)
 
-## 103. Sohbet mi, proje mi?
+## 120. Sohbet mi, proje mi?
 - Öğrenme hedefi: Tek seferlik iş ile süren işi ayırıp uygun ortamı seçebilmek.
 - Ana kavram: Düz sohbet ve proje alanı.
 - Görsel mekanizma: Her küre bir sohbet, belge ya da çıktıdır; proje alanı hepsini bir çember içinde toplar.
@@ -1109,7 +1281,7 @@
 - Çıkarım: Tek seferlik soruya sohbet, süren işe proje.
 - Kaynak: [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) · [Claude Projects](https://support.claude.com/en/articles/9517075-what-are-projects)
 
-## 104. Masaüstü uygulamasını kurmadan önce üç seçim
+## 121. Masaüstü uygulamasını kurmadan önce üç seçim
 - Öğrenme hedefi: Masaüstü uygulamasında bölüm, klasör ve izin kipi seçimini doğru sırayla yapabilmek.
 - Ana kavram: Masaüstü ajan arayüzü.
 - Görsel mekanizma: Pencere kendi kendine oynar: önce bölüm seçilir, sonra klasör, sonra izin kipi; istek en sonda yazılır.
@@ -1119,7 +1291,7 @@
 - Çıkarım: Önce yer, sonra yetki, en son istek.
 - Kaynak: [Masaüstü](https://code.claude.com/docs/en/desktop)
 
-## 105. Kapağı kapatınca iş durur mu?
+## 122. Kapağı kapatınca iş durur mu?
 - Öğrenme hedefi: Yerel ve bulut oturumunun dosya, süreklilik ve gizlilik farkını söyleyebilmek.
 - Ana kavram: Çalışma ortamı.
 - Görsel mekanizma: İki pencere aynı işi yürütür. Bilgisayarın kapağı kapanınca soldaki çubuk durur, sağdaki dolmayı sürdürür.
@@ -1129,7 +1301,7 @@
 - Çıkarım: Süreklilik için bulut, gizlilik için önce kurumun kuralı.
 - Kaynak: [Oturum ortamları](https://code.claude.com/docs/en/desktop)
 
-## 106. İki iş, iki oturum
+## 123. İki iş, iki oturum
 - Öğrenme hedefi: Masaüstü uygulamasında bağımsız iki işi birbirine karıştırmadan yürütebilmek.
 - Ana kavram: Koşut oturum ve ayrı çalışma kopyası.
 - Görsel mekanizma: Pencere ikiye bölünür; her yarı ayrı bir konuşma, ayrı bir bağlamdır.
@@ -1139,7 +1311,7 @@
 - Çıkarım: Her işe bir oturum, aynı dosyaya iki kopya.
 - Kaynak: [Koşut oturumlar](https://code.claude.com/docs/en/desktop#work-in-parallel-with-sessions) · [Worktree](https://code.claude.com/docs/en/worktrees)
 
-## 107. Siz gelmeden hazır olan özet
+## 124. Siz gelmeden hazır olan özet
 - Öğrenme hedefi: Yinelenen bir işi masaüstünde zamanlayıp kaçan çalışmaların nasıl davrandığını bilmek.
 - Ana kavram: Yerel zamanlanmış görev.
 - Görsel mekanizma: Takvimdeki her kutu bir gündür; görev uygulama açık ve bilgisayar uyanıkken çalışır.
@@ -1149,7 +1321,7 @@
 - Çıkarım: Önce elle çalıştır, sonra saate bağla.
 - Kaynak: [Masaüstünde zamanlanmış görev](https://code.claude.com/docs/en/desktop-scheduled-tasks) · [Codex zamanlanmış görevler](https://learn.chatgpt.com/docs/automations)
 
-## 108. Ekranı kullanmak son çaredir
+## 125. Ekranı kullanmak son çaredir
 - Öğrenme hedefi: Ajanın bir uygulamaya hangi yoldan ulaşacağını ve ekran denetiminin sınırlarını bilmek.
 - Ana kavram: Araç önceliği ve uygulama yetkisi.
 - Görsel mekanizma: Dört basamak en kesin yoldan en genel yola iner; her basamak bir öncekinden yavaştır.
@@ -1159,7 +1331,7 @@
 - Çıkarım: Ekranı ancak başka yol yoksa verin.
 - Kaynak: [Bilgisayar kullanımı](https://code.claude.com/docs/en/desktop#let-claude-use-your-computer)
 
-## 109. Bir klasör, bir işin hafızası
+## 126. Bir klasör, bir işin hafızası
 - Öğrenme hedefi: Kaynak, çıktı ve denetim dosyalarını ayıran bir klasör kurabilmek.
 - Ana kavram: Tek geçerli kaynak ve sürüm düzeni.
 - Görsel mekanizma: Dağınık dört “son” sürüm arşive iner; tek onaylı dosya yerine oturur. Beş çekmece işin düzenidir.
@@ -1169,7 +1341,7 @@
 - Çıkarım: Dosya adı “son” demekle son olmaz. Tarih, sürüm ve onay yazar.
 - Kaynak: [Codex ile çalışma düzeni](https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex)
 
-## 110. “Dikkatli ol” bir kural değildir
+## 127. “Dikkatli ol” bir kural değildir
 - Öğrenme hedefi: Bir ajanın uyup uymadığı denetlenebilecek kurallar yazabilmek.
 - Ana kavram: Sınanabilir talimat.
 - Görsel mekanizma: Solda dilekler, sağda kurallar satır satır yazılır; en sonda ikisi de damgalanır.
@@ -1179,7 +1351,7 @@
 - Çıkarım: Sınayamadığın kuralı yazma.
 - Kaynak: ornek-dosyalar/proje/CLAUDE.md.
 
-## 111. Dosyalarınla aynı ekranda
+## 128. Dosyalarınla aynı ekranda
 - Öğrenme hedefi: Bir IDE’nin dört bölümünü tanıyıp küçük bir işi beş adımda başlatabilmek.
 - Ana kavram: Çalışma ortamı (IDE).
 - Görsel mekanizma: Taşlardan bir ekran: dosyalar, editör, terminal ve ajan paneli. Değişen satır renk değiştirir.
@@ -1189,7 +1361,7 @@
 - Çıkarım: Önce plan, sonra dar izin, sonra değişikliğe bakmak.
 - Kaynak: [Claude Code](https://code.claude.com/docs/en/overview) · [Codex](https://developers.openai.com/blog/codex-as-a-platform)
 
-## 112. Önce planı okuyun, sonra “başla” deyin
+## 129. Önce planı okuyun, sonra “başla” deyin
 - Öğrenme hedefi: Plan kipinde ajanın önerisini okuyup değişiklikten önce düzeltebilmek.
 - Ana kavram: Plan kipi.
 - Görsel mekanizma: Plan belge olarak açılır. Üçüncü adıma not düşülünce satır değişir; onay ancak ondan sonra verilir.
@@ -1199,7 +1371,7 @@
 - Çıkarım: En ucuz düzeltme, işe başlamadan yapılandır.
 - Kaynak: [VS Code](https://code.claude.com/docs/en/vscode-extension) · [İzin kipleri](https://code.claude.com/docs/en/permission-modes)
 
-## 113. “Şuraya bak” yerine satırı göster
+## 130. “Şuraya bak” yerine satırı göster
 - Öğrenme hedefi: Bir soruyu dosya ve satır aralığıyla sınırlayarak sorabilmek.
 - Ana kavram: Kesin bağlam.
 - Görsel mekanizma: Üç satır seçilir, kısayola basılır; seçim soruya küçük bir adres olarak eklenir.
@@ -1209,7 +1381,7 @@
 - Çıkarım: Dar soru, denetlenebilir cevap verir.
 - Kaynak: [VS Code rehberi](https://code.claude.com/docs/en/vscode-extension)
 
-## 114. Hatayı anlatmayın, gösterin
+## 131. Hatayı anlatmayın, gösterin
 - Öğrenme hedefi: Terminaldeki bir hatayı kopyalamadan ajana bağlam olarak verebilmek.
 - Ana kavram: Başvuru etiketi.
 - Görsel mekanizma: Alt bölme terminal, yan bölme ajandır; etiket ikisini birbirine bağlar.
@@ -1219,7 +1391,7 @@
 - Çıkarım: Önce nedeni iste, sonra düzeltmeyi.
 - Kaynak: [VS Code eklentisi: bağlam ekleme](https://code.claude.com/docs/en/vs-code-guide#add-context-to-a-prompt)
 
-## 115. Kimsenin dokunmadığı eski makro
+## 132. Kimsenin dokunmadığı eski makro
 - Öğrenme hedefi: Eski bir makroyu bozmadan anlamak, sınamak ve değiştirmek için güvenli sırayı bilmek.
 - Ana kavram: Önce sınama, sonra değişiklik.
 - Görsel mekanizma: Solda eski kod, sağda sınama sonuçları; değişiklikten önce ve sonra aynı üç sınama çalışır.
@@ -1229,7 +1401,7 @@
 - Çıkarım: Anlat, sına, değiştir, yeniden sına.
 - Kaynak: [Eski kodu anlamak ve sınamak](https://code.claude.com/docs/en/common-workflows)
 
-## 116. Kabul etmeden önce iki satırı okuyun
+## 133. Kabul etmeden önce iki satırı okuyun
 - Öğrenme hedefi: Önerilen değişiklikleri tek tek okuyup kabul ya da reddedebilmek.
 - Ana kavram: Değişiklik incelemesi.
 - Görsel mekanizma: İki öneri yan yana durur; eskisi üstü çizili, yenisi bakırdır. Biri kabul, biri ret damgası alır.
@@ -1239,7 +1411,7 @@
 - Çıkarım: Yeşile basmak okumak değildir: silinen satıra da bak.
 - Kaynak: [VS Code](https://code.claude.com/docs/en/vscode-extension)
 
-## 117. Düzeltmeyi satırın üstüne yazın
+## 134. Düzeltmeyi satırın üstüne yazın
 - Öğrenme hedefi: Değişiklik görünümünde birden çok düzeltmeyi doğru satıra bağlayıp tek seferde gönderebilmek.
 - Ana kavram: Satır yorumuyla inceleme.
 - Görsel mekanizma: Her yorum bir satıra iğnelenir; hepsi birlikte gönderilince yeni bir fark oluşur.
@@ -1249,7 +1421,7 @@
 - Çıkarım: Üç not yazdıysan üç değişiklik say.
 - Kaynak: [Fark görünümünde yorum](https://code.claude.com/docs/en/desktop#review-changes-with-diff-view)
 
-## 118. Aynı iş, dört ayrı serbestlik
+## 135. Aynı iş, dört ayrı serbestlik
 - Öğrenme hedefi: İzin kiplerinin neyi sormadan yaptığını ayırıp işe göre seçebilmek.
 - Ana kavram: İzin kipi.
 - Görsel mekanizma: On iki adım dört kez dizilir. Kare rengi kimin karar verdiğini gösterir: ajan, siz, hiç kimse ya da denetçi model.
@@ -1259,7 +1431,7 @@
 - Çıkarım: İşe başlamadan önce ekranın altındaki kip adını okuyun.
 - Kaynak: [İzin kipleri](https://code.claude.com/docs/en/permission-modes)
 
-## 119. Geri almanın da bir sınırı var
+## 136. Geri almanın da bir sınırı var
 - Öğrenme hedefi: Geri sarma ile neyin kurtarılıp neyin kurtarılamayacağını söyleyebilmek.
 - Ana kavram: Denetim noktası.
 - Görsel mekanizma: İş bir rayda ilerler; yanlış adımdan sonra ray geriye sarar. Altta iki kutu: geri gelenler ve gelmeyenler.
@@ -1269,7 +1441,7 @@
 - Çıkarım: Geri alınamayan adımdan önce dur.
 - Kaynak: [Denetim noktaları](https://code.claude.com/docs/en/checkpointing)
 
-## 120. Komut satırında ilk oturum
+## 137. Komut satırında ilk oturum
 - Öğrenme hedefi: Komut satırında klasöre girip plan isteyerek ilk işi güvenle tamamlayabilmek.
 - Ana kavram: Komut satırı ajanı.
 - Görsel mekanizma: Terminal satır satır oynar: klasör, istek, plan, onay, sonuç, denetim.
@@ -1279,7 +1451,7 @@
 - Çıkarım: Klasör, plan, onay, denetim: sıra hiç değişmez.
 - Kaynak: ornek-dosyalar/proje.
 
-## 121. Altı komut işin çoğunu görür
+## 138. Altı komut işin çoğunu görür
 - Öğrenme hedefi: Altı temel komutu ne zaman kullanacağını bilerek seçebilmek.
 - Ana kavram: Oturum komutları.
 - Görsel mekanizma: Altı kart ikişer ikişer yazılır: yardım ve model, bağlam ve özet, temizlik ve geri alma.
@@ -1289,7 +1461,7 @@
 - Çıkarım: Ezberleyecekseniz yalnız birini: /help.
 - Kaynak: [Komutlar](https://code.claude.com/docs/en/commands)
 
-## 122. Akışı bozmayan altı kısayol
+## 139. Akışı bozmayan altı kısayol
 - Öğrenme hedefi: Komut satırında işi durdurmadan dosya gösterebilmek, komut çalıştırabilmek ve yan soru sorabilmek.
 - Ana kavram: Etkileşim kısayolları.
 - Görsel mekanizma: Altı kart, altı tuş; her çift bir ihtiyaca karşılık gelir: göstermek, yön vermek, dönmek.
@@ -1299,7 +1471,7 @@
 - Çıkarım: Yanlış gittiğini görünce bitmesini bekleme: Esc.
 - Kaynak: [Etkileşimli kip](https://code.claude.com/docs/en/interactive-mode) · [Komutlar](https://code.claude.com/docs/en/commands)
 
-## 123. Ekran görüntüsünden tabloya
+## 140. Ekran görüntüsünden tabloya
 - Öğrenme hedefi: Bir görüntüyü yapıştırıp tabloya çevirtmek ve okuma hatasını toplamla yakalamak.
 - Ana kavram: Görüntü girdisi ve toplam denetimi.
 - Görsel mekanizma: Solda yapıştırılan görüntü, sağda çıkan tablo; alttaki toplam ikisini karşılaştırır.
@@ -1309,7 +1481,7 @@
 - Çıkarım: Görüntüden gelen sayı, toplamı tutana kadar taslaktır.
 - Kaynak: [Görüntülerle çalışma](https://code.claude.com/docs/en/common-workflows#work-with-images)
 
-## 124. Özetlemek başka, temizlemek başka
+## 141. Özetlemek başka, temizlemek başka
 - Öğrenme hedefi: Bağlam dolunca özetleme ile temizleme arasında doğru seçimi yapabilmek.
 - Ana kavram: Bağlam yönetimi.
 - Görsel mekanizma: İki yüz kare bağlam penceresidir. Özetleyince kareler azalır, temizleyince yalnız kurallar kalır.
@@ -1319,7 +1491,7 @@
 - Çıkarım: Aynı iş: özetle. Yeni iş: temizle.
 - Kaynak: [Komutlar](https://code.claude.com/docs/en/commands)
 
-## 125. Hangi komuta “evet” dersiniz?
+## 142. Hangi komuta “evet” dersiniz?
 - Öğrenme hedefi: Bir komutun okuyan, yazan, silen ya da gönderen türden olduğunu ayırt edebilmek.
 - Ana kavram: Etki alanı.
 - Görsel mekanizma: Dört istek sırayla gelir, salon karar verir; damga ardından basılır.
@@ -1329,7 +1501,7 @@
 - Çıkarım: Oku, yaz, sil, gönder: hangisi olduğunu bilmiyorsan evet deme.
 - Kaynak: Kurgu istekler.
 
-## 126. Bir kez kur, her ay çalıştır
+## 143. Bir kez kur, her ay çalıştır
 - Öğrenme hedefi: Tekrarlanan bir işin kayıtlı komutla neden daha denetlenebilir olduğunu açıklayabilmek.
 - Ana kavram: Tekrarlanabilir betik.
 - Görsel mekanizma: Aynı baskı kafası iki ayın dosyasını basar. 1 taş 1 TL; her satır bir kayıttır.
@@ -1339,7 +1511,7 @@
 - Çıkarım: Bir kez yapacaksan sohbet, her ay yapacaksan betik.
 - Kaynak: ornek-dosyalar/proje/rapor.py. · [Python csv](https://docs.python.org/3/library/csv.html) · [Claude Code başlangıç](https://code.claude.com/docs/en/quickstart)
 
-## 127. Yazılı kural başka, kilit başka
+## 144. Yazılı kural başka, kilit başka
 - Öğrenme hedefi: Talimat dosyası ile teknik izin arasındaki farkı söyleyebilmek.
 - Ana kavram: AGENTS.md / CLAUDE.md, korumalı alan ve onay.
 - Görsel mekanizma: Dört klasör çimdir, ortadaki avlu 04 çıktılar. Tabela yalnızca söyler; çit gerçekten durdurur. Kapı her istekte ayrı onay bekler.
@@ -1349,7 +1521,7 @@
 - Çıkarım: Kuralı dosyaya yaz, sınırı sisteme koydur, onayı elinde tut.
 - Kaynak: [Codex korumalı alan](https://learn.chatgpt.com/docs/sandboxing) · [Claude Code korumalı alan](https://code.claude.com/docs/en/sandboxing)
 
-## 128. Rica değil, kilit: kanca
+## 145. Rica değil, kilit: kanca
 - Öğrenme hedefi: Bir kuralı modele hatırlatmak yerine programa uygulatmanın farkını ve sınırını bilmek.
 - Ana kavram: Araç öncesi kanca.
 - Görsel mekanizma: Ajanın isteği ile dosya arasında küçük bir betik durur; koşul tutmazsa kapı açılmaz.
@@ -1359,7 +1531,7 @@
 - Çıkarım: Unutulmaması gereken kuralı modele değil, programa verin.
 - Kaynak: [Kancalar](https://code.claude.com/docs/en/hooks-guide)
 
-## 129. Soru sormadan çalışan kip
+## 146. Soru sormadan çalışan kip
 - Öğrenme hedefi: Etkileşimsiz çalıştırmanın ne zaman uygun olduğunu ve neden kontrol betiği gerektirdiğini söyleyebilmek.
 - Ana kavram: Etkileşimsiz kullanım.
 - Görsel mekanizma: Dosya borudan girer, ajan tek seferde çalışır, sonuç dosyaya düşer; ardından ayrı bir kontrol geçer.
@@ -1369,7 +1541,7 @@
 - Çıkarım: İnsan aradan çıkıyorsa yerine bir kontrol koy.
 - Kaynak: [Etkileşimsiz kullanım](https://code.claude.com/docs/en/headless)
 
-## 130. Kırk dosya, tek satır
+## 147. Kırk dosya, tek satır
 - Öğrenme hedefi: Aynı küçük işi çok sayıda dosyaya, önce örnekle sınayıp sonra sınır koyarak uygulayabilmek.
 - Ana kavram: Döngüyle toplu çalıştırma.
 - Görsel mekanizma: Kırk kare kırk dosyadır; önce üçü, sonra kalanı işlenir, belirsizler ayrılır.
@@ -1379,7 +1551,7 @@
 - Çıkarım: Üç dosyada okumadan kırk dosyada çalıştırma.
 - Kaynak: [Etkileşimsiz çalıştırma](https://code.claude.com/docs/en/headless) · [Codex: codex exec](https://learn.chatgpt.com/docs/non-interactive-mode)
 
-## 131. Üçüncü kez anlatıyorsan yaz
+## 148. Üçüncü kez anlatıyorsan yaz
 - Öğrenme hedefi: Tekrarlanan bir işi beceri dosyasına dönüştürebilmek.
 - Ana kavram: Beceri (skill) yazımı.
 - Görsel mekanizma: Başlık satırı ne zaman kullanılacağını, altındaki maddeler nasıl yapılacağını söyler; komut tek sözcüğe iner.
@@ -1389,7 +1561,7 @@
 - Çıkarım: Yöntemi sohbette değil, dosyada sakla.
 - Kaynak: [Beceriler](https://code.claude.com/docs/en/skills)
 
-## 132. Dört sözcük, dört ayrı iş
+## 149. Dört sözcük, dört ayrı iş
 - Öğrenme hedefi: Araç, beceri, MCP ve ajan sözcüklerini birer cümleyle tanımlayabilmek.
 - Ana kavram: Ajan altyapısının parçaları.
 - Görsel mekanizma: Dişli tek eylemi, liste yöntemi, iç içe halkalar bağlantıyı, yörüngeli küre yürütücüyü gösterir.
@@ -1399,7 +1571,7 @@
 - Çıkarım: Araç yapar, beceri anlatır, MCP bağlar, ajan yürütür.
 - Kaynak: [MCP](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) · [Claude Code özellikleri](https://code.claude.com/docs/en/features-overview)
 
-## 133. Model istemez, form doldurur
+## 150. Model istemez, form doldurur
 - Öğrenme hedefi: Araç çağrısında modelin, programın ve sizin rolünüzü ayırabilmek.
 - Ana kavram: Araç çağrısı.
 - Görsel mekanizma: Model bir form uzatır, program okur ve hesaplar, sonuç geri döner. Taş üç istasyon arasında gider gelir.
@@ -1409,7 +1581,7 @@
 - Çıkarım: Sayıyı gördüğünüzde sorun: hesapladı mı, tahmin mi etti?
 - Kaynak: ornek-dosyalar/talepler.csv. · [Claude araç kullanımı](https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview) · [MCP](https://modelcontextprotocol.io/)
 
-## 134. Dene, bak, düzelt
+## 151. Dene, bak, düzelt
 - Öğrenme hedefi: Ajan döngüsünün neden işe yaradığını ve ne zaman durdurulması gerektiğini söyleyebilmek.
 - Ana kavram: Ajan döngüsü.
 - Görsel mekanizma: Dört duraklı bir halka: planla, yap, bak, düzelt. Her turda başarı sütunu yükselir, kazanç küçülür.
@@ -1420,7 +1592,7 @@
 - Çıkarım: İyi ajan çok deneyen değil, nerede duracağı belli olandır.
 - Kaynak: src/yeni-hesap.ts. · [Yao vd., 2022](https://arxiv.org/abs/2210.03629)
 
-## 135. İşi bölmek ne zaman işe yarar?
+## 152. İşi bölmek ne zaman işe yarar?
 - Öğrenme hedefi: Bir işi yardımcı ajanlara bölmenin yararlı ve zararlı olduğu durumları ayırabilmek.
 - Ana kavram: Alt ajan.
 - Görsel mekanizma: Tek nehir üç kola ayrılır; her kol kendi yatağında akar, sonunda yalnız özetleri birleşir.
@@ -1430,7 +1602,7 @@
 - Çıkarım: Bağımsız işi böl, bağlı işi bölme.
 - Kaynak: [Alt ajanlar](https://code.claude.com/docs/en/sub-agents)
 
-## 136. Takıldığında dört soru
+## 153. Takıldığında dört soru
 - Öğrenme hedefi: Sık görülen dört takılmayı belirtisinden tanıyıp doğru çareyi uygulayabilmek.
 - Ana kavram: Sorun giderme.
 - Görsel mekanizma: Dört belirti, dört neden, dört çare satır satır eşleşir.
@@ -1440,7 +1612,7 @@
 - Çıkarım: Önce yer, sonra döngü, sonra bağlam, en son kanıt.
 - Kaynak: Ders ekibinin seçimi.
 
-## 137. “Yaptım” bir kanıt değildir
+## 154. “Yaptım” bir kanıt değildir
 - Öğrenme hedefi: Bir değişikliği önceki hâliyle karşılaştırarak denetleyebilmek.
 - Ana kavram: Fark (diff) ve sürüm geçmişi.
 - Görsel mekanizma: İki sayfa üst üste gelir; yalnızca değişen satırlar yükselir.
@@ -1450,7 +1622,7 @@
 - Çıkarım: Söz yerine fark iste: ne silindi, ne eklendi, kaynak aynı mı?
 - Kaynak: [git diff](https://git-scm.com/docs/git-diff) · [git status](https://git-scm.com/docs/git-status)
 
-## 138. Biri yazsın, öteki denetlesin
+## 155. Biri yazsın, öteki denetlesin
 - Öğrenme hedefi: İki komut satırı aracının karşılıklarını bilmek ve birini öbürünün işini denetlemek için kullanabilmek.
 - Ana kavram: Karşılıklı denetim.
 - Görsel mekanizma: İki sütun iki araçtır; aynı satırdaki komutlar aynı işi görür.
@@ -1460,7 +1632,7 @@
 - Çıkarım: Yazan araç kendi işini onaylamasın.
 - Kaynak: [Codex CLI komutları](https://learn.chatgpt.com/docs/developer-commands) · [Claude Code komutları](https://code.claude.com/docs/en/commands)
 
-## 139. Sohbet biter, iş kalır
+## 156. Sohbet biter, iş kalır
 - Öğrenme hedefi: Yeni oturumun kaldığı yerden devam etmesini sağlayan bir durum notu yazabilmek.
 - Ana kavram: Kalıcı durum dosyası.
 - Görsel mekanizma: İlk oturum dağılır; taşları gider ama durum notu yerinde kalır. İkinci oturum onun üstünde kurulur.
@@ -1470,7 +1642,7 @@
 - Çıkarım: Beş satır yeter: amaç, kaynak, son durum, kalan iş, sınırlar.
 - Kaynak: [Codex ile çalışma düzeni](https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex)
 
-## 140. Masaüstü için altı hazır iş
+## 157. Masaüstü için altı hazır iş
 - Öğrenme hedefi: Masaüstü uygulamasında bugün denenebilecek altı işi istek ve denetimiyle birlikte görmek.
 - Ana kavram: İstek ve denetim çifti.
 - Görsel mekanizma: Her kart bir iştir: üstte istek, altta sizin yapacağınız denetim.
@@ -1480,7 +1652,7 @@
 - Çıkarım: İsteği yazarken denetimini de yaz.
 - Kaynak: ornek-dosyalar/hazir-istekler.md. · [Masaüstü uygulaması](https://code.claude.com/docs/en/desktop)
 
-## 141. IDE için altı hazır iş
+## 158. IDE için altı hazır iş
 - Öğrenme hedefi: IDE içinde kod yazmayan birinin de yapabileceği altı işi istek ve denetimiyle görmek.
 - Ana kavram: Dosya yanında çalışma.
 - Görsel mekanizma: Her kartta @ ile gösterilen dosya vardır; değişiklik satır satır görünür.
@@ -1490,7 +1662,7 @@
 - Çıkarım: Okuyan işle başla, değiştiren işe sonra geç.
 - Kaynak: ornek-dosyalar/hazir-istekler.md. · [VS Code eklentisi](https://code.claude.com/docs/en/vs-code-guide) · [Codex IDE eklentisi](https://learn.chatgpt.com/docs/codex/ide)
 
-## 142. Komut satırı için altı hazır iş
+## 159. Komut satırı için altı hazır iş
 - Öğrenme hedefi: Komut satırında tek satırla yapılabilen altı işi sınırı ve denetimiyle birlikte görmek.
 - Ana kavram: Tek satırlık iş.
 - Görsel mekanizma: Her kart kopyalanabilir bir komuttur; altındaki not sınırını söyler.
@@ -1500,7 +1672,7 @@
 - Çıkarım: Tek satırlık işin bile bir sınırı ve bir denetimi olsun.
 - Kaynak: ornek-dosyalar/hazir-istekler.md. · [Etkileşimsiz kip](https://code.claude.com/docs/en/headless) · [Zamanlanmış istekler](https://code.claude.com/docs/en/scheduled-tasks) · [codex exec](https://learn.chatgpt.com/docs/non-interactive-mode)
 
-## 143. Beş ekip, benzer işler
+## 160. Beş ekip, benzer işler
 - Öğrenme hedefi: Kendi ekibinde yapay zekâya uygun bir işi seçebilmek.
 - Ana kavram: Kullanımı ekibin adı değil, işin türü belirler.
 - Görsel mekanizma: Beş yapı beş çalışma alanıdır. Tablo işi olan bölümler aynı anda aydınlanır.
@@ -1510,7 +1682,7 @@
 - Çıkarım: “Yapay zekâ bizim ekibe uyar mı?” deme. “Şu iş uyar mı?” de.
 - Kaynak: Kurgu örnekler.
 
-## 144. İyi istek dört ayak üstünde durur
+## 161. İyi istek dört ayak üstünde durur
 - Öğrenme hedefi: Amaç, bağlam, sınır ve çıktı içeren bir istek yazabilmek.
 - Ana kavram: İstemin dört bileşeni.
 - Görsel mekanizma: Masa isteğinizdir. Eksik her ayak masayı eğer; üstündeki iş kayar.
@@ -1520,7 +1692,7 @@
 - Çıkarım: Amaç, bağlam, sınır, çıktı: biri eksikse tahmine bırakmışsın demektir.
 - Kaynak: İstem yazma kılavuzları. · [OpenAI kılavuzu](https://developers.openai.com/api/docs/guides/prompt-engineering)
 
-## 145. Açık talepleri süz, sırala, doğrula
+## 162. Açık talepleri süz, sırala, doğrula
 - Öğrenme hedefi: Bir tabloda süzme, sıralama ve toplamı yapıp eksik kaydı ayırabilmek.
 - Ana kavram: Denetlenebilir tablo işlemi.
 - Görsel mekanizma: Her taş 1 TL. Tablo ile taş yığınları aynı kayıttan beslenir.
@@ -1531,7 +1703,7 @@
 - Çıkarım: Yapay zekâ işlemi hızlandırır. Sonucu onaylayan kişi sizsiniz.
 - Kaynak: ornek-dosyalar/talepler.csv ve kalite_hatasi.csv (kurgu).
 
-## 146. Tutmayan 270 lira nerede?
+## 163. Tutmayan 270 lira nerede?
 - Öğrenme hedefi: İki listeyi eşleştirip farkları türüne göre ayırabilmek.
 - Ana kavram: Mutabakat.
 - Görsel mekanizma: Makbuzlar banka kayıtlarıyla satır satır eşleşir; tutmayan satırlar işaretlenir.
@@ -1542,7 +1714,7 @@
 - Çıkarım: Toplama değil, tutmayan satıra bak.
 - Kaynak: Kurgu kayıtlar.
 
-## 147. Altmış ödemeden hangisine bakmalı?
+## 164. Altmış ödemeden hangisine bakmalı?
 - Öğrenme hedefi: Aykırı kayıtları sağlam bir ölçüyle bulup suçlamadan incelemeye alabilmek.
 - Ana kavram: Aykırı değer arama.
 - Görsel mekanizma: Altmış ödeme altmış sütun. Yatay kuşak olağan aralıktır; dışına çıkan sütunlar yanar.
@@ -1553,7 +1725,7 @@
 - Çıkarım: Aykırı kayıt hüküm değil, sorudur.
 - Kaynak: src/arac-hesap.ts. · [Iglewicz ve Hoaglin yöntemi, NIST](https://www.itl.nist.gov/div898/handbook/eda/section3/eda35h.htm)
 
-## 148. Temizlemek, silmek değildir
+## 165. Temizlemek, silmek değildir
 - Öğrenme hedefi: Tekrar eden ve eksik kaydı silmeden ayırıp süreci durdurabilmek.
 - Ana kavram: Kontrol kapısı.
 - Görsel mekanizma: 3 taş 1 TL. İkiz yığın tekrarı, boş çerçeve eksik tutarı gösterir. Kapı, insan karar verene kadar inik kalır.
@@ -1563,7 +1735,7 @@
 - Çıkarım: İyi bir sistem hatayı örtmez; işi durdurup size gösterir.
 - Kaynak: NIST AI 600-1. · [NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
 
-## 149. Cevabın hangi sayfada?
+## 166. Cevabın hangi sayfada?
 - Öğrenme hedefi: Genel kural ile istisnayı sayfa numarasıyla ayırıp olmayan bilgiyi “yok” diye bırakabilmek.
 - Ana kavram: Dayanağıyla cevap.
 - Görsel mekanizma: 12 sayfalık kurgu belge. Dayanak olan sayfalar öne çıkar.
@@ -1573,7 +1745,7 @@
 - Çıkarım: Sor: genel kural ne, istisnası ne, hangi sayfada, ne eksik?
 - Kaynak: ornek-dosyalar/kurgu_basvuru_12s.pdf. · [Liu vd., 2024](https://aclanthology.org/2024.tacl-1.9/)
 
-## 150. Tek sözcük süreyi değiştirir
+## 167. Tek sözcük süreyi değiştirir
 - Öğrenme hedefi: İki metin sürümünü karşılaştırırken küçük sözcük değişikliklerini yakalayabilmek.
 - Ana kavram: Metin karşılaştırma.
 - Görsel mekanizma: İki sürüm yan yana durur. Büyük değişiklik hemen görünür, küçük değişiklik en sonda aydınlanır.
@@ -1583,7 +1755,7 @@
 - Çıkarım: Özet isteme; madde madde fark iste.
 - Kaynak: Kurgu metin.
 
-## 151. Bir cümleyi üçe böl
+## 168. Bir cümleyi üçe böl
 - Öğrenme hedefi: Resmî bir metni anlamını bozmadan sadeleştirip sonucu ölçebilmek.
 - Ana kavram: Okunabilirlik.
 - Görsel mekanizma: Her küre bir sözcük, her yay bir cümledir.
@@ -1593,7 +1765,7 @@
 - Çıkarım: Sadeleştir, sonra eksik söz var mı diye iki metni yan yana oku.
 - Kaynak: src/yeni-hesap.ts. · [Flesch, 1948](https://doi.org/10.1037/h0057532)
 
-## 152. Taslak modelden, imza sizden
+## 169. Taslak modelden, imza sizden
 - Öğrenme hedefi: Bilinen bilgiden taslak yazdırıp eksikleri işaretletebilmek.
 - Ana kavram: Uydurmadan taslak.
 - Görsel mekanizma: Sayfada bilinenler yazılıdır; bilinmeyenler boş kutu olarak öne çıkar.
@@ -1603,7 +1775,7 @@
 - Çıkarım: İste: “Bilmediğini uydurma, köşeli ayraçla işaretle.”
 - Kaynak: ornek-dosyalar/resmi_yazi_taslak.md.
 
-## 153. Mesaj doğru masaya
+## 170. Mesaj doğru masaya
 - Öğrenme hedefi: Yönlendirme önerisinde “emin değilim” kutusunun neden gerekli olduğunu açıklayabilmek.
 - Ana kavram: Metin sınıflandırma.
 - Görsel mekanizma: 40 mesaj beş kanala akar. Beşinci kanal boş değildir: emin olunmayanlar insana gider.
@@ -1613,7 +1785,7 @@
 - Çıkarım: Her sınıflandırmaya bir “emin değilim” kutusu ekleyin.
 - Kaynak: src/yeni-hesap.ts. · [Sebastiani, 2002](https://doi.org/10.1145/505282.505283)
 
-## 154. Gerçek veriden bilgi notu
+## 171. Gerçek veriden bilgi notu
 - Öğrenme hedefi: Rapordaki iki tutardan pay hesaplayıp yalnızca verinin söylediğini yazabilmek.
 - Ana kavram: Pay hesabı ve yorum sınırı.
 - Görsel mekanizma: Diskin alanı bütçenin tamamı, ayrılan dilim %8,71’lik paydır.
@@ -1624,7 +1796,7 @@
 - Çıkarım: Ölçüleni yaz, hesabı göster, yorumu ayır.
 - Kaynak: Rapor §2.3, PDF s. 59. · [Altındağ Belediyesi 2025 Faaliyet Raporu](https://www.altindag.bel.tr/upload/raporlardosyalar/4c2d8IISpAHxo0f.pdf#page=59)
 
-## 155. Gelecek ay kaç talep gelir?
+## 172. Gelecek ay kaç talep gelir?
 - Öğrenme hedefi: Basit bir tahmini hata payıyla birlikte sunabilmek.
 - Ana kavram: Zaman serisi ve belirsizlik.
 - Görsel mekanizma: Sırtın yeri talep sayısı, genişliği belirsizliktir; tahmin bölümünde sırt yayılır.
@@ -1635,7 +1807,7 @@
 - Çıkarım: Aralığı olmayan tahmin, tahmin değil temennidir.
 - Kaynak: src/yeni-hesap.ts. · [Hyndman ve Athanasopoulos](https://otexts.com/fpp3/)
 
-## 156. Aynı duraklar, üçte bir yol
+## 173. Aynı duraklar, üçte bir yol
 - Öğrenme hedefi: Rota sorununda dil modeli yerine en iyileme yönteminin neden kullanıldığını söyleyebilmek.
 - Ana kavram: En iyileme.
 - Görsel mekanizma: 22 durak, tek araç. Yol önce liste sırasıyla, sonra en yakına giderek, sonra kesişmeler çözülerek kurulur.
@@ -1646,7 +1818,7 @@
 - Çıkarım: Her soru dil modeli sorusu değildir; bazıları hesap sorusudur.
 - Kaynak: src/yeni-hesap.ts. · [Croes, 1958](https://doi.org/10.1287/opre.6.6.791)
 
-## 157. Kuyruk neden birden patlar?
+## 174. Kuyruk neden birden patlar?
 - Öğrenme hedefi: Doluluk arttıkça beklemenin neden doğrusal değil, hızla arttığını gösterebilmek.
 - Ana kavram: Kuyruk kuramı.
 - Görsel mekanizma: Dört gişe, dört doluluk oranı. Önündeki figürler, içerideki ortalama kişi sayısıdır.
@@ -1657,7 +1829,7 @@
 - Çıkarım: Kapasiteyi son yüzdeye kadar doldurmak verim değil, kuyruktur.
 - Kaynak: src/yeni-hesap.ts. · [Little, 1961](https://doi.org/10.1287/opre.9.3.383)
 
-## 158. Eşiği bedel belirler
+## 175. Eşiği bedel belirler
 - Öğrenme hedefi: Eşiği bedel belirler konusunu sayıyla açıklayabilmek.
 - Ana kavram: Karar eşiği.
 - Görsel mekanizma: Yatay eksen eşik, derinlik kaçırma bedeli, yükseklik beklenen bedeldir; iz en iyi eşiktir.
@@ -1668,7 +1840,7 @@
 - Çıkarım: Doğru eşik teknik değil, değer yargısı içeren bir karardır.
 - Kaynak: src/ileri-hesap.ts. · [Fawcett, 2006](https://doi.org/10.1016/j.patrec.2005.10.010)
 
-## 159. Kazancı kontrolle birlikte hesapla
+## 176. Kazancı kontrolle birlikte hesapla
 - Öğrenme hedefi: Zaman kazancını kontrol ve hata bedeliyle birlikte hesaplayabilmek.
 - Ana kavram: Net kazanç.
 - Görsel mekanizma: Her kadran altmış dakikadır; renkli yaylar işin bölümleridir.
@@ -1679,7 +1851,7 @@
 - Çıkarım: Kazanç, kontrolden sonra elde kalandır.
 - Kaynak: src/yeni-hesap.ts. · [Noy ve Zhang, 2023](https://doi.org/10.1126/science.adh2586)
 
-## 160. Hangi işi tek tek kontrol etmeli?
+## 177. Hangi işi tek tek kontrol etmeli?
 - Öğrenme hedefi: Hangi işi tek tek kontrol etmeli? konusunu sayıyla açıklayabilmek.
 - Ana kavram: Kontrol eşiği.
 - Görsel mekanizma: Yatay eksen hata olasılığı, derinlik hatanın bedeli; tepe kesilince düzlük, kontrol etmenin sabit bedelidir.
@@ -1690,7 +1862,7 @@
 - Çıkarım: Kontrol alışkanlık değil, hesaplanan bir karardır.
 - Kaynak: src/ileri-hesap.ts. · [Howard, 1966](https://doi.org/10.1109/TSSC.1966.300074)
 
-## 161. İstekten onaya altı durak
+## 178. İstekten onaya altı durak
 - Öğrenme hedefi: Bir ajan işinde nerede durulması gerektiğini gösterebilmek.
 - Ana kavram: Onay noktası olan iş akışı.
 - Görsel mekanizma: İş, altı duraktan geçer. Son durakta sizi bekler; kapı kendiliğinden açılmaz.
@@ -1700,7 +1872,7 @@
 - Çıkarım: Ajan hazırlar, araç hesaplar, insan onaylar.
 - Kaynak: KVKK, 12 Mart 2026. · [Etken Yapay Zekâ](https://www.kvkk.gov.tr/Icerik/8683/etken-yapay-zeka-agentic-ai)
 
-## 162. On dakikada bir iş çöz
+## 179. On dakikada bir iş çöz
 - Öğrenme hedefi: İstem yazma, araçla hesaplama ve doğrulamayı tek işte uygulayabilmek.
 - Ana kavram: İste, hesapla, doğrula.
 - Görsel mekanizma: Kadranın on dilimi on dakikadır; her adım kendi diliminde yükselir.
@@ -1710,17 +1882,17 @@
 - Çıkarım: Bugün buradan bir alışkanlıkla çık: iste, hesapla, doğrula.
 - Kaynak: ornek-dosyalar klasörü. · [ETOPLA](https://support.microsoft.com/tr-tr/excel/functions/sumif-function)
 
-## 163. Dersin gökyüzü haritası
-- Öğrenme hedefi: Dersin yedi bölümünü ve aralarındaki bağı bir bakışta hatırlayabilmek.
+## 180. Dersin gökyüzü haritası
+- Öğrenme hedefi: Dersin sekiz bölümünü ve aralarındaki bağı bir bakışta hatırlayabilmek.
 - Ana kavram: Bütünün özeti.
-- Görsel mekanizma: Her düğüm bir sahne, yedi takımyıldız yedi bölümdür. Aralarındaki ince çizgiler, bir sahnenin başka sahnede kullanılan fikridir.
+- Görsel mekanizma: Her düğüm bir sahne, sekiz takımyıldız sekiz bölümdür. Aralarındaki ince çizgiler, bir sahnenin başka sahnede kullanılan fikridir.
 - Günlük örnek: Gezi dönüşü fotoğraflara bakarken hangi sokağın nereye çıktığını o zaman anlarsınız.
 - Benzetmenin sınırı: Fotoğraf değişmez. Bu alan değişir; haritanın kenarı her yıl yeniden çizilir.
 - Bilimsel sınır: Bağlantılar öğretim amacıyla seçildi; bilimsel bir atıf ağı değildir.
 - Çıkarım: Anlatabildiğiniz kadarını öğrendiniz.
 - Kaynak: src/sira.ts.
 
-## 164. Karar sizde kalsın
+## 181. Karar sizde kalsın
 - Öğrenme hedefi: Dersin üç alışkanlığını kendi sözleriyle söyleyebilmek.
 - Ana kavram: Doğru soru, doğru araç, doğrulama.
 - Görsel mekanizma: Dersin başındaki 5.338 sayı yeniden şehir olur. Bu kez ne olduklarını biliyorsunuz.

@@ -6,6 +6,7 @@ export const TAHMIN:Tahmin[]=[
  {id:'dikkat',k:2,soru:'“çok” sözcüğü en çok hangisine bakacak?',sec:['başla','bugün','hava'],d:1},
  {id:'kimlik',k:1,soru:'Doğum yılını da öğrendik. Geriye kaç kişi kalır?',sec:['130','40','4'],d:2},
  {id:'maliyet',k:1,soru:'En pahalı model, en ucuzunun kaç katı?',sec:['5 kat','20 kat','80 kat'],d:2},
+ {id:'tek-abonelik',k:1,soru:'Masaüstü, VS Code ve komut satırı için kaç abonelik gerekir?',sec:['üç','iki','bir'],d:2},
  {id:'fark-oku',k:1,soru:'İki değişiklikten hangisini reddetmeli?',sec:['birinciyi','ikinciyi','ikisini de'],d:1},
  {id:'kazanc',k:1,soru:'Kontrol ve düzeltme de sayılınca gerçek kazanç kaç dakika?',sec:['50','30','10'],d:1}];
 /** Doruk anlar: anlatıcı susar, müzik yükselir, kamera ağır ağır yaklaşır. [adım, animasyonun neresinde başlar, süre (sn)] */

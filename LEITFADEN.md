@@ -41,8 +41,8 @@ Jeder neue Abschnitt beginnt mit einem Titelbild über den ganzen Bildschirm. Es
 **Farbschema:** Es lässt sich auch unten rechts wählen und bleibt gespeichert. Um mit einem bestimmten Schema zu öffnen, hängen Sie `?tema=acik` (hell), `?tema=koyu` (dunkel) oder `?tema=forge` (Smaragd) an. In hellen Räumen nehmen Sie das helle Schema.
 
 ## Fragen ans Publikum, Höhepunkte und die Karte
-- Einmal je Abschnitt hält die Szene an und stellt eine Frage mit drei Antworten (Szenen 8, 33, 48, 83, 92, 116, 159). `→` zeigt die Antwort, `←` schließt die Frage.
-- In den Szenen 1, 33, 48, 52 und 164 treten Nebentexte einige Sekunden zurück, die Kamera kommt näher, die Musik hebt sich. Schweigen Sie dort auch.
+- Einmal je Abschnitt hält die Szene an und stellt eine Frage mit drei Antworten (Szenen 8, 33, 48, 83, 92, 111, 133, 176). `→` zeigt die Antwort, `←` schließt die Frage.
+- In den Szenen 1, 33, 48, 52 und 181 treten Nebentexte einige Sekunden zurück, die Kamera kommt näher, die Musik hebt sich. Schweigen Sie dort auch.
 - Die Karte „Drei Gewohnheiten“ liegt in `kart/de/kart.pdf` (A5). Der QR-Code auf dem letzten Bildschirm „Ihre Fragen“ öffnet Karte und Kursdateien am Handy.
 
 ## Sprache
@@ -66,17 +66,19 @@ Die Schaltflächen **TR · EN · DE** oben rechts wechseln die Sprache; die Seit
 | Sprachmodell | 39–69 |
 | Risiken | 70–86 |
 | Modellwahl | 87–101 |
-| Werkzeuge führen | 102–142 |
-| Im Betrieb | 143–164 |
+| Einrichtung und Preise | 102–118 |
+| Werkzeuge führen | 119–159 |
+| Im Betrieb | 160–181 |
 
 ## Fertige Wege
-164 Szenen sind für eine Sitzung zu viel.
+181 Szenen sind für eine Sitzung zu viel.
 
-- **Für alle, 45 Minuten** (Hintergrundseiten aus): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 144, 145, 149, 159, 162, 164.
-- **Für Führungskräfte, 40 Minuten** (Hintergrundseiten aus): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 158, 159, 160, 161, 164.
-- **Werkzeugkurs, 60 Minuten:** 1, 87, 90, 91, 94, 164 und 102–139.
-- **Wissenschaftskurs, 90 Minuten** (Hintergrundseiten an): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 157, 158, 160, 164.
-- **Ganzer Kurs, 7 Sitzungen:** ein Abschnitt je Sitzung.
+- **Für alle, 45 Minuten** (Hintergrundseiten aus): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 161, 162, 166, 176, 179, 181.
+- **Für Führungskräfte, 40 Minuten** (Hintergrundseiten aus): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 175, 176, 177, 178, 181.
+- **Einrichtung und Preise, 30 Minuten** (Hintergrundseiten aus): 1, 14, 90, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 181.
+- **Werkzeugkurs, 60 Minuten:** 1, 87, 90, 91, 94, 181 und 119–156.
+- **Wissenschaftskurs, 90 Minuten** (Hintergrundseiten an): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 174, 175, 177, 181.
+- **Ganzer Kurs, 8 Sitzungen:** ein Abschnitt je Sitzung.
 
 Einen Weg wählen Sie in der Präsentation mit `N` oder mit `?yol=herkes` (alle), `?yol=yonetici` (Führungskräfte), `?yol=arac` (Werkzeuge) oder `?yol=bilim` (Wissenschaft) am Ende der Adresse; die Pfeiltasten besuchen dann nur diese Szenen.
 
@@ -206,76 +208,97 @@ Die Werkzeugbildschirme sind nicht live: Sie brauchen weder Internet noch Konto 
 | 100 | Wohin gehen meine Daten? | Wohin geht, was ich schreibe? |
 | 101 | Welches Werkzeug für welche Arbeit? | Also: Welches wofür? |
 
+### Einrichtung und Preise
+| Nr. | Szene | Beantwortete Frage |
+|---|---|---|
+| 102 | Die Türen haben Namen | Welche App lade ich herunter? |
+| 103 | Zwei Chatfenster, dieselben drei Knöpfe | Worauf achte ich im Chatfenster? |
+| 104 | Erst die Adresse lesen, dann laden | Ist diese Download-Seite wirklich echt? |
+| 105 | Claude auf dem Rechner installieren | Wie installiere ich Claude? |
+| 106 | ChatGPT auf dem Rechner installieren | Wo gibt es ChatGPT für den Desktop? |
+| 107 | Zuerst eine leere Werkbank: VS Code | Was installiere ich zuerst für die IDE? |
+| 108 | Eine Erweiterung erkennt man am Herausgeber | Wie kommt der Agent in dieses Fenster? |
+| 109 | Claude Code: Installation mit einer Zeile | Wie installiere ich Claude Code? |
+| 110 | Codex CLI: gleicher Weg, anderer Schlüssel | Welchen Befehl tippe ich für Codex? |
+| 111 | Ein Abo, drei Türen | Zahle ich für jede Tür einzeln? |
+| 112 | Claude: vier Stufen von null bis zweihundert Dollar | Was kostet Claude im Monat? |
+| 113 | ChatGPT: die Stufe, auf der Codex sich öffnet | Was kostet ChatGPT im Monat? |
+| 114 | Die Stufen bei Google und GitHub | Was bieten Google und GitHub? |
+| 115 | Ein großer Tarif ist nicht günstig, nur groß | Wann lohnt der größere Tarif? |
+| 116 | Die Monatsrechnung für ein Zehnerteam | Was zahlt ein Zehnerteam im Monat? |
+| 117 | Welcher Tarif für wen? | Womit fange ich also an? |
+| 118 | Die ersten zwanzig Minuten | Was tun in den ersten zwanzig Minuten? |
+
 ### Werkzeuge führen
 | Nr. | Szene | Beantwortete Frage |
 |---|---|---|
-| 102 | Vier Türen, ein Modell | Wo erreiche ich ein Modell? |
-| 103 | Chat oder Projekt? | Für jede Aufgabe ein neuer Chat? |
-| 104 | Drei Entscheidungen vor dem Start der Desktop-App | Was entscheide ich beim Einrichten? |
-| 105 | Stoppt die Arbeit, wenn der Deckel zuklappt? | Läuft es weiter, wenn ich zuklappe? |
-| 106 | Zwei Aufgaben, zwei Sitzungen | Kann ich zwei Aufgaben zugleich laufen lassen? |
-| 107 | Eine Zusammenfassung, bevor Sie kommen | Kann die Arbeit vor mir beginnen? |
-| 108 | Der Bildschirm ist das letzte Mittel | Kann der Agent meinen Bildschirm bedienen? |
-| 109 | Ein Ordner, das Gedächtnis einer Aufgabe | Wie findet der Agent meine Dateien? |
-| 110 | „Sei vorsichtig“ ist keine Regel | Wie erkläre ich ihm meine Regeln? |
-| 111 | Auf demselben Bildschirm wie Ihre Dateien | Kann ich Dokument und Agent zugleich sehen? |
-| 112 | Erst den Plan lesen, dann „los“ sagen | Kann ich vorher sehen, was es tut? |
-| 113 | Statt „schau mal da“ die Zeile zeigen | Wie zeige ich genau, was ich meine? |
-| 114 | Beschreiben Sie den Fehler nicht, zeigen Sie ihn | Wie erkläre ich ihm den Fehler? |
-| 115 | Das alte Makro, das niemand anrührt | Wie übernehme ich ein altes Makro heil? |
-| 116 | Lesen Sie beide Zeilen vor dem Annehmen | Wie prüfe ich, was es geändert hat? |
-| 117 | Korrekturen direkt an die Zeile schreiben | Wie gebe ich mehrere Korrekturen weiter? |
-| 118 | Gleiche Arbeit, vier Freiheitsgrade | Wie viel Freiheit gebe ich ihm? |
-| 119 | Auch Rückgängig hat Grenzen | Kann ich zurück, wenn es schiefgeht? |
-| 120 | Die erste Sitzung in der Kommandozeile | Wie öffnet man die Kommandozeile? |
-| 121 | Sechs Befehle genügen meistens | Welche Befehle muss ich kennen? |
-| 122 | Sechs Kürzel, die den Fluss erhalten | Wie greife ich während der Arbeit ein? |
-| 123 | Vom Bildschirmfoto zur Tabelle | Was, wenn ich nur ein Bildschirmfoto habe? |
-| 124 | Zusammenfassen ist nicht Leeren | Was tun, wenn die Sitzung voll ist? |
-| 125 | Bei welchem Befehl sagen Sie „Ja“? | Welche Erlaubnis verdient ein „Ja“? |
-| 126 | Einmal einrichten, jeden Monat ausführen | Wie richte ich Monatliches ein? |
-| 127 | Eine geschriebene Regel ist kein Schloss | Hält meine Regel es wirklich auf? |
-| 128 | Keine Bitte, ein Schloss: der Hook | Wie verhindere ich, dass es die Regel vergisst? |
-| 129 | Der Modus, der nicht fragt | Kann es ohne Aufsicht laufen? |
-| 130 | Vierzig Dateien, eine Zeile | Wie erledige ich vierzig Dateien auf einmal? |
-| 131 | Beim dritten Erklären: aufschreiben | Muss ich immer dasselbe erklären? |
-| 132 | Vier Wörter, vier Aufgaben | Werkzeug, Skill, Agent: Was ist der Unterschied? |
-| 133 | Das Modell tut es nicht, es füllt ein Formular aus | Wie nutzt ein Modell ein Werkzeug? |
-| 134 | Versuchen, prüfen, korrigieren | Was, wenn der erste Versuch scheitert? |
-| 135 | Wann lohnt es sich, Arbeit zu teilen? | Lässt sich große Arbeit auf Helfer verteilen? |
-| 136 | Vier Fragen, wenn es hakt | Wo schaue ich nach, wenn es hakt? |
-| 137 | „Erledigt“ ist kein Beweis | Soll ich „erledigt“ glauben? |
-| 138 | Einer schreibt, der andere prüft | Wie nutze ich zwei Werkzeuge zusammen? |
-| 139 | Der Chat endet, die Arbeit bleibt | Was bleibt, wenn die Sitzung endet? |
-| 140 | Sechs fertige Aufgaben für die Desktop-App | Womit fange ich morgen am Desktop an? |
-| 141 | Sechs fertige Aufgaben für die IDE | Ich programmiere nicht; nützt mir eine IDE? |
-| 142 | Sechs fertige Aufgaben für die Kommandozeile | Was probiere ich zuerst in der Kommandozeile? |
+| 119 | Vier Türen, ein Modell | Wo erreiche ich ein Modell? |
+| 120 | Chat oder Projekt? | Für jede Aufgabe ein neuer Chat? |
+| 121 | Drei Entscheidungen vor dem Start der Desktop-App | Was entscheide ich beim Einrichten? |
+| 122 | Stoppt die Arbeit, wenn der Deckel zuklappt? | Läuft es weiter, wenn ich zuklappe? |
+| 123 | Zwei Aufgaben, zwei Sitzungen | Kann ich zwei Aufgaben zugleich laufen lassen? |
+| 124 | Eine Zusammenfassung, bevor Sie kommen | Kann die Arbeit vor mir beginnen? |
+| 125 | Der Bildschirm ist das letzte Mittel | Kann der Agent meinen Bildschirm bedienen? |
+| 126 | Ein Ordner, das Gedächtnis einer Aufgabe | Wie findet der Agent meine Dateien? |
+| 127 | „Sei vorsichtig“ ist keine Regel | Wie erkläre ich ihm meine Regeln? |
+| 128 | Auf demselben Bildschirm wie Ihre Dateien | Kann ich Dokument und Agent zugleich sehen? |
+| 129 | Erst den Plan lesen, dann „los“ sagen | Kann ich vorher sehen, was es tut? |
+| 130 | Statt „schau mal da“ die Zeile zeigen | Wie zeige ich genau, was ich meine? |
+| 131 | Beschreiben Sie den Fehler nicht, zeigen Sie ihn | Wie erkläre ich ihm den Fehler? |
+| 132 | Das alte Makro, das niemand anrührt | Wie übernehme ich ein altes Makro heil? |
+| 133 | Lesen Sie beide Zeilen vor dem Annehmen | Wie prüfe ich, was es geändert hat? |
+| 134 | Korrekturen direkt an die Zeile schreiben | Wie gebe ich mehrere Korrekturen weiter? |
+| 135 | Gleiche Arbeit, vier Freiheitsgrade | Wie viel Freiheit gebe ich ihm? |
+| 136 | Auch Rückgängig hat Grenzen | Kann ich zurück, wenn es schiefgeht? |
+| 137 | Die erste Sitzung in der Kommandozeile | Wie öffnet man die Kommandozeile? |
+| 138 | Sechs Befehle genügen meistens | Welche Befehle muss ich kennen? |
+| 139 | Sechs Kürzel, die den Fluss erhalten | Wie greife ich während der Arbeit ein? |
+| 140 | Vom Bildschirmfoto zur Tabelle | Was, wenn ich nur ein Bildschirmfoto habe? |
+| 141 | Zusammenfassen ist nicht Leeren | Was tun, wenn die Sitzung voll ist? |
+| 142 | Bei welchem Befehl sagen Sie „Ja“? | Welche Erlaubnis verdient ein „Ja“? |
+| 143 | Einmal einrichten, jeden Monat ausführen | Wie richte ich Monatliches ein? |
+| 144 | Eine geschriebene Regel ist kein Schloss | Hält meine Regel es wirklich auf? |
+| 145 | Keine Bitte, ein Schloss: der Hook | Wie verhindere ich, dass es die Regel vergisst? |
+| 146 | Der Modus, der nicht fragt | Kann es ohne Aufsicht laufen? |
+| 147 | Vierzig Dateien, eine Zeile | Wie erledige ich vierzig Dateien auf einmal? |
+| 148 | Beim dritten Erklären: aufschreiben | Muss ich immer dasselbe erklären? |
+| 149 | Vier Wörter, vier Aufgaben | Werkzeug, Skill, Agent: Was ist der Unterschied? |
+| 150 | Das Modell tut es nicht, es füllt ein Formular aus | Wie nutzt ein Modell ein Werkzeug? |
+| 151 | Versuchen, prüfen, korrigieren | Was, wenn der erste Versuch scheitert? |
+| 152 | Wann lohnt es sich, Arbeit zu teilen? | Lässt sich große Arbeit auf Helfer verteilen? |
+| 153 | Vier Fragen, wenn es hakt | Wo schaue ich nach, wenn es hakt? |
+| 154 | „Erledigt“ ist kein Beweis | Soll ich „erledigt“ glauben? |
+| 155 | Einer schreibt, der andere prüft | Wie nutze ich zwei Werkzeuge zusammen? |
+| 156 | Der Chat endet, die Arbeit bleibt | Was bleibt, wenn die Sitzung endet? |
+| 157 | Sechs fertige Aufgaben für die Desktop-App | Womit fange ich morgen am Desktop an? |
+| 158 | Sechs fertige Aufgaben für die IDE | Ich programmiere nicht; nützt mir eine IDE? |
+| 159 | Sechs fertige Aufgaben für die Kommandozeile | Was probiere ich zuerst in der Kommandozeile? |
 
 ### Im Betrieb
 | Nr. | Szene | Beantwortete Frage |
 |---|---|---|
-| 143 | Fünf Teams, ähnliche Arbeit | Wem nützt das im Betrieb? |
-| 144 | Eine gute Anfrage steht auf vier Beinen | Wie schreibt man eine gute Anfrage? |
-| 145 | Offene Anträge: filtern und prüfen | Erste Aufgabe: Wie hoch sind die offenen Anträge? |
-| 146 | Wo sind die 270 Lira geblieben? | Warum passen die zwei Listen nicht? |
-| 147 | Welche von sechzig Zahlungen ansehen? | Welche Zahlung sehe ich zuerst an? |
-| 148 | Bereinigen ist nicht Löschen | Wie repariere ich eine Tabelle ohne Löschen? |
-| 149 | Auf welcher Seite steht die Antwort? | Kann es auch die Fundstelle zeigen? |
-| 150 | Ein Wort ändert die Frist | Was änderte sich zwischen zwei Fassungen? |
-| 151 | Aus einem Satz drei machen | Verstehen Leser dieses Schreiben? |
-| 152 | Entwurf vom Modell, Unterschrift von Ihnen | Kann ich ihm Amtsschreiben überlassen? |
-| 153 | Die Nachricht auf den richtigen Tisch | Soll es Nachrichten selbst weiterleiten? |
-| 154 | Ein Vermerk aus echten Daten | Was kann ich aus einem echten Haushalt lesen? |
-| 155 | Wie viele Anträge kommen nächsten Monat? | Kann ich den nächsten Monat vorhersehen? |
-| 156 | Gleiche Halte, ein Drittel des Wegs | Geht es zu denselben Halten kürzer? |
-| 157 | Warum explodiert die Schlange plötzlich? | Warum verstopft ein Schalter plötzlich? |
-| 158 | Die Kosten bestimmen die Schwelle | Wer setzt die Alarmschwelle und wonach? |
-| 159 | Rechnen Sie die Prüfung mit ein | Habe ich wirklich Zeit gespart? |
-| 160 | Welche Arbeit einzeln prüfen? | Muss ich jede Ausgabe lesen? |
-| 161 | Sechs Stationen von der Anfrage zur Freigabe | Wie laufen alle Schritte zusammen? |
-| 162 | Eine Aufgabe in zehn Minuten lösen | Können Sie es jetzt selbst? |
-| 163 | Die Sternkarte des Kurses | Welchen Weg sind wir heute gegangen? |
-| 164 | Die Entscheidung bleibt bei Ihnen | Wer hat das letzte Wort? |
+| 160 | Fünf Teams, ähnliche Arbeit | Wem nützt das im Betrieb? |
+| 161 | Eine gute Anfrage steht auf vier Beinen | Wie schreibt man eine gute Anfrage? |
+| 162 | Offene Anträge: filtern und prüfen | Erste Aufgabe: Wie hoch sind die offenen Anträge? |
+| 163 | Wo sind die 270 Lira geblieben? | Warum passen die zwei Listen nicht? |
+| 164 | Welche von sechzig Zahlungen ansehen? | Welche Zahlung sehe ich zuerst an? |
+| 165 | Bereinigen ist nicht Löschen | Wie repariere ich eine Tabelle ohne Löschen? |
+| 166 | Auf welcher Seite steht die Antwort? | Kann es auch die Fundstelle zeigen? |
+| 167 | Ein Wort ändert die Frist | Was änderte sich zwischen zwei Fassungen? |
+| 168 | Aus einem Satz drei machen | Verstehen Leser dieses Schreiben? |
+| 169 | Entwurf vom Modell, Unterschrift von Ihnen | Kann ich ihm Amtsschreiben überlassen? |
+| 170 | Die Nachricht auf den richtigen Tisch | Soll es Nachrichten selbst weiterleiten? |
+| 171 | Ein Vermerk aus echten Daten | Was kann ich aus einem echten Haushalt lesen? |
+| 172 | Wie viele Anträge kommen nächsten Monat? | Kann ich den nächsten Monat vorhersehen? |
+| 173 | Gleiche Halte, ein Drittel des Wegs | Geht es zu denselben Halten kürzer? |
+| 174 | Warum explodiert die Schlange plötzlich? | Warum verstopft ein Schalter plötzlich? |
+| 175 | Die Kosten bestimmen die Schwelle | Wer setzt die Alarmschwelle und wonach? |
+| 176 | Rechnen Sie die Prüfung mit ein | Habe ich wirklich Zeit gespart? |
+| 177 | Welche Arbeit einzeln prüfen? | Muss ich jede Ausgabe lesen? |
+| 178 | Sechs Stationen von der Anfrage zur Freigabe | Wie laufen alle Schritte zusammen? |
+| 179 | Eine Aufgabe in zehn Minuten lösen | Können Sie es jetzt selbst? |
+| 180 | Die Sternkarte des Kurses | Welchen Weg sind wir heute gegangen? |
+| 181 | Die Entscheidung bleibt bei Ihnen | Wer hat das letzte Wort? |
 
 ## Abkürzungen
 | Kurz | Ausgeschrieben | Bedeutung |
@@ -327,6 +350,7 @@ Zeigt Excel eine ganze Zeile in einer Zelle, importieren Sie die Datei über Dat
 Achtzehn Anfragen zum Kopieren für Desktop-App, IDE und Kommandozeile: `beispieldateien/fertige-anfragen.md`. Sie können sie an die Teilnehmenden verteilen.
 
 ## Aktuell halten
+- **Tarifpreise** (Claude, ChatGPT, Google, Copilot) sind vom 31.12.2026 und stehen nur in `src/fiyatlar.ts`. Ändern Sie die Zahl und die Zeile `TARIH`, dann `src/icerik/9.ts` und `anlati/kurulum.txt`; `npm test` zeigt, was nicht passt. Sehen Sie vor dem Unterricht einmal auf den offiziellen Seiten nach.
 - **Modellnamen, Preise und Punktzahlen** sind vom 27.12.2026. Ändern sie sich, passen Sie die Tabellen `FIYAT`, `ENDEKS` und `BOYUT` in `src/deney.ts` an und bauen neu.
 - **Ändert sich ein Text,** passen Sie Englisch und Deutsch in `src/dil/ceviri.json` an; `node tools/dil.mjs de` listet Fehlendes auf, auch die Tests melden es.
 - **Ändert sich die Reihenfolge der Szenen,** erneuert `node tools/belge.mjs` alle Nummern in diesem Leitfaden.

@@ -29,39 +29,39 @@ Kaynak: yerel V8 A03 arşivindeki 84 folyo. V40’ın kaynak dosyası bulunamad�
 | 22 | Açık ağırlık ne anlama gelir? | 99. İndirilebilir model ne demek? |
 | 23 | Rekabetçi açık ağırlıklı modeller | 95. Puan tablosu nasıl okunur? |
 | 24 | Örnek token maliyeti: 80 kat fark | 92. Aynı iş, 80 kat fark |
-| 25 | Kamu hizmetinin çeşitliliği | 143. Beş ekip, benzer işler |
+| 25 | Kamu hizmetinin çeşitliliği | 160. Beş ekip, benzer işler |
 | 26 | Hassas veri riski | 82. İşe yaramayan veriyi hiç verme |
 | 27 | Hangi işe hangi seviyede model? | 101. Hangi işe hangi araç? |
 | 28 | Makineye gereğinden fazla güven | 86. Güzel rapor, yanlış toplam |
 | 29 | Aynı zekâ, farklı çalışma ortamı | 87. Model motorsa, araba nerede? |
-| 30 | Düz sohbet nerede yeterli? | 103. Sohbet mi, proje mi? |
+| 30 | Düz sohbet nerede yeterli? | 120. Sohbet mi, proje mi? |
 | 31 | Dört farklı sınıra dikkat | 69. Modelin çalışma masası |
-| 32 | Sohbetleri bir projede toplamak | 103. Sohbet mi, proje mi? |
-| 33 | Hangi dosya gerçek kaynak? | 109. Bir klasör, bir işin hafızası |
-| 34 | Bir klasör, bir işin hafızası | 109. Bir klasör, bir işin hafızası |
-| 35 | Dosyalarla çalışan yapay zekâ | 111. Dosyalarınla aynı ekranda |
-| 36 | Klasörden göreve: beş adım | 111. Dosyalarınla aynı ekranda |
-| 37 | Terminal de bir çalışma masasıdır | 126. Bir kez kur, her ay çalıştır |
+| 32 | Sohbetleri bir projede toplamak | 120. Sohbet mi, proje mi? |
+| 33 | Hangi dosya gerçek kaynak? | 126. Bir klasör, bir işin hafızası |
+| 34 | Bir klasör, bir işin hafızası | 126. Bir klasör, bir işin hafızası |
+| 35 | Dosyalarla çalışan yapay zekâ | 128. Dosyalarınla aynı ekranda |
+| 36 | Klasörden göreve: beş adım | 128. Dosyalarınla aynı ekranda |
+| 37 | Terminal de bir çalışma masasıdır | 143. Bir kez kur, her ay çalıştır |
 | 38 | Yerel arayüz, yerel model demek değil | 100. Verim nereye gidiyor? |
-| 39 | Her oturuma aynı iş kuralı | 127. Yazılı kural başka, kilit başka |
-| 40 | Araç, skill, MCP ve ajan farkı | 132. Dört sözcük, dört ayrı iş |
-| 41 | Kontrolü modele devretme | 127. Yazılı kural başka, kilit başka |
-| 42 | “Yaptım” bir kanıt değildir | 137. “Yaptım” bir kanıt değildir |
-| 43 | Aynı görev, üç çalışma biçimi | 126. Bir kez kur, her ay çalıştır |
-| 44 | Bir kez kur, tekrar çalıştır | 126. Bir kez kur, her ay çalıştır |
-| 45 | Sohbet biter, proje kalır | 139. Sohbet biter, iş kalır |
-| 46 | Bir enstrüman olarak yapay zekâ | 164. Karar sizde kalsın |
-| 47 | İyi bir istemin dört bileşeni | 144. İyi istek dört ayak üstünde durur |
-| 48 | “Bunu düzenle” yeterli mi? | 144. İyi istek dört ayak üstünde durur |
-| 49 | Sırala, filtrele, toplamı doğrula | 145. Açık talepleri süz, sırala, doğrula |
-| 50 | Temizlemek, silmek değildir | 148. Temizlemek, silmek değildir |
-| 51 | Notu yazı taslağına dönüştür | 152. Taslak modelden, imza sizden |
-| 52 | Yanıtın dayanağını bul | 149. Cevabın hangi sayfada? |
-| 53 | Veriden kısa bilgi notuna | 154. Gerçek veriden bilgi notu |
+| 39 | Her oturuma aynı iş kuralı | 144. Yazılı kural başka, kilit başka |
+| 40 | Araç, skill, MCP ve ajan farkı | 149. Dört sözcük, dört ayrı iş |
+| 41 | Kontrolü modele devretme | 144. Yazılı kural başka, kilit başka |
+| 42 | “Yaptım” bir kanıt değildir | 154. “Yaptım” bir kanıt değildir |
+| 43 | Aynı görev, üç çalışma biçimi | 143. Bir kez kur, her ay çalıştır |
+| 44 | Bir kez kur, tekrar çalıştır | 143. Bir kez kur, her ay çalıştır |
+| 45 | Sohbet biter, proje kalır | 156. Sohbet biter, iş kalır |
+| 46 | Bir enstrüman olarak yapay zekâ | 181. Karar sizde kalsın |
+| 47 | İyi bir istemin dört bileşeni | 161. İyi istek dört ayak üstünde durur |
+| 48 | “Bunu düzenle” yeterli mi? | 161. İyi istek dört ayak üstünde durur |
+| 49 | Sırala, filtrele, toplamı doğrula | 162. Açık talepleri süz, sırala, doğrula |
+| 50 | Temizlemek, silmek değildir | 165. Temizlemek, silmek değildir |
+| 51 | Notu yazı taslağına dönüştür | 169. Taslak modelden, imza sizden |
+| 52 | Yanıtın dayanağını bul | 166. Cevabın hangi sayfada? |
+| 53 | Veriden kısa bilgi notuna | 171. Gerçek veriden bilgi notu |
 | 54 | İşi model değil, yöntem belirler | 101. Hangi işe hangi araç? |
-| 55 | İstekten denetlenebilir çıktıya | 161. İstekten onaya altı durak |
-| 56 | Hata olduğunda süreç durmalı | 148. Temizlemek, silmek değildir |
-| 57 | On dakikada bir iş çöz | 162. On dakikada bir iş çöz |
+| 55 | İstekten denetlenebilir çıktıya | 178. İstekten onaya altı durak |
+| 56 | Hata olduğunda süreç durmalı | 165. Temizlemek, silmek değildir |
+| 57 | On dakikada bir iş çöz | 179. On dakikada bir iş çöz |
 | 58 | Küçük bir modeli gerçekten eğittik | 20. Bir modeli gerçekten eğittik |
 | 59 | Artık bağlantı ve normalizasyon | 51. Transformer bloğu: ana yol ve iki sapak |
 | 60 | FFN: temsilin doğrusal olmayan dönüşümü | 52. Kara kutuyu açalım |

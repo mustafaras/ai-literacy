@@ -65,7 +65,7 @@ Der Kurs nennt KI weder wunderbar noch gefährlich. Er zeigt, wann man ihr traue
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
-## Sieben Kapitel, eine Geschichte
+## Acht Kapitel, eine Geschichte
 
 Ein Klick auf das Bild öffnet den Kurs an dieser Szene.
 
@@ -133,26 +133,38 @@ Erst die Aufgabe wiegen, dann das Modell wählen. Kosten, die sich für dieselbe
 <tr>
 <td width="46%" valign="middle">
 
-### VI · Werkzeuge führen
+### VI · Einrichtung und Preise
+
+Claude, ChatGPT, Gemini und Copilot: welche App man lädt, wie man sie einrichtet und was sie im Monat kostet. Schritt für Schritt mit Chat-, VS-Code- und Kommandozeilenbildern, am Ende der kleinste ausreichende Tarif.
+
+<sub>Szenen 102–118</sub>
+
+</td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#112-1"><img src="yayin/gorsel/paket.jpg" alt="Einrichtung und Preise"></a></td>
+</tr>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#145-1"><img src="yayin/gorsel/kilit.jpg" alt="Werkzeuge führen"></a></td>
+<td width="46%" valign="middle">
+
+### VII · Werkzeuge führen
 
 Desktop-App, IDE und Kommandozeile auf animierten Bildschirmen. Erst der Plan, dann die Erlaubnis. Der Unterschied zwischen geschriebener Regel und echter Sperre, und warum „erledigt“ kein Beweis ist.
 
-<sub>Szenen 102–142</sub>
+<sub>Szenen 119–159</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#128-1"><img src="yayin/gorsel/kilit.jpg" alt="Werkzeuge führen"></a></td>
 </tr>
 <tr>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#163-1"><img src="yayin/gorsel/harita.jpg" alt="Am Arbeitsplatz"></a></td>
 <td width="46%" valign="middle">
 
-### VII · Am Arbeitsplatz
+### VIII · Am Arbeitsplatz
 
 Offene Anträge filtern, die Summe finden, die nicht aufgeht, die Seite der Antwort zeigen, das Modell entwerfen lassen und selbst unterschreiben. Zum Schluss gibt es eine Zehn-Minuten-Aufgabe und eine Karte aller Szenen.
 
-<sub>Szenen 143–164</sub>
+<sub>Szenen 160–181</sub>
 
 </td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#180-1"><img src="yayin/gorsel/harita.jpg" alt="Am Arbeitsplatz"></a></td>
 </tr>
 </table>
 
@@ -182,6 +194,25 @@ P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
+## Was lade ich, und was zahle ich?
+
+Die Preise stammen vom 31.12.2026 von den offiziellen Seiten: US-Dollar, ohne Steuer, pro Person und Monat. Sie können sich ändern; prüfen Sie vor dem Kauf den Link.
+
+| | Chat und Desktop | IDE | Kommandozeile | Privat | Teamplatz |
+|---|---|---|---|---|---|
+| **Anthropic** | [Claude](https://claude.com/download) | [Claude Code](https://code.claude.com/docs/en/vs-code) | `claude` | [$0 · 20 · 100 · 200](https://claude.com/pricing) | $20–25 |
+| **OpenAI** | [ChatGPT](https://chatgpt.com/download/) | [Codex](https://learn.chatgpt.com/docs/codex/ide) | `codex` | [$0 · 8 · 20 · 100+](https://learn.chatgpt.com/docs/pricing) | $20–25 |
+| **Google** | [Gemini](https://gemini.google/subscriptions/) | [Antigravity](https://antigravity.google/download) | `agy` | [$0 · 4.99 · 19.99 · 99.99+](https://gemini.google/subscriptions/) | $20–25 |
+| **GitHub** | [Copilot](https://github.com/features/copilot/plans) | GitHub Copilot | `copilot` | [$0 · 10 · 39 · 100](https://github.com/features/copilot/plans) | $19 |
+
+<table>
+<tr>
+<td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#103-1"><img src="yayin/gorsel/sohbetler.jpg" alt=""></a></td><td width="50%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#115-1"><img src="yayin/gorsel/merdiven.jpg" alt=""></a></td>
+</tr>
+</table>
+
+<p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
+
 ## Drei Themen
 
 <table>
@@ -202,10 +233,11 @@ P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
 
 ### Fertige Lernwege
 
-164 Szenen sind zu viel für eine Sitzung. Mit einem Lernweg führen die Pfeiltasten nur durch dessen Szenen.
+181 Szenen sind zu viel für eine Sitzung. Mit einem Lernweg führen die Pfeiltasten nur durch dessen Szenen.
 
 | Lernweg | Dauer (geschätzt) | Inhalt |
 |---|---|---|
+| [**Einrichtung und Preise**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=kurulum) | 30 Min. | Laden, einrichten, Tarif wählen |
 | [**Für alle**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=herkes) | 45 Min. | Grundideen, Risiken, erste Praxis |
 | [**Für Führungskräfte**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=yonetici) | 40 Min. | Risiko, Kosten, Freigabe und Verantwortung |
 | [**Werkzeuge**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=arac) | 60 Min. | Desktop, IDE und Kommandozeile |
@@ -246,7 +278,7 @@ Auch über die Adresse: `?dil=de` Sprache, `?tema=koyu` dunkles Thema, `?yol=her
 
 ```mermaid
 flowchart LR
-  A["Inhalt<br/>164 Szenen"] --> D["Szenen<br/>5.338 Steine"]
+  A["Inhalt<br/>181 Szenen"] --> D["Szenen<br/>5.338 Steine"]
   B["Berechnungen<br/>kleines Modell"] --> D
   C["Karte und Anatomie<br/>echte Daten"] --> D
   D --> E["Drei Sprachen"] --> F["Eine HTML-Datei"]
@@ -300,7 +332,7 @@ Jede Änderung auf `main` wird getestet, gebaut, im Browser geprüft und veröff
 
 - Die Erzählung gibt es nur auf Türkisch; beide Stimmen sind KI-erzeugt.
 - Das Beispielmodell ist winzig. Es zeigt das Prinzip, nicht die Fähigkeiten heutiger großer Modelle.
-- Die Werkzeugbildschirme sind nachgestellt. Preise und Funktionen haben den Stand 27.12.2026 und veralten.
+- Die Werkzeugbildschirme sind nachgestellt. Tarifpreise haben den Stand 31.12.2026, Modellpreise den 27.12.2026; beides veraltet.
 - Das Haushaltsbeispiel stammt aus einem echten Jahresbericht; Anträge, Bewerbungen und Personen sind erfunden.
 - Empfohlen werden Chrome und Edge. Safari, Firefox und echte Telefone sind noch nicht gründlich getestet.
 

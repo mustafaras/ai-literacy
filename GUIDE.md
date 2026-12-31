@@ -41,8 +41,8 @@ Each new section opens with a full-screen cover, which waits until you move on.
 **Theme:** it can also be chosen at the bottom right and is remembered. To open with a particular theme add `?tema=acik` (light), `?tema=koyu` (dark) or `?tema=forge` (emerald). Use the light theme in a bright room.
 
 ## Audience questions, peaks and the card
-- Once per section the scene stops and asks the audience a question with three options (scenes 8, 33, 48, 83, 92, 116, 159). `→` shows the answer, `←` closes the question.
-- In scenes 1, 33, 48, 52 and 164 secondary text fades for a few seconds, the camera moves in and the music rises. Stay silent there too.
+- Once per section the scene stops and asks the audience a question with three options (scenes 8, 33, 48, 83, 92, 111, 133, 176). `→` shows the answer, `←` closes the question.
+- In scenes 1, 33, 48, 52 and 181 secondary text fades for a few seconds, the camera moves in and the music rises. Stay silent there too.
 - The “Three habits” card is `kart/en/kart.pdf` (A5). The QR code on the final “Your questions” screen opens the card and the course files on a phone.
 
 ## Language
@@ -66,17 +66,19 @@ The **TR · EN · DE** buttons at the top right change the language; the page re
 | Language model | 39–69 |
 | Risks | 70–86 |
 | Choosing a model | 87–101 |
-| Managing tools | 102–142 |
-| At work | 143–164 |
+| Setup and prices | 102–118 |
+| Managing tools | 119–159 |
+| At work | 160–181 |
 
 ## Ready-made routes
-164 scenes are too many for one session.
+181 scenes are too many for one session.
 
-- **For everyone, 45 minutes** (science pages off): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 144, 145, 149, 159, 162, 164.
-- **For managers, 40 minutes** (science pages off): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 158, 159, 160, 161, 164.
-- **Tools class, 60 minutes:** 1, 87, 90, 91, 94, 164 and 102–139.
-- **Science class, 90 minutes** (science pages on): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 157, 158, 160, 164.
-- **Full course, 7 sessions:** one section per session.
+- **For everyone, 45 minutes** (science pages off): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 161, 162, 166, 176, 179, 181.
+- **For managers, 40 minutes** (science pages off): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 175, 176, 177, 178, 181.
+- **Setup and prices, 30 minutes** (science pages off): 1, 14, 90, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 181.
+- **Tools class, 60 minutes:** 1, 87, 90, 91, 94, 181 and 119–156.
+- **Science class, 90 minutes** (science pages on): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 174, 175, 177, 181.
+- **Full course, 8 sessions:** one section per session.
 
 To choose a route in the presentation, press `N` or add `?yol=herkes` (everyone), `?yol=yonetici` (managers), `?yol=arac` (tools) or `?yol=bilim` (science) to the address; the arrow keys then visit only those scenes.
 
@@ -206,76 +208,97 @@ The tool screens are not live: they need no internet, account or installation. E
 | 100 | Where does my data go? | Where does what I type go? |
 | 101 | Which tool for which job? | In the end: which one for which job? |
 
+### Setup and prices
+| No. | Scene | Question it answers |
+|---|---|---|
+| 102 | The doors have names | Which app do I download? |
+| 103 | Two chat screens, the same three buttons | Where should I look on the chat screen? |
+| 104 | Read the address before you download | Is this download page really theirs? |
+| 105 | Installing Claude on your computer | How do I install Claude? |
+| 106 | Installing ChatGPT on your computer | Where is the ChatGPT desktop app? |
+| 107 | First an empty workbench: VS Code | What do I install first for the IDE? |
+| 108 | Know an extension by its publisher, not its name | How do I add an agent to this screen? |
+| 109 | Claude Code: installed with one line | How do I install Claude Code? |
+| 110 | Codex CLI: same road, different key | Which command do I type for Codex? |
+| 111 | One subscription, three doors | Do I pay for each door separately? |
+| 112 | Claude: four steps from zero to two hundred dollars | What does Claude cost a month? |
+| 113 | ChatGPT: the step where Codex opens | What does ChatGPT cost a month? |
+| 114 | The steps at Google and GitHub | What do Google and GitHub offer? |
+| 115 | A big plan is not cheap, only big | When is a bigger plan worth it? |
+| 116 | The monthly bill for a team of ten | What does a team of ten pay? |
+| 117 | Which plan for whom? | So which one do I start with? |
+| 118 | The first twenty minutes | What to do in the first twenty minutes? |
+
 ### Managing tools
 | No. | Scene | Question it answers |
 |---|---|---|
-| 102 | Four doors, one model | Where do I reach a model from? |
-| 103 | Chat or project? | A new chat for every job? |
-| 104 | Three choices before you start the desktop app | What do I decide when setting up the app? |
-| 105 | Does work stop when you close the lid? | Does work go on when I close the lid? |
-| 106 | Two jobs, two sessions | Can I run two jobs at once? |
-| 107 | A summary ready before you arrive | Can work start before I arrive? |
-| 108 | Using the screen is the last resort | Can the agent use my screen as I do? |
-| 109 | One folder, one job’s memory | How does the agent find my files? |
-| 110 | “Be careful” is not a rule | How do I tell it my rules? |
-| 111 | On the same screen as your files | Can I see document and agent together? |
-| 112 | Read the plan first, then say “go” | Can I see what it will do beforehand? |
-| 113 | Point to the line instead of “look there” | How do I show exactly what I mean? |
-| 114 | Do not describe the error, show it | How do I explain an error to it? |
-| 115 | The old macro nobody dares touch | How do I take over an old macro without breaking it? |
-| 116 | Read both lines before you accept | How do I check what it changed? |
-| 117 | Write corrections on the line itself | How do I pass on several corrections? |
-| 118 | Same job, four degrees of freedom | How much freedom should I give it? |
-| 119 | Undo has limits too | If it goes wrong can I go back? |
-| 120 | Your first session on the command line | How do you open the command line? |
-| 121 | Six commands cover most of the work | Which commands are enough to know? |
-| 122 | Six shortcuts that keep you in the flow | How do I step in while it works? |
-| 123 | From screenshot to table | What if all I have is a screenshot? |
-| 124 | Summarising is one thing, clearing another | What do I do when a session fills up? |
-| 125 | Which command would you say “yes” to? | Which permission deserves a “yes”? |
-| 126 | Set up once, run every month | How do I set up a monthly job? |
-| 127 | A written rule is one thing, a lock another | Does my written rule really stop it? |
-| 128 | Not a request but a lock: the hook | How do I stop it forgetting the rule? |
-| 129 | The mode that runs without asking | Can it run without me watching? |
-| 130 | Forty files, one line | How do I do one job on forty files? |
-| 131 | Explaining it a third time? Write it down | Must I explain the same thing every time? |
-| 132 | Four words, four different jobs | Tool, skill, agent: what is the difference? |
-| 133 | The model does not do it, it fills in a form | How does a model use a tool? |
-| 134 | Try, look, correct | What if the first try fails? |
-| 135 | When does splitting the work pay off? | Can big work be shared among helpers? |
-| 136 | Four questions when it gets stuck | Where do I look when it gets stuck? |
-| 137 | “I did it” is not proof | Should I believe it when it says “done”? |
-| 138 | One writes, the other checks | How do I use two tools together? |
-| 139 | The chat ends, the work remains | What is left when the session closes? |
-| 140 | Six ready jobs for the desktop app | What can I start with on the desktop tomorrow? |
-| 141 | Six ready jobs for the IDE | I don’t write code; is an IDE any use to me? |
-| 142 | Six ready jobs for the command line | What should I try first on the command line? |
+| 119 | Four doors, one model | Where do I reach a model from? |
+| 120 | Chat or project? | A new chat for every job? |
+| 121 | Three choices before you start the desktop app | What do I decide when setting up the app? |
+| 122 | Does work stop when you close the lid? | Does work go on when I close the lid? |
+| 123 | Two jobs, two sessions | Can I run two jobs at once? |
+| 124 | A summary ready before you arrive | Can work start before I arrive? |
+| 125 | Using the screen is the last resort | Can the agent use my screen as I do? |
+| 126 | One folder, one job’s memory | How does the agent find my files? |
+| 127 | “Be careful” is not a rule | How do I tell it my rules? |
+| 128 | On the same screen as your files | Can I see document and agent together? |
+| 129 | Read the plan first, then say “go” | Can I see what it will do beforehand? |
+| 130 | Point to the line instead of “look there” | How do I show exactly what I mean? |
+| 131 | Do not describe the error, show it | How do I explain an error to it? |
+| 132 | The old macro nobody dares touch | How do I take over an old macro without breaking it? |
+| 133 | Read both lines before you accept | How do I check what it changed? |
+| 134 | Write corrections on the line itself | How do I pass on several corrections? |
+| 135 | Same job, four degrees of freedom | How much freedom should I give it? |
+| 136 | Undo has limits too | If it goes wrong can I go back? |
+| 137 | Your first session on the command line | How do you open the command line? |
+| 138 | Six commands cover most of the work | Which commands are enough to know? |
+| 139 | Six shortcuts that keep you in the flow | How do I step in while it works? |
+| 140 | From screenshot to table | What if all I have is a screenshot? |
+| 141 | Summarising is one thing, clearing another | What do I do when a session fills up? |
+| 142 | Which command would you say “yes” to? | Which permission deserves a “yes”? |
+| 143 | Set up once, run every month | How do I set up a monthly job? |
+| 144 | A written rule is one thing, a lock another | Does my written rule really stop it? |
+| 145 | Not a request but a lock: the hook | How do I stop it forgetting the rule? |
+| 146 | The mode that runs without asking | Can it run without me watching? |
+| 147 | Forty files, one line | How do I do one job on forty files? |
+| 148 | Explaining it a third time? Write it down | Must I explain the same thing every time? |
+| 149 | Four words, four different jobs | Tool, skill, agent: what is the difference? |
+| 150 | The model does not do it, it fills in a form | How does a model use a tool? |
+| 151 | Try, look, correct | What if the first try fails? |
+| 152 | When does splitting the work pay off? | Can big work be shared among helpers? |
+| 153 | Four questions when it gets stuck | Where do I look when it gets stuck? |
+| 154 | “I did it” is not proof | Should I believe it when it says “done”? |
+| 155 | One writes, the other checks | How do I use two tools together? |
+| 156 | The chat ends, the work remains | What is left when the session closes? |
+| 157 | Six ready jobs for the desktop app | What can I start with on the desktop tomorrow? |
+| 158 | Six ready jobs for the IDE | I don’t write code; is an IDE any use to me? |
+| 159 | Six ready jobs for the command line | What should I try first on the command line? |
 
 ### At work
 | No. | Scene | Question it answers |
 |---|---|---|
-| 143 | Five teams, similar work | Whose work does this help at work? |
-| 144 | A good request stands on four legs | How do you write a good request? |
-| 145 | Filter, sort and check open requests | First job: what do open requests add up to? |
-| 146 | Where are the missing 270 lira? | Why don’t the two lists match? |
-| 147 | Which of sixty payments should you look at? | Which payment should I look at first? |
-| 148 | Cleaning is not deleting | How do I fix a faulty table without deleting? |
-| 149 | Which page is your answer on? | Can it also show where the answer is? |
-| 150 | One word changes the deadline | What changed between two versions? |
-| 151 | Split one sentence into three | Will the reader understand this letter? |
-| 152 | The draft from the model, the signature from you | Can I leave official letters to it? |
-| 153 | The message to the right desk | Should it send messages to the right team? |
-| 154 | A briefing note from real data | What can I read from a real budget? |
-| 155 | How many requests next month? | Can I foresee next month? |
-| 156 | Same stops, a third of the distance | Can the same stops be reached by a shorter route? |
-| 157 | Why does a queue suddenly explode? | Why does a counter suddenly jam? |
-| 158 | Cost sets the threshold | Who sets the alarm threshold, and by what? |
-| 159 | Count the checking in your savings | Did I really save time? |
-| 160 | Which work needs checking one by one? | Must I read every output? |
-| 161 | Six stops from request to approval | How do all the steps flow together? |
-| 162 | Solve a job in ten minutes | Can you do it now? |
-| 163 | A sky map of the course | Which road did we take today? |
-| 164 | Keep the decision yours | Who has the last word? |
+| 160 | Five teams, similar work | Whose work does this help at work? |
+| 161 | A good request stands on four legs | How do you write a good request? |
+| 162 | Filter, sort and check open requests | First job: what do open requests add up to? |
+| 163 | Where are the missing 270 lira? | Why don’t the two lists match? |
+| 164 | Which of sixty payments should you look at? | Which payment should I look at first? |
+| 165 | Cleaning is not deleting | How do I fix a faulty table without deleting? |
+| 166 | Which page is your answer on? | Can it also show where the answer is? |
+| 167 | One word changes the deadline | What changed between two versions? |
+| 168 | Split one sentence into three | Will the reader understand this letter? |
+| 169 | The draft from the model, the signature from you | Can I leave official letters to it? |
+| 170 | The message to the right desk | Should it send messages to the right team? |
+| 171 | A briefing note from real data | What can I read from a real budget? |
+| 172 | How many requests next month? | Can I foresee next month? |
+| 173 | Same stops, a third of the distance | Can the same stops be reached by a shorter route? |
+| 174 | Why does a queue suddenly explode? | Why does a counter suddenly jam? |
+| 175 | Cost sets the threshold | Who sets the alarm threshold, and by what? |
+| 176 | Count the checking in your savings | Did I really save time? |
+| 177 | Which work needs checking one by one? | Must I read every output? |
+| 178 | Six stops from request to approval | How do all the steps flow together? |
+| 179 | Solve a job in ten minutes | Can you do it now? |
+| 180 | A sky map of the course | Which road did we take today? |
+| 181 | Keep the decision yours | Who has the last word? |
 
 ## Abbreviations
 | Short | In full | Meaning |
@@ -327,6 +350,7 @@ If Excel shows a whole row in one cell, import the file with Data > From Text/CS
 Eighteen requests to copy for the desktop app, the IDE and the command line: `sample-files/ready-requests.md`. You can hand them out to participants.
 
 ## Keeping it up to date
+- **Plan prices** (Claude, ChatGPT, Google, Copilot) are from 31.12.2026 and live only in `src/fiyatlar.ts`. Change the figure and the `TARIH` line, then correct `src/icerik/9.ts` and `anlati/kurulum.txt`; `npm test` points to anything that disagrees. Check the official pages once before teaching.
 - **Model names, prices and scores** are from 27.12.2026. When they change, update the `FIYAT`, `ENDEKS` and `BOYUT` tables in `src/deney.ts` and rebuild.
 - **If a text changes,** update its English and German in `src/dil/ceviri.json`; `node tools/dil.mjs en` lists what is missing, and the tests warn too.
 - **If the scene order changes,** `node tools/belge.mjs` renews all the numbers in this guide.

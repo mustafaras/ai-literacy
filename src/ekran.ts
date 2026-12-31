@@ -1,16 +1,7 @@
 /** Animasyonlu uygulama ekranları. Canlı bir araç çalışmaz: her satır, imleç ve düğme sahnenin zaman çizgisinden oynar; geri sarılabilir.
  *  Kip adları, komutlar ve seçenekler 28.12.2026'da code.claude.com belgelerinden okundu. Ekranlar sadeleştirilmiş çizimdir. */
-type Z=[number,number,number];const zz=(t:Z)=>t.join(',');
-/** beliren parça; c: kaybolma zamanı */
-const z=(t:Z,h:string,cls='',c?:Z)=>`<div class="z ${cls}" data-z="${zz(t)}"${c?` data-c="${zz(c)}"`:''}>${h}</div>`;
-const zs=(t:Z,h:string,cls='',c?:Z)=>`<span class="z ${cls}" data-z="${zz(t)}"${c?` data-c="${zz(c)}"`:''}>${h}</span>`;
-/** yazılan metin */
-const yaz=(t:Z,m:string,cls='')=>`<span class="yz ${cls}" data-y="${zz(t)}" data-m="${m.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}"></span>`;
-/** imleç: [evre+oran, x%, y%, tık?] */
-const imlec=(P:[number,number,number,number?][])=>`<i class="imlec" data-i='${JSON.stringify(P)}'><b></b></i>`;
-const ekr=(ad:string,g:string,o:{tip?:string;alt?:string}={})=>`<figure class="ekr ${o.tip??''}" data-from="0" data-to="99" aria-label="${ad.replace(/<[^>]+>/g,'')}"><div class="cam"><div class="bar"><i></i><i></i><i></i><span>${ad}</span></div><div class="ic">${g}</div></div>${o.alt?`<figcaption>${o.alt}</figcaption>`:''}</figure>`;
+import {z,zs,yaz,imlec,ekr,sat} from './ekran-parca.ts';import {KURULUM_EKRAN} from './ekran-kurulum.ts';
 const B='sadeleştirilmiş çizim · Claude Code belgeleri, 28.12.2026';
-const sat=(n:number,h:string,c='')=>`<p class="st ${c}"><u>${n}</u>${h}</p>`;
 /** On sekiz hazır iş: [ad, istek, denetim]. ornek-dosyalar/hazir-istekler.md buradan yazılır. */
 export const TARIF:Record<string,string[][]>={
 'tarif-masaustu':[['Dağınık klasör','Dosyaları konusuna göre adlandır. Önce tablo göster; onaydan sonra kopyala, asılları silme.','dosya sayısı önce ve sonra aynı mı?'],['Toplantı hazırlığı','Beş raporu oku. Gündem, açık karar ve eksik bilgi diye tek sayfa yaz; her satıra belge ve sayfa no koy.','üç sayfa numarasını açıp bakın'],['On iki ay, tek tablo','Aylık dosyaları birleştir. Sütun adı tutmayanı atlama, listele.','satır sayılarının toplamı tutuyor mu?'],['Rapordan sunum','Bu rapordan sekiz slaytlık taslak çıkar. Raporda olmayan bilgi ekleme.','her sayının rapordaki yerini sorun'],['İki şartname','Madde madde karşılaştır. Değişen sözcüğü işaretle, yorum yapma.','beş maddeyi kendiniz okuyun'],['Sabah özeti','Her iş günü yeni talepleri say. En başa tarihi yaz.','ilk hafta elle karşılaştırın']],
@@ -18,7 +9,7 @@ export const TARIF:Record<string,string[][]>={
 'tarif-cli':[['Hataları grupla',"Get-Content sunucu.log -Tail 500 | claude -p 'Hataları grupla, sayılarını yaz'",'grupların toplamı tutuyor mu?'],['Klasör denetimi',"codex exec 'Bu klasörde eksik ay raporu var mı? Listele'",'varsayılanı salt okunur'],['Program okusun',"claude -p 'Açık talep sayısı' --output-format json",'bedel de çıktıda yazar'],['Dünkü iş','claude --resume','önce “nerede kalmıştık?” deyin'],['Yarım saatte bir','/loop 30m gelen klasöründe yeni dosya var mı?','oturum kapanınca durur'],['Tavan koy',"claude -p 'Raporu denetle' --max-turns 5 --max-budget-usd 1",'sınır tahmini bedele göre işler']]};
 /** Hazır iş kartları: başlık, yazılan istek, denetim. Her adımda iki kart. */
 const tarif=(ad:string,L:string[][],tip='')=>ekr(ad,`<div class="trf">${L.map(([a,i,c],k)=>{const b=Math.floor(k/2),o=k%2*.45;return z([b,.02+o,.1+o],`<b>${a}</b><p>${yaz([b,.08+o,.38+o],i,tip?'kmt':'')}</p>${zs([b,.4+o,.5+o],c,'dn')}`,'tk')}).join('')}</div>`,{tip,alt:'istekler ornek-dosyalar/hazir-istekler.md içinde'});
-export const EKRAN:Record<string,()=>string>={
+export const EKRAN:Record<string,()=>string>={...KURULUM_EKRAN,
  masaustu:()=>ekr('Claude · masaüstü uygulaması',`<div class="sekme">${[['Chat','soru, yazı'],['Cowork','uzun ofis işi'],['Code','klasörde çalışma']].map(([a,b],i)=>z([0,.1+.2*i,.3+.2*i],`<b>${a}</b><small>${b}</small>`,'sk'+(i===2?' sec':''))).join('')}</div>
   <div class="orta">${z([1,.05,.2],'<small>nerede çalışsın?</small><b>Your computer</b>','kutu')}${z([1,.35,.5],'<small>hangi klasör?</small><b>📁 faaliyet_raporu</b>'.replace('📁 ',''),'kutu')}${z([2,.05,.2],'<small>izin kipi</small><b class="vio">Manual</b>','kutu')}</div>
   ${z([2,.3,.4],`<p>${yaz([2,.4,.85],'Açık talepleri tarihe göre sırala, toplamını yaz. Kaynağı değiştirme; sonucu 04_ciktilar içine koy.')}</p>`,'istek')}${imlec([[0,50,95],[.75,83,13],[.9,83,13,1],[1.3,40,42],[1.5,49,45,1],[2.1,78,45,1],[2.95,93,82,1]])}`,{alt:B}),

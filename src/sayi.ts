@@ -1,11 +1,12 @@
 /** Formüllerin sayılarla açılımı. Hiçbir sonuç elle yazılmaz; hepsi hesap katmanından okunur. */
 import {NEURON,neuron,LIF,descend,START,ETA,grad} from './calc.ts';import {ADIM,GERI,HOP,BOZUK,IZ,UZMAN,DAYANAK,COKKIP,DIFUZYON,MUD,ONBELLEK,FIYAT,GIRIS,CIKIS,bedel,BUTCE} from './deney.ts';
-import {XOR,PIKSEL,OLCEK,KUME,AGAC,ANSCOMBE,ALARM,ZIPF,IKILI,KONUM,coklu,KALIB,COKUS,KIMLIK,PARALEL,KADEME,ROTA,TAHMIN,KAZANC,EKSEN,kuyruk} from './yeni-hesap.ts';import {AYIR,SANS,AYKIRI} from './arac-hesap.ts';import * as I from './ileri-hesap.ts';import {BUGUN,YARIN,model} from './model.ts';
+import {XOR,PIKSEL,OLCEK,KUME,AGAC,ANSCOMBE,ALARM,ZIPF,IKILI,KONUM,coklu,KALIB,COKUS,KIMLIK,PARALEL,KADEME,ROTA,TAHMIN,KAZANC,EKSEN,kuyruk} from './yeni-hesap.ts';import {AYIR,SANS,AYKIRI} from './arac-hesap.ts';import {CLAUDE,EKIP,KISI,birim} from './fiyatlar.ts';import * as I from './ileri-hesap.ts';import {BUGUN,YARIN,model} from './model.ts';
 const N=(v:number,d=2)=>{const s=Math.abs(v).toFixed(d),[a,b]=s.split('.');return (v<0&&Number(s)!==0?'-':'')+a.replace(/\B(?=(\d{3})+$)/g,'\\,')+(b?'{,}'+b:'')},R=String.raw,P=(v:number,d=0)=>R`\%${N(v*100,d)}`,par=(v:number,d=2)=>v<0?`(${N(v,d)})`:N(v,d);
 const n=neuron(),IN=descend(...START,ETA,1),B=BUGUN.blocks[0],W=model.weights,A=ADIM[0],[c0,c1]=MUD.selected as number[],dot=(a:number[],b:number[])=>a.reduce((s,v,i)=>s+v*b[i],0),nm=(v:number[])=>Math.sqrt(dot(v,v));
 const u=B.u[3] as number[],qk=u.map((v,k)=>v*W['b0.q'][k][2]),sk=(BUGUN.final[3] as number[]).map((h,k)=>h*W.U[k][19]),enerji=(v:number[])=>{let e=0;v.forEach((a,i)=>v.forEach((b,j)=>{e-=.5*HOP.w[i][j]*a*b}));return e},son=HOP.final as number[],boz=son.map((v,i)=>BOZUK.includes(i)?-v:v);
 const T=(t:number)=>{const e=(BUGUN.logits[3] as number[]).map(v=>Math.exp(v/t));return e[19]/e.reduce((a,b)=>a+b)},ag=AGAC.X.filter(a=>a.y).length/AGAC.X.length,ucuz=FIYAT[0],pahali=FIYAT[7],uz=Math.hypot(...B.out[3].map((v:number,i:number)=>v-YARIN.blocks[0].out[3][i]));
 export const SAYI:Record<string,string[]>={
+'fiyat-merdiveni':[R`\text{Max}:\ \frac{${CLAUDE[2][1]}}{\min(${CLAUDE[2][2]},\,2)}=${birim(CLAUDE[2][1],CLAUDE[2][2],2)}\qquad\text{Ultra}:\ \frac{${CLAUDE[3][1]}}{\min(${CLAUDE[3][2]},\,2)}=${birim(CLAUDE[3][1],CLAUDE[3][2],2)}`],'ekip-bedeli':[R`${KISI}\cdot${EKIP[0][1]}\cdot12=${N(KISI*EKIP[0][1]*12,0)}\qquad${KISI}\cdot${EKIP[0][2]}\cdot12=${N(KISI*EKIP[0][2]!*12,0)}`],
 noron:[R`V=-63:\quad\frac{dV}{dt}=-\frac{-63-(${N(LIF.rest,0)})}{${LIF.tau}}=${N(-(-63-LIF.rest)/LIF.tau)}\ \tfrac{\text{mV}}{\text{ms}}`],
 'yapay-noron':[R`z=${NEURON.x.map((x,i)=>N(x,1)+R`\cdot`+par(NEURON.w[i],1)).join('+')}${N(NEURON.b,1)}=${N(n.z)}\;\Rightarrow\; y=${N(n.y)}`],
 xor:[R`(0,1)\to ${XOR.f(0,1)}\qquad (1,1)\to 2-2\cdot 1=${XOR.f(1,1)}`],

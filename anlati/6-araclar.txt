@@ -1,5 +1,5 @@
-@k5
-k: Altıncı bölüm: araçları yönetmek. Modeli seçtik, şimdi direksiyona geçiyoruz. Buradaki ekranlar canlı değil, her aracın nasıl çalıştığını gösteriyor.
+@k6
+k: Yedinci bölüm: araçları yönetmek. Modeli seçtik, şimdi direksiyona geçiyoruz. Buradaki ekranlar canlı değil, her aracın nasıl çalıştığını gösteriyor.
 
 @dort-kapi
 s: Modele kaç kapıdan girilir?

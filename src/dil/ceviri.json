@@ -11105,11 +11105,6 @@
 "SUMMEWENN"
 ],
 [
-"Her düğüm bir sahne, yedi takımyıldız yedi bölümdür. Aralarındaki ince çizgiler, bir sahnenin başka sahnede kullanılan fikridir.",
-"Each node is a scene; the seven constellations are the seven sections. The thin lines are ideas from one scene used in another.",
-"Jeder Knoten ist eine Szene, die sieben Sternbilder sind die sieben Abschnitte. Feine Linien sind Ideen, die anderswo wiederkehren."
-],
-[
 "Bağlantılar öğretim amacıyla seçildi; bilimsel bir atıf ağı değildir.",
 "Links were chosen for teaching; this is not a citation network.",
 "Die Verbindungen sind für den Unterricht gewählt; kein Zitationsnetz."
@@ -22243,5 +22238,2635 @@
 "Merkeze yaklaşan hızlanır, uzaklaşan yavaşlar.",
 "Closer to the centre they speed up, farther away they slow down.",
 "Nah am Zentrum werden sie schneller, fern langsamer."
+],
+[
+"Satırlar sağlayıcı, sütunlar kapıdır; tablo sütun sütun dolar.",
+"Rows are providers, columns are doors; the table fills column by column.",
+"Zeilen sind Anbieter, Spalten sind Türen; die Tabelle füllt sich Spalte für Spalte."
+],
+[
+"Tablo en çok bilinen dört sağlayıcıyı gösterir; bir öneri sırası değildir. Kurumunuzun onayladığını kullanın.",
+"The table shows four well-known providers; it is not a ranking. Use what your organisation has approved.",
+"Die Tabelle zeigt vier bekannte Anbieter; sie ist keine Rangliste. Nutzen Sie, was Ihre Einrichtung freigegeben hat."
+],
+[
+"Bir sağlayıcı, bir kapı, bir iş.",
+"One provider, one door, one job.",
+"Ein Anbieter, eine Tür, eine Aufgabe."
+],
+[
+"Claude indirme",
+"Download Claude",
+"Claude herunterladen"
+],
+[
+"ChatGPT masaüstü",
+"ChatGPT desktop",
+"ChatGPT Desktop"
+],
+[
+"Google araçları",
+"Google tools",
+"Google-Werkzeuge"
+],
+[
+"Kapıların gerçek adları",
+"The doors have names",
+"Die Türen haben Namen"
+],
+[
+"Sağlayıcılar ve uygulamalar",
+"Providers and apps",
+"Anbieter und Apps"
+],
+[
+"Aynı kapıların her sağlayıcıda ayrı bir adı var. Sohbet için Claude, ChatGPT, Copilot, Gemini.",
+"Each provider has its own name for the same doors. For chat: Claude, ChatGPT, Copilot, Gemini.",
+"Jeder Anbieter nennt dieselben Türen anders. Zum Chatten: Claude, ChatGPT, Copilot, Gemini."
+],
+[
+"IDE için Claude Code, Codex ve GitHub Copilot, VS Code’a eklenti olarak girer. Google ayrı bir program verir: Antigravity.",
+"For the IDE, Claude Code, Codex and GitHub Copilot plug into VS Code as extensions. Google offers a separate program: Antigravity.",
+"In der IDE laufen Claude Code, Codex und GitHub Copilot als Erweiterungen in VS Code. Google bietet ein eigenes Programm: Antigravity."
+],
+[
+"Komut satırında her biri tek sözcüktür. Hepsini kurmayın: bir sağlayıcı ve işinize yeten bir kapı seçin.",
+"On the command line each is a single word. Do not install them all: pick one provider and the one door your work needs.",
+"Auf der Kommandozeile ist jedes ein einziges Wort. Installieren Sie nicht alles: Wählen Sie einen Anbieter und die eine Tür, die Sie brauchen."
+],
+[
+"Telefon hattı alırken önce operatörü, sonra tarifeyi seçersiniz; üç hattı birden almazsınız.",
+"For a phone line you choose the carrier first, then the plan; you do not buy three lines at once.",
+"Beim Handyvertrag wählen Sie erst den Anbieter, dann den Tarif; drei Verträge auf einmal nehmen Sie nicht."
+],
+[
+"Numaranızı başka operatöre taşıyabilirsiniz. Sohbet geçmişi ise kendiliğinden taşınmaz.",
+"You can take your number to another carrier. Your chat history does not move by itself.",
+"Ihre Nummer können Sie mitnehmen. Der Chatverlauf zieht nicht von selbst um."
+],
+[
+"İki pencere yan yana durur; aynı işi yapan düğmeler aynı anda parlar.",
+"Two windows stand side by side; buttons that do the same job light up together.",
+"Zwei Fenster stehen nebeneinander; Knöpfe mit gleicher Aufgabe leuchten zugleich auf."
+],
+[
+"Çizimler sadeleştirilmiştir, ekran görüntüsü değildir. Düğmelerin yeri sürüme, dile ve pakete göre değişebilir.",
+"These are simplified drawings, not screenshots. Buttons may sit elsewhere depending on version, language and plan.",
+"Es sind vereinfachte Zeichnungen, keine Bildschirmfotos. Je nach Version, Sprache und Tarif liegen die Knöpfe anders."
+],
+[
+"Önce veri ayarı, sonra ilk soru.",
+"First the data setting, then the first question.",
+"Erst die Dateneinstellung, dann die erste Frage."
+],
+[
+"Claude fiyatları",
+"Claude pricing",
+"Claude-Preise"
+],
+[
+"İki sohbet ekranı, aynı üç düğme",
+"Two chat screens, the same three buttons",
+"Zwei Chatfenster, dieselben drei Knöpfe"
+],
+[
+"Claude ve ChatGPT ekranı",
+"Claude and ChatGPT screens",
+"Claude und ChatGPT im Bild"
+],
+[
+"Solda Claude, sağda ChatGPT. Kenarda eski sohbetler ve projeler, ortada yazı kutusu.",
+"Claude on the left, ChatGPT on the right. Past chats and projects at the side, the message box in the middle.",
+"Links Claude, rechts ChatGPT. Am Rand frühere Chats und Projekte, in der Mitte das Eingabefeld."
+],
+[
+"Üç düğme yeter: artı işareti dosya ekler, model adı cevabı verecek modeli seçer, ok gönderir.",
+"Three buttons are enough: plus adds a file, the model name chooses who answers, the arrow sends.",
+"Drei Knöpfe genügen: Plus fügt eine Datei hinzu, der Modellname wählt, wer antwortet, der Pfeil sendet."
+],
+[
+"Ayarlarda bir de veri seçeneği var: yazdıklarınız model eğitiminde kullanılsın mı? Karar sizin.",
+"The settings also hold a data option: may your text be used to train models? You decide.",
+"In den Einstellungen steht eine Datenoption: Darf Ihr Text zum Training dienen? Sie entscheiden."
+],
+[
+"Kiralık arabaya binince önce aynayı ayarlarsınız; marka değişse de aynanın yeri aynıdır.",
+"In a rental car you adjust the mirror first; whatever the make, the mirror is in the same place.",
+"Im Mietwagen stellen Sie zuerst den Spiegel ein; bei jeder Marke sitzt er am selben Platz."
+],
+[
+"Arabada aynanın yeri yıllarca değişmez. Bu ekranlar birkaç ayda bir yenilenir.",
+"A car’s mirror stays put for years. These screens are redesigned every few months.",
+"Im Auto bleibt der Spiegel jahrelang am Platz. Diese Oberflächen ändern sich alle paar Monate."
+],
+[
+"Üç arama sonucu belirir; adresin sahibi olan parça tek tek işaretlenir.",
+"Three search results appear; the part of each address that names its owner is marked.",
+"Drei Suchtreffer erscheinen; der Teil der Adresse, der den Besitzer nennt, wird markiert."
+],
+[
+"Sahte adres kurgudur. .com.tr gibi iki parçalı uzantılarda sahibin adı bir önceki parçadadır.",
+"The fake address is invented. With two-part endings such as .co.uk, the owner’s name is one part further left.",
+"Die falsche Adresse ist erfunden. Bei zweiteiligen Endungen wie .co.uk steht der Besitzer einen Teil weiter links."
+],
+[
+"Ada değil, adrese bakın.",
+"Look at the address, not the name.",
+"Auf die Adresse schauen, nicht auf den Namen."
+],
+[
+"Codex kurulumu",
+"Installing Codex",
+"Codex installieren"
+],
+[
+"İndirmeden önce adresi okuyun",
+"Read the address before you download",
+"Erst die Adresse lesen, dann laden"
+],
+[
+"Resmî adres",
+"Official address",
+"Offizielle Adresse"
+],
+[
+"Aramada en üstte reklam çıkabilir. Ad doğru, renk doğru, ama adres başka.",
+"An ad may appear at the top of the search. Right name, right colour, wrong address.",
+"Oben in der Suche kann eine Anzeige stehen. Name richtig, Farbe richtig, Adresse falsch."
+],
+[
+"Adresi sağdan sola okuyun: .com’dan önceki sözcük sitenin sahibidir. claude.com gerçektir, claude-indir.net değildir.",
+"Read the address from right to left: the word before .com owns the site. claude.com is real, claude-indir.net is not.",
+"Lesen Sie die Adresse von rechts nach links: Das Wort vor .com ist der Besitzer. claude.com ist echt, claude-indir.net nicht."
+],
+[
+"Adresi elle yazın, sık kullanılanlara ekleyin. Kurulum komutunu yalnız resmî sayfadan kopyalayın.",
+"Type the address yourself and bookmark it. Copy an install command only from the official page.",
+"Tippen Sie die Adresse selbst und speichern Sie sie als Lesezeichen. Kopieren Sie Installationsbefehle nur von der offiziellen Seite."
+],
+[
+"Bankanızı, kapıdaki tabelaya değil elinizdeki karttaki numaraya bakarak ararsınız.",
+"You call your bank on the number printed on your card, not the one on a sign by the door.",
+"Ihre Bank rufen Sie unter der Nummer auf Ihrer Karte an, nicht unter der auf einem Schild."
+],
+[
+"Sahte şubeyi kurmak pahalıdır. Sahte sayfayı kurmak ise birkaç dakikalık iştir.",
+"Faking a branch is expensive. Faking a web page takes minutes.",
+"Eine falsche Filiale ist teuer. Eine falsche Seite steht in wenigen Minuten."
+],
+[
+"İndirme sayfası, giriş ve uygulamanın üç bölümü art arda açılır.",
+"The download page, the sign-in and the app’s three sections open in turn.",
+"Download-Seite, Anmeldung und die drei Bereiche der App öffnen sich nacheinander."
+],
+[
+"Linux sürümü beta aşamasındadır. Kurum bilgisayarında kurulum izni gerekebilir.",
+"The Linux version is in beta. A work computer may need permission to install.",
+"Die Linux-Version ist eine Beta. Auf Dienstrechnern kann eine Freigabe nötig sein."
+],
+[
+"Resmî adres, giriş, önce Chat.",
+"Official address, sign in, Chat first.",
+"Offizielle Adresse, anmelden, zuerst Chat."
+],
+[
+"Masaüstüne başlangıç",
+"Getting started on desktop",
+"Erste Schritte am Desktop"
+],
+[
+"Claude’u bilgisayara kurmak",
+"Installing Claude on your computer",
+"Claude auf dem Rechner installieren"
+],
+[
+"Claude masaüstü kurulumu",
+"Claude desktop setup",
+"Claude Desktop einrichten"
+],
+[
+"claude.com/download adresinde Windows ya da macOS seçilir, inen dosya açılır. Microsoft Store’dan da kurulabilir.",
+"At claude.com/download choose Windows or macOS and open the file. The Microsoft Store works too.",
+"Unter claude.com/download Windows oder macOS wählen und die Datei öffnen. Der Microsoft Store geht auch."
+],
+[
+"Hesapla giriş yapılır. Uygulamada üç bölüm vardır: Chat, Cowork ve Code.",
+"Sign in with your account. The app has three sections: Chat, Cowork and Code.",
+"Melden Sie sich an. Die App hat drei Bereiche: Chat, Cowork und Code."
+],
+[
+"Ücretsiz hesapla Chat açılır. Code bölümü ücretli paket ister. Önce ücretsiz deneyin.",
+"A free account opens Chat. The Code section needs a paid plan. Try the free one first.",
+"Ein Gratis-Konto öffnet Chat. Der Bereich Code braucht einen bezahlten Tarif. Erst kostenlos testen."
+],
+[
+"Ayakkabıyı almadan önce ayağınıza geçirip birkaç adım yürürsünüz.",
+"Before buying shoes you put them on and take a few steps.",
+"Vor dem Schuhkauf ziehen Sie sie an und gehen ein paar Schritte."
+],
+[
+"Mağazada bütün ayakkabı denenir. Ücretsiz pakette ise uygulamanın yalnız bir bölümü açıktır.",
+"In the shop you try the whole shoe. The free plan opens only part of the app.",
+"Im Laden probieren Sie den ganzen Schuh. Der Gratis-Tarif öffnet nur einen Teil der App."
+],
+[
+"İndirme, kenar çubuğundaki iki ad ve izin kipi sırayla görünür.",
+"The download, the two names in the sidebar and the permission mode appear in turn.",
+"Download, die zwei Namen in der Seitenleiste und der Rechtemodus erscheinen nacheinander."
+],
+[
+"Codex’in ücretsiz ve Go paketlerindeki kapsamı sınırlıdır ve kademeli açılmaktadır.",
+"On the Free and Go plans Codex is limited and being rolled out gradually.",
+"In den Tarifen Free und Go ist Codex eingeschränkt und wird schrittweise freigeschaltet."
+],
+[
+"Yazı için ChatGPT, klasör için Codex.",
+"ChatGPT for writing, Codex for folders.",
+"ChatGPT zum Schreiben, Codex für Ordner."
+],
+[
+"Windows uygulaması",
+"Windows app",
+"Windows-App"
+],
+[
+"ChatGPT’yi bilgisayara kurmak",
+"Installing ChatGPT on your computer",
+"ChatGPT auf dem Rechner installieren"
+],
+[
+"ChatGPT masaüstü kurulumu",
+"ChatGPT desktop setup",
+"ChatGPT Desktop einrichten"
+],
+[
+"chatgpt.com/download adresinden başlanır. Windows’ta indirme Microsoft Store’a götürür.",
+"Start at chatgpt.com/download. On Windows the download leads to the Microsoft Store.",
+"Los geht es unter chatgpt.com/download. Unter Windows führt der Download zum Microsoft Store."
+],
+[
+"Kenarda iki ad vardır. ChatGPT yazı ve günlük işler içindir, Codex bir klasörün içinde çalışmak için.",
+"The sidebar shows two names. ChatGPT is for writing and daily tasks, Codex for working inside a folder.",
+"In der Seitenleiste stehen zwei Namen. ChatGPT ist für Texte und Alltag, Codex für die Arbeit in einem Ordner."
+],
+[
+"Klasörü seçin, izin kipine bakın. Başlangıç için “Ask for approval” uygundur; tam erişimi kapalı bırakın.",
+"Choose the folder and check the permission mode. “Ask for approval” suits a start; leave full access off.",
+"Ordner wählen, Rechtemodus prüfen. Für den Anfang passt „Ask for approval“; Vollzugriff bleibt aus."
+],
+[
+"Yeni gelen stajyere masasını gösterirsiniz, kasanın anahtarını ilk gün vermezsiniz.",
+"You show a new intern the desk; you do not hand over the safe key on day one.",
+"Dem neuen Praktikanten zeigen Sie den Schreibtisch, den Tresorschlüssel geben Sie am ersten Tag nicht her."
+],
+[
+"Stajyer zamanla tanınır. Ajan ise her yeni işte aynı dikkatle sınanmalıdır.",
+"You get to know an intern. An agent deserves the same care on every new job.",
+"Einen Praktikanten lernt man kennen. Einen Agenten prüft man bei jeder neuen Aufgabe gleich sorgfältig."
+],
+[
+"Kurulum türü seçilir, klasör açılır; ajan bölmesi henüz boştur.",
+"The setup type is chosen and a folder opened; the agent pane is still empty.",
+"Die Installationsart wird gewählt, ein Ordner geöffnet; der Agentenbereich ist noch leer."
+],
+[
+"VS Code tek IDE değildir; JetBrains ürünleri ve Cursor da ajan eklentilerini çalıştırır.",
+"VS Code is not the only IDE; JetBrains products and Cursor also run agent extensions.",
+"VS Code ist nicht die einzige IDE; auch JetBrains-Produkte und Cursor führen Agenten-Erweiterungen aus."
+],
+[
+"Önce klasör açılır, sonra ajan çağrılır.",
+"Open the folder first, then call the agent.",
+"Erst den Ordner öffnen, dann den Agenten rufen."
+],
+[
+"VS Code, Windows kurulumu",
+"VS Code, Windows setup",
+"VS Code, Installation unter Windows"
+],
+[
+"Önce boş bir çalışma masası: VS Code",
+"First an empty workbench: VS Code",
+"Zuerst eine leere Werkbank: VS Code"
+],
+[
+"VS Code kurulumu",
+"VS Code setup",
+"VS Code einrichten"
+],
+[
+"VS Code, Microsoft’un ücretsiz düzenleyicisidir. Kod yazmayanlar için de klasörü, metni ve değişikliği aynı ekranda gösterir.",
+"VS Code is Microsoft’s free editor. Even if you never code, it shows folder, text and changes on one screen.",
+"VS Code ist der kostenlose Editor von Microsoft. Auch ohne Programmieren zeigt er Ordner, Text und Änderungen auf einem Bildschirm."
+],
+[
+"Windows’ta User Setup yönetici izni istemez; çoğu kişiye yeter. System Setup bütün makineye kurulur.",
+"On Windows, User Setup needs no administrator rights and suits most people. System Setup installs for the whole machine.",
+"Unter Windows braucht User Setup keine Administratorrechte und reicht den meisten. System Setup gilt für den ganzen Rechner."
+],
+[
+"File menüsünden klasörü açın. Solda dosyalar, ortada belge. Ajan bir sonraki adımda eklenecek.",
+"Open the folder from the File menu. Files on the left, document in the middle. The agent comes next.",
+"Öffnen Sie den Ordner über das Menü File. Links die Dateien, in der Mitte das Dokument. Der Agent folgt gleich."
+],
+[
+"Mutfağı kurarsınız, aşçı sonra gelir; aşçı değişse de tezgâh yerinde kalır.",
+"You fit the kitchen first and the cook comes later; if the cook changes, the counter stays.",
+"Erst wird die Küche gebaut, dann kommt der Koch; wechselt der Koch, bleibt die Arbeitsplatte."
+],
+[
+"Mutfakta bir aşçı çalışır. Burada birkaç eklenti yan yana durabilir ve aynı dosyaya dokunabilir.",
+"A kitchen has one cook. Here several extensions can sit side by side and touch the same file.",
+"In der Küche arbeitet ein Koch. Hier können mehrere Erweiterungen nebeneinander stehen und dieselbe Datei ändern."
+],
+[
+"Eklenti listesi süzülür, yayıncı adı işaretlenir, ajan bölmesi açılır.",
+"The extension list is filtered, the publisher’s name marked, the agent pane opened.",
+"Die Liste wird gefiltert, der Herausgeber markiert, der Agentenbereich geöffnet."
+],
+[
+"Listedeki ikinci eklenti kurgudur. Kurum bilgisayarında eklenti kurmak izne bağlı olabilir.",
+"The second extension in the list is invented. On a work computer, extensions may need approval.",
+"Die zweite Erweiterung in der Liste ist erfunden. Auf Dienstrechnern kann eine Freigabe nötig sein."
+],
+[
+"Önce yayıncı, sonra Install.",
+"Publisher first, then Install.",
+"Erst der Herausgeber, dann Install."
+],
+[
+"Claude Code eklentisi",
+"Claude Code extension",
+"Claude-Code-Erweiterung"
+],
+[
+"Codex eklentisi",
+"Codex extension",
+"Codex-Erweiterung"
+],
+[
+"Eklentiyi adından değil yayıncısından tanıyın",
+"Know an extension by its publisher, not its name",
+"Eine Erweiterung erkennt man am Herausgeber"
+],
+[
+"VS Code eklentileri",
+"VS Code extensions",
+"VS-Code-Erweiterungen"
+],
+[
+"Soldaki dört kare Extensions bölümünü açar. Arama kutusuna Claude Code ya da Codex yazılır.",
+"The four squares on the left open Extensions. Type Claude Code or Codex in the search box.",
+"Die vier Quadrate links öffnen Extensions. In das Suchfeld kommt Claude Code oder Codex."
+],
+[
+"Benzer adlı eklentiler de çıkar. Kurmadan önce yayıncıya bakın: Anthropic ya da OpenAI yazmalı.",
+"Similar names turn up too. Check the publisher before installing: it should say Anthropic or OpenAI.",
+"Es erscheinen auch ähnliche Namen. Prüfen Sie vorher den Herausgeber: Dort muss Anthropic oder OpenAI stehen."
+],
+[
+"Kurunca hesabınızla girin; belgenin yanında ajan bölmesi açılır. GitHub Copilot, GitHub hesabıyla çalışır.",
+"Then sign in; an agent pane opens beside the document. GitHub Copilot works with a GitHub account.",
+"Danach anmelden; neben dem Dokument öffnet sich der Agentenbereich. GitHub Copilot nutzt ein GitHub-Konto."
+],
+[
+"Kapıya gelenin yeleğine değil, kimliğine bakarsınız.",
+"You check a caller’s ID, not the vest they are wearing.",
+"An der Haustür prüfen Sie den Ausweis, nicht die Weste."
+],
+[
+"Kimliği bir kez görmek yeter. Eklenti ise güncellendikçe değişir; yetkisine arada yeniden bakın.",
+"One look at an ID is enough. An extension changes with updates; review its permissions now and then.",
+"Ein Blick auf den Ausweis genügt. Eine Erweiterung ändert sich mit jedem Update; prüfen Sie ihre Rechte ab und zu neu."
+],
+[
+"Terminal kendi kendine yazar: kurulum, sürüm denetimi, iş klasörü ve giriş.",
+"The terminal types by itself: install, version check, work folder and sign-in.",
+"Das Terminal schreibt von selbst: Installation, Versionsprüfung, Arbeitsordner und Anmeldung."
+],
+[
+"macOS ve Linux’ta komut farklıdır. API hesabıyla da girilebilir; o zaman kullandıkça ödenir.",
+"The command differs on macOS and Linux. You can also sign in with an API account; then you pay as you use.",
+"Unter macOS und Linux lautet der Befehl anders. Auch ein API-Konto geht; dann zahlen Sie nach Verbrauch."
+],
+[
+"Kur, sürümü sor, klasöre geç, başla.",
+"Install, ask for the version, go to the folder, start.",
+"Installieren, Version abfragen, in den Ordner wechseln, starten."
+],
+[
+"Kurulum",
+"Setup",
+"Installation"
+],
+[
+"Claude Code: tek satırla kurulum",
+"Claude Code: installed with one line",
+"Claude Code: Installation mit einer Zeile"
+],
+[
+"Claude Code kurulumu",
+"Claude Code setup",
+"Claude Code einrichten"
+],
+[
+"PowerShell açılır, resmî satır yapıştırılır. İndirme sürerken ekranda ilerleme görünmez.",
+"Open PowerShell and paste the official line. No progress is shown while it downloads.",
+"PowerShell öffnen, die offizielle Zeile einfügen. Während des Downloads ist kein Fortschritt zu sehen."
+],
+[
+"Bitince yeni bir pencere açın ve claude --version yazın. Sürüm numarası geliyorsa kurulmuştur.",
+"When it ends, open a new window and type claude --version. If a version number appears, it is installed.",
+"Danach ein neues Fenster öffnen und claude --version tippen. Erscheint eine Versionsnummer, ist es installiert."
+],
+[
+"İş klasörüne geçip claude yazın; tarayıcıda hesabınızla girin. Ücretsiz hesap burada yetmez.",
+"Go to your work folder, type claude and sign in through the browser. A free account is not enough here.",
+"In den Arbeitsordner wechseln, claude tippen und im Browser anmelden. Ein Gratis-Konto reicht hier nicht."
+],
+[
+"Kontağı çevirmeden önce doğru arabaya bindiğinize bakarsınız.",
+"Before turning the key you make sure you are in the right car.",
+"Bevor Sie den Schlüssel drehen, prüfen Sie, ob Sie im richtigen Auto sitzen."
+],
+[
+"Yanlış araba çalışmaz. Komut ise yanlış klasörde de sessizce çalışır.",
+"The wrong car will not start. A command runs quietly even in the wrong folder.",
+"Das falsche Auto springt nicht an. Ein Befehl läuft auch im falschen Ordner klaglos."
+],
+[
+"Kurulum satırı, giriş seçimi ve yalnız okuyan bir istek art arda oynar.",
+"The install line, the sign-in choice and a read-only request play in turn.",
+"Installationszeile, Wahl der Anmeldung und eine nur lesende Anfrage laufen nacheinander."
+],
+[
+"Komut satırı ve IDE eklentisi Plus ve üstü paketlerde yer alır. API anahtarıyla giriş ayrıca ücretlendirilir.",
+"The command line and IDE extension come with Plus and above. Signing in with an API key is billed separately.",
+"Kommandozeile und IDE-Erweiterung gehören zu Plus und höher. Die Anmeldung mit API-Schlüssel wird getrennt abgerechnet."
+],
+[
+"İlk istek okusun, ikincisi yazsın.",
+"Let the first request read, the second one write.",
+"Die erste Anfrage liest, die zweite schreibt."
+],
+[
+"Kaynak kodu",
+"Source code",
+"Quellcode"
+],
+[
+"Codex CLI: aynı yol, başka anahtar",
+"Codex CLI: same road, different key",
+"Codex CLI: gleicher Weg, anderer Schlüssel"
+],
+[
+"Codex CLI kurulumu",
+"Codex CLI setup",
+"Codex CLI einrichten"
+],
+[
+"Yol aynıdır: PowerShell’e Codex’in kurulum satırı yapıştırılır. npm kullananlar için daha kısa bir komut da vardır.",
+"The road is the same: paste Codex’s install line into PowerShell. There is a shorter command if you use npm.",
+"Der Weg ist gleich: die Codex-Zeile in PowerShell einfügen. Wer npm nutzt, hat einen kürzeren Befehl."
+],
+[
+"codex yazınca giriş sorulur. “Sign in with ChatGPT” var olan aboneliğinizi kullanır.",
+"Type codex and it asks how to sign in. “Sign in with ChatGPT” uses the subscription you already have.",
+"Nach codex folgt die Frage nach der Anmeldung. „Sign in with ChatGPT“ nutzt Ihr vorhandenes Abo."
+],
+[
+"İlk istek yalnız okusun: “Bana bu klasörü anlat.” Hiçbir dosya değişmez.",
+"Let the first request only read: “Tell me about this folder.” No file changes.",
+"Die erste Anfrage soll nur lesen: „Erkläre mir diesen Ordner.“ Keine Datei ändert sich."
+],
+[
+"Yeni eve girince önce odaları gezersiniz; duvarı ilk gün yıkmazsınız.",
+"In a new home you walk through the rooms first; you do not knock down a wall on day one.",
+"Im neuen Haus gehen Sie erst durch die Zimmer; eine Wand reißen Sie nicht am ersten Tag ein."
+],
+[
+"Ev siz bakarken değişmez. Klasörü başkaları da kullanıyorsa okuduğunuz sürüm az sonra eskiyebilir.",
+"The house does not change while you look. If others use the folder, the version you read may soon be out of date.",
+"Das Haus ändert sich nicht, während Sie schauen. Nutzen andere den Ordner, kann das Gelesene bald veraltet sein."
+],
+[
+"Satırlar paket, sütunlar kapıdır; açılan her kapı bir işaret alır.",
+"Rows are plans, columns are doors; every door that opens gets a tick.",
+"Zeilen sind Tarife, Spalten sind Türen; jede offene Tür bekommt ein Häkchen."
+],
+[
+"Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Paket içerikleri sık değişir.",
+"Prices were read from the official pages on 31.12.2026, in US dollars, without tax. Plan contents change often.",
+"Die Preise stammen vom 31.12.2026 von den offiziellen Seiten, in US-Dollar, ohne Steuer. Tarifinhalte ändern sich oft."
+],
+[
+"Kapı başına değil, hesap başına ödersiniz.",
+"You pay per account, not per door.",
+"Sie zahlen pro Konto, nicht pro Tür."
+],
+[
+"ChatGPT ve Codex fiyatları",
+"ChatGPT and Codex pricing",
+"ChatGPT- und Codex-Preise"
+],
+[
+"Copilot paketleri",
+"Copilot plans",
+"Copilot-Tarife"
+],
+[
+"Üç kapıya bir abonelik",
+"One subscription, three doors",
+"Ein Abo, drei Türen"
+],
+[
+"Hangi paket ne açar?",
+"What does each plan open?",
+"Was öffnet welcher Tarif?"
+],
+[
+"Üç kapı: masaüstünde klasörle çalışma, VS Code ve komut satırı. Her birine ayrı abonelik mi gerekir?",
+"Three doors: folder work on the desktop, VS Code and the command line. Does each need its own subscription?",
+"Drei Türen: Ordnerarbeit am Desktop, VS Code und Kommandozeile. Braucht jede ein eigenes Abo?"
+],
+[
+"Hayır. Claude Pro üçünü de açar, ChatGPT Plus da öyle. Aynı hesapla girilir.",
+"No. Claude Pro opens all three, and so does ChatGPT Plus. You use the same account.",
+"Nein. Claude Pro öffnet alle drei, ChatGPT Plus ebenso. Es gilt dasselbe Konto."
+],
+[
+"Ücretsiz paketler asıl sohbeti açar. Copilot Free komut satırına da girer, kullanımı sınırlıdır.",
+"Free plans mainly open chat. Copilot Free also reaches the command line, with limited use.",
+"Gratis-Tarife öffnen vor allem den Chat. Copilot Free reicht bis zur Kommandozeile, aber begrenzt."
+],
+[
+"Spor salonuna bir kez üye olunur; her alete ayrı bilet kesilmez.",
+"You join a gym once; there is no separate ticket for each machine.",
+"Im Fitnessstudio sind Sie einmal Mitglied; es gibt keine Karte für jedes Gerät."
+],
+[
+"Salonda alet kullanımı sayılmaz. Burada her kapı aynı kullanım hakkından yer.",
+"The gym does not count your sets. Here every door draws on the same allowance.",
+"Im Studio zählt niemand mit. Hier zehrt jede Tür vom selben Kontingent."
+],
+[
+"Dört kart soldan sağa açılır; altta haftalık kullanım çubuğu büyür.",
+"Four cards open from left to right; the weekly usage bar below grows.",
+"Vier Karten öffnen sich von links nach rechts; der Balken für die Wochennutzung wächst."
+],
+[
+"Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Yıllık Pro 200 doları peşin ister. Ultra’da beş saatlik sınır doğrulanmış hesaplarda yoktur.",
+"Prices were read from the official pages on 31.12.2026, in US dollars, without tax. Annual Pro is $200 up front. Ultra has no five-hour limit for verified accounts.",
+"Die Preise stammen vom 31.12.2026 von den offiziellen Seiten, in US-Dollar, ohne Steuer. Pro im Jahr kostet 200 $ im Voraus. Ultra hat bei bestätigten Konten kein Fünf-Stunden-Limit."
+],
+[
+"Claude Code için başlangıç basamağı Pro’dur.",
+"For Claude Code, the first step is Pro.",
+"Für Claude Code beginnt es bei Pro."
+],
+[
+"Claude: sıfırdan iki yüz dolara dört basamak",
+"Claude: four steps from zero to two hundred dollars",
+"Claude: vier Stufen von null bis zweihundert Dollar"
+],
+[
+"Free 0 dolar: sohbet, web araması, dosya. Pro ayda 20 dolar: Claude Code burada başlar. Yıllık ödemede ayı 17 dolara gelir.",
+"Free is $0: chat, web search, files. Pro is $20 a month and is where Claude Code starts. Billed yearly it comes to $17 a month.",
+"Free kostet 0 $: Chat, Websuche, Dateien. Pro kostet 20 $ im Monat, hier beginnt Claude Code. Bei Jahreszahlung sind es 17 $ im Monat."
+],
+[
+"Max 100 dolar, Pro’nun 5 katı kullanım. Ultra 200 dolar, haftalık kullanımı Pro’nun 10 katı.",
+"Max is $100 for 5 times Pro’s usage. Ultra is $200, with 10 times Pro’s weekly usage.",
+"Max kostet 100 $ und bietet das Fünffache von Pro. Ultra kostet 200 $, pro Woche das Zehnfache."
+],
+[
+"Vergi dahil değildir. Paketler sınırsız da değildir: beş saatlik ve haftalık sınırlar vardır.",
+"Tax is not included. Plans are not unlimited either: there are five-hour and weekly limits.",
+"Steuern kommen hinzu. Unbegrenzt ist kein Tarif: Es gibt Fünf-Stunden- und Wochenlimits."
+],
+[
+"Açık büfede tabağınız bir kerede dolar; ikincisi için sıraya girersiniz.",
+"At a buffet your plate fills once; for the second you queue again.",
+"Am Buffet füllt sich der Teller einmal; für den zweiten stellen Sie sich wieder an."
+],
+[
+"Büfede kaç tabak yediğinizi görürsünüz. Burada uzun belge ve büyük model hakkı daha hızlı tüketir.",
+"At a buffet you can count your plates. Here long documents and large models use up the allowance faster.",
+"Am Buffet zählen Sie die Teller. Hier zehren lange Dokumente und große Modelle schneller."
+],
+[
+"Dört kart açılır; Codex’in kapıları Plus’ta yanar.",
+"Four cards open; Codex’s doors light up at Plus.",
+"Vier Karten öffnen sich; bei Plus leuchten die Codex-Türen auf."
+],
+[
+"Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Ücretsiz ve Go paketlerinde Codex kademeli açılmaktadır.",
+"Prices were read from the official pages on 31.12.2026, in US dollars, without tax. On Free and Go, Codex is being rolled out gradually.",
+"Die Preise stammen vom 31.12.2026 von den offiziellen Seiten, in US-Dollar, ohne Steuer. Bei Free und Go wird Codex schrittweise freigeschaltet."
+],
+[
+"Codex için başlangıç basamağı Plus’tır.",
+"For Codex, the first step is Plus.",
+"Für Codex beginnt es bei Plus."
+],
+[
+"ChatGPT: Codex’in açıldığı basamak",
+"ChatGPT: the step where Codex opens",
+"ChatGPT: die Stufe, auf der Codex sich öffnet"
+],
+[
+"ChatGPT fiyatları",
+"ChatGPT pricing",
+"ChatGPT-Preise"
+],
+[
+"Free 0, Go 8 dolar. İkisi de günlük sohbet içindir; Codex masaüstünde küçük modelle ve sınırlıdır.",
+"Free is $0, Go $8. Both are for everyday chat; Codex runs on the desktop with a small model and limits.",
+"Free kostet 0 $, Go 8 $. Beide sind für den Alltagschat; Codex läuft nur am Desktop, mit kleinem Modell und begrenzt."
+],
+[
+"Plus 20 dolar: Codex internette, IDE’de, komut satırında ve telefonda açılır.",
+"Plus is $20: Codex opens on the web, in the IDE, on the command line and on the phone.",
+"Plus kostet 20 $: Codex öffnet sich im Web, in der IDE, auf der Kommandozeile und am Telefon."
+],
+[
+"Pro 100 dolardan başlar; 200 ve 500 dolarlık basamakları da vardır. İlk ayda gerekmez.",
+"Pro starts at $100, with $200 and $500 steps. You do not need it in the first month.",
+"Pro beginnt bei 100 $, mit Stufen zu 200 $ und 500 $. Im ersten Monat brauchen Sie es nicht."
+],
+[
+"Mahalle bakkalına kamyonla gidilmez.",
+"You do not take a lorry to the corner shop.",
+"Zum Laden an der Ecke fährt man nicht mit dem Lkw."
+],
+[
+"Kamyon boş da gitse yakıt yakar. Kullanılmayan paket de her ay aynı parayı çeker.",
+"Even an empty lorry burns fuel. An unused plan charges the same every month too.",
+"Auch ein leerer Lkw verbraucht Diesel. Ein ungenutzter Tarif kostet ebenfalls jeden Monat gleich viel."
+],
+[
+"1 taş 10 sent. Yığının boyu ödenen para, bakır bölüm gerçekten kullanılan paydır.",
+"1 stone is 10 cents. The height is what you pay; the copper part is what you really use.",
+"1 Stein ist 10 Cent. Die Höhe ist der Preis, der kupferne Teil das, was Sie wirklich nutzen."
+],
+[
+"Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Karşılaştırma haftalık kullanıma göredir; beş saatlik sınırlar ve ek özellikler paketten pakete değişir.",
+"Prices were read from the official pages on 31.12.2026, in US dollars, without tax. The comparison uses weekly usage; five-hour limits and extras differ between plans.",
+"Die Preise stammen vom 31.12.2026 von den offiziellen Seiten, in US-Dollar, ohne Steuer. Verglichen wird die Wochennutzung; Fünf-Stunden-Limits und Extras unterscheiden sich."
+],
+[
+"Sınıra gerçekten takılmadan yükseltmeyin.",
+"Do not upgrade until you really hit the limit.",
+"Erst aufstocken, wenn Sie wirklich ans Limit stoßen."
+],
+[
+"Büyük paket ucuz değildir, yalnızca büyüktür",
+"A big plan is not cheap, only big",
+"Ein großer Tarif ist nicht günstig, nur groß"
+],
+[
+"Birim fiyat",
+"Unit price",
+"Stückpreis"
+],
+[
+"Claude’un üç ücretli paketi: 20, 100 ve 200 dolar. Yığınların boyu ödenen paradır.",
+"Claude’s three paid plans: $20, $100 and $200. The height of each stack is the money paid.",
+"Die drei bezahlten Claude-Tarife: 20 $, 100 $ und 200 $. Die Höhe der Stapel ist das gezahlte Geld."
+],
+[
+"Haftalık kullanım da 1, 5 ve 10 kattır. Bölünce üçünde de aynı kullanım 20 dolara gelir.",
+"Weekly usage is 1, 5 and 10 times. Divide, and the same usage costs $20 in all three.",
+"Die Wochennutzung beträgt das 1-, 5- und 10-Fache. Geteilt kostet dieselbe Nutzung überall 20 $."
+],
+[
+"İki Pro’luk kullanım yetiyorsa Max’ta birimi 50, Ultra’da 100 dolar olur.",
+"If two Pros’ worth is enough, the unit costs $50 on Max and $100 on Ultra.",
+"Reicht Ihnen zweimal Pro, kostet die Einheit bei Max 50 $, bei Ultra 100 $."
+],
+[
+"Yarısı çöpe giden büyük boy şampuan, küçüğünden pahalıya gelir.",
+"A large shampoo half thrown away costs more than the small one.",
+"Ein großes Shampoo, halb weggeworfen, kommt teurer als das kleine."
+],
+[
+"Şampuan gelecek aya kalır. Kullanılmayan haftalık hak kalmaz.",
+"Shampoo keeps until next month. An unused weekly allowance does not.",
+"Shampoo hält bis nächsten Monat. Ungenutztes Wochenkontingent verfällt."
+],
+[
+"bir Pro’luk kullanımın bedeli",
+"price of one Pro’s worth of usage",
+"Preis einer Pro-Nutzung"
+],
+[
+"paketin aylık fiyatı",
+"monthly price of the plan",
+"Monatspreis des Tarifs"
+],
+[
+"paketin kullanım katı",
+"usage multiple of the plan",
+"Nutzungsfaktor des Tarifs"
+],
+[
+"size gereken kullanım",
+"usage you need",
+"Nutzung, die Sie brauchen"
+],
+[
+"1 taş 25 sent. Üç yığın üç ekip paketinin on kişilik aylık bedelidir.",
+"1 stone is 25 cents. Three stacks show the monthly cost of three team plans for ten people.",
+"1 Stein ist 25 Cent. Drei Stapel zeigen die Monatskosten dreier Teamtarife für zehn Personen."
+],
+[
+"Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Standart koltuklar karşılaştırıldı. Copilot Business geliştirme odaklıdır; ötekilerle aynı ürün değildir.",
+"Prices were read from the official pages on 31.12.2026, in US dollars, without tax. Standard seats are compared. Copilot Business focuses on development and is not the same product as the others.",
+"Die Preise stammen vom 31.12.2026 von den offiziellen Seiten, in US-Dollar, ohne Steuer. Verglichen werden Standardplätze. Copilot Business zielt auf Entwicklung und ist nicht dasselbe Produkt."
+],
+[
+"Kurum işi, kurum hesabıyla yapılır.",
+"Work for the organisation belongs in its own account.",
+"Dienstliches gehört in das dienstliche Konto."
+],
+[
+"Copilot paket belgesi",
+"Copilot plan documentation",
+"Copilot-Tarifdokumentation"
+],
+[
+"On kişilik ekibin aylık faturası",
+"The monthly bill for a team of ten",
+"Die Monatsrechnung für ein Zehnerteam"
+],
+[
+"Ekip paketleri",
+"Team plans",
+"Teamtarife"
+],
+[
+"On kişi, aylık ödeme: Claude Team 250, ChatGPT Business 250, Copilot Business 190 dolar.",
+"Ten people, billed monthly: Claude Team $250, ChatGPT Business $250, Copilot Business $190.",
+"Zehn Personen, monatliche Zahlung: Claude Team 250 $, ChatGPT Business 250 $, Copilot Business 190 $."
+],
+[
+"Yıllık sözle ilk ikisi ayda 200 dolara iner. Yılda 600 dolar kalır, on iki ay baştan bağlanır.",
+"With a yearly commitment the first two drop to $200 a month. You keep $600 a year and are tied for twelve months.",
+"Mit Jahresbindung sinken die ersten beiden auf 200 $ im Monat. Das spart 600 $ im Jahr und bindet zwölf Monate."
+],
+[
+"Asıl alınan şey yönetimdir: kullanım tek yerden görülür, içerik varsayılan olarak eğitimde kullanılmaz.",
+"What you really buy is management: usage is visible in one place, and by default content is not used for training.",
+"Eigentlich kaufen Sie Verwaltung: Die Nutzung ist an einer Stelle sichtbar, Inhalte dienen standardmäßig nicht dem Training."
+],
+[
+"Şirket evrakını eve taşımazsınız; kişisel hesapla kurum işi yapmak da ona benzer.",
+"You do not take company files home; doing company work in a personal account is much the same.",
+"Firmenakten nehmen Sie nicht mit nach Hause; Dienstliches im privaten Konto ist fast dasselbe."
+],
+[
+"Evrakın nerede olduğunu görürsünüz. Kişisel hesaba yazılanı ise kurum göremez ve geri alamaz.",
+"You can see where a file is. What goes into a personal account, the organisation can neither see nor take back.",
+"Bei einer Akte sehen Sie, wo sie liegt. Was im privaten Konto steht, kann die Einrichtung weder sehen noch zurückholen."
+],
+[
+"ödenen toplam (dolar)",
+"total paid (dollars)",
+"gezahlte Summe (Dollar)"
+],
+[
+"kişi sayısı",
+"number of people",
+"Zahl der Personen"
+],
+[
+"koltuk başına aylık fiyat",
+"monthly price per seat",
+"Monatspreis je Platz"
+],
+[
+"ay sayısı",
+"number of months",
+"Zahl der Monate"
+],
+[
+"Üç kişi, üç kullanım; her birinin karşısına en küçük yeterli paket gelir.",
+"Three people, three kinds of use; each is matched with the smallest plan that is enough.",
+"Drei Personen, drei Nutzungen; jeder steht der kleinste ausreichende Tarif gegenüber."
+],
+[
+"Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Öneriler genel bir başlangıçtır; kurumunuzun satın alma ve veri kuralları önce gelir.",
+"Prices were read from the official pages on 31.12.2026, in US dollars, without tax. The suggestions are a general start; your organisation’s purchasing and data rules come first.",
+"Die Preise stammen vom 31.12.2026 von den offiziellen Seiten, in US-Dollar, ohne Steuer. Die Vorschläge sind ein allgemeiner Anfang; Einkaufs- und Datenregeln Ihrer Einrichtung gehen vor."
+],
+[
+"En küçük yeten paket, bir ay deneme.",
+"The smallest plan that is enough, tried for a month.",
+"Der kleinste ausreichende Tarif, einen Monat auf Probe."
+],
+[
+"Kime hangi paket?",
+"Which plan for whom?",
+"Welcher Tarif für wen?"
+],
+[
+"Paket seçimi",
+"Choosing a plan",
+"Tarifwahl"
+],
+[
+"Haftada birkaç soru: ücretsiz sohbet yeter. Kart bilgisi vermeyin.",
+"A few questions a week: free chat is enough. Do not enter a card.",
+"Ein paar Fragen pro Woche: Der Gratis-Chat reicht. Keine Kartendaten angeben."
+],
+[
+"Her gün dosyayla çalışma: 20 dolarlık tek paket, Claude Pro ya da ChatGPT Plus. İkisi birden değil.",
+"Daily work with files: one $20 plan, Claude Pro or ChatGPT Plus. Not both.",
+"Täglich mit Dateien: ein Tarif zu 20 $, Claude Pro oder ChatGPT Plus. Nicht beide."
+],
+[
+"Kurum işi: ekip paketi ve kurum onayı. Sınıra her hafta takılan varsa yalnız onu yükseltin.",
+"Work for an organisation: a team plan and its approval. If someone hits the limit every week, upgrade only that person.",
+"Dienstliche Arbeit: Teamtarif und Freigabe. Stößt jemand jede Woche ans Limit, stocken Sie nur diese Person auf."
+],
+[
+"Herkese aynı beden ceket alınmaz; önce ölçü alınır.",
+"You do not buy everyone the same size jacket; you measure first.",
+"Man kauft nicht allen dieselbe Jackengröße; erst wird gemessen."
+],
+[
+"Beden kolay değişmez. Kullanım ise değişir; paketi üç ayda bir yeniden tartın.",
+"Sizes rarely change. Usage does; weigh the plan again every three months.",
+"Größen ändern sich selten. Die Nutzung schon; prüfen Sie den Tarif alle drei Monate neu."
+],
+[
+"Dokuz satırlık liste üç zaman diliminde işaretlenir.",
+"A nine-line list is ticked off in three blocks of time.",
+"Eine Liste mit neun Zeilen wird in drei Zeitblöcken abgehakt."
+],
+[
+"Süreler tahminidir. Kurum hesabında bu adımların bir bölümünü bilgi işlem yapar.",
+"The times are estimates. With a work account, IT handles some of these steps.",
+"Die Zeiten sind Schätzungen. Bei Dienstkonten übernimmt die IT einen Teil der Schritte."
+],
+[
+"Güvenlik, deneme, takvim.",
+"Security, trial, calendar.",
+"Sicherheit, Probe, Kalender."
+],
+[
+"İlk yirmi dakika",
+"The first twenty minutes",
+"Die ersten zwanzig Minuten"
+],
+[
+"İlk gün listesi",
+"First-day checklist",
+"Liste für den ersten Tag"
+],
+[
+"İlk beş dakika: resmî adresten indirin, hesabı açın, iki adımlı doğrulamayı kurun.",
+"First five minutes: download from the official address, open the account, set up two-step verification.",
+"Erste fünf Minuten: von der offiziellen Adresse laden, Konto anlegen, Zwei-Faktor-Anmeldung einrichten."
+],
+[
+"Sonraki on dakika: deneme klasörü açın, bir kopya dosya koyun, yalnız okuyan bir istek yazın.",
+"Next ten minutes: make a test folder, put in a copy of a file, write a read-only request.",
+"Nächste zehn Minuten: Testordner anlegen, eine Dateikopie hineinlegen, eine nur lesende Anfrage schreiben."
+],
+[
+"Son beş dakika: veri ayarına bakın, yenileme gününü takvime yazın.",
+"Last five minutes: check the data setting, put the renewal date in your calendar.",
+"Letzte fünf Minuten: Dateneinstellung prüfen, Verlängerungstag in den Kalender schreiben."
+],
+[
+"Deneme üyeliğinin bittiği günü takvime yazmayan, bir yıllık dergi okur.",
+"Forget to note when the trial ends and you will be reading the magazine for a year.",
+"Wer das Ende des Probeabos nicht notiert, liest die Zeitschrift ein Jahr lang."
+],
+[
+"Dergi postayla gelince hatırlarsınız. Abonelik sessizce yenilenir.",
+"The magazine arrives by post and reminds you. A subscription renews in silence.",
+"Die Zeitschrift im Briefkasten erinnert Sie. Ein Abo verlängert sich lautlos."
+],
+[
+"Her düğüm bir sahne, sekiz takımyıldız sekiz bölümdür. Aralarındaki ince çizgiler, bir sahnenin başka sahnede kullanılan fikridir.",
+"Each node is a scene; eight constellations are eight chapters. The thin lines between them are ideas one scene lends to another.",
+"Jeder Knoten ist eine Szene, acht Sternbilder sind acht Kapitel. Die feinen Linien sind Ideen, die eine Szene einer anderen leiht."
+],
+[
+"Anlatıcının sesini değiştir (V). Ses yapay zekâ ile üretilmiştir.",
+"Change the narrator’s voice (V). The voice is AI-generated.",
+"Erzählstimme wechseln (V). Die Stimme ist KI-erzeugt."
+],
+[
+"Erkek ses",
+"Male voice",
+"Männliche Stimme"
+],
+[
+"Dört sağlayıcı, üç kapı",
+"Four providers, three doors",
+"Vier Anbieter, drei Türen"
+],
+[
+"sohbet ve masaüstü",
+"chat and desktop",
+"Chat und Desktop"
+],
+[
+"ayrı program",
+"separate program",
+"eigenes Programm"
+],
+[
+"Bir sağlayıcı ve bir kapı ile başlayın.",
+"Start with one provider and one door.",
+"Beginnen Sie mit einem Anbieter und einer Tür."
+],
+[
+"resmî belgeler, 31.12.2026",
+"official documentation, 31.12.2026",
+"offizielle Dokumentation, 31.12.2026"
+],
+[
+"Hangi uygulamayı indireceğim?",
+"Which app do I download?",
+"Welche App lade ich herunter?"
+],
+[
+"Ad iki seçimin birleşimidir: kimden ve nereden.",
+"A name combines two choices: from whom and through which door.",
+"Ein Name vereint zwei Entscheidungen: von wem und durch welche Tür."
+],
+[
+"Seçenek çoktur, başlamak için biri yeter.",
+"There are many options; one is enough to begin.",
+"Es gibt viele Möglichkeiten; zum Anfang genügt eine."
+],
+[
+"uygulama",
+"app",
+"App"
+],
+[
+"sağlayıcı",
+"provider",
+"Anbieter"
+],
+[
+"kapı",
+"door",
+"Tür"
+],
+[
+"olasılık",
+"options",
+"Möglichkeiten"
+],
+[
+"Claude ve ChatGPT sohbet ekranı",
+"Claude and ChatGPT chat screens",
+"Chatfenster von Claude und ChatGPT"
+],
+[
+"Bugün ne üzerinde çalışalım?",
+"What shall we work on today?",
+"Woran arbeiten wir heute?"
+],
+[
+"Mesajınızı yazın…",
+"Write your message…",
+"Nachricht schreiben …"
+],
+[
+"model eğitimi için kullanım",
+"use for model training",
+"Nutzung zum Modelltraining"
+],
+[
+"Nereden başlayalım?",
+"Where shall we begin?",
+"Womit fangen wir an?"
+],
+[
+"Bir şey sorun…",
+"Ask anything…",
+"Etwas fragen …"
+],
+[
+"sadeleştirilmiş çizim · resmî belgeler, 31.12.2026",
+"simplified drawing · official documentation, 31.12.2026",
+"vereinfachte Zeichnung · offizielle Dokumentation, 31.12.2026"
+],
+[
+"Sohbet ekranında nereye bakmalıyım?",
+"Where should I look on the chat screen?",
+"Worauf achte ich im Chatfenster?"
+],
+[
+"Görünüş değişir, düğmelerin işi aynı kalır.",
+"The look changes, the buttons do the same job.",
+"Das Aussehen wechselt, die Aufgabe der Knöpfe bleibt."
+],
+[
+"Oka basınca yalnız son cümle değil, sohbetin tamamı işlenir.",
+"Pressing the arrow processes the whole chat, not just the last sentence.",
+"Der Pfeil verarbeitet den ganzen Chat, nicht nur den letzten Satz."
+],
+[
+"işlev",
+"function",
+"Funktion"
+],
+[
+"gönderilen",
+"sent",
+"gesendet"
+],
+[
+"claude indir",
+"claude download",
+"claude herunterladen"
+],
+[
+"Reklam",
+"Ad",
+"Anzeige"
+],
+[
+"Claude İndir | Hızlı Kurulum",
+"Claude Download · Quick Setup",
+"Claude Download · Schnellinstallation"
+],
+[
+"sahibi: claude-indir",
+"owner: claude-indir",
+"Besitzer: claude-indir"
+],
+[
+"sahibi: claude",
+"owner: claude",
+"Besitzer: claude"
+],
+[
+"Claude nedir? Yorumlar",
+"What is Claude? Reviews",
+"Was ist Claude? Bewertungen"
+],
+[
+"★ sık kullanılanlara eklendi",
+"★ bookmarked",
+"★ als Lesezeichen gespeichert"
+],
+[
+"Komutu da yalnız resmî sayfadan kopyalayın.",
+"Copy commands only from the official page too.",
+"Auch Befehle nur von der offiziellen Seite kopieren."
+],
+[
+"kurgu arama sonuçları",
+"fictional search results",
+"erfundene Suchergebnisse"
+],
+[
+"İndirdiğim sayfa gerçekten onların mı?",
+"Is this download page really theirs?",
+"Ist diese Download-Seite wirklich echt?"
+],
+[
+"Bir adreste sahibi, uzantının hemen solundaki ad belirler.",
+"In an address, the name just left of the ending decides who owns it.",
+"In einer Adresse bestimmt der Name links von der Endung den Besitzer."
+],
+[
+"Sayfa kopyalanabilir, alan adı kopyalanamaz.",
+"A page can be copied, a domain name cannot.",
+"Eine Seite lässt sich kopieren, ein Domainname nicht."
+],
+[
+"alt ad",
+"subdomain",
+"Unterdomain"
+],
+[
+"sahip",
+"owner",
+"Besitzer"
+],
+[
+"uzantı",
+"ending",
+"Endung"
+],
+[
+"görünüş aynı",
+"same look",
+"gleiches Aussehen"
+],
+[
+"sahip aynı",
+"same owner",
+"gleicher Besitzer"
+],
+[
+"Apple ve Intel",
+"Apple and Intel",
+"Apple und Intel"
+],
+[
+"Claude Setup.exe indi · dosyayı açın",
+"Claude Setup.exe downloaded · open the file",
+"Claude Setup.exe geladen · Datei öffnen"
+],
+[
+"Hesabınızla giriş yapıldı",
+"Signed in with your account",
+"Mit Ihrem Konto angemeldet"
+],
+[
+"Chat açık",
+"Chat open",
+"Chat offen"
+],
+[
+"Code kapalı",
+"Code closed",
+"Code gesperrt"
+],
+[
+"Pro ve üstü",
+"Pro and above",
+"Pro und höher"
+],
+[
+"Claude bilgisayara nasıl kurulur?",
+"How do I install Claude?",
+"Wie installiere ich Claude?"
+],
+[
+"Üç adımın yalnız ilki kurulumdur.",
+"Only the first of the three steps is installation.",
+"Nur der erste der drei Schritte ist die Installation."
+],
+[
+"Uygulama aynıdır; açılan bölümü paket belirler.",
+"The app is the same; the plan decides which sections open.",
+"Die App ist dieselbe; der Tarif bestimmt, welche Bereiche offen sind."
+],
+[
+"indir",
+"download",
+"laden"
+],
+[
+"giriş",
+"sign in",
+"anmelden"
+],
+[
+"bölüm",
+"section",
+"Bereich"
+],
+[
+"Mac uygulaması",
+"Mac app",
+"Mac-App"
+],
+[
+"komutla kurmak isteyene:",
+"if you prefer a command:",
+"wer lieber einen Befehl nutzt:"
+],
+[
+"yazı, günlük iş",
+"writing, daily tasks",
+"Texte, Alltag"
+],
+[
+"her adımı sorar",
+"asks at every step",
+"fragt bei jedem Schritt"
+],
+[
+"güvenliyi kendi onaylar",
+"approves safe steps itself",
+"gibt Sicheres selbst frei"
+],
+[
+"sınır yok",
+"no limits",
+"keine Grenzen"
+],
+[
+"Başlangıç: Ask for approval",
+"To start: Ask for approval",
+"Für den Anfang: Ask for approval"
+],
+[
+"ChatGPT’nin masaüstü uygulaması nerede?",
+"Where is the ChatGPT desktop app?",
+"Wo gibt es ChatGPT für den Desktop?"
+],
+[
+"Kipler artan yetkiye göre sıralanır.",
+"The modes are ordered by growing permission.",
+"Die Modi sind nach wachsenden Rechten geordnet."
+],
+[
+"Verilmeyen yetkiyle zarar da verilemez.",
+"A permission not given can do no harm.",
+"Ein nicht erteiltes Recht kann keinen Schaden anrichten."
+],
+[
+"yetki",
+"permission",
+"Recht"
+],
+[
+"Visual Studio Code · faaliyet_raporu",
+"Visual Studio Code · activity_report",
+"Visual Studio Code · taetigkeitsbericht"
+],
+[
+"fiyat",
+"price",
+"Preis"
+],
+[
+"ücretsiz",
+"free",
+"kostenlos"
+],
+[
+"yönetici izni istemez",
+"no administrator rights",
+"ohne Administratorrechte"
+],
+[
+"bütün makine, bilgi işlem",
+"whole machine, IT",
+"ganzer Rechner, IT"
+],
+[
+"Klasör, metin ve değişiklik aynı ekranda. Kod yazmak gerekmez.",
+"Folder, text and changes on one screen. No coding needed.",
+"Ordner, Text und Änderungen auf einem Bildschirm. Ohne Programmieren."
+],
+[
+"01_kaynaklar",
+"01_sources",
+"01_quellen"
+],
+[
+"02_veriler",
+"02_data",
+"02_daten"
+],
+[
+"04_ciktilar",
+"04_outputs",
+"04_ergebnisse"
+],
+[
+"ajan bölmesi: henüz boş",
+"agent pane: still empty",
+"Agentenbereich: noch leer"
+],
+[
+"IDE için önce neyi kurarım?",
+"What do I install first for the IDE?",
+"Was installiere ich zuerst für die IDE?"
+],
+[
+"Ajan bu üçlünün parçası değildir, sonradan eklenir.",
+"The agent is not part of this trio; it is added later.",
+"Der Agent gehört nicht zu diesem Trio; er kommt später dazu."
+],
+[
+"Kurulum türü, kimin izninin gerektiğini belirler.",
+"The setup type decides whose permission is needed.",
+"Die Installationsart bestimmt, wessen Erlaubnis nötig ist."
+],
+[
+"düzenleyici",
+"editor",
+"Editor"
+],
+[
+"terminal",
+"terminal",
+"Terminal"
+],
+[
+"yönetici",
+"administrator",
+"Administrator"
+],
+[
+"kurmayın",
+"do not install",
+"nicht installieren"
+],
+[
+"Bu klasörü anlat. Dosyaya dokunma.",
+"Describe this folder. Do not touch any file.",
+"Beschreibe diesen Ordner. Ändere keine Datei."
+],
+[
+"5 dosya okundu, değişiklik yok.",
+"5 files read, nothing changed.",
+"5 Dateien gelesen, nichts geändert."
+],
+[
+"sadeleştirilmiş çizim, 31.12.2026 · ikinci eklenti kurgu",
+"simplified drawing, 31.12.2026 · second extension invented",
+"vereinfacht, 31.12.2026 · zweite Erweiterung erfunden"
+],
+[
+"Bu ekrana ajan nasıl eklenir?",
+"How do I add an agent to this screen?",
+"Wie kommt der Agent in dieses Fenster?"
+],
+[
+"Eklentiyi tek başına adı tanımlamaz.",
+"A name alone does not identify an extension.",
+"Der Name allein kennzeichnet keine Erweiterung."
+],
+[
+"İkinci bilgi, yanılma payını küçültür.",
+"A second piece of information lowers the risk of error.",
+"Eine zweite Angabe verringert das Irrtumsrisiko."
+],
+[
+"yayıncı",
+"publisher",
+"Herausgeber"
+],
+[
+"sahte",
+"fake",
+"falsch"
+],
+[
+"ad doğru",
+"name matches",
+"Name stimmt"
+],
+[
+"ad ve yayıncı doğru",
+"name and publisher match",
+"Name und Herausgeber stimmen"
+],
+[
+"PS C:\\Users\\siz&gt;",
+"PS C:\\Users\\you&gt;",
+"PS C:\\Users\\sie&gt;"
+],
+[
+"… ilerleme görünmez, bekleyin",
+"… no progress shown, please wait",
+"… kein Fortschritt sichtbar, bitte warten"
+],
+[
+"✓ kuruldu",
+"✓ installed",
+"✓ installiert"
+],
+[
+"yeni pencere",
+"new window",
+"neues Fenster"
+],
+[
+"PS C:\\Users\\siz\\faaliyet_raporu&gt;",
+"PS C:\\Users\\you\\activity_report&gt;",
+"PS C:\\Users\\sie\\taetigkeitsbericht&gt;"
+],
+[
+"C:\\Users\\siz\\faaliyet_raporu",
+"C:\\Users\\you\\activity_report",
+"C:\\Users\\sie\\taetigkeitsbericht"
+],
+[
+"● Tarayıcıda giriş yapıldı · Pro",
+"● Signed in through the browser · Pro",
+"● Im Browser angemeldet · Pro"
+],
+[
+"Doğru klasör mü? Üstteki satırda yazar.",
+"Right folder? The line above tells you.",
+"Richtiger Ordner? Die Zeile oben zeigt es."
+],
+[
+"Claude Code komut satırına nasıl kurulur?",
+"How do I install Claude Code?",
+"Wie installiere ich Claude Code?"
+],
+[
+"Kurulumun kanıtı pencerenin kapanması değil, sürüm numarasıdır.",
+"The proof of installation is the version number, not a closed window.",
+"Der Beweis ist die Versionsnummer, nicht das geschlossene Fenster."
+],
+[
+"Aynı komut, her klasörde başka dosyaları görür.",
+"The same command sees different files in every folder.",
+"Derselbe Befehl sieht in jedem Ordner andere Dateien."
+],
+[
+"kuruldu",
+"installed",
+"installiert"
+],
+[
+"sürüm yazdı",
+"version shown",
+"Version erscheint"
+],
+[
+"bulunulan klasör",
+"current folder",
+"aktueller Ordner"
+],
+[
+"npm varsa",
+"if you have npm",
+"mit npm"
+],
+[
+"directory: ~\\faaliyet_raporu",
+"directory: ~\\activity_report",
+"directory: ~\\taetigkeitsbericht"
+],
+[
+"Bana bu klasörü anlat. Dosyaya dokunma.",
+"Tell me about this folder. Do not touch any file.",
+"Erkläre mir diesen Ordner. Ändere keine Datei."
+],
+[
+"• 5 dosya okundu: talepler.csv, README.md …",
+"• 5 files read: requests.csv, README.md …",
+"• 5 Dateien gelesen: antraege.csv, README.md …"
+],
+[
+"• Değişen dosya: 0",
+"• Files changed: 0",
+"• Geänderte Dateien: 0"
+],
+[
+"Codex için hangi komutu yazarım?",
+"Which command do I type for Codex?",
+"Welchen Befehl tippe ich für Codex?"
+],
+[
+"Giriş biçimi, parayı nereden ödeyeceğinizi belirler.",
+"How you sign in decides how you pay.",
+"Die Anmeldung bestimmt, wie Sie zahlen."
+],
+[
+"Okuyan ilk isteğin sınaması: hiçbir dosya değişmemiş olmalı.",
+"The test of a read-only request: no file may have changed.",
+"Die Probe einer nur lesenden Anfrage: Keine Datei darf geändert sein."
+],
+[
+"ödeme",
+"payment",
+"Zahlung"
+],
+[
+"abonelik",
+"subscription",
+"Abo"
+],
+[
+"ChatGPT ile giriş",
+"sign in with ChatGPT",
+"Anmeldung mit ChatGPT"
+],
+[
+"kullandıkça",
+"pay as you use",
+"nach Verbrauch"
+],
+[
+"API anahtarı",
+"API key",
+"API-Schlüssel"
+],
+[
+"Hangi paket hangi kapıyı açar?",
+"Which plan opens which door?",
+"Welcher Tarif öffnet welche Tür?"
+],
+[
+"ayda",
+"a month",
+"im Monat"
+],
+[
+"masaüstünde klasör",
+"folder on desktop",
+"Ordner am Desktop"
+],
+[
+"sınırlı",
+"limited",
+"begrenzt"
+],
+[
+"resmî fiyat sayfaları, 31.12.2026",
+"official pricing pages, 31.12.2026",
+"offizielle Preisseiten, 31.12.2026"
+],
+[
+"Her kapı için ayrı mı ödeyeceğim?",
+"Do I pay for each door separately?",
+"Zahle ich für jede Tür einzeln?"
+],
+[
+"Ücret kapı sayısıyla çoğalmaz.",
+"The fee does not grow with the number of doors.",
+"Der Preis wächst nicht mit der Zahl der Türen."
+],
+[
+"Bütün kapılar aynı kullanım hakkını paylaşır.",
+"All doors share the same allowance.",
+"Alle Türen teilen sich dasselbe Kontingent."
+],
+[
+"bedel",
+"cost",
+"Kosten"
+],
+[
+"kullanım",
+"usage",
+"Nutzung"
+],
+[
+"hak",
+"allowance",
+"Kontingent"
+],
+[
+"sohbet, web araması",
+"chat, web search",
+"Chat, Websuche"
+],
+[
+"dosya, Artifacts",
+"files, Artifacts",
+"Dateien, Artifacts"
+],
+[
+"yıllık ödemede ayı $17",
+"$17 a month if paid yearly",
+"17 $ im Monat bei Jahreszahlung"
+],
+[
+"5 kat kullanım",
+"5 times the usage",
+"5-fache Nutzung"
+],
+[
+"yoğun saatte öncelik",
+"priority at busy times",
+"Vorrang zu Stoßzeiten"
+],
+[
+"haftada 10 kat",
+"10 times per week",
+"10-fach pro Woche"
+],
+[
+"en uzun işler",
+"the longest tasks",
+"die längsten Aufgaben"
+],
+[
+"+ vergi",
+"+ tax",
+"+ Steuer"
+],
+[
+"5 saatlik ve haftalık sınır: çubuk, haftalık kullanım payıdır",
+"five-hour and weekly limits: the bar shows weekly usage",
+"Fünf-Stunden- und Wochenlimit: Der Balken zeigt die Wochennutzung"
+],
+[
+"Bitince bekler ya da ek kullanım satın alırsınız.",
+"When it runs out, you wait or buy extra usage.",
+"Ist es aufgebraucht, warten Sie oder kaufen Nutzung dazu."
+],
+[
+"Claude ayda ne kadar?",
+"What does Claude cost a month?",
+"Was kostet Claude im Monat?"
+],
+[
+"Yıllık Pro, aylık ödemeye göre yılda 40 dolar az tutar.",
+"Annual Pro costs $40 a year less than paying monthly.",
+"Pro im Jahrestarif kostet 40 $ weniger als bei monatlicher Zahlung."
+],
+[
+"Sayfada bu tutar 17 dolar diye yazılır.",
+"The page rounds this to $17.",
+"Auf der Seite steht dafür 17 $."
+],
+[
+"günlük sohbet",
+"everyday chat",
+"Alltagschat"
+],
+[
+"Codex: masaüstü, sınırlı",
+"Codex: desktop, limited",
+"Codex: Desktop, begrenzt"
+],
+[
+"daha çok sohbet",
+"more chat",
+"mehr Chat"
+],
+[
+"Codex: internet",
+"Codex: web",
+"Codex: Web"
+],
+[
+"Codex: komut satırı",
+"Codex: command line",
+"Codex: Kommandozeile"
+],
+[
+"Codex: telefon",
+"Codex: phone",
+"Codex: Telefon"
+],
+[
+"Plus’taki her şey",
+"everything in Plus",
+"alles aus Plus"
+],
+[
+"daha yüksek kullanım",
+"higher usage",
+"mehr Nutzung"
+],
+[
+"İlk ay için gerekmez: önce Plus’ın sınırına gerçekten takılın.",
+"Not needed in month one: hit the Plus limit first.",
+"Im ersten Monat unnötig: erst ans Plus-Limit stoßen."
+],
+[
+"ChatGPT ayda ne kadar?",
+"What does ChatGPT cost a month?",
+"Was kostet ChatGPT im Monat?"
+],
+[
+"Basamaklar eşit aralıklı değildir; her biri bir öncekinin katlarına çıkar.",
+"The steps are not even; each is a multiple of the one before.",
+"Die Stufen sind nicht gleich hoch; jede ist ein Vielfaches der vorigen."
+],
+[
+"Bütün kapılar Plus ile açılır.",
+"All doors open with Plus.",
+"Mit Plus öffnen sich alle Türen."
+],
+[
+"Codex tam",
+"full Codex",
+"Codex ganz"
+],
+[
+"Üst pakete ne zaman geçmeli?",
+"When is a bigger plan worth it?",
+"Wann lohnt der größere Tarif?"
+],
+[
+"Haftalık kullanımın tamamı harcanırsa üç paketin birimi eşittir.",
+"If the full weekly usage is spent, the unit price is the same in all three.",
+"Wird das ganze Wochenkontingent genutzt, ist der Stückpreis überall gleich."
+],
+[
+"Kullanılmayan her pay, kullanılanı pahalılaştırır.",
+"Every unused share makes the used one dearer.",
+"Jeder ungenutzte Teil verteuert den genutzten."
+],
+[
+"Pro’dan Max’a geçmek ancak beş kata yakın kullanımda başa baştır.",
+"Moving from Pro to Max breaks even only near five times the usage.",
+"Der Wechsel von Pro zu Max rechnet sich erst bei fast fünffacher Nutzung."
+],
+[
+"üst",
+"upper",
+"oben"
+],
+[
+"alt",
+"lower",
+"unten"
+],
+[
+"On kişilik ekip ayda ne öder?",
+"What does a team of ten pay?",
+"Was zahlt ein Zehnerteam im Monat?"
+],
+[
+"Yıllık sözün on kişide getirdiği fark.",
+"What the yearly commitment saves for ten people.",
+"Was die Jahresbindung bei zehn Personen spart."
+],
+[
+"On ay kullanacağınızdan emin değilseniz aylık ödeme daha güvenlidir.",
+"If you are not sure of ten months’ use, paying monthly is safer.",
+"Wer sich zehn Monate nicht sicher ist, zahlt besser monatlich."
+],
+[
+"başa baş",
+"break-even",
+"Gleichstand"
+],
+[
+"ay",
+"months",
+"Monate"
+],
+[
+"En küçük yeterli paket",
+"The smallest plan that is enough",
+"Der kleinste ausreichende Tarif"
+],
+[
+"Ara sıra soran",
+"Asks now and then",
+"Fragt ab und zu"
+],
+[
+"haftada birkaç soru",
+"a few questions a week",
+"ein paar Fragen pro Woche"
+],
+[
+"Claude Free ya da ChatGPT Free",
+"Claude Free or ChatGPT Free",
+"Claude Free oder ChatGPT Free"
+],
+[
+"kart bilgisi vermeyin",
+"do not enter a card",
+"keine Kartendaten angeben"
+],
+[
+"Her gün çalışan",
+"Works with it daily",
+"Arbeitet täglich damit"
+],
+[
+"dosya, rapor, tablo",
+"files, reports, tables",
+"Dateien, Berichte, Tabellen"
+],
+[
+"Claude Pro ya da ChatGPT Plus",
+"Claude Pro or ChatGPT Plus",
+"Claude Pro oder ChatGPT Plus"
+],
+[
+"ikisi birden değil, bir ay deneyin",
+"not both; try it for a month",
+"nicht beide; einen Monat testen"
+],
+[
+"Kurum ekibi",
+"Team at work",
+"Team im Dienst"
+],
+[
+"ortak iş, iç belge",
+"shared work, internal files",
+"gemeinsame Arbeit, Internes"
+],
+[
+"kişi başına ay",
+"per person a month",
+"pro Person und Monat"
+],
+[
+"Claude Team ya da ChatGPT Business",
+"Claude Team or ChatGPT Business",
+"Claude Team oder ChatGPT Business"
+],
+[
+"önce kurum onayı",
+"approval first",
+"erst die Freigabe"
+],
+[
+"fiyatlar 31.12.2026 · vergi hariç",
+"prices 31.12.2026 · without tax",
+"Preise 31.12.2026 · ohne Steuer"
+],
+[
+"Öyleyse hangisiyle başlamalıyım?",
+"So which one do I start with?",
+"Womit fange ich also an?"
+],
+[
+"Gerekeni karşılayan en küçük paket.",
+"The smallest plan that covers the need.",
+"Der kleinste Tarif, der den Bedarf deckt."
+],
+[
+"Veri kurumunsa seçim fiyattan önce kurala bağlıdır.",
+"If the data belongs to the organisation, rules come before price.",
+"Gehören die Daten der Einrichtung, geht die Regel vor dem Preis."
+],
+[
+"kurum verisi",
+"organisation’s data",
+"Daten der Einrichtung"
+],
+[
+"ekip",
+"team",
+"Team"
+],
+[
+"5 dk",
+"5 min",
+"5 Min."
+],
+[
+"Güvenlik",
+"Security",
+"Sicherheit"
+],
+[
+"Resmî adresten indir",
+"Download from the official address",
+"Von der offiziellen Adresse laden"
+],
+[
+"Hesap aç",
+"Open an account",
+"Konto anlegen"
+],
+[
+"İki adımlı doğrulama",
+"Two-step verification",
+"Zwei-Faktor-Anmeldung"
+],
+[
+"10 dk",
+"10 min",
+"10 Min."
+],
+[
+"Deneme",
+"Trial",
+"Probe"
+],
+[
+"Boş deneme klasörü",
+"Empty test folder",
+"Leerer Testordner"
+],
+[
+"Kopya bir dosya",
+"A copy of a file",
+"Kopie einer Datei"
+],
+[
+"Yalnız okuyan istek",
+"Read-only request",
+"Nur lesende Anfrage"
+],
+[
+"Takvim",
+"Calendar",
+"Kalender"
+],
+[
+"Veri ayarına bak",
+"Check the data setting",
+"Dateneinstellung prüfen"
+],
+[
+"Yenileme gününü yaz",
+"Note the renewal date",
+"Verlängerungstag notieren"
+],
+[
+"Bir ay sonra yeniden tart",
+"Weigh again in a month",
+"Nach einem Monat neu abwägen"
+],
+[
+"süreler tahmini",
+"estimated times",
+"geschätzte Zeiten"
+],
+[
+"İlk yirmi dakikada ne yapmalı?",
+"What to do in the first twenty minutes?",
+"Was tun in den ersten zwanzig Minuten?"
+],
+[
+"Güvenlik, deneme ve takvim.",
+"Security, trial and calendar.",
+"Sicherheit, Probe und Kalender."
+],
+[
+"Sıra değişirse ilk hata gerçek dosyada yapılır.",
+"Change the order and the first mistake happens on a real file.",
+"Ändert sich die Reihenfolge, passiert der erste Fehler an einer echten Datei."
+],
+[
+"güvenlik",
+"security",
+"Sicherheit"
+],
+[
+"deneme",
+"trial",
+"Probe"
+],
+[
+"1 kat",
+"1 time",
+"1-fach"
+],
+[
+"10 kat",
+"10 times",
+"10-fach"
+],
+[
+"birimi $20",
+"unit $20",
+"Einheit 20 $"
+],
+[
+"birimi $50",
+"unit $50",
+"Einheit 50 $"
+],
+[
+"birimi $100",
+"unit $100",
+"Einheit 100 $"
+],
+[
+"hepsi kullanılıyor",
+"all of it used",
+"alles genutzt"
+],
+[
+"2 kat kullanınca",
+"using 2 times",
+"bei 2-facher Nutzung"
+],
+[
+"10 kişi",
+"10 people",
+"10 Personen"
+],
+[
+"yıllık sözle ayda",
+"a month, paid yearly",
+"im Monat, jährlich gebunden"
+],
+[
+"Kurulum ve fiyatlar",
+"Setup and prices",
+"Einrichtung und Preise"
+],
+[
+"Neyi indirip ne kadar ödeyeceğim?",
+"What do I download, and what do I pay?",
+"Was lade ich, und was zahle ich?"
+],
+[
+"Resmî uygulamaları kurup paket fiyatlarını işimize göre tartacağız.",
+"We will install the official apps and weigh the plans against our work.",
+"Wir installieren die offiziellen Apps und wägen die Tarife an unserer Arbeit ab."
+],
+[
+"Bu bölümde bütün uygulamalar tek bir merkezin, sizin işinizin çevresinde dönecek.",
+"In this chapter every app circles one centre: your work.",
+"In diesem Kapitel kreisen alle Apps um eine Mitte: Ihre Arbeit."
+],
+[
+"Masaüstü, VS Code ve komut satırı için kaç abonelik gerekir?",
+"How many subscriptions do desktop, VS Code and command line need?",
+"Wie viele Abos brauchen Desktop, VS Code und Kommandozeile?"
+],
+[
+"bir",
+"one",
+"eins"
+],
+[
+"Copilot CLI",
+"Copilot CLI",
+"Copilot CLI"
+],
+[
+"Codex CLI",
+"Codex CLI",
+"Codex CLI"
+],
+[
+"Claude",
+"Claude",
+"Claude"
+],
+[
+"GitHub",
+"GitHub",
+"GitHub"
+],
+[
+"Copilot",
+"Copilot",
+"Copilot"
+],
+[
+"GitHub Copilot",
+"GitHub Copilot",
+"GitHub Copilot"
+],
+[
+"copilot",
+"copilot",
+"copilot"
+],
+[
+"Antigravity",
+"Antigravity",
+"Antigravity"
+],
+[
+"agy",
+"agy",
+"agy"
+],
+[
+"+ New chat",
+"+ New chat",
+"+ New chat"
+],
+[
+"Chats",
+"Chats",
+"Chats"
+],
+[
+"Projects",
+"Projects",
+"Projects"
+],
+[
+"Artifacts",
+"Artifacts",
+"Artifacts"
+],
+[
+"Sonnet",
+"Sonnet",
+"Sonnet"
+],
+[
+"Settings → Privacy",
+"Settings → Privacy",
+"Settings → Privacy"
+],
+[
+"Scheduled",
+"Scheduled",
+"Scheduled"
+],
+[
+"Instant",
+"Instant",
+"Instant"
+],
+[
+"Settings → Data controls",
+"Settings → Data controls",
+"Settings → Data controls"
+],
+[
+"kurulum.",
+"kurulum.",
+"kurulum."
+],
+[
+"claude-indir.net",
+"claude-indir.net",
+"claude-indir.net"
+],
+[
+"/win",
+"/win",
+"/win"
+],
+[
+"Download Claude",
+"Download Claude",
+"Download Claude"
+],
+[
+"claude.com",
+"claude.com",
+"claude.com"
+],
+[
+"/download",
+"/download",
+"/download"
+],
+[
+"ornek-blog.com",
+"ornek-blog.com",
+"ornek-blog.com"
+],
+[
+"/claude",
+"/claude",
+"/claude"
+],
+[
+"claude.com/download",
+"claude.com/download",
+"claude.com/download"
+],
+[
+"download",
+"download",
+"download"
+],
+[
+"com",
+"com",
+"com"
+],
+[
+"claude.com/",
+"claude.com/",
+"claude.com/"
+],
+[
+"macOS",
+"macOS",
+"macOS"
+],
+[
+"Download",
+"Download",
+"Download"
+],
+[
+"Windows",
+"Windows",
+"Windows"
+],
+[
+"x64, ARM64",
+"x64, ARM64",
+"x64, ARM64"
+],
+[
+"Linux",
+"Linux",
+"Linux"
+],
+[
+"See docs",
+"See docs",
+"See docs"
+],
+[
+"beta",
+"beta",
+"beta"
+],
+[
+"Free",
+"Free",
+"Free"
+],
+[
+"Chat · Cowork · Code",
+"Chat · Cowork · Code",
+"Chat · Cowork · Code"
+],
+[
+"Pro",
+"Pro",
+"Pro"
+],
+[
+"chatgpt.com/download",
+"chatgpt.com/download",
+"chatgpt.com/download"
+],
+[
+"chatgpt.com/",
+"chatgpt.com/",
+"chatgpt.com/"
+],
+[
+"Microsoft Store",
+"Microsoft Store",
+"Microsoft Store"
+],
+[
+"PS&gt;",
+"PS&gt;",
+"PS&gt;"
+],
+[
+"winget install --id 9PLM9XGG6VKS -s msstore",
+"winget install --id 9PLM9XGG6VKS -s msstore",
+"winget install --id 9PLM9XGG6VKS -s msstore"
+],
+[
+"Ask for approval",
+"Ask for approval",
+"Ask for approval"
+],
+[
+"Approve for me",
+"Approve for me",
+"Approve for me"
+],
+[
+"Full access",
+"Full access",
+"Full access"
+],
+[
+"Ask",
+"Ask",
+"Ask"
+],
+[
+"code.visualstudio.com",
+"code.visualstudio.com",
+"code.visualstudio.com"
+],
+[
+"User Setup",
+"User Setup",
+"User Setup"
+],
+[
+"System Setup",
+"System Setup",
+"System Setup"
+],
+[
+"EXPLORER",
+"EXPLORER",
+"EXPLORER"
+],
+[
+"README.md",
+"README.md",
+"README.md"
+],
+[
+"Visual Studio Code · Extensions",
+"Visual Studio Code · Extensions",
+"Visual Studio Code · Extensions"
+],
+[
+"claude code",
+"claude code",
+"claude code"
+],
+[
+"Install",
+"Install",
+"Install"
+],
+[
+"Claude Code Pro Helper",
+"Claude Code Pro Helper",
+"Claude Code Pro Helper"
+],
+[
+"fast-dev-tools",
+"fast-dev-tools",
+"fast-dev-tools"
+],
+[
+"Windows PowerShell",
+"Windows PowerShell",
+"Windows PowerShell"
+],
+[
+"irm https://claude.ai/install.ps1 | iex",
+"irm https://claude.ai/install.ps1 | iex",
+"irm https://claude.ai/install.ps1 | iex"
+],
+[
+"claude --version",
+"claude --version",
+"claude --version"
+],
+[
+"2.x.x (Claude Code)",
+"2.x.x (Claude Code)",
+"2.x.x (Claude Code)"
+],
+[
+"powershell -ExecutionPolicy ByPass -c &quot;irm https://chatgpt.com/codex/install.ps1 | iex&quot;",
+"powershell -ExecutionPolicy ByPass -c &quot;irm https://chatgpt.com/codex/install.ps1 | iex&quot;",
+"powershell -ExecutionPolicy ByPass -c &quot;irm https://chatgpt.com/codex/install.ps1 | iex&quot;"
+],
+[
+"npm install -g @openai/codex",
+"npm install -g @openai/codex",
+"npm install -g @openai/codex"
+],
+[
+"&gt;_ OpenAI Codex",
+"&gt;_ OpenAI Codex",
+"&gt;_ OpenAI Codex"
+],
+[
+"&gt; 1. Sign in with ChatGPT",
+"&gt; 1. Sign in with ChatGPT",
+"&gt; 1. Sign in with ChatGPT"
+],
+[
+"&nbsp; 2. API key",
+"&nbsp; 2. API key",
+"&nbsp; 2. API key"
+],
+[
+"Claude Free",
+"Claude Free",
+"Claude Free"
+],
+[
+"Claude Pro",
+"Claude Pro",
+"Claude Pro"
+],
+[
+"ChatGPT Free, Go",
+"ChatGPT Free, Go",
+"ChatGPT Free, Go"
+],
+[
+"ChatGPT Plus",
+"ChatGPT Plus",
+"ChatGPT Plus"
+],
+[
+"Copilot Free",
+"Copilot Free",
+"Copilot Free"
+],
+[
+"claude.com/pricing",
+"claude.com/pricing",
+"claude.com/pricing"
+],
+[
+"pricing",
+"pricing",
+"pricing"
+],
+[
+"Cowork, Projects",
+"Cowork, Projects",
+"Cowork, Projects"
+],
+[
+"Max",
+"Max",
+"Max"
+],
+[
+"Ultra",
+"Ultra",
+"Ultra"
+],
+[
+"chatgpt.com/pricing",
+"chatgpt.com/pricing",
+"chatgpt.com/pricing"
+],
+[
+"Go",
+"Go",
+"Go"
+],
+[
+"Plus",
+"Plus",
+"Plus"
+],
+[
+"Codex: IDE",
+"Codex: IDE",
+"Codex: IDE"
+],
+[
+"Claude Team",
+"Claude Team",
+"Claude Team"
+],
+[
+"ChatGPT Business",
+"ChatGPT Business",
+"ChatGPT Business"
+],
+[
+"Copilot Business",
+"Copilot Business",
+"Copilot Business"
+],
+[
+"Google ve GitHub’ın basamakları",
+"The steps at Google and GitHub",
+"Die Stufen bei Google und GitHub"
+],
+[
+"Google ve Copilot fiyatları",
+"Google and Copilot pricing",
+"Google- und Copilot-Preise"
+],
+[
+"Üstte Google, altta Copilot; sonunda her birinin rahat ettiği iş yeri belirir.",
+"Google above, Copilot below; at the end the workplace that suits each one appears.",
+"Oben Google, unten Copilot; am Ende erscheint, wo jedes am besten passt."
+],
+[
+"Google: Free 0, AI Plus 4,99, AI Pro 19,99 dolar. AI Ultra 99,99 dolardan başlar. Antigravity ücretsiz hesapla da denenir.",
+"Google: Free $0, AI Plus $4.99, AI Pro $19.99. AI Ultra starts at $99.99. Antigravity can be tried with a free account.",
+"Google: Free 0 $, AI Plus 4,99 $, AI Pro 19,99 $. AI Ultra beginnt bei 99,99 $. Antigravity lässt sich auch gratis testen."
+],
+[
+"GitHub Copilot: Free 0, Pro 10, Pro+ 39, Max 100 dolar. Yazıdan çok kod işi içindir.",
+"GitHub Copilot: Free $0, Pro $10, Pro+ $39, Max $100. It is made for code more than for writing.",
+"GitHub Copilot: Free 0 $, Pro 10 $, Pro+ 39 $, Max 100 $. Es ist eher für Code als für Texte gedacht."
+],
+[
+"Belgeleriniz Google’daysa Gemini, işiniz GitHub’daysa Copilot daha az uğraştırır.",
+"If your documents live in Google, Gemini is less effort; if your work lives on GitHub, Copilot is.",
+"Liegen Ihre Dokumente bei Google, macht Gemini weniger Mühe; läuft Ihre Arbeit über GitHub, dann Copilot."
+],
+[
+"Şarj aletini, elinizdeki telefonun girişine göre alırsınız.",
+"You buy a charger that fits the phone you own.",
+"Ein Ladegerät kaufen Sie passend zum Anschluss Ihres Telefons."
+],
+[
+"Giriş tutmazsa alet çalışmaz. Burada her araç her belgeyle çalışır, yalnız biri daha az adım ister.",
+"A plug that does not fit will not work. Here every tool handles every document; one just needs fewer steps.",
+"Passt der Stecker nicht, lädt nichts. Hier kann jedes Werkzeug jedes Dokument, nur braucht eines weniger Schritte."
+],
+[
+"Fiyatlar 31.12.2026 tarihinde resmî sayfalardan okundu; dolar cinsindendir, vergi dahil değildir. Google paketleri her ülkede aynı kapsamda değildir; dolar fiyatları ABD içindir.",
+"Prices were read from the official pages on 31.12.2026, in US dollars, without tax. Google plans do not offer the same everywhere; the dollar prices are for the US.",
+"Die Preise stammen vom 31.12.2026 von den offiziellen Seiten, in US-Dollar, ohne Steuer. Google-Tarife bieten nicht überall dasselbe; die Dollarpreise gelten für die USA."
+],
+[
+"Belgeniz neredeyse, aracınız oraya yakın olsun.",
+"Keep the tool close to where your documents are.",
+"Das Werkzeug gehört dorthin, wo Ihre Dokumente liegen."
+],
+[
+"Google AI paketleri",
+"Google AI plans",
+"Google-AI-Tarife"
+],
+[
+"Antigravity fiyatları",
+"Antigravity pricing",
+"Antigravity-Preise"
+],
+[
+"Google ve GitHub ne sunuyor?",
+"What do Google and GitHub offer?",
+"Was bieten Google und GitHub?"
+],
+[
+"İki sağlayıcının basamakları iç içe geçer; ad değil, kapsam karşılaştırılır.",
+"The two providers’ steps interleave; compare what is included, not the names.",
+"Die Stufen der beiden Anbieter greifen ineinander; verglichen wird der Umfang, nicht der Name."
+],
+[
+"Belgeleriniz zaten neredeyse, orada çalışan araç daha az iş çıkarır.",
+"A tool that works where your documents already are causes less work.",
+"Ein Werkzeug, das dort arbeitet, wo Ihre Dokumente liegen, macht weniger Arbeit."
+],
+[
+"kullandığınız ortam",
+"environment you use",
+"Ihre Umgebung"
+],
+[
+"Google ve GitHub paketleri",
+"Google and GitHub plans",
+"Tarife von Google und GitHub"
+],
+[
+"Antigravity ücretsiz hesapla da denenir",
+"Antigravity also works with a free account",
+"Antigravity geht auch mit Gratis-Konto"
+],
+[
+"kod işi için; komut satırı her pakette",
+"for code; command line in every plan",
+"für Code; Kommandozeile in jedem Tarif"
+],
+[
+"belgeler Google’da",
+"documents in Google",
+"Dokumente bei Google"
+],
+[
+"iş GitHub’da",
+"work on GitHub",
+"Arbeit auf GitHub"
+],
+[
+"ekip koltuğu $20–25",
+"team seat $20–25",
+"Teamplatz 20–25 $"
+],
+[
+"ekip koltuğu $19",
+"team seat $19",
+"Teamplatz 19 $"
+],
+[
+"resmî fiyat sayfaları, 31.12.2026 · vergi hariç",
+"official pricing pages, 31.12.2026 · without tax",
+"offizielle Preisseiten, 31.12.2026 · ohne Steuer"
+],
+[
+"Google AI",
+"Google AI",
+"Google AI"
+],
+[
+"gemini.google/subscriptions",
+"gemini.google/subscriptions",
+"gemini.google/subscriptions"
+],
+[
+"AI Plus",
+"AI Plus",
+"AI Plus"
+],
+[
+"AI Pro",
+"AI Pro",
+"AI Pro"
+],
+[
+"AI Ultra",
+"AI Ultra",
+"AI Ultra"
+],
+[
+"github.com/features/copilot/plans",
+"github.com/features/copilot/plans",
+"github.com/features/copilot/plans"
+],
+[
+"Pro+",
+"Pro+",
+"Pro+"
+],
+[
+"Claude, ChatGPT, Gemini",
+"Claude, ChatGPT, Gemini",
+"Claude, ChatGPT, Gemini"
+],
+[
+"Claude, ChatGPT",
+"Claude, ChatGPT",
+"Claude, ChatGPT"
+],
+[
+"Claude Code, Codex",
+"Claude Code, Codex",
+"Claude Code, Codex"
+],
+[
+"claude, codex, copilot",
+"claude, codex, copilot",
+"claude, codex, copilot"
 ]
 ]

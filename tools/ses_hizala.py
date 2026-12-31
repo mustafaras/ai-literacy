@@ -1,5 +1,6 @@
 """Ham sesi derse hazırlar: sözcük zamanlarını sesten çıkarır (animasyon söze bağlı kalsın), düzeyi eşitler, mp3 yazar.
 Kullanım: python tools/ses_hizala.py <erkek|kadin> <ham klasörü> [bölüm ...]      Kurulum: voxcpm ortamı + transformers, soundfile, librosa; ffmpeg
+Yalnız değişen parçalar üretildiyse ötekiler eski dosyadan olduğu gibi alınır; bütün ders yeniden seslendirilmez.
 Hizalama: Türkçe CTC ses tanıma modeli (HIZA, wav2vec2). Harf puanı düşük parçalar listelenir; onları TOHUM=2 ile yeniden üretip dinleyin.
 Çıktı: src/ses/<ses>/<bölüm>.json {parça:{t süre, n [[an, ilerleme]], y [başlangıç, uzunluk]}} ve <bölüm>.mp3"""
 import json,os,re,subprocess,sys,tempfile
@@ -31,8 +32,10 @@ def mp3(a):
         subprocess.run(['ffmpeg','-loglevel','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af','highpass=f=70,deesser=i=0.25,acompressor=threshold=-20dB:ratio=2:attack=12:release=180,alimiter=limit=0.89:level=false','-ar','48000','-c:a','libmp3lame','-b:a','64k','-write_xing','0','-id3v2_version','0',f.name],input=a.astype(np.float32).tobytes(),check=True);return Path(f.name).read_bytes()
 zayif=[]
 for d in bol or DOSYA:
-    D,B,top={},bytearray(),0
+    D,B,top={},bytearray(),0;J=C/f'{d}.json';E=json.loads(J.read_text()) if J.exists() else {};EB=(C/f'{d}.mp3').read_bytes() if E else b''
     for k,m in oku(d).items():
+        if not (ham/f'{k}~0.flac').exists() and k in E:  # ham sesi yoksa eski kayıt bayt bayt korunur
+            q=E[k];b=EB[q['y'][0]:q['y'][0]+q['y'][1]];D[k]={**q,'y':[len(B),len(b)]};B+=b;top+=q['t'];continue
         par,nok,t=[],[],0.
         for i,(met,sus,isa) in enumerate(parcala(m)):
             a=kirp(sf.read(ham/f'{k}~{i}.flac',dtype='float32')[0])

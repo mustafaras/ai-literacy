@@ -1,4 +1,4 @@
-@k6
+@k7
 k: Son bölüm: iş yerinde uygulama. Öğrendiklerimizi şimdi kendi işimize uyguluyoruz.
 
 @birimler
