@@ -228,7 +228,7 @@ Fiyatlar 31.12.2026’da resmî sayfalardan okundu; ABD doları, vergi hariç, k
 ## Hemen başlayın
 
 - **[Tarayıcıda](https://mustafaras.github.io/ai-literacy/):** Adresi açın, yeter. Bir kez açılan sayfa internetsiz de çalışır.
-- **[İnternetsiz](https://github.com/mustafaras/ai-literacy/releases/latest):** Sürümler sayfasından tek dosyayı indirip Chrome ya da Edge ile açın. Sesli sürüm 106 MB, sessiz sürüm 6 MB.
+- **[İnternetsiz](https://github.com/mustafaras/ai-literacy/releases/latest):** Sürümler sayfasından tek dosyayı indirip Chrome ya da Edge ile açın. Sesli sürüm 116 MB, sessiz sürüm 6 MB.
 - **Uygulama olarak:** Chrome ya da Edge adres çubuğundaki “Yükle” simgesiyle kurulur.
 
 ### Hazır ders yolları

@@ -228,7 +228,7 @@ Prices were read from the official pages on 31 December 2026: US dollars, withou
 ## Start now
 
 - **[In the browser](https://mustafaras.github.io/ai-literacy/en/):** Open the address and you are in. Once opened, the page also works offline.
-- **[Offline](https://github.com/mustafaras/ai-literacy/releases/latest):** Download a single file from the releases page and open it in Chrome or Edge. With narration 106 MB, silent 6 MB.
+- **[Offline](https://github.com/mustafaras/ai-literacy/releases/latest):** Download a single file from the releases page and open it in Chrome or Edge. With narration 116 MB, silent 6 MB.
 - **As an app:** Install it with the “Install” icon in the Chrome or Edge address bar.
 
 ### Ready-made paths

@@ -7,14 +7,15 @@ const q=(uniforms:any,fragmentShader:string)=>new FullScreenQuad(new T.ShaderMat
 export class Post{
   rt=new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,samples:4,depthTexture:new T.DepthTexture(4,4,T.UnsignedIntType)});a=hedef(false);b=hedef(false);
   /** parlama: yarım ve sekizde bir çözünürlükte iki halka */private p1=hedef();private p2=hedef();private q1=hedef();private q2=hedef();
-  private U={tD:{value:this.rt.depthTexture},Pi:{value:new T.Matrix4()},px:{value:new T.Vector2()},f:{value:1}};
-  private ao=q(this.U,common+`uniform float f;
+  private U={tD:{value:this.rt.depthTexture},Pi:{value:new T.Matrix4()},px:{value:new T.Vector2()},f:{value:1},ts:{value:new T.Vector2(1,0)}};
+  private ao=q(this.U,common+`uniform float f;uniform vec2 ts;
     void main(){float d=textureLod(tD,vUv,0.).x;if(d>=.99999||min(vUv.x,vUv.y)<.002||max(vUv.x,vUv.y)>.998){gl_FragColor=vec4(1.);return;}vec3 P=pos(vUv);
       vec3 r=pos(vUv+vec2(px.x,0.))-P,l=P-pos(vUv-vec2(px.x,0.)),u=pos(vUv+vec2(0.,px.y))-P,e=P-pos(vUv-vec2(0.,px.y));
       vec3 N=normalize(cross(abs(r.z)<abs(l.z)?r:l,abs(u.z)<abs(e.z)?u:e));
       float n=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))*6.2831,R=.42,s=0.;vec2 asp=vec2(px.x/px.y,1.);
       for(int i=0;i<14;i++){float k=(float(i)+.5)/14.,a=n+float(i)*2.39996;vec2 q=vUv+vec2(cos(a),sin(a))*asp*k*R*f/-P.z;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)continue;vec3 v=pos(q)-P;float vv=dot(v,v);s+=max(0.,dot(v,N)+P.z*.0012)/(vv+.004)*smoothstep(R*R*1.6,0.,vv);}
-      gl_FragColor=vec4(vec3(clamp(1.-s*.17*2./14.*R*3.2,0.,1.)),1.);}`);
+      float g=0.;/* geniş halka: büyük kütlenin zemine oturduğu yerdeki yumuşak gölge */if(ts.y>0.){float G=1.5;for(int i=0;i<12;i++){float k=(float(i)+.5)/12.,a=n+1.3+float(i)*2.39996;vec2 q=vUv+vec2(cos(a),sin(a))*asp*k*G*f/-P.z;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)continue;vec3 v=pos(q)-P;float vv=dot(v,v);g+=max(0.,dot(v,N)+P.z*.004)/(vv+.05)*smoothstep(G*G*1.6,0.,vv);}}
+      gl_FragColor=vec4(vec3(clamp((1.-s*.17*2./14.*R*3.2*ts.x)*(1.-min(.6,g*.075*ts.y)),0.,1.)),1.);}`);
   private V={...this.U,tA:{value:null as T.Texture|null},dir:{value:new T.Vector2()}};
   private bl=q(this.V,common+`uniform sampler2D tA;uniform vec2 dir;void main(){float z=pos(vUv).z,s=0.,w=0.;for(int i=-3;i<=3;i++){vec2 u=vUv+dir*px*float(i)*1.4;float k=exp(-float(i*i)/6.-abs(pos(u).z-z)*9.);s+=texture2D(tA,u).x*k;w+=k;}gl_FragColor=vec4(vec3(s/w),1.);}`);
   /** yalnız doygun ve parlak renk taşar; beyaz metal ve nötr taş taşmaz */
@@ -42,7 +43,7 @@ export class Post{
     #include <colorspace_fragment>
     if(gren>0.)gl_FragColor.rgb+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233))+zm)*43758.5453)-.5)*gren;
   }`);
-  constructor(){temada(()=>{this.C.zem.value.copy(LIGHT.bg);this.C.tint.value.set(TEMA.ao);this.C.gren.value=TEMA.gren})}
+  constructor(){temada(()=>{this.C.zem.value.copy(LIGHT.bg);this.C.tint.value.set(TEMA.ao);this.U.ts.value.set(...TEMA.temas);this.C.gren.value=TEMA.gren})}
   size(w:number,h:number){this.rt.setSize(w,h);this.a.setSize(w,h);this.eski.setSize(w,h);this.C.asp.value=w/h;this.b.setSize(w,h);for(const [t,d] of [[this.p1,2],[this.p2,2],[this.q1,8],[this.q2,8]] as const)t.setSize(Math.max(1,w/d|0),Math.max(1,h/d|0));this.U.px.value.set(1/w,1/h)}
   /** Ekrandaki son kareyi dondurur ve dalgayı başlatır. mer: dalganın merkezi (0–1) */
   yakala(r:T.WebGLRenderer,x:number,y:number,mozaik=false){this.C.kip.value=mozaik?1:0;this.C.mz.value=1;r.setRenderTarget(this.eski);const g=this.C.gren.value;this.C.gren.value=0;(this.C.tO as any).value=null;this.out.render(r);this.C.tO.value=this.eski.texture;this.C.gren.value=g;r.setRenderTarget(null);this.C.mer.value.set(x,y);this.C.mz.value=0}

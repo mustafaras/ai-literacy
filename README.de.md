@@ -228,7 +228,7 @@ Die Preise stammen vom 31.12.2026 von den offiziellen Seiten: US-Dollar, ohne St
 ## Gleich loslegen
 
 - **[Im Browser](https://mustafaras.github.io/ai-literacy/de/):** Adresse öffnen, fertig. Einmal geöffnet, läuft die Seite auch offline.
-- **[Offline](https://github.com/mustafaras/ai-literacy/releases/latest):** Eine einzige Datei von der Release-Seite laden und in Chrome oder Edge öffnen. Mit Ton 106 MB, ohne Ton 6 MB.
+- **[Offline](https://github.com/mustafaras/ai-literacy/releases/latest):** Eine einzige Datei von der Release-Seite laden und in Chrome oder Edge öffnen. Mit Ton 116 MB, ohne Ton 6 MB.
 - **Als App:** Über das Symbol „Installieren“ in der Adressleiste von Chrome oder Edge.
 
 ### Fertige Lernwege

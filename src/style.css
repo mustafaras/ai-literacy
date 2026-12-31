@@ -169,7 +169,7 @@ nav{gap:.6em}nav .ctl{margin-left:auto}
 /* ================================================================
    D · tek ızgara, denklem şeridi, köprü sorusu, bilim notu
    ================================================================ */
-:root{--ink:#0f1419;--soft:#48525c;--quiet:#5d6873;--pos:#984019;--neg:#17536b;--vio:#4f4498;--line:#0f14192b;--paper:#e6eaed;--hot:#984019;--ember:#984019;--yuz:#fbfbfa;--kose:#0f141930;--uzer:#fff}
+:root{--ink:#0f1419;--soft:#48525c;--quiet:#5d6873;--pos:#984019;--neg:#17536b;--vio:#4f4498;--line:#0f14192b;--paper:#dfe2e0;--hot:#984019;--ember:#984019;--yuz:#fbfbfa;--kose:#0f141930;--uzer:#fff}
 [data-tema=koyu]{--ink:#eef1f4;--soft:#b3bcc6;--quiet:#8b96a3;--pos:#e79a72;--neg:#7cc1da;--vio:#b3a8ea;--line:#ffffff26;--paper:#07090d;--hot:#e79a72;--ember:#e79a72;--yuz:#141922;--kose:#ffffff30;--uzer:#07090d}
 [data-tema=forge]{--ink:#edf3ef;--soft:#bfd0c7;--quiet:#92a89d;--pos:#e2bb76;--neg:#86d0b2;--vio:#c3c8ea;--line:#ffffff24;--paper:#08201a;--hot:#e2bb76;--ember:#e2bb76;--yuz:#103028;--kose:#e2bb7650;--uzer:#08201a}
 #iklim,#doku::before{display:none}
@@ -354,3 +354,5 @@ body.sesli::after{content:"Anlatıcı: yapay zekâ ile üretilmiş ses";position
 .ekr .bar .brd{flex:1;margin-left:.2em}.ekr .bar .brd>*{display:flex;align-items:center;margin:0}.ekr .bar .brd .adr{font-size:1.12em}.ekr .bar .ual{margin-left:.7em!important;color:var(--ink)}
 .ekr.gen .tl{font-size:1.02em!important;line-height:1.66!important}.ekr.gen .tl small{font-size:.74em}.ekr .cgp .ort>.kutu{flex:none}
 .ekr .iki-s{display:flex;flex-direction:column;gap:.7em}.ekr .bs2{display:flex;align-items:center;font-size:1.1em}.ekr .bs2 small{margin-left:auto}.ekr .pks.kisa{height:auto;margin-top:.4em}.ekr .pks.kisa .pkt{padding:.5em .8em}.ekr .pks.kisa .fyt{font-size:2.05em!important}.ekr .pks.kisa em{min-height:0}.ekr .sr2 .dn{margin-top:.35em;font-size:.9em;color:var(--soft)}.ekr .alt2{margin-top:.7em}.ekr .alt2 .kutu{padding:.45em .9em;display:grid;grid-template-columns:1fr auto;align-items:center}.ekr .alt2 .kutu b{grid-row:1/3;grid-column:2;font:400 1.5em GSerif,serif}
+/* telefon: tema tek düğmedir, dokundukça sıradakine geçer; alt çubukta yazılar üst üste binmez */
+@media(max-aspect-ratio:21/20) and (max-width:560px){#tema button:not([aria-pressed=true]){display:none}#tema button{width:40px}#tema button::before{left:11px}nav .ctl{gap:0}nav .ctl>*{flex:none}#count .bad{display:none}.ctl button{padding:.3em .3em;min-width:32px;font-size:14.5px!important}#sesad::before{display:none}}

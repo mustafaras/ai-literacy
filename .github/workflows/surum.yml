@@ -1,5 +1,5 @@
 name: Sürüm
-# v1.0.0 gibi bir etiket gönderilince internetsiz tek dosyayı sürüm sayfasına koyar
+# v1.1.0 gibi bir etiket gönderilince internetsiz tek dosyayı sürüm sayfasına koyar
 on:
   push:
     tags: ['v*']
