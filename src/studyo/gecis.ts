@@ -1,5 +1,5 @@
 /** Geçiş aileleri. Her çift, iki nesnenin ortak bir yüzünden, kenarından ya da açıklığından bağlanır. */
-export type Aile='acilma'|'mercek'|'dalis'|'isik'|/** taş sahnesinden stüdyoya ve stüdyodan taş sahnesine */'giris'|'cikis'|/** taş nesne ile cam nesne arasında */'akis'|/** taş sahnesinden taş sahnesine */'tas'|/** araç ekranından araç ekranına: levha döner ya da rayda kayar */'donus'|'ray';
+export type Aile=/** konu değişir: görüntü netliğini yitirip yenisine açılır */'sade'|'acilma'|'mercek'|'dalis'|'isik'|/** taş sahnesinden stüdyoya ve stüdyodan taş sahnesine */'giris'|'cikis'|/** taş nesne ile cam nesne arasında */'akis'|/** taş sahnesinden taş sahnesine */'tas'|/** araç ekranından araç ekranına: levha döner ya da rayda kayar */'donus'|'ray';
 export type Gecis={aile:Aile;/** saniye */sn:number;/** yeni parça ← eski parça */es?:Record<string,string>};
 export const GECIS:Record<string,Gecis>={
  /* kesitten açılma: z'yi taşıyan cam, belgenin camına açılır; içindeki ışık gizli satır olur */

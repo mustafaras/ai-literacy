@@ -1,7 +1,7 @@
 import * as T from 'three';import {TEMA,temada,clamp,lerp,sm} from '../theme.ts';
 /** Arka plan: oluklu camdan süzülen stüdyo ışığı. Geniş, yumuşak kuşaklar zemine ve arka duvara düşer, çok yavaş akar; kenarlarında ince bir renk ayrışması vardır.
  *  Yalnız fonun ve zeminin rengine dokunur: gölge, ışık haritası ve yansıyan ortam değişmez. Her değer ders saatinin ve adımın işlevidir: aynı an, aynı kare. */
-export const AU={/** güç 0: kapalı */uIg:{value:0},/** kuşakların iki evresi, dalgası ve açıklık */uIf:{value:new T.Vector4(0,0,0,1)},/** aydınlanan ve sönen yer: doğrusal ışıma farkı */uIa:{value:new T.Vector3()},uIs:{value:new T.Vector3()},/** nesnede: aydınlık payı, gölge payı, kenar ışığı, cam yoğunluğu */uIn:{value:new T.Vector4(.1,.06,0,1.2)},/** gölge yüzün tonu */uSog:{value:new T.Vector3(1,1,1)}};
+export const AU={/** güç 0: kapalı */uIg:{value:0},/** kuşakların iki evresi, dalgası ve açıklık */uIf:{value:new T.Vector4(0,0,0,1)},/** aydınlanan ve sönen yer: doğrusal ışıma farkı */uIa:{value:new T.Vector3()},uIs:{value:new T.Vector3()},/** nesnede: aydınlık payı, gölge payı, kenar ışığı, cam yoğunluğu */uIn:{value:new T.Vector4(.1,.06,0,1.2)},/** gölge yüzün tonu */uSog:{value:new T.Vector3(1,1,1)},/** formülle birlikte parlayan renkler: bakır, petrol, menekşe (0–1) */uVur:{value:new T.Vector3()}};
 /** Nesnenin ışığı temaya göre: [aydınlık, gölge, kenar, cam] ve gölge yüzün tonu */
 const NESNE:Record<string,{n:[number,number,number,number];s:[number,number,number]}>={'Açık':{n:[.13,.11,0,1.30],s:[.68,.745,.83]},'Koyu':{n:[.38,.17,1.5,1.25],s:[1,1,1]},'Zümrüt':{n:[.36,.17,1.3,1.25],s:[1,1,1]}};
 temada(()=>{const q=NESNE[TEMA.ad];AU.uIn.value.set(...q.n);AU.uSog.value.set(...q.s)});

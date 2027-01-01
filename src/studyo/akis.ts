@@ -18,7 +18,9 @@ export class Akis{private m:ReturnType<Studyo['mozaik']>;private g:Izgara[]=[];p
       const U=(y===2?c:a)/u,V=(y===1?c:b)/v;for(let j=0;j<v;j++)for(let i=0;i<u;i++){const s=(2*i+1)*U-(y===2?c:a),w=(2*j+1)*V-(y===1?c:b),p:V3=y===0?[s,w,c+cik]:y===1?[s,b+cik,-w]:[-a-cik,w,s];if(x.d&&x.d>.01&&y===2&&Math.hypot(p[1],p[2])<x.d+U){koy(BOS);continue}const o=dn(q,p);koy({p:[x.p[0]+o[0],x.p[1]+o[1],x.p[2]+o[2]],b:y===0?[U,V,D]:y===1?[U,D,V]:[D,V,U],q,c:c0,t})}}}
   private yaz(t:Tas,i:number,s=1){if(t.b[0]*s>.0006)this.m.koy(t.p[0],t.p[1],t.p[2],t.c,s,t.t,3,i,t.b,t.q)}
   /** Hareket eden parçaların üstünde duran mozaik */
-  kapla(L:Par[],k:(a:string)=>number){let i=0;this.m.bas();this.dose(L,k,t=>this.yaz(t,i++));this.m.bit();this.m.o.visible=true}
+  kapla(L:Par[],k:(a:string)=>number){this.m.kapa.value=0;let i=0;this.m.bas();this.dose(L,k,t=>this.yaz(t,i++));this.m.bit();this.m.o.visible=true}
+  /** Bölüm kapağı: taş alanı aynı yerinde camdan örülür. Renksiz cam koyu temada aydınlık tutulur */
+  camla(f:Float32Array){const k=TEMA.ad==='Açık'?.80:2.1;/* yüzler düzleşir: dönen biçimde taşlar tek tek çakıp sönmez */this.m.kapa.value=.93;this.m.bas();for(let i=0;i<N;i++){const o=i*13;if(f[o+3]<.004)continue;const c=kum(f[o+6],f[o+7],f[o+8]),d=renkli(c)>1,g=(v:number)=>Math.min(.96,d?v*1.12:v*k);this.yaz({p:[f[o],f[o+1],f[o+2]],b:[f[o+3]*.5,f[o+4]*.5,f[o+5]*.5],q:[f[o+9],f[o+10],f[o+11],f[o+12]],c:[g(c[0]),g(c[1])*(d?1:1.03),g(c[2])*(d?1:1.06)],t:2},i)}this.m.bit();this.m.o.visible=true}
   kapat(){this.m.o.visible=false}
   private alan(f:Float32Array):Tas[]{return Array.from({length:N},(_,i)=>{const o=i*13,c=kum(f[o+6],f[o+7],f[o+8]);return {p:[f[o],f[o+1],f[o+2]],b:[f[o+3]/2,f[o+4]/2,f[o+5]/2],q:[f[o+9],f[o+10],f[o+11],f[o+12]],c,t:renkli(c)} as Tas})}
   private yuz(L:Par[],ek:Tas[]=[]):Tas[]{this.kota(N-ek.length,L);const o:Tas[]=[...ek];this.dose(L,()=>1,t=>o.push(t));while(o.length<N)o.push(BOS);return o}
@@ -29,6 +31,6 @@ export class Akis{private m:ReturnType<Studyo['mozaik']>;private g:Izgara[]=[];p
   gecir(A:Par[],ea:Tas[],B:Par[],eb:Tas[]){const a=this.yuz(A,ea);this.esle(a,this.yuz(B,eb))}
   cikis(L:Par[],to:Float32Array,ek:Tas[]=[]){this.esle(this.yuz(L,ek),this.alan(to))}
   /** m: 0–1. göm: sondaki taşların yüzeye gömülmesi 0–1 */
-  ak(m:number,gom=0){const koyu=TEMA.ad==='Açık'?.48:0;this.m.bas();for(let i=0;i<N;i++){const a=this.A[i],b=this.B[i],k=sm(clamp(m*2-this.gec[i])),e=Math.sin(Math.PI*k),L=Math.hypot(b.p[0]-a.p[0],b.p[1]-a.p[1],b.p[2]-a.p[2]),f=(j:number)=>a.p[j]+(b.p[j]-a.p[j])*k,g=(j:number)=>a.b[j]+(b.b[j]-a.b[j])*k;const d=a.q[0]*b.q[0]+a.q[1]*b.q[1]+a.q[2]*b.q[2]+a.q[3]*b.q[3]<0?-1:1,q=[0,1,2,3].map(j=>a.q[j]*(1-k)*d+b.q[j]*k) as V4,l=Math.hypot(...q)||1;
+  ak(m:number,gom=0){const koyu=TEMA.ad==='Açık'?.48:0;this.m.kapa.value=0;this.m.bas();for(let i=0;i<N;i++){const a=this.A[i],b=this.B[i],k=sm(clamp(m*2-this.gec[i])),e=Math.sin(Math.PI*k),L=Math.hypot(b.p[0]-a.p[0],b.p[1]-a.p[1],b.p[2]-a.p[2]),f=(j:number)=>a.p[j]+(b.p[j]-a.p[j])*k,g=(j:number)=>a.b[j]+(b.b[j]-a.b[j])*k;const d=a.q[0]*b.q[0]+a.q[1]*b.q[1]+a.q[2]*b.q[2]+a.q[3]*b.q[3]<0?-1:1,q=[0,1,2,3].map(j=>a.q[j]*(1-k)*d+b.q[j]*k) as V4,l=Math.hypot(...q)||1;
       this.yaz({p:[f(0),f(1)+e*Math.min(.55,L*.10),f(2)+e*Math.min(.30,L*.05)],b:[g(0),g(1),g(2)],q:q.map(v=>v/l) as V4,/* açık stüdyoda uçan taş zemine karışmasın: yolda koyulaşır */c:[0,1,2].map(j=>(a.c[j]+(b.c[j]-a.c[j])*k)*(1-koyu*Math.min(1,e*1.5))) as RGB,t:k<.5?a.t:b.t},i,1-gom)}this.m.bit();this.m.o.visible=true}
 }
