@@ -3,7 +3,7 @@
 export const MP=26;
 /** Arka plan ışığı (atmosfer.ts). kus: u boyunca üç rengin kuşağı; renkler birbirinden ince bir payla kayıktır */
 const HAVA=`uniform float uIg;uniform vec4 uIf;uniform vec3 uIa,uIs;
-vec3 kus(float u){vec3 v=u+vec3(-.055,0.,.055);return smoothstep(.30,.92,.52+.26*sin(v*1.02+uIf.x)+.22*sin(v*2.17-uIf.y));}
+vec3 kus(float u){vec3 v=u+vec3(-.016,0.,.016);return smoothstep(.30,.92,.52+.26*sin(v*1.02+uIf.x)+.22*sin(v*2.17-uIf.y));}
 /* zeminde: dünya yerine bağlıdır, kamera dönünce gerçek bir ışık gibi kalır; uzakta erir */
 vec3 isikYer(vec3 p){if(uIg<=0.)return vec3(0.);vec2 q=p.xz-vec2(uOrta.y,-.6);float u=dot(q,vec2(.83,-.56)),v=dot(q,vec2(.56,.83)),m=exp(-dot(q,q)/(uIf.w*uIf.w));if(m<.004)return vec3(0.);u+=.34*sin(v*.52+uIf.z);return mix(uIs,uIa,kus(u))*m;}
 /* duvarda: ufukta başlamaz, yukarı doğru belirip söner */

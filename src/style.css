@@ -235,7 +235,7 @@ nav{font-family:GSerif,serif;font-size:max(14px,calc(17*var(--u)))}#bolum li spa
 @media(max-aspect-ratio:21/20){.bilim{position:static;opacity:1;visibility:visible;display:block;margin-top:2em}.bilim li p{font-size:1.15em}.yan2{font-size:1.1em}.bt{font-size:1.1em;overflow-x:auto}}
 #dots{flex:1 1 auto;min-width:0;max-width:46%}#dots button{flex:1 1 0;min-width:0}#dots i,#dots button.on i{width:100%}#dots button.on{flex:4 1 0}nav .ctl{flex:none}#not[aria-pressed=true]{background:none;color:var(--ink)}#not[aria-pressed=false]{text-decoration:line-through;opacity:.6}
 .bilim{inset:3.2em 3.6em 4.3em}.yan2{font-size:1.2em;line-height:1.3;gap:.7em;padding-top:.9em}.bilim h2{margin:.25em 0 .55em}
-.serit .life{font-size:1.26em;line-height:1.24;bottom:.4em}.s-egitim .say p{max-width:30em!important}.s-temizlik .fig{top:18.9em!important;font-size:.94em}
+.serit .life{font-size:1.26em;line-height:1.24;bottom:.4em}.s-egitim .say p{max-width:30em!important}.s-temizlik .fig{top:19.5em!important;font-size:.94em}
 
 /* ===== yatay telefon ===== */
 @media(max-height:520px) and (min-aspect-ratio:21/20){nav{font-size:12px;bottom:6px}#dots{display:none}#count,#full{display:none}nav .ctl{gap:0}.take{font-size:1.25em;margin-left:.72em}}
@@ -376,6 +376,7 @@ body.sesli::after{content:"Anlatıcı: yapay zekâ ile üretilmiş ses";position
 #hiz{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9;background:#0b0d11f2;color:#f3efe6;font:15px/1.6 Mono,monospace;padding:1.6em 2em;border-radius:10px;white-space:pre}
 /* araç ekranı stüdyoda: pencere cam levhanın yüzüdür; gövdeyi ve gölgeyi levha verir */
 @media(min-aspect-ratio:21/20){.ekr{top:3.75em;height:26em}}
+/* iki levha boyundan büyüğü: her şey aynı oranda büyür */@media(min-aspect-ratio:21/20){.ekr.genis{font-size:1.04em;left:27.6em;top:3.2em}.s-yerel-oturum .ekr.genis,.s-resimden .ekr.genis{top:8em}.s-toplu-is .ekr.genis{top:8.5em}.s-tek-komut .ekr.genis,.s-yonetmelik-farki .ekr.genis{top:9.8em}}
 .ekr.lev .cam{background:color-mix(in srgb,var(--yuz) 34%,transparent);border-color:transparent;box-shadow:none;border-radius:.3em;will-change:transform;backface-visibility:hidden}
 .ekr.lev figcaption{top:calc(100% + 2.45em);left:auto;right:.3em;color:#d3cdc1}
 /* telefonda soru satırı dil düğmelerinin altına girmesin */
@@ -398,3 +399,14 @@ body.sesli::after{content:"Anlatıcı: yapay zekâ ile üretilmiş ses";position
 .sheet h1 .w{filter:blur(5px)}.sheet.on h1 .w{filter:none;transition:opacity .6s calc(.12s + var(--i)*45ms),transform .9s calc(.12s + var(--i)*45ms) var(--sci),filter .7s calc(.12s + var(--i)*45ms)}
 #labels .lb>span{transition:opacity .5s var(--sci)}}
 .ctl button,#tema button,#dil button{transition:color .25s,background .35s var(--sci),transform .25s var(--sci)}.ctl button:active,#tema button:active,#dil button:active{transform:scale(.94)}
+
+/* 1920×1080'de en küçük yazı 18 piksel: çizimlerin kendi ölçeği hesaba katılır */
+@media(min-aspect-ratio:21/20){.fig svg text{font-size:16.6px}.s-egitim .fig svg text{font-size:14.6px}.sig svg text{font-size:18px}.fit svg text{font-size:22px}}
+/* kılavuz çizgisi: yazı nesnenin üstünden kenara çekilir, ince çizgi gösterdiği noktaya bağlar */
+.kz{position:absolute;left:0;top:0;height:0;width:0;border-top:1px solid color-mix(in srgb,var(--ink) 52%,transparent);transform-origin:0 0;pointer-events:none}.kz::after{content:"";position:absolute;right:-.16em;top:calc(-.16em - .5px);width:.32em;height:.32em;border-radius:50%;background:var(--pos);box-shadow:0 0 0 1.5px var(--zm,var(--paper))}
+.lb.kl:not(.pul):not(.levha):not(.ters)>span{background:none;box-shadow:none}.lb.kl>span::before,.lb.kl>span::after{display:none!important}
+
+/* açılış: karanlık stüdyoda ışık yanar, şehir yükselir; yazı ve düğmeler en son gelir */
+body.acilis{background:#060606}body #sheets,body nav,body #dil,body #labels{transition:opacity 1.2s var(--sci,ease)}body.acilis #sheets,body.acilis nav,body.acilis #dil,body.acilis #labels,body.acilis #iklim,body.acilis #doku,body.acilis #fade{opacity:0!important;transition:none}
+/* parlak camın önüne düşen iki etiket: yatak daha dolu, alt satır tam koyulukta */
+[data-sahne=ayristirma] .lb small,[data-sahne=dort-kavram] .lb small{color:var(--ink)}[data-tema=koyu] [data-sahne=ayristirma] .lb:not(.pul)>span,[data-tema=koyu] [data-sahne=dort-kavram] .lb:not(.pul)>span,[data-tema=forge] [data-sahne=ayristirma] .lb:not(.pul)>span,[data-tema=forge] [data-sahne=dort-kavram] .lb:not(.pul)>span{--yat:color-mix(in srgb,var(--zm) 88%,transparent)!important}
