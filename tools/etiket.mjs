@@ -2,7 +2,7 @@
 import {ac} from './tarayici.mjs';
 const [tema,dil,a,z,sz='960x540',F=new URL('../dist/index.html',import.meta.url).pathname,son='1']=process.argv.slice(2),[w,h]=sz.split('x').map(Number);
 const b=await ac(),p=await b.newPage({viewport:{width:w,height:h}});p.on('pageerror',e=>console.log('HATA',e.message));
-await p.goto('file://'+F+`?kayit&hizli&tema=${tema}&dil=${dil}`);await p.waitForFunction(()=>window.genesis&&document.body.classList.contains('ready')&&document.fonts.status==='loaded');await p.addStyleTag({content:'*{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}'});
+await p.goto(new URL(F,'file://'+process.cwd()+'/').href+`?kayit&hizli&tema=${tema}&dil=${dil}`);await p.waitForFunction(()=>window.genesis&&document.body.classList.contains('ready')&&document.fonts.status==='loaded');await p.addStyleTag({content:'*{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}'});
 await p.addStyleTag({content:".gizle .lb,.gizle .lb *{color:transparent!important}.gizle .sheet,.gizle nav,.gizle #dil{visibility:hidden!important}.gizle .sheet *{visibility:hidden!important}"});
 await p.evaluate(()=>{const E=genesis.E;E.tier=0;E.size();const o=E.st.isikla.bind(E.st);E.st.isikla=(r,t)=>o(r,Math.min(t??1,1));window.K=document.createElement('canvas');K.width=innerWidth;K.height=innerHeight;window.X=K.getContext('2d',{willReadFrequently:true})});
 

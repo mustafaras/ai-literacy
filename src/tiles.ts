@@ -7,7 +7,7 @@ import {N} from './sabit.ts';import {bicim,ONCEKI} from './yasa.ts';export {N};c
 /** 5.338 taş: sunum boyunca hiç yok edilmeyen tek alan. Her taş i, modelin i. parametresidir. */
 export class TileField{
   readonly cur=new Float32Array(N*ST);readonly from=new Float32Array(N*ST);readonly to=new Float32Array(N*ST);
-  readonly mesh:T.InstancedMesh;private delay=new Float32Array(N);private last=new Float32Array(N*3);private tmp=new Float32Array(ST);/** geçiş dili; bekle: hedef belli olunca taşlar eşlenir; renkAn: tema değişince renk anında oturur */tur:'ekran'|'mozaik'|'esle'|'akis'='esle';/** taş akışının yönü: 0 soldan, 1 sağdan, 2 ortadan dışa, 3 arkadan öne */dalgaYon=0;bekle=false;renkAn=false;/** geçiş yasası: bölüm, biçim sırası ve biçimin yaşı (sn) */yasa:null|{b:number;s:number;t:number}=null;/** kapaktan ya da bilim sayfasından gelirken taşlar zaten biçimdedir */bicimden=false;private B=new Float32Array(N*9);private yuva=new Uint16Array(N);
+  readonly mesh:T.InstancedMesh;private delay=new Float32Array(N);private last=new Float32Array(N*3);private tmp=new Float32Array(ST);/** geçiş dili; bekle: hedef belli olunca taşlar eşlenir; renkAn: tema değişince renk anında oturur */tur:'ekran'|'mozaik'|'esle'|'akis'='esle';/** taş akışının yönü: 0 soldan, 1 sağdan, 2 ortadan dışa, 3 arkadan öne */dalgaYon=0;bekle=false;renkAn=false;/** her taşın izleme hızı aynı */birlik=false;/** geçiş yasası: bölüm, biçim sırası ve biçimin yaşı (sn) */yasa:null|{b:number;s:number;t:number}=null;/** kapaktan ya da bilim sayfasından gelirken taşlar zaten biçimdedir */bicimden=false;private B=new Float32Array(N*9);private yuva=new Uint16Array(N);
   constructor(){
     const m=new T.MeshStandardMaterial({roughness:.92,metalness:0,envMapIntensity:.5});
     /* yükseklikle açılan ton ve yüzeyde süzülen ışık bandı; veri rengine en çok birkaç yüzde dokunur */
@@ -44,7 +44,7 @@ export class TileField{
         const ak=.35*e*Math.min(1.5,L*.24)*Math.sin(from[o]*.5+from[o+2]*.42+to[o]*.3+1.1);g[0]-=dz/L*ak;g[2]+=dx/L*ak;g[1]+=(this.tur==='mozaik'?1.15:.5)*e*(.22+.12*Math.min(6,L))*(.82+.36*Math.sin(from[o]*.7-to[o+2]*.6))+e*.12*hash(i+7);
         const d=from[o+9]*to[o+9]+from[o+10]*to[o+10]+from[o+11]*to[o+11]+from[o+12]*to[o+12]<0?-1:1;for(let j=9;j<13;j++)g[j]=from[o+j]*(1-k)*d+to[o+j]*k}
       const sic=Math.abs(g[0]-last[i*3])+Math.abs(g[1]-last[i*3+1])+Math.abs(g[2]-last[i*3+2])>2.6&&m>=1;last[i*3]=g[0];last[i*3+1]=g[1];last[i*3+2]=g[2];
-      const yv=ani||sic?1:this.tur==='akis'&&m<1?1-Math.exp(-dt*26):1-Math.exp(-dt*(9+15*hash(i+13)));const qs=cur[o+9]*g[9]+cur[o+10]*g[10]+cur[o+11]*g[11]+cur[o+12]*g[12]<0?-1:1;let l=0;
+      const yv=ani||sic?1:this.tur==='akis'&&m<1?1-Math.exp(-dt*26):1-Math.exp(-dt*(this.birlik?24:9+15*hash(i+13)));const qs=cur[o+9]*g[9]+cur[o+10]*g[10]+cur[o+11]*g[11]+cur[o+12]*g[12]<0?-1:1;let l=0;
       for(let k=0;k<9;k++)cur[o+k]+=(g[k]-cur[o+k])*yv;if(this.renkAn){if(m<1)for(let k=6;k<9;k++)from[o+k]=to[o+k];for(let k=6;k<9;k++)cur[o+k]=Y&&m<1?g[k]:to[o+k]}for(let k=9;k<13;k++){cur[o+k]+=(g[k]*qs-cur[o+k])*yv;l+=cur[o+k]*cur[o+k]}l=Math.sqrt(l)||1;for(let k=9;k<13;k++)cur[o+k]/=l;
       const x=cur[o+9],y=cur[o+10],z=cur[o+11],w=cur[o+12],sx=cur[o+3],sy=cur[o+4],sz=cur[o+5],q=i*16;
       M[q]=(1-2*(y*y+z*z))*sx;M[q+1]=2*(x*y+z*w)*sx;M[q+2]=2*(x*z-y*w)*sx;M[q+3]=0;

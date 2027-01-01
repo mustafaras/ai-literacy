@@ -1,9 +1,9 @@
 import {Scene,type State,type V3,type Giris} from '../engine.ts';import {N,type TileField} from '../tiles.ts';import {LIGHT,mix,canli,type RGB} from '../theme.ts';
 export type KF=(b:number,a?:number,c?:number)=>number;
 /** poz: [kamera x y z, hedef x y z, fov, kaydırma x y] */
-export type Def={id:string;beats:number[];poses:number[][];dark?:boolean;wall?:number;camTime?:number;ozel?:boolean;giris?:Giris;hazir?:boolean;/** kadraj elle: ekran sahneleri */sabit?:boolean;kur?:(S:Basit)=>void;tiles:(f:TileField,K:KF,s:State,S:Basit)=>void;update?:(K:KF,s:State,S:Basit)=>void};
+export type Def={id:string;beats:number[];poses:number[][];dark?:boolean;wall?:number;camTime?:number;ozel?:boolean;giris?:Giris;hazir?:boolean;birlik?:boolean;/** kadraj elle: ekran sahneleri */sabit?:boolean;kur?:(S:Basit)=>void;tiles:(f:TileField,K:KF,s:State,S:Basit)=>void;update?:(K:KF,s:State,S:Basit)=>void};
 export class Basit extends Scene{id:string;beats:number[];poses;s!:State;hafif:boolean;K:KF=(b,a=0,c=1)=>this.s?.P(b,a,c)??0;
-  constructor(readonly d:Def){super();this.id=d.id;this.beats=d.beats;this.poses=d.poses.map(p=>({p:p.slice(0,3) as V3,t:p.slice(3,6) as V3,fov:p[6],shift:[p[7],p[8]] as [number,number]}));this.dark=!!d.dark;this.wall=d.wall??0;this.camTime=d.camTime??3.2;this.hafif=!d.ozel;this.giris=d.giris??'ekran';this.hazir=!!d.hazir;this.sabit=!!d.sabit;d.kur?.(this)}
+  constructor(readonly d:Def){super();this.id=d.id;this.beats=d.beats;this.poses=d.poses.map(p=>({p:p.slice(0,3) as V3,t:p.slice(3,6) as V3,fov:p[6],shift:[p[7],p[8]] as [number,number]}));this.dark=!!d.dark;this.wall=d.wall??0;this.camTime=d.camTime??3.2;this.hafif=!d.ozel;this.giris=d.giris??'ekran';this.hazir=!!d.hazir;this.birlik=!!d.birlik;this.sabit=!!d.sabit;d.kur?.(this)}
   tiles(f:TileField,s:State){this.s=s;this.d.tiles(f,this.K,s,this)}update(s:State){this.s=s;this.d.update?.(this.K,s,this)}
   attr(q:string,o:Record<string,string|number>){this.root.querySelectorAll(q).forEach(e=>{for(const k in o)e.setAttribute(k,String(o[k]))})}
   css(q:string,k:string,v:(i:number)=>string|number){this.root.querySelectorAll<HTMLElement>(q).forEach((e,i)=>e.style.setProperty(k,String(v(i))))}}

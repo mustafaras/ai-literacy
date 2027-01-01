@@ -1,5 +1,5 @@
 /** Arka plan kurallarını ölçer: node tools/atmosfer.mjs [tema] [sahne,…]
- *  kare yükü · yön değiştiren oynama · aynı an aynı kare · duraklatınca, hareketi azalt'ta ve zayıf kademede durma · fondaki en büyük basamak */
+ *  kare yükü · yön değiştiren oynama · aynı an aynı kare · duraklatınca, hareketi azalt'ta durma · zayıf kademede açık kalma (güç 1) · fondaki en büyük basamak */
 import {ac} from './tarayici.mjs';const F=new URL('../dist/index.html',import.meta.url).pathname,[tema='koyu',L='23,47,94']=process.argv.slice(2),b=await ac();
 for(const y of [0,1]){const p=await b.newPage({viewport:{width:640,height:360}});p.on('pageerror',e=>console.log('HATA',e.message));p.on('console',m=>{if(['error','warning'].includes(m.type())&&!/ReadPixels/.test(m.text()))console.log('KONSOL',m.text().slice(0,200))});await p.goto('file://'+F+`?kayit&hizli&tema=${tema}&arka=${y}`);await p.waitForFunction(()=>window.genesis&&document.body.classList.contains('ready'));
  for(const n of L.split(',').map(Number)){const r=await p.evaluate(n=>{const E=genesis.E,W=640,H=360,c=Object.assign(document.createElement('canvas'),{width:W,height:H}).getContext('2d',{willReadFrequently:true}),al=()=>{c.drawImage(E.canvas,0,0,W,H);return c.getImageData(0,0,W,H).data},es=(a,b)=>{let m=0;for(let i=0;i<a.length;i++)m=Math.max(m,Math.abs(a[i]-b[i]));return m},is=E.st.isikla;

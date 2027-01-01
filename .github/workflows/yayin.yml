@@ -30,6 +30,9 @@ jobs:
           SITE: ${{ steps.pages.outputs.base_url }}
       - name: Tarayıcıda dene
         run: CHROMIUM="$(command -v google-chrome)" node tools/site_dene.mjs
+      # 181 sahne klavyeyle yürünür: ışık sönerse ya da bir giriş yarıda durursa yayın durur
+      - name: Dayanıklılık
+        run: CHROMIUM="$(command -v google-chrome)" node tools/kararlilik.mjs
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
         with:
