@@ -11,7 +11,7 @@ const cam=(f:()=>T.Color,g=.62)=>canli(():RGB=>{const c=f(),m=Math.max(c.r,c.g,c
 export const BAKIR=cam(()=>LIGHT.pos),PETROL=cam(()=>LIGHT.neg),MOR=cam(()=>LIGHT.vio),DURU:RGB=[.915,.972,.958];
 export const BAKIR_M=cam(()=>LIGHT.pos,.56),PETROL_M=canli(():RGB=>{const m=Math.max(LIGHT.neg.r,LIGHT.neg.g,LIGHT.neg.b);return [LIGHT.neg.r,LIGHT.neg.g,LIGHT.neg.b].map(v=>.52*Math.pow(v/m,.7)) as RGB});
 /** Taş ve koyu metal: temaya göre */
-export const KIREC=canli(():RGB=>TEMA.ad==='Açık'?[.70,.655,.575]:TEMA.ad==='Koyu'?[.30,.30,.31]:[.20,.30,.255]),BAZALT=canli(():RGB=>TEMA.ad==='Açık'?[.135,.135,.14]:TEMA.ad==='Koyu'?[.135,.14,.155]:[.07,.145,.115]),CELIK:RGB=[.62,.63,.645];
+export const KIREC=canli(():RGB=>TEMA.ad==='Açık'?[.70,.655,.575]:TEMA.ad==='Koyu'?[.30,.30,.31]:[.275,.320,.290]),BAZALT=canli(():RGB=>TEMA.ad==='Açık'?[.135,.135,.14]:TEMA.ad==='Koyu'?[.135,.14,.155]:[.105,.150,.132]),CELIK:RGB=[.62,.63,.645];
 /** Nötr ışık: açık stüdyoda mürekkep çizgi, koyuda beyaz ışık */
 export const AK=canli(():RGB=>TEMA.ad==='Açık'?[.16,.17,.18]:[1,.96,.90]);
 /** x–y düzleminde çizilen kapalı eğriyi z boyunca uzatır, kenarı pahlı */

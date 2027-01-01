@@ -171,7 +171,7 @@ nav{gap:.6em}nav .ctl{margin-left:auto}
    ================================================================ */
 :root{--ink:#0f1419;--soft:#48525c;--quiet:#5d6873;--pos:#984019;--neg:#17536b;--vio:#4f4498;--line:#0f14192b;--paper:#d9d4c8;--hot:#984019;--ember:#984019;--yuz:#fbfbfa;--kose:#0f141930;--uzer:#fff}
 [data-tema=koyu]{--ink:#eef1f4;--soft:#b3bcc6;--quiet:#8b96a3;--pos:#e79a72;--neg:#7cc1da;--vio:#b3a8ea;--line:#ffffff26;--paper:#07090d;--hot:#e79a72;--ember:#e79a72;--yuz:#141922;--kose:#ffffff30;--uzer:#07090d}
-[data-tema=forge]{--ink:#edf3ef;--soft:#bfd0c7;--quiet:#92a89d;--pos:#e2bb76;--neg:#86d0b2;--vio:#c3c8ea;--line:#ffffff24;--paper:#08201a;--hot:#e2bb76;--ember:#e2bb76;--yuz:#103028;--kose:#e2bb7650;--uzer:#08201a}
+[data-tema=forge]{--ink:#edf3ef;--soft:#bfd0c7;--quiet:#92a89d;--pos:#e8bd70;--neg:#93dccf;--vio:#c3c8ea;--line:#ffffff24;--paper:#08201a;--hot:#e2bb76;--ember:#e2bb76;--yuz:#103028;--kose:#e2bb7650;--uzer:#08201a}
 #iklim,#doku::before{display:none}
 .lb,.say,dl,.life,.fig table,.tbl,.ob,.out p,.kagit,.am,.fit figcaption,.xl{font-family:'Instrument Sans Variable',system-ui,sans-serif}
 nav,.lb small,.fig figcaption,svg text{font-family:'Instrument Sans Variable',system-ui,sans-serif;letter-spacing:0}.lb{font-size:.96em;font-weight:500}.lb small{font-size:.84em;font-weight:450}.lb.sm{font-size:.88em}.lb.in{font-size:1.2em;font-style:normal}.lb.tk{font-size:1em}.lb b{font-weight:600}
