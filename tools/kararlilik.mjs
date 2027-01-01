@@ -2,7 +2,7 @@
  *  Arka plan ışığı bir kez bile sönerse, bir sahnenin girişi yarıda durup yeniden kalkarsa ya da kalite geri çıkmazsa çıkış kodu 1.
  *  node tools/kararlilik.mjs [dosya] */
 import {ac} from './tarayici.mjs';import {pathToFileURL} from 'node:url';const F=process.argv[2]||'dist/index.html',KOL=4,SON=181,hata=[];let girilen=0,yuruyen=0;
-const kol=async no=>{const a=Math.floor(SON/KOL*no)+1,z=Math.floor(SON/KOL*(no+1)),b=await ac(),p=await b.newPage({viewport:{width:480,height:270}});p.on('pageerror',e=>hata.push('sayfa hatası: '+e.message));p.on('console',m=>{if(['error','warning'].includes(m.type())&&!/ReadPixels/.test(m.text()))hata.push('konsol: '+m.text().slice(0,200))});
+const kol=async no=>{const a=Math.floor(SON/KOL*no)+1,z=Math.min(SON-1,Math.floor(SON/KOL*(no+1))),b=await ac(),p=await b.newPage({viewport:{width:480,height:270}});p.on('pageerror',e=>hata.push('sayfa hatası: '+e.message));p.on('console',m=>{if(['error','warning'].includes(m.type())&&!/ReadPixels/.test(m.text()))hata.push('konsol: '+m.text().slice(0,200))});
  await p.goto(pathToFileURL(F).href+`?kayit&hizli#${a}-1`);await p.waitForFunction(()=>window.genesis&&document.body.classList.contains('ready'));
  await p.evaluate(()=>{const E=genesis.E,G=E.st.U.uIg;E.post.render=E.post.yakala=E.st.isikla=E.kabartma.ciz=()=>{};/* saatle dönen nesneler girişle karışmasın: saat durur *//* soru süresi benzetimde ders saatinden sayılır */const st=window.setTimeout;window.setTimeout=(f,ms,...x)=>ms>900?0:st(f,ms,...x);
   const W=window.W={h:[],ms:16.7,giren:0,tus:k=>dispatchEvent(new KeyboardEvent('keydown',{key:k})),var:c=>document.body.classList.contains(c),ad:()=>`${E.idx+1}.${E.beat+1}`,

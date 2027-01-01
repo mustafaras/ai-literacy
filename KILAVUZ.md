@@ -27,6 +27,7 @@ Yeni bölümde tam ekran bölüm kapağı açılır ve siz ilerletene kadar bekl
 | Home / End | İlk / son sahne |
 | B | Bilim sayfalarını göster ya da atla |
 | N veya rakam | Sahne bulucu: numara ya da sözcükle sahneye gider, ders yolunu seçer |
+| D | Denklemle müzik: taş sütunlar bir parçayı çalar, öndeki dalga hoparlöre giden sayıyı çizer. Son sahneden sonra, soru ekranından hemen önce kendiliğinden de gelir; → ile geçilir |
 | G | Ara ve soru ekranı: taşlar yedi denklemi sırayla çizer. Aynı tuş, Esc ya da oklar kapatır |
 | T | Tema: Açık → Koyu → Zümrüt |
 | F | Tam ekran |

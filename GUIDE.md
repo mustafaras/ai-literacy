@@ -27,6 +27,7 @@ Each new section opens with a full-screen cover, which waits until you move on.
 | Home / End | First / last scene |
 | B | Show or skip the science pages |
 | N or a digit | Scene finder: go to a scene by number or word, choose a route |
+| D | Music from an equation: stone columns play a piece while the wave in front draws the number going to the speaker. It also comes by itself after the last scene, just before the question screen; → moves on |
 | G | Break and question screen: the tiles draw the seven equations in turn. The same key, Esc or the arrows close it |
 | T | Theme: Light → Dark → Emerald |
 | F | Full screen |

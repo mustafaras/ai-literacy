@@ -27,6 +27,7 @@ Jeder neue Abschnitt beginnt mit einem Titelbild über den ganzen Bildschirm. Es
 | Pos1 / Ende | Erste / letzte Szene |
 | B | Hintergrundseiten zeigen oder überspringen |
 | N oder eine Ziffer | Szenensuche: per Nummer oder Wort zur Szene, Weg wählen |
+| D | Musik aus einer Gleichung: Steinsäulen spielen ein Stück, die Welle vorn zeichnet die Zahl, die zum Lautsprecher geht. Erscheint auch von selbst nach der letzten Szene, direkt vor dem Fragenbildschirm; weiter mit → |
 | G | Pausen- und Fragenbildschirm: Die Steine zeichnen nacheinander die sieben Gleichungen. Dieselbe Taste, Esc oder die Pfeile schließen ihn |
 | T | Farbschema: Hell → Dunkel → Smaragd |
 | F | Vollbild |
