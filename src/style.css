@@ -443,3 +443,5 @@ body.acilis{background:#060606}body #sheets,body nav,body #dil,body #labels{tran
 @media(max-aspect-ratio:21/20){.bilim li dl{flex-direction:column;gap:.3em}.bilim li dd{font-size:14px}}
 @media(max-aspect-ratio:3/2) and (min-aspect-ratio:21/20){.s-kural-dosyasi .ekr .st{margin-block:0;padding-block:.06em;line-height:1.24}}
 @media(max-aspect-ratio:3/2) and (min-aspect-ratio:21/20){.bilim li dd{font-size:max(12.5px,1em)}.bilim li dl{gap:.1em 1.2em}.bilim li{gap:.3em;padding-top:.2em}.bilim ol{gap:.25em}}
+/* görünmeyen 180 sahnenin yazısı biçim ve yerleşim hesabına girmez: her tuşta bütün dersin baştan ölçülmesi geçişlerde takılma yaratıyordu */
+.sheet:not(.on):not(.cik){content-visibility:hidden}
