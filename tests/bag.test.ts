@@ -1,0 +1,2 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {bagli,BAGLI_SAYISI,bilinmeyen} from '../src/studyo/bag.ts';import {SIRA,BOLUM} from '../src/sira.ts';
+test('dönüşen geçişler yalnız gerçek sahneler arasında ve bölüm içinde',()=>{assert.deepEqual(bilinmeyen,[]);const n=SIRA.slice(0,-1).filter((a,i)=>bagli(a,SIRA[i+1])).length;assert.equal(n,BAGLI_SAYISI);for(const b of BOLUM.slice(1))assert.equal(bagli(SIRA[SIRA.indexOf(b.ilk)-1],b.ilk),false,b.ilk);assert.equal(bagli('tek-adim','adim-boyu'),false)});

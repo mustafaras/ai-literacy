@@ -14,7 +14,7 @@ const math=(l:Lesson)=>(l.formula??[]).map((f,k)=>`<div class="math" data-from="
 const life=(l:Lesson)=>`<p><b>${C('Günlük hayattan.')}</b> ${l.life}</p><p class="lim"><b>${C('Benzetmenin sınırı.')}</b> ${l.limit}</p>`;
 const son=(l:Lesson)=>l.say.length-1;
 const serit=(l:Lesson)=>l.formula?`<div class="serit">${math(l)}</div>`:`<div class="serit"><div class="life" data-from="${Math.min(1,son(l))}" data-to="99">${life(l)}</div></div>`;
-const foot=(l:Lesson)=>`<p class="take" data-from="${son(l)}" data-to="99">${kel(l.take)}</p>`;
+const foot=(l:Lesson)=>`<p class="take" style="--uz:${l.take.length}" data-from="${son(l)}" data-to="99">${kel(l.take)}</p>`;
 /** Bilim sayfası: sahnenin son adımı, akışın içinde tam sayfa. Solda birbirine dayanan ifadeler, sağda benzetme, okuma, sınır ve kaynak. */
 const bilim=(l:Lesson,ks:string)=>`<div class="bilim" aria-label="${C('Bilim sayfası')}"><p class="bk1">${C('Bilim sayfası')}</p><h2>${l.title}</h2><ol>${(BILIM[l.id]??[]).map(([t,s],i)=>`<li style="--i:${i}"><div class="bt">${K(X(t),true)}</div><p>${C(s)}</p></li>`).join('')}</ol><div class="yan2">${l.formula?life(l):''}<p><b>${C('Ne gördünüz?')}</b> ${l.mechanism}</p><p><b>${C('Gösterimin sınırı.')}</b> ${l.limitation}</p>${ks}${l.links.length?`<p class="src">${l.links.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join(' · ')}</p>`:''}</div></div>`;
 /** Sahnede geçen kısaltmalar: özet cümlesi gelene kadar alt satırda, bilim sayfasında hep açık */

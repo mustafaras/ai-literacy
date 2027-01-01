@@ -410,3 +410,9 @@ body.sesli::after{content:"Anlatıcı: yapay zekâ ile üretilmiş ses";position
 body.acilis{background:#060606}body #sheets,body nav,body #dil,body #labels{transition:opacity 1.2s var(--sci,ease)}body.acilis #sheets,body.acilis nav,body.acilis #dil,body.acilis #labels,body.acilis #iklim,body.acilis #doku,body.acilis #fade{opacity:0!important;transition:none}
 /* parlak camın önüne düşen iki etiket: yatak daha dolu, alt satır tam koyulukta */
 [data-sahne=ayristirma] .lb small,[data-sahne=dort-kavram] .lb small{color:var(--ink)}[data-tema=koyu] [data-sahne=ayristirma] .lb:not(.pul)>span,[data-tema=koyu] [data-sahne=dort-kavram] .lb:not(.pul)>span,[data-tema=forge] [data-sahne=ayristirma] .lb:not(.pul)>span,[data-tema=forge] [data-sahne=dort-kavram] .lb:not(.pul)>span{--yat:color-mix(in srgb,var(--zm) 88%,transparent)!important}
+
+/* sonuç sayısı: sahnenin en büyük yazısı */
+.lb.sonuc b,.lb.sonuc .pos,.lb.sonuc .neg{font:400 calc(80*var(--u))/.94 GSerif,serif!important;letter-spacing:-.025em}.lb.sonuc small{font-size:calc(19*var(--u))}.lb.sonuc:not(.pul):not(.levha):not(.ters)>span{--yat:color-mix(in srgb,var(--zm) 84%,transparent)!important;background:var(--yat)!important;box-shadow:0 0 .5em .16em var(--yat)!important;padding:.04em .16em!important}[data-tema=acik] .lb.sonuc:not(.pul):not(.levha):not(.ters)>span{--yat:color-mix(in srgb,var(--zm) 60%,transparent)!important}.lb.sonuc>span::before,.lb.sonuc>span::after{display:none!important}
+@media(max-aspect-ratio:21/20){.lb.sonuc b,.lb.sonuc .pos,.lb.sonuc .neg{font-size:30px!important}.lb.sonuc small{font-size:12px}}
+/* son cümle: uzunluğuna göre olabildiğince büyük; gelince formül ve örnek şeridi geri çekilir */
+@media(min-aspect-ratio:21/20){.take{font-size:clamp(1.62em,calc(158em/var(--uz,80)),2.2em);left:calc(72*var(--u));right:calc(60*var(--u));bottom:calc(57*var(--u))}.serit>*{transition:opacity 1.1s .6s}.sheet.on:has(.take.in) .serit>*{opacity:.68}}

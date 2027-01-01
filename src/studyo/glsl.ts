@@ -42,7 +42,7 @@ bool kure(vec3 o,vec3 d,float r,out float a,out float b){float B=dot(o,d),C=dot(
 /* kutunun yüzey yönü, pahı ile */
 vec3 kutuN(vec3 p,vec3 h,float r){vec3 d=max(abs(p)-(h-r),0.);return normalize(sign(p)*d+1e-7);}
 /* i. parçaya çarpma */
-bool vur(int i,vec3 ro,vec3 rd,out float a,out float b,out vec3 o,out vec3 d){o=ge(uQ[i],ro-uA[i].xyz);d=ge(uQ[i],rd);bool v=uA[i].w<.5?kutu(o,d,uB[i].xyz,a,b):kure(o,d,uB[i].x,a,b);
+bool vur(int i,vec3 ro,vec3 rd,out float a,out float b,out vec3 o,out vec3 d){/* ışın parçanın saran küresinden geçmiyorsa döndürmeye bile gerek yok */{vec3 m=uA[i].xyz-ro;float t=dot(m,rd),u=dot(m,m),R=uA[i].w<.5?dot(uB[i].xyz,uB[i].xyz):uB[i].x*uB[i].x;if(u-t*t>R||t<0.&&u>R){a=b=0.;o=d=vec3(0.);return false;}}o=ge(uQ[i],ro-uA[i].xyz);d=ge(uQ[i],rd);bool v=uA[i].w<.5?kutu(o,d,uB[i].xyz,a,b):kure(o,d,uB[i].x,a,b);
   if(v&&uD[i].w>0.&&uA[i].w<.5){/* levhadaki yuvarlak açıklık: x ekseni boyunca */vec3 p=o+d*max(a,0.);vec3 q=o+d*b;if(length(p.yz)<uD[i].w&&length(q.yz)<uD[i].w)return false;}return v;}
 /* ışın çizgisinin parlaklığı: bakış doğrusu ile ışın ekseni arası uzaklık */
 vec4 isin(int i,vec3 ro,vec3 rd,float tmax){vec3 o=ge(uQ[i],ro-uA[i].xyz),d=ge(uQ[i],rd);float L=uB[i].x,r=uB[i].y;float k=dot(d.yz,d.yz);float t=clamp(-dot(o.yz,d.yz)/max(k,1e-4),0.,tmax);vec3 p=o+d*t;p.x-=clamp(p.x,-L,L);float s=dot(p,p)/(r*r);float g=(exp(-s*.9)+.055*gSis/(1.+s*.10/max(gSis*.45,1.))*(1.-.7*uAcik))/sqrt(max(k,.05)),w=mix(uC[i].w,min(uC[i].w,1.)*.95,uAcik);return vec4(uC[i].rgb*w*min(g,mix(9.,1.,uAcik)),clamp(g*1.2,0.,1.)*uAcik*min(uC[i].w,1.));}
@@ -60,7 +60,7 @@ vec3 izle(vec3 ro,vec3 rd,float k,int ben){vec3 c=vec3(0.);float tz=1e4,yer=smoo
 `;
 /** Alan ışığından gelen aydınlık ve yumuşak gölge (taş ve metal yüzeyler için) */
 export const AYDINLIK=`
-float golge(vec3 ro,vec3 L,float mx,int ben){float g=1.;for(int i=0;i<MP;i++){if(i>=uN)break;if(i==ben||uA[i].w>1.5)continue;vec3 o=ge(uQ[i],ro-uA[i].xyz),d=ge(uQ[i],L);float a,b;float s=1.;
+float golge(vec3 ro,vec3 L,float mx,int ben){float g=1.;for(int i=0;i<MP;i++){if(i>=uN)break;if(i==ben||uA[i].w>1.5)continue;if(uA[i].w<.5){/* yarı gölge konisi kutuya değmiyor */vec3 m=uA[i].xyz-ro;float t=dot(m,L),R=length(uB[i].xyz);if(t<-R||length(m-L*t)>R*1.3+.3*max(t,0.))continue;}vec3 o=ge(uQ[i],ro-uA[i].xyz),d=ge(uQ[i],L);float a,b;float s=1.;
    if(uA[i].w>.5){float B=dot(o,d),r=uB[i].x,C=dot(o,o)-r*r,H=B*B-C;if(-B>0.){float dd=sqrt(max(0.,r*r-H))-r;s=smoothstep(0.,1.,.5+3.2*dd/max(-B,.05));}}
    else{vec3 h=uB[i].xyz;vec3 m=1./(abs(d)+1e-5)*sign(d+1e-9),n=m*o,k=abs(m)*h,t1=-n-k,t2=-n+k;float tN=max(max(t1.x,t1.y),t1.z),tF=min(min(t2.x,t2.y),t2.z);if(tF>0.){float t=max(tN,.03);s=1.-smoothstep(-.20*t,.20*t,tF-max(tN,0.));}}
    g*=mix(1.,s,uD[i].x<.5?(uD[i].w<0.?.16:.55):1.);}return g;}

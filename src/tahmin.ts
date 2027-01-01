@@ -10,6 +10,7 @@ export const TAHMIN:Tahmin[]=[
  {id:'fark-oku',k:1,soru:'İki değişiklikten hangisini reddetmeli?',sec:['birinciyi','ikinciyi','ikisini de'],d:1},
  {id:'kazanc',k:1,soru:'Kontrol ve düzeltme de sayılınca gerçek kazanç kaç dakika?',sec:['50','30','10'],d:1}];
 /** Doruk anlar: anlatıcı susar, müzik yükselir, kamera ağır ağır yaklaşır. [adım, animasyonun neresinde başlar, süre (sn)] */
-export const DORUK:Record<string,[number,number,number]>={kapak:[1,.55,7],'yanlis-alarm':[3,.32,6],dikkat:[4,.36,6],'kara-kutu':[2,.12,6.5],kapanis:[1,.42,7]};
+/** dördüncü sayı: büyük an. Nesne ortaya gelir ve bu kadar büyür; her bölümde bir sahne. Beşinci: nesnenin yukarı payı */export const DORUK:Record<string,[number,number,number,number?,number?]>={kapak:[1,.55,7],dikkat:[4,.36,6],kapanis:[1,.42,7],
+ nobel:[3,.72,5.5,1.12,.045],'yanlis-alarm':[3,.32,6,1.32,.075],'kara-kutu':[2,.12,6.5,1.1,.0],enjeksiyon:[3,.5,5.5,1.35,.03],motor:[4,.45,5.5,1.25,.03],'fiyat-merdiveni':[3,.5,5.5,1.02,.02],'dort-kavram':[4,.55,5.5,1.0,.03],butce:[3,.5,5.5,1.16,.075]};
 /** Anlam taşıyan sesler: [adım, animasyonun neresinde, tür]. Yalnız gerçekten bir sonuç, hata, tehlike ya da karar görünen anda. */
 export const ISARET:Record<string,[number,number,'dogru'|'yanlis'|'uyari'|'karar']>={ofis:[4,.9,'dogru'],mutabakat:[2,.8,'dogru'],nobel:[3,.92,'dogru'],xor:[3,.8,'dogru'],halusinasyon:[3,.35,'yanlis'],guven:[3,.6,'yanlis'],ezber:[4,.7,'yanlis'],eksen:[3,.9,'yanlis'],enjeksiyon:[2,.55,'uyari'],'ses-klonu':[1,.45,'uyari'],kimlik:[3,.65,'uyari'],'hangi-komut':[3,.4,'uyari'],izin:[3,.5,'karar'],akis:[3,.6,'karar'],'onay-karari':[3,.6,'karar'],kapanis:[3,.7,'karar']};
