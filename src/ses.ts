@@ -5,7 +5,7 @@ export type Parca={/** süre (sn) */t:number;/** [ses anı, animasyon ilerlemesi
 export type SesAd='erkek'|'kadin';export const SESLER:SesAd[]=['erkek','kadin'];
 export const PARCA:Record<string,Parca>={};const VERI:Uint8Array[]=[],BOL:Record<string,number>={};
 /** Bölüm dosyaları. Anlatıcılı tek dosyada <script id="ses-…"> içinde gömülüdür (tools/paketle.mjs); sitede istenince iner. */
-export const DOSYA=['1-temeller','2-ogrenme','3-dil-modeli','4-riskler','5-model-secmek','kurulum','6-araclar','7-belediye'];
+export const DOSYA=['1-temeller','2-ogrenme','3-dil-modeli','4-riskler','5-model-secmek','kurulum','6-araclar','7-belediye','8-ileri'];
 /** gömülüyse sayfadan, değilse yanındaki ses klasöründen okur */
 export const kaynak=async<T,>(ad:string):Promise<T>=>{const g=document.getElementById('ses-'+ad);if(g)return JSON.parse(g.textContent!);const r=await fetch(`ses/${ad}.json`);if(!r.ok)throw Error('ses '+r.status);return r.json()};
 const coz=(s:string)=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));

@@ -1,5 +1,5 @@
 /** Formüllerin sayılarla açılımı. Hiçbir sonuç elle yazılmaz; hepsi hesap katmanından okunur. */
-import {NEURON,neuron,LIF,descend,START,ETA,grad} from './calc.ts';import {ADIM,GERI,HOP,BOZUK,IZ,UZMAN,DAYANAK,COKKIP,DIFUZYON,MUD,ONBELLEK,FIYAT,GIRIS,CIKIS,bedel,BUTCE} from './deney.ts';
+import * as U from './ustalik-hesap.ts';import {NEURON,neuron,LIF,descend,START,ETA,grad} from './calc.ts';import {ADIM,GERI,HOP,BOZUK,IZ,UZMAN,DAYANAK,COKKIP,DIFUZYON,MUD,ONBELLEK,FIYAT,GIRIS,CIKIS,bedel,BUTCE} from './deney.ts';
 import {XOR,PIKSEL,OLCEK,KUME,AGAC,ANSCOMBE,ALARM,ZIPF,IKILI,KONUM,coklu,KALIB,COKUS,KIMLIK,PARALEL,KADEME,ROTA,TAHMIN,KAZANC,EKSEN,kuyruk} from './yeni-hesap.ts';import {AYIR,SANS,AYKIRI} from './arac-hesap.ts';import {CLAUDE,EKIP,KISI,birim} from './fiyatlar.ts';import * as I from './ileri-hesap.ts';import {BUGUN,YARIN,model} from './model.ts';
 const N=(v:number,d=2)=>{const s=Math.abs(v).toFixed(d),[a,b]=s.split('.');return (v<0&&Number(s)!==0?'-':'')+a.replace(/\B(?=(\d{3})+$)/g,'\\,')+(b?'{,}'+b:'')},R=String.raw,P=(v:number,d=0)=>R`\%${N(v*100,d)}`,par=(v:number,d=2)=>v<0?`(${N(v,d)})`:N(v,d);
 const n=neuron(),IN=descend(...START,ETA,1),B=BUGUN.blocks[0],W=model.weights,A=ADIM[0],[c0,c1]=MUD.selected as number[],dot=(a:number[],b:number[])=>a.reduce((s,v,i)=>s+v*b[i],0),nm=(v:number[])=>Math.sqrt(dot(v,v));
@@ -92,5 +92,23 @@ esik:[R`e^{*}=\frac{d'}{2}+\frac{1}{d'}\ln\frac{(1-\pi)C_y}{\pi C_k}:\quad C_k=5
 simpson:[R`\tfrac{18}{20}>\tfrac{64}{80},\ \ \tfrac{32}{80}>\tfrac{6}{20}\qquad\text{ama}\qquad\tfrac{50}{100}<\tfrac{70}{100}`],
 gizlilik:[R`\varepsilon=1\to\text{sapma}\ ${N(Math.SQRT2,1)}\qquad\varepsilon=0{,}2\to\text{sapma}\ ${N(Math.SQRT2/.2,1)}\ \text{kişi}`],
 amdahl:[R`n=64:\quad p=0{,}50\to ${N(I.amdahl(.5,64),1)}\qquad p=0{,}90\to ${N(I.amdahl(.9,64),1)}\qquad p=0{,}99\to ${N(I.amdahl(.99,64),1)}`],
-'onay-karari':[R`\frac{K}{B}=\frac{5}{90}=${N(5/90,3)}\qquad q=0{,}20:\ 0{,}20\cdot 90=18>5\;\Rightarrow\;\text{oku}`]};
-
+'onay-karari':[R`\frac{K}{B}=\frac{5}{90}=${N(5/90,3)}\qquad q=0{,}20:\ 0{,}20\cdot 90=18>5\;\Rightarrow\;\text{oku}`],
+'tek-cumle':[R`${U.ODA.map(o=>R`1{,}1\cdot ${o.a}\cdot ${o.b}=${N(1.1*o.n,1)}\to ${o.gerek}\ \text{karo}\to ${o.kutu}\ \text{kutu}`).join('\\qquad ')}`],
+'once-sinav':[R`${U.TUR.map((n,t)=>R`\text{${t+1}. deneme}:\ ${n}/${U.MASTAR.kapi.length}`).join('\\qquad ')}`],
+'goren-dongu':[R`${U.KALAN[0]}-${U.KALAN[0]-U.KALAN[1]}=${U.KALAN[1]}\qquad ${U.KALAN[1]}-${U.KALAN[1]-U.KALAN[2]}=${U.KALAN[2]}`],
+'kirmizi-takim':[R`\frac{${U.ACIK.length}}{${U.ACIK.length}+${U.ITIRAZ.length-U.ACIK.length}}=\%${N(100*U.ACIK.length/U.ITIRAZ.length,0)}`],
+turnuva:[R`${U.ADAY[U.BIRINCI].map((p,i)=>`${N(U.AGIRLIK[i],1)}\\cdot ${p}`).join('+')}=${N(U.PUAN[U.BIRINCI],1)}\qquad\text{ilk gelen}\ ${N(U.PUAN[0],1)}`],
+'ajan-ekibi':[R`${U.EKIP.gorev}+${U.EKIP.geri.length}=${U.YAPIM}\qquad\frac{${U.EKIP.kat.ekip}}{${U.EKIP.kat.ajan}}=${N(U.EKIP.kat.ekip/U.EKIP.kat.ajan,2)}`],
+'gece-mesaisi':[R`1-\frac{56}{84}=\frac13=\%${N(100*U.yakala(U.GECE.parca,U.GECE.bak),0)}`],
+'uzaktan-onay':[R`\text{masada}\ ${U.ONAY.is}+${U.ONAY.n}\cdot ${U.ONAY.masa}=${U.SUREC.masa}\qquad\text{telefonda}\ ${U.ONAY.is}+${U.ONAY.n}\cdot ${U.ONAY.tel}=${U.SUREC.tel}\ \text{dk}`],
+'baglam-secimi':[R`${U.BAVUL.hepsi}^2=${N(U.BAG2[0],0)}\qquad ${U.BAVUL.gerek}^2=${U.BAG2[1]}\qquad\frac{${N(U.BAG2[0],0)}}{${U.BAG2[1]}}=${U.BAG2[0]/U.BAG2[1]}\ \text{kat}`],
+'istem-evrimi':[R`${[U.EVRIM.ilk,...U.EVRIM.K.map((_,k)=>Math.max(U.EVRIM.ilk,...U.EVRIM.K.slice(0,k+1).flatMap(q=>q.p)))].join('\\to ')}`],
+'kendi-aleti':[R`\frac{${U.ELEK.yap}}{${U.ELEK.elle}-${N(U.ELEK.alet)}}=${N(U.ELEK.yap/(U.ELEK.elle-U.ELEK.alet),1)}\to ${U.BASABAS}\ \text{dosya}\qquad ${U.ELEK.yap}+${U.ELEK.n}\cdot ${N(U.ELEK.alet)}=${U.ELSURE[1]}\ \text{dk}`],
+'belge-haritasi':[R`${U.ADA.map(a=>N(a[1],0)).join('+')}=${N(U.BELGE,0)}`],
+'dijital-ikiz':[R`\text{kuram}:\ W_{\text{ayrı}}=${N(U.kuram(false),1)}\quad W_{\text{tek}}=${N(U.kuram(true),1)}\qquad\text{benzetim}:\ ${N(U.IKIZ()[0],1)}\to ${N(U.IKIZ()[1],1)}\ \text{dk}`],
+'yapay-okurlar':[R`\frac{${U.TAKILAN[U.ENZOR]}}{${U.OKURN}}=\%${N(100*U.TAKILAN[U.ENZOR]/U.OKURN,0)}\qquad\frac{${U.SONRA}}{${U.OKURN}}=\%${N(100*U.SONRA/U.OKURN,1)}`],
+'sesten-plana':[R`${U.NOTSES.dk}\cdot ${U.NOTSES.hiz}=${U.SOZCUK}\qquad ${U.NOTSES.gorev}+${U.NOTSES.tarih}+${U.NOTSES.taslak}+${U.NOTSES.belirsiz}=${U.NOTSES.gorev+U.NOTSES.tarih+U.NOTSES.taslak+U.NOTSES.belirsiz}`],
+'cumleden-nesne':[R`\frac{${U.ASKI.boy}}{${N(U.ASKI.kat,1)}}=${U.KAT}\ \text{kat}\qquad ${U.ASKI.masa}+${N(U.ASKI.pay,1)}=${N(U.AGIZ[0],1)}\qquad ${U.ASKI.yeni}+${N(U.ASKI.pay,1)}=${N(U.AGIZ[1],1)}\ \text{mm}`],
+'algoritma-kesfi':[R`${U.CARPMA.map(r=>R`\log_4 ${r}=${N(U.us(r),r===64?0:3)}`).join('\\qquad ')}`],
+'kanit-makinesi':[R`${Array.from({length:U.KARE},(_,k)=>2*k+1).join('+')}=${U.tekTop(U.KARE)}=${U.KARE}^2`],
+'bu-ders':[R`\frac{${N(U.DERSIN.tas,0)}}{200}=${N(U.DERSIN.tas/200,2)}\qquad\frac{200-${U.DERSIN.sahne[0]}}{${U.DERSIN.gun}}\approx ${N((200-U.DERSIN.sahne[0])/U.DERSIN.gun,0)}\ \text{sahne/gün}`]};

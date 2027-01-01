@@ -50,7 +50,7 @@ Sağ üstteki **TR · EN · DE** düğmeleri dili değiştirir; sayfa aynı sahn
 - Bu kılavuzun İngilizcesi `GUIDE.md`, Almancası `LEITFADEN.md`.
 
 ## Anlatıcı
-Alttaki **Anlatıcı** düğmesi ya da `S` tuşu bütün dersi seslendirir: 181 sahne, yaklaşık 105 dakika konuşma. Sahneler sözle birlikte ilerler; her bilim sayfası bir iki cümleyle açıklanır. `B` ile kapatırsanız anlatıcı o sayfaları atlar.
+Alttaki **Anlatıcı** düğmesi ya da `S` tuşu bütün dersi seslendirir: 200 sahne, yaklaşık 118 dakika konuşma. Sahneler sözle birlikte ilerler; her bilim sayfası bir iki cümleyle açıklanır. `B` ile kapatırsanız anlatıcı o sayfaları atlar.
 
 - **Ses yükseklikleri:** Anlatıcı ve Müzik düğmelerinin yanındaki ince sürgüler ayrı ayrı ayarlanır; seçiminiz hatırlanır. Telefonda sürgü yoktur, cihazın ses tuşu kullanılır.
 
@@ -68,10 +68,10 @@ Alttaki **Anlatıcı** düğmesi ya da `S` tuşu bütün dersi seslendirir: 181 
 - Oklar ve `P` o pencerede de çalışır. Pencere açılmazsa tarayıcıda açılır pencereye izin verin.
 
 ## Dinleyiciye sorular
-Her bölümde bir kez sahne durur ve salona üç seçenekli bir soru sorulur (8, 33, 48, 83, 92, 111, 133 ve 176. sahneler). Sekiz saniyelik geri sayım akar; `→` cevabı gösteren adıma geçer, `←` soruyu kapatır. Anlatıcı açıkken soruyu o sorar ve sonra kendi ilerler.
+Her bölümde bir kez sahne durur ve salona üç seçenekli bir soru sorulur (8, 33, 48, 83, 92, 111, 133, 176 ve 192. sahneler). Sekiz saniyelik geri sayım akar; `→` cevabı gösteren adıma geçer, `←` soruyu kapatır. Anlatıcı açıkken soruyu o sorar ve sonra kendi ilerler.
 
 ## Doruk anlar
-Beş yerde (1, 33, 48, 52 ve 181. sahneler) ikincil yazılar çekilir, kamera ağır ağır yaklaşır, müzik yükselir. Bu birkaç saniyede siz de susun.
+Altı yerde (1, 33, 48, 52, 196 ve 200. sahneler) ikincil yazılar çekilir, kamera ağır ağır yaklaşır, müzik yükselir. Bu birkaç saniyede siz de susun.
 
 ## Elde kalan kart
 “Üç alışkanlık” kartı `kart/kart.pdf` dosyasındadır (A5, yazdırılabilir). Son “Sorularınız” ekranındaki karekod aynı kartı ve ders dosyalarını telefonda açar.
@@ -100,17 +100,18 @@ Beş yerde (1, 33, 48, 52 ve 181. sahneler) ikincil yazılar çekilir, kamera a�
 | Model seçmek | 87–101 |
 | Kurulum ve fiyatlar | 102–118 |
 | Araçları yönetmek | 119–159 |
-| İş yerinde uygulama | 160–181 |
+| İş yerinde uygulama | 160–179 |
+| İleri kullanım | 180–200 |
 
 ## Hazır yollar
-181 sahne tek oturum için uzundur.
+200 sahne tek oturum için uzundur.
 
-- **Herkes için, 45 dakika** (bilim sayfaları kapalı): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 161, 162, 166, 176, 179, 181.
-- **Yöneticiler için, 40 dakika** (bilim sayfaları kapalı): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 175, 176, 177, 178, 181.
-- **Kurulum ve fiyat, 30 dakika** (bilim sayfaları kapalı): 1, 14, 90, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 181.
-- **Araç dersi, 60 dakika:** 1, 87, 90, 91, 94, 181 ve 119–156.
-- **Bilim dersi, 90 dakika** (bilim sayfaları açık): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 174, 175, 177, 181.
-- **Tam eğitim, 8 oturum:** her bölüm bir oturum.
+- **Herkes için, 47 dakika** (bilim sayfaları kapalı): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 161, 162, 166, 176, 179, 180, 200.
+- **Yöneticiler için, 42 dakika** (bilim sayfaları kapalı): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 175, 176, 177, 178, 192, 200.
+- **Kurulum ve fiyat, 30 dakika** (bilim sayfaları kapalı): 1, 14, 90, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 200.
+- **Araç dersi, 60 dakika:** 1, 87, 90, 91, 94, 200 ve 119–156.
+- **Bilim dersi, 93 dakika** (bilim sayfaları açık): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 174, 175, 177, 197, 200.
+- **Tam eğitim, 9 oturum:** her bölüm bir oturum.
 
 Yolu sunumda seçmek için `N` tuşuna basın ya da adresin sonuna `?yol=herkes`, `?yol=yonetici`, `?yol=kurulum`, `?yol=arac`, `?yol=bilim` ekleyin; ileri ve geri tuşları yalnız o sahnelerde gezer.
 
@@ -329,8 +330,31 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 177 | Hangi işi tek tek kontrol etmeli? | Her çıktıyı tek tek okumalı mıyım? |
 | 178 | İstekten onaya altı durak | Bütün adımlar birlikte nasıl akar? |
 | 179 | On dakikada bir iş çöz | Şimdi siz yapabilir misiniz? |
-| 180 | Dersin gökyüzü haritası | Bugün hangi yoldan geçtik? |
-| 181 | Karar sizde kalsın | Son söz kimin? |
+
+### İleri kullanım
+| No | Sahne | Cevapladığı soru |
+|---|---|---|
+| 180 | Tek cümleden çalışan araç | Kod bilmeden küçük bir araç yapabilir miyiz? |
+| 181 | Önce sınavı yazıyoruz | Ajan işin bittiğini nereden bilsin? |
+| 182 | Yaptığına bakıp düzelten ajan | Ajan kendi yaptığına bakabilir mi? |
+| 183 | Planı önce biz delelim | Planın zayıf yerini kim bulacak? |
+| 184 | Aynı işi beş kez yaptıralım | Beş ayrı deneme, tek denemeden iyi mi? |
+| 185 | Planlayan, yapan, sınayan | Ajanlar ekip gibi çalışabilir mi? |
+| 186 | Gece çalışan iş, sabah teslim | Biz uyurken iş ilerler mi? |
+| 187 | İş bilgisayarda, onay cepte | Yoldayken bilgisayardaki işi yönetebilir miyiz? |
+| 188 | Bavulu biz hazırlıyoruz | Her belgeyi vermek daha mı iyi? |
+| 189 | En iyi istem çoğalıyor | İstem kendi kendini iyileştirebilir mi? |
+| 190 | Eksik aleti kendisi yapıyor | Gereken alet yoksa ajan ne yapar? |
+| 191 | On bin mesajın haritası | On bin mesajda ne konuşulduğunu nasıl görürüz? |
+| 192 | Kararı önce ikizinde deniyoruz | Kararı uygulamadan önce deneyebilir miyiz? |
+| 193 | Yayımlamadan önce yirmi dört okur | Yazımızı okurdan önce kime okuturuz? |
+| 194 | Yürürken anlattık, plan hazır | Konuştuklarımız kendiliğinden plana dönüşür mü? |
+| 195 | Cümleden elle tutulan parçaya | Yazdığımız cümle elle tutulur mu? |
+| 196 | 56 yıl sonra eksilen bir çarpma | Yapay zekâ yeni bir şey bulabilir mi? |
+| 197 | Kanıtı adım adım denetleyen makine | Cevabın doğruluğu kesin olarak gösterilebilir mi? |
+| 198 | Bu ders böyle yapıldı | Peki bu ders nasıl yapıldı? |
+| 199 | Dersin gökyüzü haritası | Bugün hangi yoldan geçtik? |
+| 200 | Karar sizde kalsın | Son söz kimin? |
 
 ## Kısaltmalar
 | Kısaltma | Uzun hâli | Anlamı |

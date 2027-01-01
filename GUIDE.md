@@ -42,8 +42,8 @@ Each new section opens with a full-screen cover, which waits until you move on.
 **Theme:** it can also be chosen at the bottom right and is remembered. To open with a particular theme add `?tema=acik` (light), `?tema=koyu` (dark) or `?tema=forge` (emerald). Use the light theme in a bright room.
 
 ## Audience questions, peaks and the card
-- Once per section the scene stops and asks the audience a question with three options (scenes 8, 33, 48, 83, 92, 111, 133, 176). `→` shows the answer, `←` closes the question.
-- In scenes 1, 33, 48, 52 and 181 secondary text fades for a few seconds, the camera moves in and the music rises. Stay silent there too.
+- Once per section the scene stops and asks the audience a question with three options (scenes 8, 33, 48, 83, 92, 111, 133, 176, 192). `→` shows the answer, `←` closes the question.
+- In scenes 1, 33, 48, 52, 196 and 200 secondary text fades for a few seconds, the camera moves in and the music rises. Stay silent there too.
 - The “Three habits” card is `kart/en/kart.pdf` (A5). The QR code on the final “Your questions” screen opens the card and the course files on a phone.
 
 ## Language
@@ -69,17 +69,18 @@ The **TR · EN · DE** buttons at the top right change the language; the page re
 | Choosing a model | 87–101 |
 | Setup and prices | 102–118 |
 | Managing tools | 119–159 |
-| At work | 160–181 |
+| At work | 160–179 |
+| Advanced use | 180–200 |
 
 ## Ready-made routes
-181 scenes are too many for one session.
+200 scenes are too many for one session.
 
-- **For everyone, 45 minutes** (science pages off): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 161, 162, 166, 176, 179, 181.
-- **For managers, 40 minutes** (science pages off): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 175, 176, 177, 178, 181.
-- **Setup and prices, 30 minutes** (science pages off): 1, 14, 90, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 181.
-- **Tools class, 60 minutes:** 1, 87, 90, 91, 94, 181 and 119–156.
-- **Science class, 90 minutes** (science pages on): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 174, 175, 177, 181.
-- **Full course, 8 sessions:** one section per session.
+- **For everyone, 47 minutes** (science pages off): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 161, 162, 166, 176, 179, 180, 200.
+- **For managers, 42 minutes** (science pages off): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 175, 176, 177, 178, 192, 200.
+- **Setup and prices, 30 minutes** (science pages off): 1, 14, 90, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 200.
+- **Tools class, 60 minutes:** 1, 87, 90, 91, 94, 200 and 119–156.
+- **Science class, 93 minutes** (science pages on): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 174, 175, 177, 197, 200.
+- **Full course, 9 sessions:** one section per session.
 
 To choose a route in the presentation, press `N` or add `?yol=herkes` (everyone), `?yol=yonetici` (managers), `?yol=arac` (tools) or `?yol=bilim` (science) to the address; the arrow keys then visit only those scenes.
 
@@ -298,8 +299,31 @@ The tool screens are not live: they need no internet, account or installation. E
 | 177 | Which work needs checking one by one? | Must I read every output? |
 | 178 | Six stops from request to approval | How do all the steps flow together? |
 | 179 | Solve a job in ten minutes | Can you do it now? |
-| 180 | A sky map of the course | Which road did we take today? |
-| 181 | Keep the decision yours | Who has the last word? |
+
+### Advanced use
+| No. | Scene | Question it answers |
+|---|---|---|
+| 180 | A working tool from one sentence | Can we make a small tool without coding? |
+| 181 | We write the exam first | How does the agent know it is done? |
+| 182 | The agent that looks at its work and corrects it | Can the agent look at its own work? |
+| 183 | Let us puncture the plan first | Who will find the plan’s weak spot? |
+| 184 | Let us have the same job done five times | Are five separate tries better than one? |
+| 185 | One plans, one does, one tests | Can agents work as a team? |
+| 186 | Work through the night, delivery in the morning | Does work go on while we sleep? |
+| 187 | The job on the computer, the approval in your pocket | Can we manage the computer’s job while travelling? |
+| 188 | We pack the suitcase ourselves | Is it better to give every document? |
+| 189 | The best prompt multiplies | Can a prompt improve itself? |
+| 190 | It makes the missing tool itself | What does the agent do without the right tool? |
+| 191 | A map of ten thousand messages | How do we see what ten thousand messages discuss? |
+| 192 | We try the decision on its twin first | Can we try a decision before applying it? |
+| 193 | Twenty-four readers before publishing | Who reads our text before the reader does? |
+| 194 | We talked while walking, the plan is ready | Can what we say turn into a plan? |
+| 195 | From a sentence to a part you can hold | Can we hold a sentence we wrote? |
+| 196 | One multiplication less after 56 years | Can artificial intelligence find something new? |
+| 197 | The machine that checks a proof step by step | Can an answer be shown to be certainly right? |
+| 198 | How this course was made | And how was this course made? |
+| 199 | A sky map of the course | Which road did we take today? |
+| 200 | Keep the decision yours | Who has the last word? |
 
 ## Abbreviations
 | Short | In full | Meaning |

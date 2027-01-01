@@ -88,7 +88,7 @@ Turkish, English and German live in the same file. No account, nothing to instal
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
-## Eight chapters, one story
+## Nine chapters, one story
 
 Click an image to open the course at that scene.
 
@@ -182,12 +182,24 @@ Desktop app, IDE and command line, shown on animated screens. Plan first, permis
 
 ### VIII · At work
 
-Filtering open requests, finding the total that does not add up, pointing to the page of the answer, letting the model draft while a person signs. The course closes with a ten-minute task and a map of every scene.
+Filtering open requests, finding the total that does not add up, pointing to the page of the answer, letting the model draft while a person signs. The chapter ends with a ten-minute task.
 
-<sub>Scenes 160–181</sub>
+<sub>Scenes 160–179</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#180-1"><img src="yayin/gorsel/en/harita.jpg" alt="At work"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#161-3"><img src="yayin/gorsel/en/is.jpg" alt="At work"></a></td>
+</tr>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=en#198-1"><img src="yayin/gorsel/en/ustalik.jpg" alt="Advanced use"></a></td>
+<td width="46%" valign="middle">
+
+### IX · Advanced use
+
+A tool made from one sentence, a job that runs until morning, a map of ten thousand messages, a decision tried in simulation first, one multiplication less after 56 years. Each scene shows one use, when it fails and where a person checks. It ends with how this course was made and a map of every scene.
+
+<sub>Scenes 180–200</sub>
+
+</td>
 </tr>
 </table>
 
@@ -251,20 +263,20 @@ Prices were read from the official pages on 31 December 2026: US dollars, withou
 ## Start now
 
 - **[In the browser](https://mustafaras.github.io/ai-literacy/en/):** Open the address and you are in. Once opened, the page also works offline.
-- **[Offline](https://github.com/mustafaras/ai-literacy/releases/latest):** Download a single file from the releases page and open it in Chrome or Edge. With narration 116 MB, silent 6 MB.
+- **[Offline](https://github.com/mustafaras/ai-literacy/releases/latest):** Download a single file from the releases page and open it in Chrome or Edge. With narration 158 MB, silent 6 MB.
 - **As an app:** Install it with the “Install” icon in the Chrome or Edge address bar.
 
 ### Ready-made paths
 
-181 scenes are too many for one sitting. Pick a path and the arrow keys visit only its scenes.
+200 scenes are too many for one sitting. Pick a path and the arrow keys visit only its scenes.
 
 | Path | Time (estimate) | Content |
 |---|---|---|
 | [**Setup and prices**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=kurulum) | 30 min | Download, setup, choosing a plan |
-| [**For everyone**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=herkes) | 45 min | Core ideas, risks, first practice |
-| [**For managers**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=yonetici) | 40 min | Risk, cost, approval and responsibility |
+| [**For everyone**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=herkes) | 47 min | Core ideas, risks, first practice |
+| [**For managers**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=yonetici) | 42 min | Risk, cost, approval and responsibility |
 | [**Tools**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=arac) | 60 min | Desktop, IDE and command line |
-| [**Science**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=bilim) | 90 min | Formulas, with the science pages on |
+| [**Science**](https://mustafaras.github.io/ai-literacy/?dil=en&yol=bilim) | 93 min | Formulas, with the science pages on |
 
 ### Drive it from the keyboard
 
@@ -301,7 +313,7 @@ The address works too: `?dil=en` language, `?tema=koyu` dark theme, `?yol=herkes
 
 ```mermaid
 flowchart LR
-  A["Content<br/>181 scenes"] --> D["Scenes<br/>5,338 stones"]
+  A["Content<br/>200 scenes"] --> D["Scenes<br/>5,338 stones"]
   B["Calculations<br/>small model"] --> D
   C["Map and anatomy<br/>real data"] --> D
   D --> E["Three languages"] --> F["One HTML file"]

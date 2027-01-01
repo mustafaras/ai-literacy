@@ -50,7 +50,7 @@ Kaynak: yerel V8 A03 arşivindeki 84 folyo. V40’ın kaynak dosyası bulunamad�
 | 43 | Aynı görev, üç çalışma biçimi | 143. Bir kez kur, her ay çalıştır |
 | 44 | Bir kez kur, tekrar çalıştır | 143. Bir kez kur, her ay çalıştır |
 | 45 | Sohbet biter, proje kalır | 156. Sohbet biter, iş kalır |
-| 46 | Bir enstrüman olarak yapay zekâ | 181. Karar sizde kalsın |
+| 46 | Bir enstrüman olarak yapay zekâ | 200. Karar sizde kalsın |
 | 47 | İyi bir istemin dört bileşeni | 161. İyi istek dört ayak üstünde durur |
 | 48 | “Bunu düzenle” yeterli mi? | 161. İyi istek dört ayak üstünde durur |
 | 49 | Sırala, filtrele, toplamı doğrula | 162. Açık talepleri süz, sırala, doğrula |

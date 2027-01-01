@@ -16,7 +16,8 @@ export const TON:{kok:number;dizi:number[];akor:number[][];seyrek:number}[]=[
  {kok:55,dizi:[0,2,4,5,7,9,10],akor:[[0,4,6,9],[6,8,10,13],[3,7,9,12],[1,5,7,10]],seyrek:1},/* Sol miksolidyen: seçim */
  {kok:48,dizi:[0,2,4,5,7,9,11],akor:[[0,4,8,9],[5,7,11,12],[2,6,9,11],[4,8,11,13]],seyrek:1.02},/* Do majör: açık, yalın */
  {kok:52,dizi:[0,2,3,5,7,9,10],akor:[[0,4,8,9],[3,7,9,13],[6,8,12,13],[4,7,10,11]],seyrek:1.05},/* Mi doryen: odak */
- {kok:50,dizi:[0,2,4,5,7,9,11],akor:[[0,4,8,9],[3,7,9,11],[5,7,11,12],[4,7,10,12]],seyrek:.95}];/* Re majör: dönüş */
+ {kok:50,dizi:[0,2,4,5,7,9,11],akor:[[0,4,8,9],[3,7,9,11],[5,7,11,12],[4,7,10,12]],seyrek:.95},/* Re majör: dönüş */
+ {kok:53,dizi:[0,2,4,6,7,9,11],akor:[[0,4,8,9],[1,5,8,10],[4,6,8,13],[2,6,9,11]],seyrek:.98}];/* Fa lidyen: hayret */
 const SURE=[.55,.8,1.1,1.1,1.6,2.2,3.1],kis=(v:number,a=0,b=1)=>Math.min(b,Math.max(a,v));
 export type Isaret='dogru'|'yanlis'|'uyari'|'karar';
 export type Olay={t:number;c:keyof Calgi;m:number;v:number};

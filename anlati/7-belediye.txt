@@ -145,26 +145,3 @@ s: Sıra sizde. On dakikada bir iş çözmeye var mısınız?
 3: Son üç dakika {.45}karşılaştırma. {.85}Üç kayıt, yedi yüz elli lira. Tutmuyorsa üzülmeyin, nedenini bulan daha çok öğrenir.
 4: Erken bitirenlere bir iş daha. {.45}Hatalı dosyayı açın, iki şüpheliyi bulun. {.85}Toplamı da kimseye söylemeyin, çünkü henüz bir toplam yok.
 b: Sizden beklenen yalnız doğru sayı değil, ona nasıl ulaştığınızdır.
-
-@harita
-s: Bugün hangi yollardan geçtik?
-1: Tek bir nöronla {.45}yola çıktık. {.75}Şemsiye alsak mı diye düşünüyorduk, hatırladınız mı?
-2: Sonra öğrenme geldi, {.35}dil geldi, {.47}riskler, {.57}modeller, {.67}araçlar {.8}ve iş yerinin gündelik işleri. Her bölüm, bir öncekinin taşlarıyla kuruldu.
-3: Şimdi bu haritadan üç sahne seçin {.5}ve yarın bir iş arkadaşınıza anlatın. {.85}Anlatabildiğiniz kadarını öğrendiniz.
-b: Bütün dersten üç formül kalsa yeter: nasıl öğrenir, neye bakar, ne zaman kontrol ederiz.
-
-@kapanis
-s: Peki son söz kimin?
-1: Başladığımız yere döndük. {.4}Aynı sokaklar, aynı kuleler, aynı beş bin üç yüz otuz sekiz sayı. |2.8| {.9}Ama siz aynı değilsiniz. Artık her birinin ne iş yaptığını biliyorsunuz.
-2: Bugünden üç alışkanlık kalsın yeter. {.3}Açık sorun. {.55}Hesabı araca yaptırın. {.8}Sonucu kaynağından doğrulayın.
-3: Yapay zekâ iyi bir yardımcı. {.4}Ama sorumluluk ona devredilmiyor. {.75}Haritayı öğrenen, yolunu kendi seçer.
-b: Karar üç şeyin toplamıdır: hesap, bağlam ve sorumluluk. İlkini makine üstlenir, son ikisi bizde kalır.
-
-@k8
-k: Kapanış. Seksen yılın matematiğini gördünüz. Şimdi aynı matematiği dinleyin.
-
-@kopru
-k: Nöron, girdilerini çarpıp topluyordu. Dikkat, sözcükleri çarpıp topluyordu. Ses de aynısını yapar: titreşimleri çarpar ve toplar. Üçü de aynı işlem.
-
-@bitis
-k: Başladığımız yerdeyiz. Taşlar aynı, bakışımız değil. Bizimle yürüdüğünüz için teşekkür ederiz.

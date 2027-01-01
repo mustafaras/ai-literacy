@@ -23150,9 +23150,9 @@
 "Die Zeitschrift im Briefkasten erinnert Sie. Ein Abo verlängert sich lautlos."
 ],
 [
-"Her düğüm bir sahne, sekiz takımyıldız sekiz bölümdür. Aralarındaki ince çizgiler, bir sahnenin başka sahnede kullanılan fikridir.",
-"Each node is a scene; eight constellations are eight chapters. The thin lines between them are ideas one scene lends to another.",
-"Jeder Knoten ist eine Szene, acht Sternbilder sind acht Kapitel. Die feinen Linien sind Ideen, die eine Szene einer anderen leiht."
+"Her düğüm bir sahne, dokuz takımyıldız dokuz bölümdür. Aralarındaki ince çizgiler, bir sahnenin başka sahnede kullanılan fikridir.",
+"Each node is a scene; nine constellations are nine chapters. The thin lines between them are ideas one scene lends to another.",
+"Jeder Knoten ist eine Szene, neun Sternbilder sind neun Kapitel. Die feinen Linien sind Ideen, die eine Szene einer anderen leiht."
 ],
 [
 "Anlatıcının sesini değiştir (V). Ses yapay zekâ ile üretilmiştir.",
@@ -28548,5 +28548,3035 @@
 "Son bölümde dalgalar üst üste binip sese dönüşecek.",
 "In the last part, waves will overlap and turn into sound.",
 "Im letzten Teil überlagern sich Wellen und werden zu Klang."
+],
+[
+"olasılıklar",
+"probabilities",
+"Wahrscheinlichkeiten"
+],
+[
+"Tek cümleden çalışan araç",
+"A working tool from one sentence",
+"Ein fertiges Werkzeug aus einem Satz"
+],
+[
+"Cümleden araç",
+"Tool from a sentence",
+"Werkzeug aus einem Satz"
+],
+[
+"Cümlenin harfleri yere iner: kırk sekizi karo, altısı kutu olur. Sürgü çekilince oda büyür, hesap yenilenir.",
+"The letters of the sentence settle on the floor: forty-eight become tiles, six become boxes. Pull the slider and the room grows, the sum is redone.",
+"Die Buchstaben des Satzes sinken zu Boden: Achtundvierzig werden Fliesen, sechs werden Kartons. Zieht man den Regler, wächst der Raum, und die Rechnung erneuert sich."
+],
+[
+"Karo 50 santimetre, kutu 10 karo kabul edildi. Artifact ücretsiz pakette de var (01.01.2027) ve paylaşılana kadar yalnız size açıktır; yine de kişisel veri koymayın. Kurum sunucusu isteyen iç araç bu yolla yayımlanmaz.",
+"A tile is taken as 50 centimetres, a box as 10 tiles. Artifacts are also in the free plan (01.01.2027) and stay visible only to you until shared; still, put no personal data in them. An internal tool that needs your organisation’s server is not published this way.",
+"Eine Fliese misst 50 Zentimeter, ein Karton enthält 10 Fliesen. Artifacts gibt es auch im kostenlosen Paket (01.01.2027); bis zum Teilen sehen nur Sie sie. Geben Sie trotzdem keine personenbezogenen Daten ein. Ein internes Werkzeug, das einen Firmenserver braucht, wird so nicht veröffentlicht."
+],
+[
+"Aracı tarif ediyoruz, hesabını bildiğimiz örnekle sınıyoruz.",
+"We describe the tool, then test it on a case whose answer we know.",
+"Wir beschreiben das Werkzeug und prüfen es an einem Fall, dessen Ergebnis wir kennen."
+],
+[
+"Terziye kumaşı değil, derdimizi anlatırız: “Kolu şurada bitsin, cebi olsun.”",
+"We do not explain cloth to a tailor, we explain our need: “The sleeve ends here, and I want a pocket.”",
+"Dem Schneider erklären wir nicht den Stoff, sondern unser Anliegen: „Der Ärmel endet hier, und eine Tasche soll dran.“"
+],
+[
+"Terzi anlamadığını sorar. Araç, yanlış anladığı hesabı da düzgün bir düğmeyle sunar.",
+"A tailor asks when something is unclear. The tool presents a misunderstood sum behind an equally tidy button.",
+"Der Schneider fragt nach, wenn er etwas nicht versteht. Das Werkzeug zeigt auch eine falsch verstandene Rechnung hinter einem ordentlichen Knopf."
+],
+[
+"Tek cümle yazıyoruz: “Odanın enini, boyunu gireyim; kaç kutu fayans alacağımı söylesin.” Kod bilmemiz gerekmiyor.",
+"We write one sentence: “Let me enter the room’s width and length, and tell me how many boxes of tiles to buy.” We do not need to know any code.",
+"Wir schreiben einen Satz: „Ich gebe Breite und Länge des Raums ein, und es sagt mir, wie viele Kartons Fliesen ich brauche.“ Programmieren müssen wir nicht können."
+],
+[
+"Az sonra sürgülü bir araç açılıyor. 3’e 4 metrelik oda için 48 karo, payıyla 53, yani 6 kutu diyor.",
+"Soon a tool with a slider opens. For a room of 3 by 4 metres it says 48 tiles, 53 with spares, so 6 boxes.",
+"Bald öffnet sich ein Werkzeug mit Regler. Für einen Raum von 3 mal 4 Metern nennt es 48 Fliesen, mit Reserve 53, also 6 Kartons."
+],
+[
+"Sürgüyü 4 metreye çekiyoruz: 71 karo, 8 kutu. Kimseye vermeden önce bildiğimiz bir odayı elle sayıp karşılaştırıyoruz.",
+"We pull the slider to 4 metres: 71 tiles, 8 boxes. Before giving it to anyone we count a room we know by hand and compare.",
+"Wir ziehen den Regler auf 4 Meter: 71 Fliesen, 8 Kartons. Bevor wir es weitergeben, zählen wir einen bekannten Raum von Hand nach und vergleichen."
+],
+[
+"odanın eninde ve boyunda yan yana duran karo",
+"tiles side by side along the width and the length",
+"Fliesen nebeneinander in Breite und Länge"
+],
+[
+"kırılan ve kesilen karolar için %10 pay",
+"10% extra for broken and cut tiles",
+"10 % Reserve für Bruch und Verschnitt"
+],
+[
+"alınacak karo",
+"tiles to buy",
+"zu kaufende Fliesen"
+],
+[
+"kutu sayısı; kutuda 10 karo var",
+"number of boxes; a box holds 10 tiles",
+"Zahl der Kartons; in einem sind 10 Fliesen"
+],
+[
+"yukarı yuvarlar: yarım kutu satılmaz",
+"rounds up: no one sells half a box",
+"rundet auf: Halbe Kartons verkauft niemand"
+],
+[
+"Artifact nedir?",
+"What is an artifact?",
+"Was ist ein Artifact?"
+],
+[
+"Claude Code’da artifact",
+"Artifacts in Claude Code",
+"Artifacts in Claude Code"
+],
+[
+"karo",
+"tiles",
+"Fliesen"
+],
+[
+"kutu",
+"boxes",
+"Kartons"
+],
+[
+"Araç bir işlevdir: aynı girdi hep aynı sonucu verir.",
+"A tool is a function: the same input always gives the same result.",
+"Ein Werkzeug ist eine Funktion: Gleiche Eingabe ergibt immer das gleiche Ergebnis."
+],
+[
+"Sonucunu bildiğimiz m örnekte doğru çıkması gerekir; bir tanesi tutmazsa araç yanlıştır.",
+"It must be right on the m cases whose answer we know; if one fails, the tool is wrong.",
+"In den m Fällen, deren Ergebnis wir kennen, muss es stimmen; scheitert einer, ist das Werkzeug falsch."
+],
+[
+"örnek doğru",
+"cases correct",
+"Beispiele richtig"
+],
+[
+"Örnekler yanlışı gösterir, doğruluğu kanıtlamaz; uç ölçüleri de denemek gerekir.",
+"Examples reveal errors, they do not prove correctness; extreme sizes must be tried too.",
+"Beispiele zeigen Fehler, beweisen aber keine Richtigkeit; auch Grenzwerte muss man ausprobieren."
+],
+[
+"aracın yaptığı hesap",
+"the calculation the tool performs",
+"die Rechnung des Werkzeugs"
+],
+[
+"girdiyi sonuca götürür",
+"takes the input to the result",
+"führt von der Eingabe zum Ergebnis"
+],
+[
+"elle saydığımız oda",
+"a room we counted by hand",
+"ein von Hand gezählter Raum"
+],
+[
+"bildiğimiz sonuç",
+"the answer we know",
+"das bekannte Ergebnis"
+],
+[
+"sınadığımız örnek",
+"cases we tested",
+"geprüfte Beispiele"
+],
+[
+"hepsi için",
+"for all of them",
+"für alle"
+],
+[
+"bundan çıkmaz",
+"does not follow",
+"folgt daraus nicht"
+],
+[
+"Kod bilmeden küçük bir araç yapabilir miyiz?",
+"Can we make a small tool without coding?",
+"Können wir ohne Programmieren ein Werkzeug bauen?"
+],
+[
+"Önce sınavı yazıyoruz",
+"We write the exam first",
+"Zuerst schreiben wir die Prüfung"
+],
+[
+"Önce sınav",
+"Exam first",
+"Erst die Prüfung"
+],
+[
+"Her kapı bir ölçüttür ve gittikçe daralır. Gövde takıldığı kapıdan döner, yontulur, yeniden dener.",
+"Each gate is a criterion, and they get narrower. The block returns from the gate where it gets stuck, is trimmed and tries again.",
+"Jedes Tor ist ein Kriterium, und sie werden immer enger. Der Block kehrt am Tor um, in dem er stecken bleibt, wird beschnitten und versucht es erneut."
+],
+[
+"Çizelge kurgudur. Claude Code’da bu yolun komutu /goal’dür; koşula “en çok 20 tur” gibi bir sınır da yazılır. Her tur ücretlidir. Ölçütleri ajanın değiştirmesine izin vermeyin.",
+"The rota is invented. In Claude Code the command for this is /goal; the condition can also carry a limit such as “at most 20 turns”. Every turn costs money. Do not let the agent change the criteria.",
+"Der Dienstplan ist erfunden. In Claude Code heißt der Befehl dafür /goal; die Bedingung kann auch eine Grenze enthalten, etwa „höchstens 20 Runden“. Jede Runde kostet Geld. Lassen Sie den Agenten die Kriterien nicht ändern."
+],
+[
+"Ölçütü biz yazarız, denemeyi ajan yapar.",
+"We write the criteria, the agent does the trying.",
+"Die Kriterien schreiben wir, das Probieren übernimmt der Agent."
+],
+[
+"Anahtarcı, anahtarı kilitte dönene kadar eğeler.",
+"A locksmith files the key until it turns in the lock.",
+"Der Schlosser feilt den Schlüssel, bis er sich im Schloss dreht."
+],
+[
+"Kilit yalan söylemez. Bizim ölçütümüz ise eksik olabilir: ajan, sınavı geçen ama işe yaramayan bir çizelge de getirir.",
+"A lock does not lie. Our criteria may be incomplete: the agent can bring a rota that passes the exam and is still useless.",
+"Ein Schloss lügt nicht. Unsere Kriterien können unvollständig sein: Der Agent bringt dann einen Plan, der die Prüfung besteht und trotzdem nichts taugt."
+],
+[
+"Nöbet çizelgesi isteyeceğiz. Ama önce beş ölçüt yazıyoruz: otuz gün dolu, her gün iki kişi, toplam 60 nöbet… Her kapı bir ölçüt.",
+"We will ask for a duty rota. But first we write five criteria: thirty days filled, two people each day, 60 shifts in total… Each gate is one criterion.",
+"Wir wollen einen Dienstplan. Aber zuerst schreiben wir fünf Kriterien: dreißig Tage belegt, jeden Tag zwei Personen, insgesamt 60 Dienste … Jedes Tor ist ein Kriterium."
+],
+[
+"Ajan ilk denemede iki kapıdan geçip üçüncüde duruyor. Nerede kaldığını okuyor, düzeltiyor, yeniden deniyor: dört kapı.",
+"On the first try the agent passes two gates and stops at the third. It reads where it got stuck, corrects, and tries again: four gates.",
+"Beim ersten Versuch schafft der Agent zwei Tore und bleibt am dritten stehen. Er liest, woran es lag, korrigiert und versucht es erneut: vier Tore."
+],
+[
+"Üçüncü denemede beşinden de geçiyor ve iş orada bitiyor. “Bitti” diyen artık ajan değil, bizim yazdığımız sınav.",
+"On the third try it passes all five, and there the work ends. It is no longer the agent that says “done” but the exam we wrote.",
+"Beim dritten Versuch passt er durch alle fünf, und damit endet die Arbeit. „Fertig“ sagt nicht mehr der Agent, sondern unsere Prüfung."
+],
+[
+"i. ölçüt: geçtiyse 1, kaldıysa 0",
+"criterion i: 1 if passed, 0 if failed",
+"Kriterium i: 1 bestanden, 0 nicht bestanden"
+],
+[
+"yazdığımız ölçüt sayısı: 5",
+"number of criteria we wrote: 5",
+"Zahl unserer Kriterien: 5"
+],
+[
+"geçilen ölçütleri sayar",
+"counts the criteria passed",
+"zählt die bestandenen Kriterien"
+],
+[
+"ancak ve ancak: biri eksikse iş sürer",
+"if and only if: one missing and work continues",
+"genau dann, wenn: Fehlt eines, geht es weiter"
+],
+[
+"Hedefe kadar çalıştırma: /goal",
+"Working until a goal is met: /goal",
+"Arbeiten bis zum Ziel: /goal"
+],
+[
+"İyi çalışma alışkanlıkları",
+"Good working habits",
+"Gute Arbeitsgewohnheiten"
+],
+[
+"1. deneme",
+"try 1",
+"Versuch 1"
+],
+[
+"2. deneme",
+"try 2",
+"Versuch 2"
+],
+[
+"3. deneme",
+"try 3",
+"Versuch 3"
+],
+[
+"İyi ölçüt yoruma kapalıdır: geçti ya da kaldı.",
+"A good criterion leaves no room for interpretation: pass or fail.",
+"Ein gutes Kriterium lässt keine Deutung zu: bestanden oder nicht."
+],
+[
+"ilk",
+"first",
+"erstes"
+],
+[
+"Döngü, bütün ölçütleri birlikte geçen ilk denemede durur.",
+"The loop stops at the first attempt that meets all criteria together.",
+"Die Schleife hält beim ersten Versuch, der alle Kriterien zugleich erfüllt."
+],
+[
+"işe yarar",
+"useful",
+"brauchbar"
+],
+[
+"Ölçüt, istediğimizin yalnız yazabildiğimiz kadarıdır; kalanını gözle denetleriz.",
+"Criteria cover only the part of our wish we managed to write; we check the rest by eye.",
+"Kriterien erfassen nur den Teil unseres Wunsches, den wir aufschreiben konnten; den Rest prüfen wir mit eigenen Augen."
+],
+[
+"ajanın getirdiği iş",
+"the work the agent brings",
+"die Arbeit, die der Agent bringt"
+],
+[
+"i. ölçütün kararı",
+"verdict of criterion i",
+"Urteil des Kriteriums i"
+],
+[
+"t. deneme",
+"attempt t",
+"Versuch t"
+],
+[
+"çarpım: biri sıfırsa sonuç sıfırdır",
+"product: if one is zero, the result is zero",
+"Produkt: Ist ein Faktor null, ist alles null"
+],
+[
+"Ajan işin bittiğini nereden bilsin?",
+"How does the agent know it is done?",
+"Woher weiß der Agent, dass er fertig ist?"
+],
+[
+"Yaptığına bakıp düzelten ajan",
+"The agent that looks at its work and corrects it",
+"Der Agent, der seine Arbeit ansieht und korrigiert"
+],
+[
+"Gören döngü",
+"The seeing loop",
+"Die sehende Schleife"
+],
+[
+"Metal çerçeve panonun önünden geçer; yerinden oynamış karolar işaretlenir, döner ve yerine oturur.",
+"A metal frame passes in front of the panel; tiles out of place are marked, turn, and settle in.",
+"Ein Metallrahmen fährt vor der Tafel vorbei; verrutschte Fliesen werden markiert, drehen sich und rasten ein."
+],
+[
+"Pano kurgudur. Tarayıcıyı ajana açmak, o tarayıcıda açık duran hesaplarımızı da açmaktır: bu iş için ayrı bir profil kullanın.",
+"The panel is invented. Opening a browser to the agent also opens the accounts signed in there: use a separate profile for this work.",
+"Die Tafel ist erfunden. Wer dem Agenten einen Browser öffnet, öffnet ihm auch die dort angemeldeten Konten: Nehmen Sie dafür ein eigenes Profil."
+],
+[
+"Görülmeden biten iş, yarım iştir.",
+"Work finished without being looked at is half finished.",
+"Was niemand angesehen hat, ist nur halb fertig."
+],
+[
+"Tablo asan iki adım geri çekilip bakar, sonra bir ucunu kaldırır.",
+"Whoever hangs a picture steps back two paces, looks, then lifts one corner.",
+"Wer ein Bild aufhängt, tritt zwei Schritte zurück, schaut und hebt dann eine Ecke an."
+],
+[
+"Biz eğriliği bir bakışta sezeriz. Model görüntüyü okurken küçük kaymaları kaçırabilir; son bakış yine bizimdir.",
+"We sense a tilt at a glance. A model reading an image can miss small shifts; the last look is still ours.",
+"Wir sehen Schiefes auf einen Blick. Ein Modell kann beim Lesen eines Bildes kleine Verschiebungen übersehen; der letzte Blick bleibt unserer."
+],
+[
+"Sayfa hatasız açılıyor ama üç karosu eğri. Kod bunu söylemez, ancak bakan görür. Bu yüzden ajana bir göz veriyoruz: ekran görüntüsü.",
+"The page opens without errors, but three tiles are crooked. Code does not say so, only a viewer sees it. So we give the agent an eye: a screenshot.",
+"Die Seite öffnet sich fehlerfrei, aber drei Fliesen sind schief. Der Code sagt das nicht, das sieht nur, wer hinschaut. Also geben wir dem Agenten ein Auge: den Screenshot."
+],
+[
+"Ajan sayfanın fotoğrafını çekiyor, üç kusuru buluyor, ikisini düzeltiyor. Yeniden bakıyor: biri kalmış.",
+"The agent photographs the page, finds the three flaws and fixes two. It looks again: one is left.",
+"Der Agent fotografiert die Seite, findet die drei Fehler und behebt zwei. Er schaut noch einmal: Einer ist übrig."
+],
+[
+"Onu da düzeltip bir kez daha bakıyor: sıfır kusur. Yanına beğendiğimiz bir örnek koyarsak neye benzeteceğini de bilir.",
+"It fixes that too and looks once more: zero flaws. If we add an example we like, it also knows what to aim for.",
+"Auch den behebt er und schaut ein letztes Mal: null Fehler. Legen wir ein Beispiel daneben, das uns gefällt, weiß er auch, wie es aussehen soll."
+],
+[
+"t. bakışta görülen kusur",
+"flaws seen at look t",
+"beim Blick t gesehene Fehler"
+],
+[
+"o turda düzeltilen kusur",
+"flaws fixed in that round",
+"in dieser Runde behobene Fehler"
+],
+[
+"kaçıncı bakış olduğu",
+"which look it is",
+"der wievielte Blick"
+],
+[
+"son bakışta kusur kalmaması",
+"no flaw left at the last look",
+"beim letzten Blick kein Fehler mehr"
+],
+[
+"Claude Code ve tarayıcı",
+"Claude Code and the browser",
+"Claude Code und der Browser"
+],
+[
+"Uzun işte görerek sınama",
+"Testing by sight in long work",
+"Prüfen mit Augen bei langer Arbeit"
+],
+[
+"görüntü",
+"image",
+"Bild"
+],
+[
+"Ajan işinin kendisine değil, ortaya çıkan görüntüye bakar.",
+"The agent looks not at its work itself but at the image that results.",
+"Der Agent betrachtet nicht seine Arbeit selbst, sondern das entstandene Bild."
+],
+[
+"Görülen sapma bir sonraki düzeltmenin girdisi olur: geri beslemeli döngü.",
+"The deviation it sees feeds the next correction: a feedback loop.",
+"Die gesehene Abweichung speist die nächste Korrektur: eine Rückkopplung."
+],
+[
+"Her bakış kusuru q olasılıkla görürse, bağımsız T bakışta kaçma payı küçülür ama sıfır olmaz.",
+"If each look spots a flaw with probability q, over T independent looks the chance of missing it shrinks but never reaches zero.",
+"Sieht jeder Blick einen Fehler mit Wahrscheinlichkeit q, schrumpft bei T unabhängigen Blicken die Gefahr, ihn zu übersehen, wird aber nie null."
+],
+[
+"t. turdaki sayfa",
+"the page in round t",
+"die Seite in Runde t"
+],
+[
+"beklenenden sapma",
+"deviation from what was expected",
+"Abweichung vom Erwarteten"
+],
+[
+"bir sonraki sayfa",
+"the next page",
+"die nächste Seite"
+],
+[
+"bir bakışta görme olasılığı",
+"probability of seeing it in one look",
+"Wahrscheinlichkeit, ihn bei einem Blick zu sehen"
+],
+[
+"bakış sayısı",
+"number of looks",
+"Zahl der Blicke"
+],
+[
+"Ajan kendi yaptığına bakabilir mi?",
+"Can the agent look at its own work?",
+"Kann der Agent seine eigene Arbeit ansehen?"
+],
+[
+"Planı önce biz delelim",
+"Let us puncture the plan first",
+"Den Plan zuerst selbst durchlöchern"
+],
+[
+"Kırmızı takım",
+"Red team",
+"Rotes Team"
+],
+[
+"Su, duvardaki en alçak açığa kadar yükselir ve oradan akar. Açık kapanınca bir sonrakini bulur.",
+"Water rises to the lowest gap in the wall and runs out. Once it is closed, the water finds the next one.",
+"Das Wasser steigt bis zur tiefsten Lücke in der Mauer und läuft aus. Ist sie geschlossen, findet es die nächste."
+],
+[
+"Plan ve itirazlar kurgudur. Her itirazı düzeltmeye kalkmak planı gereksiz yere şişirir; hangisinin gerçek olduğuna işi bilen karar verir.",
+"The plan and the objections are invented. Trying to fix every objection bloats the plan; someone who knows the work decides which are real.",
+"Plan und Einwände sind erfunden. Wer jeden Einwand beheben will, bläht den Plan auf; welcher echt ist, entscheidet, wer die Arbeit kennt."
+],
+[
+"Övgü istemeyin, açık isteyin.",
+"Do not ask for praise, ask for gaps.",
+"Bitten Sie nicht um Lob, sondern um Lücken."
+],
+[
+"Çadırı kuran, içine girip üstüne bir kova su döktürür.",
+"After pitching a tent, we sit inside and have a bucket of water poured over it.",
+"Wer ein Zelt aufbaut, setzt sich hinein und lässt einen Eimer Wasser darüber gießen."
+],
+[
+"Su yalnız deliği bulur. Model ise kusur sorunca mutlaka bir kusur yazar, delik olmasa da.",
+"Water finds only real holes. A model asked for flaws will always write one, even where there is no hole.",
+"Wasser findet nur echte Löcher. Ein Modell, das Fehler suchen soll, schreibt immer einen auf, auch wo kein Loch ist."
+],
+[
+"Tanıtım günü için bir planımız var. “Beğendin mi?” diye sormuyoruz; “Bu plan neden tutmaz?” diyoruz. Su ilk açığı buluyor: salon o gün dolu.",
+"We have a plan for an open day. We do not ask “Do you like it?”; we ask “Why will this plan fail?” The water finds the first gap: the hall is taken that day.",
+"Wir haben einen Plan für einen Infotag. Wir fragen nicht „Gefällt er dir?“, sondern „Warum wird er scheitern?“ Das Wasser findet die erste Lücke: Der Saal ist an dem Tag belegt."
+],
+[
+"Onu kapatınca su yükselip ikinciyi buluyor: yedek konuşmacı yok. Altı itirazın ikisi gerçek, dördü laf kalabalığı.",
+"Once we close it, the water rises and finds the second: no stand-in speaker. Of six objections two are real, four are just talk.",
+"Ist sie geschlossen, steigt das Wasser und findet die zweite: kein Ersatzredner. Von sechs Einwänden sind zwei echt, vier nur Gerede."
+],
+[
+"İki açık da kapandı, havuz doldu. İtirazı planı yazan sohbete değil, temiz bir sohbete yazdırıyoruz: kendi işini okuyan, hatasını zor görür.",
+"Both gaps are closed and the tank is full. We ask for objections in a fresh chat, not the one that wrote the plan: whoever reads their own work hardly sees its faults.",
+"Beide Lücken sind zu, das Becken ist voll. Die Einwände lassen wir in einem frischen Chat schreiben, nicht in dem, der den Plan verfasst hat: Wer die eigene Arbeit liest, sieht ihre Fehler kaum."
+],
+[
+"isabet",
+"precision",
+"Treffer"
+],
+[
+"gerçek çıkan itiraz: 2",
+"objections that proved real: 2",
+"echte Einwände: 2"
+],
+[
+"boş çıkan itiraz: 4",
+"objections that proved empty: 4",
+"leere Einwände: 4"
+],
+[
+"modelin yazdığı bütün itirazlar",
+"all objections the model wrote",
+"alle Einwände des Modells"
+],
+[
+"dikkate değer itirazın payı",
+"share of objections worth attention",
+"Anteil der beachtenswerten Einwände"
+],
+[
+"İşi başka bir göze okutma",
+"Having other eyes read the work",
+"Die Arbeit von anderen Augen lesen lassen"
+],
+[
+"Kusur aramanın çalışma kalıpları",
+"Working patterns for finding flaws",
+"Arbeitsmuster für die Fehlersuche"
+],
+[
+"Su en alçak açığın hizasında durur: plan en zayıf yeri kadar güçlüdür.",
+"Water stops at the lowest gap: a plan is only as strong as its weakest point.",
+"Das Wasser steht auf Höhe der tiefsten Lücke: Ein Plan ist so stark wie seine schwächste Stelle."
+],
+[
+"İlki itirazların ne kadarının gerçek, ikincisi gerçek açıkların ne kadarının bulunduğudur.",
+"The first is how many objections are real, the second how many of the real gaps were found.",
+"Der erste Wert sagt, wie viele Einwände echt sind, der zweite, wie viele der echten Lücken gefunden wurden."
+],
+[
+"her zaman",
+"always",
+"immer"
+],
+[
+"Kusur istenen model, kusur yokken de yazar; itirazı eleyen insandır.",
+"A model asked for flaws writes them even when there are none; a human sifts the objections.",
+"Ein Modell, das Fehler nennen soll, tut es auch ohne Fehler; die Einwände siebt der Mensch."
+],
+[
+"i. açığın yüksekliği",
+"height of gap i",
+"Höhe der Lücke i"
+],
+[
+"suyun durduğu yer",
+"where the water stops",
+"wo das Wasser stehen bleibt"
+],
+[
+"bulunan gerçek açık",
+"real gaps found",
+"gefundene echte Lücken"
+],
+[
+"boş itiraz",
+"empty objections",
+"leere Einwände"
+],
+[
+"plandaki bütün gerçek açıklar",
+"all real gaps in the plan",
+"alle echten Lücken im Plan"
+],
+[
+"Planın zayıf yerini kim bulacak?",
+"Who will find the plan’s weak spot?",
+"Wer findet die schwache Stelle im Plan?"
+],
+[
+"Aynı işi beş kez yaptıralım",
+"Let us have the same job done five times",
+"Dieselbe Arbeit fünfmal machen lassen"
+],
+[
+"Turnuva",
+"Tournament",
+"Turnier"
+],
+[
+"Beş kaidede aynı 96 taştan beş ayrı biçim durur. Halka hepsini aynı ölçütle tartar; dördü iner, biri öne çıkar.",
+"On five pedestals stand five different shapes made of the same 96 stones. The ring weighs them all by the same criteria; four sink, one steps forward.",
+"Auf fünf Sockeln stehen fünf Formen aus denselben 96 Steinen. Der Ring misst alle nach denselben Kriterien; vier versinken, eine tritt vor."
+],
+[
+"Puanlar kurgudur. Oylamada çoğunluk kazanırdı, burada en iyisi kazanır; bunun için ölçüt baştan yazılmış olmalıdır. Model hakem uzun ve süslü metni kayırabilir, birinciyi siz de okuyun.",
+"The scores are invented. In a vote the majority wins; here the best one wins, so the criteria must be written beforehand. A model as judge may favour long, ornate text: read the winner yourself too.",
+"Die Punkte sind erfunden. Bei einer Abstimmung gewinnt die Mehrheit, hier gewinnt das Beste; darum müssen die Kriterien vorher feststehen. Ein Modell als Jury kann lange, blumige Texte bevorzugen: Lesen Sie den Sieger auch selbst."
+],
+[
+"Ölçüt önce, aday sonra.",
+"Criteria first, candidates second.",
+"Erst die Kriterien, dann die Kandidaten."
+],
+[
+"Logo isteyen firma tek taslağa bakmaz, beşini masaya dizer.",
+"A company wanting a logo does not look at one draft, it lays five on the table.",
+"Eine Firma, die ein Logo will, sieht nicht einen Entwurf an, sie legt fünf auf den Tisch."
+],
+[
+"Beş tasarımcının beş ayrı gözü vardır. Beş ajan aynı modelse hepsi aynı yerde yanılabilir.",
+"Five designers have five different eyes. Five agents built on the same model can all be wrong in the same place.",
+"Fünf Gestalter haben fünf verschiedene Blicke. Fünf Agenten mit demselben Modell können alle an derselben Stelle irren."
+],
+[
+"Afiş metnini bir kez değil, beş ayrı ajana yazdırıyoruz. Aynı istek, aynı taşlar; birbirlerini görmedikleri için beş ayrı biçim.",
+"We have the poster text written not once but by five separate agents. Same request, same stones; since they do not see each other, five different shapes.",
+"Den Plakattext lassen wir nicht einmal schreiben, sondern von fünf getrennten Agenten. Gleicher Auftrag, gleiche Steine; da sie einander nicht sehen, entstehen fünf Formen."
+],
+[
+"Ölçütü baştan yazmıştık: doğruluk yarısı, sadelik %30, kısalık %20. Temiz bir hakem beşini de bununla puanlıyor.",
+"We had written the criteria beforehand: accuracy counts half, plainness 30%, brevity 20%. A fresh judge scores all five by them.",
+"Die Kriterien standen vorher fest: Richtigkeit zählt halb, Schlichtheit 30 %, Kürze 20 %. Eine frische Jury bewertet alle fünf danach."
+],
+[
+"Dördü çekiliyor, 8,3 alan öne çıkıyor. İlk gelene razı olsak 6,7’de kalacaktık. Bedeli de beş kat; her işe değmez.",
+"Four withdraw and the one with 8.3 steps forward. Had we settled for the first, we would have stayed at 6.7. It also costs five times as much; not every job is worth it.",
+"Vier ziehen sich zurück, die Form mit 8,3 tritt vor. Mit der ersten wären wir bei 6,7 geblieben. Es kostet auch das Fünffache; nicht jede Arbeit ist das wert."
+],
+[
+"j. adayın puanı",
+"score of candidate j",
+"Punkte des Kandidaten j"
+],
+[
+"ölçütün ağırlığı: 0,5; 0,3; 0,2",
+"weight of the criterion: 0.5; 0.3; 0.2",
+"Gewicht des Kriteriums: 0,5; 0,3; 0,2"
+],
+[
+"j. adayın i. ölçütten aldığı puan, 10 üzerinden",
+"points of candidate j on criterion i, out of 10",
+"Punkte des Kandidaten j im Kriterium i, von 10"
+],
+[
+"üç ölçütü toplar",
+"adds up the three criteria",
+"addiert die drei Kriterien"
+],
+[
+"Koşut deneme ve oylama",
+"Parallel attempts and voting",
+"Parallele Versuche und Abstimmung"
+],
+[
+"Çok ajanlı iş akışları",
+"Workflows with many agents",
+"Abläufe mit vielen Agenten"
+],
+[
+"ilk gelen",
+"first to arrive",
+"der erste"
+],
+[
+"Puanlar eşit dağılsaydı tek denemenin beklenen puanı 0,50, beş denemenin en iyisinin 0,83 olurdu.",
+"If scores were spread evenly, one attempt would be expected to score 0.50 and the best of five 0.83.",
+"Wären die Punkte gleichmäßig verteilt, läge ein Versuch im Mittel bei 0,50 und der beste von fünf bei 0,83."
+],
+[
+"Her yeni denemenin kazancı küçülür, bedeli aynı kalır.",
+"Each new attempt gains less while its cost stays the same.",
+"Jeder weitere Versuch bringt weniger, kostet aber gleich viel."
+],
+[
+"seçilen",
+"chosen",
+"gewählt"
+],
+[
+"Hakem yanılıyorsa en iyiyi değil, hakemin en çok beğendiğini seçeriz.",
+"If the judge errs, we pick not the best but the judge’s favourite.",
+"Irrt die Jury, wählen wir nicht das Beste, sondern ihren Liebling."
+],
+[
+"i. denemenin 0–1 arasındaki puanı",
+"score of attempt i between 0 and 1",
+"Punkte des Versuchs i zwischen 0 und 1"
+],
+[
+"beklenen değer",
+"expected value",
+"Erwartungswert"
+],
+[
+"kazancı küçülten bölen",
+"divisor that shrinks the gain",
+"Teiler, der den Gewinn schrumpfen lässt"
+],
+[
+"hakemin j. adaya verdiği puan",
+"score the judge gives candidate j",
+"Punkte der Jury für Kandidat j"
+],
+[
+"en yüksek puanlı aday",
+"candidate with the highest score",
+"Kandidat mit den meisten Punkten"
+],
+[
+"Beş ayrı deneme, tek denemeden iyi mi?",
+"Are five separate tries better than one?",
+"Sind fünf getrennte Versuche besser als einer?"
+],
+[
+"Planlayan, yapan, sınayan",
+"One plans, one does, one tests",
+"Planen, ausführen, prüfen"
+],
+[
+"Ajan ekibi",
+"Agent team",
+"Agententeam"
+],
+[
+"Dönen masa ortak görev listesidir. Görev yapanın önünde bakır olur, sınayanın önünde damga alır ya da geri döner.",
+"The turning table is the shared task list. A task turns copper in front of the doer; in front of the tester it gets a stamp or goes back.",
+"Der Drehtisch ist die gemeinsame Aufgabenliste. Vor dem Ausführenden wird eine Aufgabe kupfern, vor dem Prüfer erhält sie einen Stempel oder geht zurück."
+],
+[
+"Katlar Anthropic’in kendi araştırma sisteminde ölçtüğü değerlerdir. Claude Code’da ajan ekipleri deneyseldir ve kapalı gelir (01.01.2027). Parçalar birbirini bekliyorsa tek ajan daha iyi çalışır.",
+"The multiples were measured by Anthropic in its own research system. In Claude Code, agent teams are experimental and off by default (01.01.2027). If the parts wait for each other, a single agent works better.",
+"Die Vielfachen hat Anthropic im eigenen Recherchesystem gemessen. In Claude Code sind Agententeams experimentell und zunächst ausgeschaltet (01.01.2027). Warten die Teile aufeinander, arbeitet ein einzelner Agent besser."
+],
+[
+"Yapan ile sınayan ayrı olsun.",
+"Whoever does the work should not be the one who tests it.",
+"Wer ausführt, soll nicht auch prüfen."
+],
+[
+"Lokantada siparişi alan, pişiren ve tabağa son kez bakan ayrı kişilerdir.",
+"In a restaurant the one who takes the order, the one who cooks and the one who checks the plate are different people.",
+"Im Restaurant nehmen verschiedene Menschen die Bestellung auf, kochen und werfen den letzten Blick auf den Teller."
+],
+[
+"Mutfakta herkes aynı kokuyu alır. Ajanların her biri yalnız kendisine yazılanı bilir; eksik yazılan görev eksik yapılır.",
+"In a kitchen everyone smells the same smell. Each agent knows only what was written to it; a task described incompletely is done incompletely.",
+"In der Küche riechen alle dasselbe. Jeder Agent kennt nur, was ihm geschrieben wurde; eine unvollständig beschriebene Aufgabe wird unvollständig erledigt."
+],
+[
+"Kulübün sitesi yenilenecek. Planlayan, işi on iki küçük göreve bölüp ortadaki masaya diziyor. Liste herkesin önünde.",
+"The club’s website is to be renewed. The planner splits the job into twelve small tasks and sets them on the table in the middle. The list is in front of everyone.",
+"Die Website des Vereins soll neu werden. Der Planer teilt die Arbeit in zwölf kleine Aufgaben und legt sie auf den Tisch in der Mitte. Die Liste liegt vor allen."
+],
+[
+"Masa dönüyor: yapan sıradaki görevi alıyor, sınayan bakıyor ama elini sürmüyor. İki görevi geri çeviriyor.",
+"The table turns: the doer takes the next task, the tester looks but does not touch. It sends two tasks back.",
+"Der Tisch dreht sich: Der Ausführende nimmt die nächste Aufgabe, der Prüfer schaut, fasst aber nichts an. Zwei Aufgaben schickt er zurück."
+],
+[
+"Böylece on iki görev on dört yapımda bitiyor. Ama ekip, sohbetin yaklaşık 15 katı belirteç harcar; tek ajan 4 katı.",
+"So twelve tasks are finished in fourteen runs. But a team uses about 15 times the tokens of a chat; a single agent 4 times.",
+"So sind zwölf Aufgaben nach vierzehn Durchgängen fertig. Aber ein Team verbraucht etwa 15-mal so viele Token wie ein Chat, ein einzelner Agent 4-mal."
+],
+[
+"listedeki görev: 12",
+"tasks on the list: 12",
+"Aufgaben auf der Liste: 12"
+],
+[
+"geri çevrilen görev: 2",
+"tasks sent back: 2",
+"zurückgeschickte Aufgaben: 2"
+],
+[
+"toplam yapım",
+"total runs",
+"Durchgänge insgesamt"
+],
+[
+"ekibin ve tek ajanın belirteç harcaması; sohbet 1 sayılır",
+"token use of the team and of a single agent; a chat counts as 1",
+"Tokenverbrauch des Teams und eines einzelnen Agenten; ein Chat zählt als 1"
+],
+[
+"Ajan ekipleri",
+"Agent teams",
+"Agententeams"
+],
+[
+"Çok ajanlı araştırma sistemi",
+"A research system with many agents",
+"Ein Recherchesystem mit vielen Agenten"
+],
+[
+"sıralı",
+"in sequence",
+"nacheinander"
+],
+[
+"Ekip yalnız birbirini beklemeyen parçalarda hız kazandırır.",
+"A team gains speed only on parts that do not wait for each other.",
+"Ein Team gewinnt nur bei Teilen Zeit, die nicht aufeinander warten."
+],
+[
+"Her görev r olasılıkla geri dönerse beklenen yapım sayısı budur.",
+"If each task comes back with probability r, this is the expected number of runs.",
+"Kommt jede Aufgabe mit Wahrscheinlichkeit r zurück, ist dies die erwartete Zahl der Durchgänge."
+],
+[
+"Her üye kendi bağlamını baştan okur; harcama üyelerle birlikte artar (sohbet 1).",
+"Each member reads its own context from scratch; the cost grows with the members (a chat is 1).",
+"Jedes Mitglied liest seinen Kontext von Anfang an; der Verbrauch wächst mit der Zahl der Mitglieder (ein Chat ist 1)."
+],
+[
+"işin toplam süresi",
+"total time of the job",
+"Gesamtdauer der Arbeit"
+],
+[
+"aynı anda yürüyen parçanın süresi",
+"time of a part running in parallel",
+"Dauer eines gleichzeitig laufenden Teils"
+],
+[
+"görev sayısı",
+"number of tasks",
+"Zahl der Aufgaben"
+],
+[
+"geri dönme olasılığı",
+"probability of being sent back",
+"Wahrscheinlichkeit der Rückgabe"
+],
+[
+"k. üyenin belirteç harcaması",
+"token use of member k",
+"Tokenverbrauch des Mitglieds k"
+],
+[
+"Ajanlar ekip gibi çalışabilir mi?",
+"Can agents work as a team?",
+"Können Agenten als Team arbeiten?"
+],
+[
+"Gece çalışan iş, sabah teslim",
+"Work through the night, delivery in the morning",
+"Arbeit in der Nacht, Übergabe am Morgen"
+],
+[
+"Gece mesaisi",
+"Night shift",
+"Nachtschicht"
+],
+[
+"Her saat kemere bir taş konur, önüne bir kayıt düşer. Bozulan taş son kayda dönülerek yeniden konur; sabah kalıp iner.",
+"Every hour a stone joins the arch and a record lands in front. The broken stone is set again from the last record; in the morning the mould comes down.",
+"Jede Stunde kommt ein Stein in den Bogen, davor liegt ein Protokoll. Der beschädigte Stein wird ab dem letzten Protokoll neu gesetzt; am Morgen sinkt das Lehrgerüst."
+],
+[
+"Gece kurgudur. Mart 2025’teki bir ölçümde en iyi model, insanın 50 dakikada bitirdiği işleri yarı yarıya başarıyordu; bu süre yedi ayda bir ikiye katlanıyordu, ama süreceği kesin değil. Geri alınamayan adımı geceye bırakmayın.",
+"The night is invented. In a March 2025 measurement the best model managed half of the jobs a person finishes in 50 minutes; that time was doubling every seven months, though there is no certainty it will go on. Do not leave irreversible steps to the night.",
+"Die Nacht ist erfunden. In einer Messung vom März 2025 schaffte das beste Modell die Hälfte der Aufgaben, für die Menschen 50 Minuten brauchen; diese Dauer verdoppelte sich alle sieben Monate, ob das so bleibt, ist ungewiss. Überlassen Sie Unumkehrbares nicht der Nacht."
+],
+[
+"Kayıt yoksa gece mesaisi de yok.",
+"No records, no night shift.",
+"Ohne Protokoll keine Nachtschicht."
+],
+[
+"Vardiya defteri tutulan fabrikada sabah gelen, gecenin ne yaptığını sormaz, okur.",
+"In a factory with a shift log, the morning crew does not ask what the night did, it reads.",
+"In einer Fabrik mit Schichtbuch fragt die Frühschicht nicht, was nachts geschah, sie liest es."
+],
+[
+"Usta deftere yazmadığını da hatırlar. Yeni açılan oturum yalnız yazılanı bilir.",
+"A foreman remembers even what was not logged. A newly opened session knows only what is written.",
+"Ein Meister erinnert sich auch an das, was nicht im Buch steht. Eine neue Sitzung kennt nur, was geschrieben ist."
+],
+[
+"Akşam onda üç şey bırakıyoruz: görev listesi, sınav ve harcama sınırı. Ajan her saat tek parça koyacak, altına bir kayıt düşecek.",
+"At ten in the evening we leave three things: a task list, an exam and a spending limit. Every hour the agent will place one piece and leave a record beneath it.",
+"Um zehn Uhr abends hinterlassen wir drei Dinge: Aufgabenliste, Prüfung und Ausgabengrenze. Jede Stunde setzt der Agent ein Teil und legt ein Protokoll darunter."
+],
+[
+"Saat üçte bir parça bozuluyor. Ajan son kayda dönüp onu söküyor, yeniden koyuyor. Belleği dolsa da yolunu o kayıtlardan buluyor.",
+"At three a piece breaks. The agent goes back to the last record, removes it and sets it again. Even when its memory fills up, it finds its way by those records.",
+"Um drei Uhr geht ein Teil kaputt. Der Agent kehrt zum letzten Protokoll zurück, nimmt es heraus und setzt es neu. Auch wenn sein Gedächtnis voll ist, findet er mit den Protokollen den Weg."
+],
+[
+"Sabah yedide kemer ayakta. Rastgele üç parçaya bakmak tek kusuru ancak üçte bir yakalar; bu yüzden sınavı da yeniden çalıştırıyoruz.",
+"At seven the arch stands. Checking three pieces at random catches a single flaw only one time in three, so we also run the exam again.",
+"Um sieben steht der Bogen. Drei zufällige Teile zu prüfen entdeckt einen einzelnen Fehler nur in einem von drei Fällen; darum läuft auch die Prüfung noch einmal."
+],
+[
+"gece konan parça: 9",
+"pieces placed overnight: 9",
+"nachts gesetzte Teile: 9"
+],
+[
+"sabah baktığımız parça: 3",
+"pieces we check in the morning: 3",
+"morgens geprüfte Teile: 3"
+],
+[
+"tek kusuru görme olasılığı",
+"probability of spotting a single flaw",
+"Wahrscheinlichkeit, einen einzelnen Fehler zu sehen"
+],
+[
+"N parçadan m tanesini seçme yolu",
+"ways of choosing m pieces out of N",
+"Möglichkeiten, m aus N Teilen zu wählen"
+],
+[
+"Uzun süren ajan işleri",
+"Long-running agent work",
+"Lang laufende Agentenarbeit"
+],
+[
+"Ajanların iş süresi ölçümü",
+"Measuring how long agents can work",
+"Messung der Arbeitsdauer von Agenten"
+],
+[
+"sınav geçti",
+"exam passed",
+"Prüfung bestanden"
+],
+[
+"değilse son kayda dön",
+"otherwise back to the last record",
+"sonst zurück zum letzten Protokoll"
+],
+[
+"Kayıt, bozulan adımın bedelini tek adımla sınırlar.",
+"A record limits the cost of a broken step to that one step.",
+"Ein Protokoll begrenzt den Schaden eines missglückten Schritts auf diesen einen Schritt."
+],
+[
+"Dokuz parçadan üçüne bakmak, tek kusuru üçte bir olasılıkla gösterir.",
+"Checking three of nine pieces reveals a single flaw with probability one third.",
+"Drei von neun Teilen zu prüfen zeigt einen einzelnen Fehler mit Wahrscheinlichkeit ein Drittel."
+],
+[
+"Mart 2025 ölçümüne uyan eğri; a geçen aydır. Eğilimin süreceğini söylemez.",
+"The curve fitted to the March 2025 measurement; a is the months since. It does not say the trend will last.",
+"Die Kurve zur Messung vom März 2025; a sind die Monate seither. Sie sagt nicht, dass der Trend anhält."
+],
+[
+"t. saatteki sağlam durum",
+"sound state at hour t",
+"heiler Stand zur Stunde t"
+],
+[
+"o saat eklenen parça",
+"piece added in that hour",
+"in dieser Stunde gesetztes Teil"
+],
+[
+"dokuz parçadan üçünü seçme yolu: 84",
+"ways to choose three of nine pieces: 84",
+"Möglichkeiten, drei von neun Teilen zu wählen: 84"
+],
+[
+"yarı yarıya başarılan işin insan süresi",
+"human time of a job done half the time",
+"menschliche Dauer einer Aufgabe, die jedes zweite Mal gelingt"
+],
+[
+"Mart 2025’ten sonra geçen ay",
+"months since March 2025",
+"Monate seit März 2025"
+],
+[
+"Biz uyurken iş ilerler mi?",
+"Does work go on while we sleep?",
+"Geht die Arbeit weiter, während wir schlafen?"
+],
+[
+"İş bilgisayarda, onay cepte",
+"The job on the computer, the approval in your pocket",
+"Die Arbeit am Rechner, die Freigabe in der Tasche"
+],
+[
+"Uzaktan onay",
+"Remote approval",
+"Freigabe aus der Ferne"
+],
+[
+"Tren uzun iştir, bariyer izin sorusudur. Telefondan giden ışık bariyeri kaldırır.",
+"The train is the long job, the barrier is the request for permission. Light from the phone lifts the barrier.",
+"Der Zug ist die lange Arbeit, die Schranke die Frage nach Erlaubnis. Das Licht vom Telefon hebt die Schranke."
+],
+[
+"Süreler kurgudur. Bilgisayar açık, program çalışır kalmalıdır. Uzaktan denetim ücretli pakette vardır; kurumda yöneticinin açması gerekir (01.01.2027).",
+"The times are invented. The computer must stay on and the program running. Remote control is part of paid plans; in an organisation an administrator has to enable it (01.01.2027).",
+"Die Zeiten sind erfunden. Der Rechner muss an bleiben und das Programm laufen. Die Fernsteuerung gehört zu bezahlten Paketen; in Firmen muss die Verwaltung sie einschalten (01.01.2027)."
+],
+[
+"Cepten onaylanan adım da imzadır.",
+"A step approved from your pocket is a signature too.",
+"Auch eine Freigabe aus der Hosentasche ist eine Unterschrift."
+],
+[
+"Kapıcı kargoyu almadan önce bizi arar: “Alayım mı?”",
+"Before taking a parcel the caretaker calls us: “Shall I accept it?”",
+"Bevor der Hausmeister ein Paket annimmt, ruft er uns an: „Soll ich?“"
+],
+[
+"Kapıcı paketi görüp bize anlatır. Küçük ekranda ise adımın tamamı görünmeyebilir; anlamadığınızı onaylamayın.",
+"The caretaker sees the parcel and describes it. A small screen may not show the whole step; do not approve what you do not understand.",
+"Der Hausmeister sieht das Paket und beschreibt es uns. Ein kleiner Bildschirm zeigt vielleicht nicht den ganzen Schritt; geben Sie nichts frei, was Sie nicht verstehen."
+],
+[
+"Uzun bir iş evdeki bilgisayarda sürüyor, biz otobüsteyiz. Sıra dosya taşımaya gelince bariyer kapanıyor: iş bizi bekliyor.",
+"A long job runs on the computer at home while we are on the bus. When it is time to move files the barrier closes: the job waits for us.",
+"Eine lange Arbeit läuft auf dem Rechner zu Hause, wir sitzen im Bus. Als Dateien verschoben werden sollen, schließt sich die Schranke: Die Arbeit wartet auf uns."
+],
+[
+"Telefona bildirim düşüyor. Ne yapacağını okuyup onaylıyoruz, bariyer kalkıyor. Dosyalar evde kalıyor, telefona konuşma geliyor.",
+"A notification reaches the phone. We read what it will do and approve, and the barrier lifts. The files stay at home; the phone receives the conversation.",
+"Auf dem Telefon kommt eine Meldung an. Wir lesen, was geschehen soll, geben es frei, und die Schranke hebt sich. Die Dateien bleiben zu Hause, aufs Telefon kommt das Gespräch."
+],
+[
+"Üç onay için masaya dönmeyi beklesek iş 340 dakika sürerdi, telefonla 166. Yine de ödeme ve silme gibi işleri yolda onaylamıyoruz.",
+"Waiting to be back at the desk for three approvals would have made the job 340 minutes; by phone it takes 166. Even so, we do not approve payments or deletions on the road.",
+"Hätten die drei Freigaben bis zum Schreibtisch gewartet, hätte die Arbeit 340 Minuten gedauert, per Telefon sind es 166. Zahlungen und Löschungen geben wir unterwegs trotzdem nicht frei."
+],
+[
+"işin kendi süresi: 160 dakika",
+"the job’s own time: 160 minutes",
+"Dauer der Arbeit selbst: 160 Minuten"
+],
+[
+"bizden istenen onay: 3",
+"approvals asked of us: 3",
+"von uns verlangte Freigaben: 3"
+],
+[
+"onay başına bekleme: masada 60, telefonda 2 dakika",
+"wait per approval: 60 minutes at the desk, 2 by phone",
+"Wartezeit je Freigabe: 60 Minuten am Schreibtisch, 2 am Telefon"
+],
+[
+"işin bittiği an",
+"when the job is finished",
+"Ende der Arbeit"
+],
+[
+"Claude Code: uzaktan denetim",
+"Claude Code: remote control",
+"Claude Code: Fernsteuerung"
+],
+[
+"masada",
+"at the desk",
+"am Schreibtisch"
+],
+[
+"telefonda",
+"by phone",
+"am Telefon"
+],
+[
+"Onay bekleyen iş durur; bekleme, işin süresine eklenir.",
+"A job waiting for approval stands still; the wait adds to its time.",
+"Arbeit, die auf Freigabe wartet, steht still; die Wartezeit kommt zur Dauer hinzu."
+],
+[
+"okumadan onay",
+"approval without reading",
+"Freigabe ohne Lesen"
+],
+[
+"Onayı hızlandırmak, okumadan onay vermeyi kolaylaştırıyorsa kazancı siler.",
+"If faster approvals make it easier to approve without reading, the gain is wiped out.",
+"Wenn schnellere Freigaben dazu verleiten, ungelesen zuzustimmen, ist der Gewinn dahin."
+],
+[
+"işin kendi süresi",
+"the job’s own time",
+"Dauer der Arbeit selbst"
+],
+[
+"i. onayda beklenen süre",
+"time waited at approval i",
+"Wartezeit bei Freigabe i"
+],
+[
+"yanlış onayın zararı",
+"harm of a wrong approval",
+"Schaden einer falschen Freigabe"
+],
+[
+"Yoldayken bilgisayardaki işi yönetebilir miyiz?",
+"Can we manage the computer’s job while travelling?",
+"Können wir die Arbeit am Rechner unterwegs steuern?"
+],
+[
+"Bavulu biz hazırlıyoruz",
+"We pack the suitcase ourselves",
+"Den Koffer packen wir selbst"
+],
+[
+"Bağlam mühendisliği",
+"Context engineering",
+"Kontext gestalten"
+],
+[
+"Kırk blok bavula sığmaz ve bakır olan dipte kalır. Otuz ikisi rafa çıkınca sekizi yan yana durur.",
+"Forty blocks do not fit, and the copper one ends up at the bottom. Once thirty-two go to the shelf, eight sit side by side.",
+"Vierzig Blöcke passen nicht hinein, und der kupferne liegt zuunterst. Kommen zweiunddreißig ins Regal, liegen acht nebeneinander."
+],
+[
+"Belge sayıları kurgudur. Gerçekte ilişki belge değil belirteç başına sayılır. Çok ayıklamak da zarar verir: gereken satırı atarsak cevap güvenli ama yanlış olur.",
+"The document counts are invented. In reality relations are counted per token, not per document. Cutting too much also harms: if we drop the line that matters, the answer is confident and wrong.",
+"Die Zahl der Dokumente ist erfunden. In Wirklichkeit zählen Beziehungen je Token, nicht je Dokument. Zu viel auszusortieren schadet auch: Fehlt die entscheidende Zeile, klingt die Antwort sicher und ist falsch."
+],
+[
+"Neyi vermediğimiz de bir karardır.",
+"What we leave out is a decision too.",
+"Auch was wir weglassen, ist eine Entscheidung."
+],
+[
+"Tatile kırk parça götüren, aradığı gömleği bulamaz.",
+"Take forty pieces on holiday and you will not find the shirt you want.",
+"Wer mit vierzig Teilen in den Urlaub fährt, findet das gesuchte Hemd nicht."
+],
+[
+"Bavulda eksik olanı fark ederiz. Model ise kendisine verilmeyen belgenin varlığını bilmez ve eksik olduğunu söylemez.",
+"We notice what is missing from a suitcase. The model does not know about a document it was not given and will not say it is missing.",
+"Was im Koffer fehlt, merken wir. Das Modell weiß nichts von einem Dokument, das es nicht bekam, und sagt auch nicht, dass es fehlt."
+],
+[
+"Elimizde kırk belge var ve hepsini veriyoruz. Bavul taşıyor; asıl gereken bakır parça en dipte kaldı.",
+"We have forty documents and hand over all of them. The suitcase overflows; the copper piece we really need is at the very bottom.",
+"Wir haben vierzig Dokumente und geben alle hin. Der Koffer quillt über; das kupferne Teil, auf das es ankommt, liegt ganz unten."
+],
+[
+"Çıkarıyoruz: eski sürümler, tekrarlar, konu dışı yazışmalar. Otuz ikisi rafa gidiyor, sekizi kalıyor.",
+"We take out old versions, duplicates, off-topic mail. Thirty-two go to the shelf, eight remain.",
+"Wir nehmen heraus: alte Fassungen, Doppeltes, Themenfremdes. Zweiunddreißig kommen ins Regal, acht bleiben."
+],
+[
+"Model her parçayı ötekilerle birlikte tartar: 1.600 ilişki yerine 64. Raftakiler silinmedi; gerekince adıyla çağırıyor.",
+"The model weighs every piece against the others: 64 relations instead of 1,600. What is on the shelf is not deleted; it is called by name when needed.",
+"Das Modell wägt jedes Teil gegen die anderen ab: 64 statt 1.600 Beziehungen. Was im Regal steht, ist nicht gelöscht; bei Bedarf wird es beim Namen gerufen."
+],
+[
+"verilen bütün parçalar: 40",
+"all the pieces given: 40",
+"alle übergebenen Teile: 40"
+],
+[
+"seçtiğimiz parçalar: 8",
+"the pieces we chose: 8",
+"die gewählten Teile: 8"
+],
+[
+"tartılan ikili ilişki sayısı",
+"number of pairwise relations weighed",
+"Zahl der abgewogenen Paare"
+],
+[
+"ayıklamanın hafiflettiği kat",
+"how many times lighter after sorting",
+"um wie viel leichter nach dem Aussortieren"
+],
+[
+"kat",
+"times",
+"-fach"
+],
+[
+"Dikkat, parçaların her birini her biriyle tartar; parça azalınca ilişki karesiyle azalır.",
+"Attention weighs every piece against every other; fewer pieces shrink the relations by the square.",
+"Die Aufmerksamkeit wägt jedes Teil gegen jedes ab; mit weniger Teilen sinken die Beziehungen im Quadrat."
+],
+[
+"koşul",
+"subject to",
+"unter der Bedingung"
+],
+[
+"Aranan, doğru cevabı en olası yapan en küçük bağlamdır.",
+"What we seek is the smallest context that makes the right answer most likely.",
+"Gesucht ist der kleinste Kontext, der die richtige Antwort am wahrscheinlichsten macht."
+],
+[
+"Gereken tek parça atılırsa kalan düzen işe yaramaz.",
+"If the one needed piece is dropped, tidiness does not help.",
+"Fehlt das eine nötige Teil, hilft alle Ordnung nichts."
+],
+[
+"bağlamdaki parça",
+"pieces in the context",
+"Teile im Kontext"
+],
+[
+"tartılan ilişki",
+"relations weighed",
+"abgewogene Beziehungen"
+],
+[
+"modele verdiğimiz parçalar",
+"the pieces we give the model",
+"die Teile, die wir dem Modell geben"
+],
+[
+"bağlamın boyu",
+"size of the context",
+"Größe des Kontexts"
+],
+[
+"bağlam sınırı",
+"context limit",
+"Grenze des Kontexts"
+],
+[
+"gereken parça",
+"the needed piece",
+"das nötige Teil"
+],
+[
+"çıkarılınca",
+"when removed",
+"wenn entfernt"
+],
+[
+"Her belgeyi vermek daha mı iyi?",
+"Is it better to give every document?",
+"Ist es besser, jedes Dokument zu geben?"
+],
+[
+"En iyi istem çoğalıyor",
+"The best prompt multiplies",
+"Der beste Prompt vermehrt sich"
+],
+[
+"İstem evrimi",
+"Prompt evolution",
+"Evolution der Prompts"
+],
+[
+"Her dal bir istemdir, ucunun yüksekliği puanıdır. En yüksek uç beş yeni dal verir, ötekiler kurur.",
+"Each branch is a prompt and the height of its tip is the score. The highest tip grows five new branches, the others wither.",
+"Jeder Zweig ist ein Prompt, die Höhe der Spitze seine Punktzahl. Die höchste Spitze treibt fünf neue Zweige, die anderen verdorren."
+],
+[
+"Daldaki puanlar bir benzetimdir. Google’ın sonucu 2023’ten, PaLM 2 modelinden ve tek bir matematik sınavındandır; başka modelde aynı söz işe yaramayabilir.",
+"The scores on the branches are a simulation. Google’s result is from 2023, from the PaLM 2 model and a single maths test; the same words may not help another model.",
+"Die Punkte an den Zweigen sind simuliert. Googles Ergebnis stammt von 2023, vom Modell PaLM 2 und aus einem einzigen Mathematiktest; bei einem anderen Modell helfen dieselben Worte vielleicht nicht."
+],
+[
+"İstemi beğeniyle değil, ölçüyle seçiyoruz.",
+"We choose the prompt by measurement, not by taste.",
+"Den Prompt wählen wir nach Messung, nicht nach Geschmack."
+],
+[
+"Bahçıvan en çok meyve veren daldan aşı alır.",
+"A gardener takes the graft from the branch that bears most fruit.",
+"Der Gärtner nimmt das Edelreis vom Zweig mit den meisten Früchten."
+],
+[
+"Ağaç bir yılda meyve verir. İstem ise ölçtüğümüz elli örneği ezberleyebilir; hiç görmediği örneklerde yeniden ölçmek gerekir.",
+"A tree bears fruit once a year. A prompt can learn our fifty examples by heart; it must be measured again on examples it has never seen.",
+"Ein Baum trägt einmal im Jahr. Ein Prompt kann unsere fünfzig Beispiele auswendig lernen; an nie gesehenen Beispielen muss neu gemessen werden."
+],
+[
+"İlk istemimiz elli örneğin %62’sini doğru yapıyor. Modele beş değişik hâlini yazdırıp aynı elli örnekte ölçüyoruz. En iyisi kalıyor: 68.",
+"Our first prompt gets 62% of fifty examples right. We have the model write five variants and measure them on the same fifty. The best stays: 68.",
+"Unser erster Prompt löst 62 % von fünfzig Beispielen. Das Modell schreibt fünf Varianten, wir messen sie an denselben fünfzig. Die beste bleibt: 68."
+],
+[
+"Kalan dal beş yeni dal veriyor, ötekiler kuruyor: 72, sonra 74. Hangi sözün işe yaradığını biz değil, ölçü söylüyor.",
+"The surviving branch grows five more, the others wither: 72, then 74. Which words help is decided by measurement, not by us.",
+"Der verbliebene Zweig treibt fünf neue, die anderen verdorren: 72, dann 74. Welche Worte helfen, sagt die Messung, nicht wir."
+],
+[
+"Son kuşak kazandırmadı, duruyoruz. Google’ın denemesinde de modelin bulduğu istem, aynı sınavda %71,8’i %80,2’ye çıkarmıştı.",
+"The last generation gained nothing, so we stop. In Google’s experiment too, a prompt found by the model raised the score on the same test from 71.8% to 80.2%.",
+"Die letzte Generation brachte nichts mehr, wir hören auf. Auch in Googles Versuch hob ein vom Modell gefundener Prompt das Ergebnis im selben Test von 71,8 % auf 80,2 %."
+],
+[
+"k. kuşağın en iyi puanı",
+"best score of generation k",
+"beste Punktzahl der Generation k"
+],
+[
+"j. yeni istemin elli örnekteki puanı",
+"score of new prompt j on fifty examples",
+"Punktzahl des neuen Prompts j an fünfzig Beispielen"
+],
+[
+"her kuşakta beş yavru",
+"five offspring per generation",
+"fünf Nachkommen je Generation"
+],
+[
+"en büyüğünü alır: puan geri gitmez",
+"takes the largest: the score never goes back",
+"nimmt das Größte: Die Punktzahl fällt nie zurück"
+],
+[
+"Model kendi istemini iyileştiriyor",
+"The model improves its own prompt",
+"Das Modell verbessert seinen eigenen Prompt"
+],
+[
+"Başarı ölçütü ve sınama",
+"Success criteria and testing",
+"Erfolgskriterien und Tests"
+],
+[
+"Puan, istemin m örnekte doğru bilme payıdır.",
+"The score is the share of m examples the prompt gets right.",
+"Die Punktzahl ist der Anteil der m Beispiele, die der Prompt richtig löst."
+],
+[
+"Yeni kuşak, eski en iyi ile yavruları arasından seçilir; puan düşmez.",
+"The new generation is chosen among the old best and its offspring; the score never falls.",
+"Die neue Generation wird aus dem alten Besten und seinen Nachkommen gewählt; die Punktzahl fällt nicht."
+],
+[
+"Elli örnekte 72 ile 74 arasındaki fark ölçü hatasının içindedir; karar için daha çok örnek gerekir.",
+"On fifty examples the gap between 72 and 74 lies within measurement error; a decision needs more examples.",
+"Bei fünfzig Beispielen liegt der Abstand von 72 zu 74 im Messfehler; für eine Entscheidung braucht es mehr Beispiele."
+],
+[
+"istem",
+"prompt",
+"Prompt"
+],
+[
+"o istemle verilen cevap",
+"the answer given with that prompt",
+"die Antwort mit diesem Prompt"
+],
+[
+"örnek sayısı: 50",
+"number of examples: 50",
+"Zahl der Beispiele: 50"
+],
+[
+"k. kuşakta yazılan beş istem",
+"the five prompts written in generation k",
+"die fünf Prompts der Generation k"
+],
+[
+"ikisini birleştirir",
+"joins the two",
+"vereint beide"
+],
+[
+"ölçtüğümüz puanın oynama payı",
+"wobble of the score we measured",
+"Schwankung der gemessenen Punktzahl"
+],
+[
+"İstem kendi kendini iyileştirebilir mi?",
+"Can a prompt improve itself?",
+"Kann ein Prompt sich selbst verbessern?"
+],
+[
+"Eksik aleti kendisi yapıyor",
+"It makes the missing tool itself",
+"Das fehlende Werkzeug baut er selbst"
+],
+[
+"Kendi aleti",
+"Its own tool",
+"Das eigene Werkzeug"
+],
+[
+"Tel örgü kurulur, üç örnekle sınanır, gözleri daralır. Sonra 240 taş tek seferde elenir.",
+"The mesh is built, tested with three samples, its holes tightened. Then 240 stones are sifted in one go.",
+"Das Gitter wird gebaut, mit drei Proben getestet, seine Maschen werden enger. Dann werden 240 Steine auf einmal gesiebt."
+],
+[
+"Süreler kurgudur. Aleti önce dosyaların kopyasında, silme yetkisi olmadan çalıştırın. 32 dosyanın altında alet yapmaya değmez.",
+"The times are invented. Run the tool first on copies of the files, without permission to delete. Below 32 files it is not worth making a tool.",
+"Die Zeiten sind erfunden. Lassen Sie das Werkzeug zuerst an Kopien laufen, ohne Recht zum Löschen. Unter 32 Dateien lohnt sich der Bau nicht."
+],
+[
+"Önce üç örnek, sonra bütün çuval.",
+"Three samples first, then the whole sack.",
+"Erst drei Proben, dann der ganze Sack."
+],
+[
+"Bir kilo ceviz elle kırılır. Bir çuval ceviz için önce kıracak alınır.",
+"A kilo of walnuts is cracked by hand. For a sack of them we first get a nutcracker.",
+"Ein Kilo Walnüsse knackt man von Hand. Für einen Sack besorgt man zuerst einen Nussknacker."
+],
+[
+"Ceviz kıracağı denenmiş gelir. Ajanın aleti yenidir; hatası varsa aynı hatayı 240 kez, hızla yapar.",
+"A nutcracker comes tested. The agent’s tool is new; if it has a flaw it makes the same mistake 240 times, fast.",
+"Ein Nussknacker ist erprobt. Das Werkzeug des Agenten ist neu; hat es einen Fehler, macht es ihn 240-mal, und zwar schnell."
+],
+[
+"240 dosyanın içinden gerekenler ayrılacak. Hepsini tek tek okutmak uzun ve pahalı. Ajan önce kendine bir elek yapıyor.",
+"The ones we need must be sorted out of 240 files. Having all of them read one by one is slow and costly. So the agent first makes itself a sieve.",
+"Aus 240 Dateien sollen die nötigen heraus. Alle einzeln lesen zu lassen ist langsam und teuer. Also baut sich der Agent zuerst ein Sieb."
+],
+[
+"Eleği hemen kullanmıyor: sonucunu bildiğimiz üç örnek döküyor. Biri yanlış geçiyor. Gözleri daraltıyor, yeniden deniyor: üçte üç.",
+"It does not use the sieve at once: it pours three samples whose result we know. One passes wrongly. It tightens the holes and tries again: three out of three.",
+"Er benutzt das Sieb nicht sofort: Er schüttet drei Proben hinein, deren Ergebnis wir kennen. Eine fällt zu Unrecht durch. Er macht die Maschen enger und versucht es erneut: drei von drei."
+],
+[
+"Şimdi 240’ı birden. Elle 240 dakika sürecek iş, aletin yapımıyla birlikte 42 dakika. Elek rafta kalıyor, gelecek ay hazır.",
+"Now all 240 at once. A job of 240 minutes by hand takes 42 minutes, making the tool included. The sieve stays on the shelf, ready for next month.",
+"Jetzt alle 240 auf einmal. Was von Hand 240 Minuten dauert, braucht samt Bau des Werkzeugs 42. Das Sieb bleibt im Regal, bereit für den nächsten Monat."
+],
+[
+"aleti yazıp sınama süresi: 30 dakika",
+"time to write and test the tool: 30 minutes",
+"Zeit für Bau und Test: 30 Minuten"
+],
+[
+"bir dosyanın elle süresi: 1 dakika",
+"time per file by hand: 1 minute",
+"Zeit je Datei von Hand: 1 Minute"
+],
+[
+"bir dosyanın aletle süresi: 0,05 dakika",
+"time per file with the tool: 0.05 minutes",
+"Zeit je Datei mit Werkzeug: 0,05 Minuten"
+],
+[
+"aletin kendini çıkardığı dosya sayısı",
+"number of files at which the tool pays off",
+"Zahl der Dateien, ab der sich das Werkzeug lohnt"
+],
+[
+"Modeller alet yapıcısı olarak",
+"Models as tool makers",
+"Modelle als Werkzeugmacher"
+],
+[
+"Ajanın kodla çalışması",
+"The agent working through code",
+"Der Agent arbeitet mit Code"
+],
+[
+"Elle ve aletle geçen süre, başabaş noktasında eşittir.",
+"At break-even, the time by hand equals the time with the tool.",
+"Am Kipppunkt dauern Handarbeit und Werkzeug gleich lang."
+],
+[
+"Başabaş noktasının çok üstünde kazanç büyüktür.",
+"Far above break-even the gain is large.",
+"Weit über dem Kipppunkt ist der Gewinn groß."
+],
+[
+"Alet yanlışsa hata da 240 kez yinelenir; sınama bu yüzden baştadır.",
+"If the tool is wrong, the error repeats 240 times too; that is why testing comes first.",
+"Ist das Werkzeug falsch, wiederholt sich auch der Fehler 240-mal; darum steht der Test am Anfang."
+],
+[
+"hepsi elle",
+"all by hand",
+"alles von Hand"
+],
+[
+"yapım artı aletle geçen süre",
+"making it plus the time with the tool",
+"Bau plus Zeit mit dem Werkzeug"
+],
+[
+"aletin işlediği dosya",
+"files the tool processes",
+"vom Werkzeug bearbeitete Dateien"
+],
+[
+"Gereken alet yoksa ajan ne yapar?",
+"What does the agent do without the right tool?",
+"Was tut der Agent, wenn das Werkzeug fehlt?"
+],
+[
+"On bin mesajın haritası",
+"A map of ten thousand messages",
+"Eine Karte aus zehntausend Nachrichten"
+],
+[
+"Belge haritası",
+"Document map",
+"Dokumentenkarte"
+],
+[
+"Her taş dört mesajdır. Anlamı yakın olanlar aynı adaya iner; adanın alanı mesaj sayısıdır.",
+"Each stone is four messages. Those close in meaning land on the same island; the island’s area is the number of messages.",
+"Jeder Stein steht für vier Nachrichten. Was im Sinn nah ist, landet auf derselben Insel; ihre Fläche ist die Zahl der Nachrichten."
+],
+[
+"Mesajlar ve sayılar kurgudur. Gerçek mesajdan önce adlar ve numaralar ayıklanır. Anthropic’in bu yolla çalışan aracı, konusu bilinen yapay bir kümede konuları %94 doğrulukla yeniden buldu.",
+"The messages and numbers are invented. Names and numbers are removed from real messages first. Anthropic’s tool that works this way recovered the topics of an artificial set with known topics at 94% accuracy.",
+"Nachrichten und Zahlen sind erfunden. Aus echten Nachrichten werden Namen und Nummern vorher entfernt. Anthropics Werkzeug, das so arbeitet, fand in einem künstlichen Bestand mit bekannten Themen diese zu 94 % wieder."
+],
+[
+"Büyük adaya değil, beklenmeyene bakın.",
+"Look not at the big island but at the unexpected one.",
+"Schauen Sie nicht auf die große Insel, sondern auf die unerwartete."
+],
+[
+"Taşınırken eşyayı tek tek saymayız; mutfak, kitap, giysi diye yığarız ve ortada kalan kutuya bakarız.",
+"When moving house we do not count things one by one; we pile up kitchen, books, clothes, and look at the box left in the middle.",
+"Beim Umzug zählen wir nicht jedes Ding; wir stapeln Küche, Bücher, Kleidung und sehen uns die Kiste an, die übrig bleibt."
+],
+[
+"Biz yığına ad koyarken içini biliriz. Adanın adını ise model koyar ve yanlış koyabilir; ada adı değil, içindeki mesaj kanıttır.",
+"We know what is in a pile when we name it. The island’s name comes from the model and may be wrong; the evidence is the messages inside, not the name.",
+"Wenn wir einen Stapel benennen, kennen wir den Inhalt. Den Namen der Insel vergibt das Modell, und er kann falsch sein; Beleg sind die Nachrichten darin, nicht der Name."
+],
+[
+"On bin müşteri mesajı. Kimse hepsini okuyamaz. Her taş dört mesaj; şimdilik hepsi havada, sırasız.",
+"Ten thousand customer messages. Nobody can read them all. Each stone is four messages; for now they hang in the air, unsorted.",
+"Zehntausend Kundennachrichten. Niemand kann alle lesen. Jeder Stein steht für vier; noch hängen sie ungeordnet in der Luft."
+],
+[
+"Anlamı yakın olanlar yan yana iniyor: adres, fatura, randevu… Bu konuları biz yazmadık, yakınlıktan kendileri çıktı.",
+"Those close in meaning land side by side: address, invoice, appointment… We did not write these topics, they emerged from closeness.",
+"Was im Sinn nah ist, landet nebeneinander: Adresse, Rechnung, Termin … Diese Themen haben nicht wir geschrieben, sie ergaben sich aus der Nähe."
+],
+[
+"Kenarda küçük bir ada kalıyor: 140 mesaj, hepsi aynı asansör. Kimsenin sormadığı sorunun cevabı. Adaya gidip mesajları okuyoruz.",
+"At the edge a small island remains: 140 messages, all about the same lift. The answer to a question nobody asked. We go to the island and read the messages.",
+"Am Rand bleibt eine kleine Insel: 140 Nachrichten, alle über denselben Aufzug. Die Antwort auf eine Frage, die niemand gestellt hat. Wir gehen hin und lesen die Nachrichten."
+],
+[
+"i. mesajın anlamını taşıyan sayı dizisi",
+"list of numbers carrying the meaning of message i",
+"Zahlenreihe mit der Bedeutung der Nachricht i"
+],
+[
+"iki dizinin iç çarpımı",
+"inner product of two lists",
+"Skalarprodukt zweier Reihen"
+],
+[
+"dizinin uzunluğu",
+"length of the list",
+"Länge der Reihe"
+],
+[
+"iki mesajın anlam uzaklığı: 0 ise yan yana",
+"distance in meaning between two messages: 0 means side by side",
+"Sinnabstand zweier Nachrichten: 0 heißt nebeneinander"
+],
+[
+"Clio: bir milyon konuşmanın haritası",
+"Clio: a map of a million conversations",
+"Clio: Karte aus einer Million Gesprächen"
+],
+[
+"BERTopic: belgeden konuya",
+"BERTopic: from documents to topics",
+"BERTopic: vom Dokument zum Thema"
+],
+[
+"Her mesaj, anlamını taşıyan bir sayı dizisine döner.",
+"Each message becomes a list of numbers carrying its meaning.",
+"Jede Nachricht wird zu einer Zahlenreihe, die ihre Bedeutung trägt."
+],
+[
+"Kümeleme, birbirine yakın dizileri aynı adada toplar.",
+"Clustering gathers lists close to each other on the same island.",
+"Das Gruppieren sammelt nahe Reihen auf derselben Insel."
+],
+[
+"Küçük pay, önemsiz demek değildir: ortalamaya bakan bu adayı hiç görmez.",
+"A small share does not mean unimportant: whoever looks at averages never sees this island.",
+"Ein kleiner Anteil heißt nicht unwichtig: Wer auf Durchschnitte schaut, sieht diese Insel nie."
+],
+[
+"i. mesaj",
+"message i",
+"Nachricht i"
+],
+[
+"metni sayıya çeviren model",
+"model that turns text into numbers",
+"Modell, das Text in Zahlen wandelt"
+],
+[
+"k. ada",
+"island k",
+"Insel k"
+],
+[
+"adanın ortası",
+"centre of the island",
+"Mitte der Insel"
+],
+[
+"ada sayısı",
+"number of islands",
+"Zahl der Inseln"
+],
+[
+"aynı asansörü anlatan mesaj",
+"messages about the same lift",
+"Nachrichten über denselben Aufzug"
+],
+[
+"On bin mesajda ne konuşulduğunu nasıl görürüz?",
+"How do we see what ten thousand messages discuss?",
+"Wie sehen wir, worum es in zehntausend Nachrichten geht?"
+],
+[
+"Kararı önce ikizinde deniyoruz",
+"We try the decision on its twin first",
+"Die Entscheidung zuerst am Zwilling erproben"
+],
+[
+"Dijital ikiz",
+"Digital twin",
+"Digitaler Zwilling"
+],
+[
+"İki masada aynı kişiler aynı anda gelir. Solda her gişenin kendi sırası, sağda hepsinin tek sırası vardır.",
+"The same people arrive at both tables at the same moment. On the left each counter has its own queue, on the right all share one.",
+"An beiden Tischen kommen dieselben Menschen zur selben Zeit an. Links hat jeder Schalter seine Schlange, rechts teilen sich alle eine."
+],
+[
+"Geliş ve iş süreleri kurgudur; ortalama, yüz bin kişilik benzetimden okunur ve kuyruk kuramıyla sınanır. Her gişenin her konuya bakabildiği kabul edildi. Bu doğru değilse kazanç küçülür.",
+"Arrival and service times are invented; the average is read from a simulation of a hundred thousand people and checked against queueing theory. We assume every counter can handle every topic. If that is not so, the gain shrinks.",
+"Ankunfts- und Bedienzeiten sind erfunden; der Mittelwert stammt aus einer Simulation mit hunderttausend Menschen und ist an der Warteschlangentheorie geprüft. Angenommen ist, dass jeder Schalter jedes Thema bearbeiten kann. Sonst schrumpft der Gewinn."
+],
+[
+"İkiz bugünü tutturmadıysa yarını da söyleyemez.",
+"A twin that does not match today cannot speak for tomorrow.",
+"Ein Zwilling, der das Heute nicht trifft, kann über morgen nichts sagen."
+],
+[
+"Mobilyayı almadan önce yerine gazete kâğıdı serip ölçüsünü görürüz.",
+"Before buying furniture we lay newspaper on the floor to see the size.",
+"Bevor wir Möbel kaufen, legen wir Zeitungspapier aus, um die Größe zu sehen."
+],
+[
+"Kâğıt yalnız yeri gösterir, rahatlığı göstermez. İkiz de bekleme süresini söyler, memnuniyeti söylemez.",
+"Paper shows the space, not the comfort. The twin tells the waiting time, not the satisfaction.",
+"Papier zeigt den Platz, nicht die Bequemlichkeit. Der Zwilling nennt die Wartezeit, nicht die Zufriedenheit."
+],
+[
+"Üç gişe var, her konunun sırası ayrı. Ortalama bekleme 32 dakika. Modele bu salonun küçük bir ikizini yazdırıyoruz ve önce bugünü tutturmasını istiyoruz.",
+"There are three counters, a separate queue for each topic. The average wait is 32 minutes. We have the model write a small twin of this hall and ask it to match today first.",
+"Es gibt drei Schalter, für jedes Thema eine eigene Schlange. Die mittlere Wartezeit beträgt 32 Minuten. Das Modell schreibt einen kleinen Zwilling dieser Halle und soll zuerst das Heute treffen."
+],
+[
+"Sonra tek şeyi değiştiriyoruz: herkes tek sırada, boşalan gişe sıradakini alıyor. Aynı kişiler, aynı işler. Bekleme 10 dakika.",
+"Then we change one thing: everyone in a single queue, and a free counter takes the next person. Same people, same errands. The wait is 10 minutes.",
+"Dann ändern wir eines: alle in einer Schlange, und der freie Schalter ruft den Nächsten. Dieselben Menschen, dieselben Anliegen. Die Wartezeit: 10 Minuten."
+],
+[
+"Yeni gişe açmadık, çizgiyi değiştirdik. Ama ikiz yalnız yazdığımız kuralı bilir; yorulanı, vazgeçip gideni bilmez. Önce bir hafta deniyoruz.",
+"We opened no new counter, we moved the line. But the twin knows only the rules we wrote; it does not know who tires or who gives up and leaves. First we try it for a week.",
+"Wir haben keinen Schalter eröffnet, nur die Linie verlegt. Aber der Zwilling kennt nur unsere Regeln; er weiß nicht, wer müde wird oder aufgibt und geht. Erst probieren wir es eine Woche."
+],
+[
+"ayrı",
+"separate",
+"getrennt"
+],
+[
+"tek",
+"single",
+"eine"
+],
+[
+"dakikada gelen kişi: 1,5 dakikada bir",
+"people arriving per minute: one every 1.5 minutes",
+"Ankünfte je Minute: alle 1,5 Minuten eine Person"
+],
+[
+"bir gişenin dakikada bitirdiği iş: 4 dakikada bir",
+"jobs one counter finishes per minute: one every 4 minutes",
+"von einem Schalter je Minute Erledigtes: alle 4 Minuten ein Anliegen"
+],
+[
+"gişe sayısı: 3",
+"number of counters: 3",
+"Zahl der Schalter: 3"
+],
+[
+"gişenin doluluğu: %89",
+"how busy a counter is: 89%",
+"Auslastung eines Schalters: 89 %"
+],
+[
+"gelen kişinin bekleme olasılığı",
+"probability that an arriving person waits",
+"Wahrscheinlichkeit, warten zu müssen"
+],
+[
+"ortalama bekleme",
+"average wait",
+"mittlere Wartezeit"
+],
+[
+"SimPy: kuyruk benzetimi",
+"SimPy: simulating queues",
+"SimPy: Warteschlangen simulieren"
+],
+[
+"kuram",
+"theory",
+"Theorie"
+],
+[
+"benzetim",
+"simulation",
+"Simulation"
+],
+[
+"Gişelerin doluluğu iki düzende de aynıdır.",
+"The counters are equally busy in both layouts.",
+"Die Auslastung der Schalter ist in beiden Anordnungen gleich."
+],
+[
+"Tek sırada bir gişe boşken başka sırada bekleyen kalmaz; kazanç buradan gelir.",
+"With a single queue nobody waits in another line while a counter is free; that is where the gain comes from.",
+"Bei einer Schlange wartet niemand anderswo, während ein Schalter frei ist; daher kommt der Gewinn."
+],
+[
+"ikiz",
+"twin",
+"Zwilling"
+],
+[
+"İkiz önce bugünü tutturmalıdır; tutturmayan ikizin yarın için sözü olmaz.",
+"The twin must match today first; one that does not has nothing to say about tomorrow.",
+"Der Zwilling muss zuerst das Heute treffen; sonst hat er über morgen nichts zu sagen."
+],
+[
+"dakikada gelen",
+"arrivals per minute",
+"Ankünfte je Minute"
+],
+[
+"bir gişenin dakikada bitirdiği",
+"jobs one counter finishes per minute",
+"von einem Schalter je Minute Erledigtes"
+],
+[
+"gişe",
+"counters",
+"Schalter"
+],
+[
+"gelen kişinin bekleme olasılığı (Erlang)",
+"probability that an arriving person waits (Erlang)",
+"Wahrscheinlichkeit, warten zu müssen (Erlang)"
+],
+[
+"kabul ettiğimiz sapma",
+"deviation we accept",
+"Abweichung, die wir zulassen"
+],
+[
+"Kararı uygulamadan önce deneyebilir miyiz?",
+"Can we try a decision before applying it?",
+"Können wir eine Entscheidung vorher erproben?"
+],
+[
+"Yayımlamadan önce yirmi dört okur",
+"Twenty-four readers before publishing",
+"Vierundzwanzig Leser vor der Veröffentlichung"
+],
+[
+"Yapay okurlar",
+"Artificial readers",
+"Künstliche Leser"
+],
+[
+"Amfide dört tipten yirmi dört okur oturur. Takılan ayağa kalkar; satır değişince çoğu oturur.",
+"Twenty-four readers of four types sit in the theatre. Whoever stumbles stands up; when the line changes most sit down.",
+"Im Halbrund sitzen vierundzwanzig Leser aus vier Typen. Wer stockt, steht auf; wird die Zeile geändert, setzen sich die meisten."
+],
+[
+"Takılma sayıları kurgudur. 2024’teki bir araştırmada, ikişer saatlik görüşmelerden kurulan 1.052 yapay kişi, sahiplerinin iki hafta sonraki kendi tutarlılığının %85’ine ulaştı. Görüşme yoksa model bazı grupların görüşünü belirgin biçimde yanlış yansıtır.",
+"The stumbling counts are invented. In a 2024 study 1,052 artificial persons, each built from a two-hour interview, reached 85% of the consistency their owners showed with themselves two weeks later. Without an interview, models clearly misrepresent the views of some groups.",
+"Die Zahlen sind erfunden. In einer Studie von 2024 erreichten 1.052 künstliche Personen, gebaut aus je zwei Stunden Interview, 85 % der Übereinstimmung, die ihre Vorbilder zwei Wochen später mit sich selbst zeigten. Ohne Interview gibt ein Modell die Ansichten mancher Gruppen deutlich falsch wieder."
+],
+[
+"Yapay okurla prova, gerçek okurla karar.",
+"Rehearse with artificial readers, decide with real ones.",
+"Proben mit künstlichen Lesern, entscheiden mit echten."
+],
+[
+"Nikâh konuşmasını önce aynaya, sonra bir arkadaşa okuruz.",
+"We read a wedding speech first to the mirror, then to a friend.",
+"Eine Hochzeitsrede lesen wir zuerst dem Spiegel vor, dann einem Freund."
+],
+[
+"Ayna da yapay okur da gerçekten anlamaz; yalnız bize kendi metnimizi yeniden duyurur.",
+"Neither the mirror nor the artificial reader truly understands; they only let us hear our own text again.",
+"Weder der Spiegel noch der künstliche Leser versteht wirklich; sie lassen uns nur den eigenen Text noch einmal hören."
+],
+[
+"Duyuruyu yayımlamadan önce modele yirmi dört ayrı okur gibi okutuyoruz: ilk kez başvuran, acele eden, Türkçesi yeni, işi bilen.",
+"Before publishing a notice we have the model read it as twenty-four different readers: a first-time applicant, someone in a hurry, someone new to the language, an expert.",
+"Vor der Veröffentlichung liest das Modell die Mitteilung wie vierundzwanzig verschiedene Leser: wer zum ersten Mal einen Antrag stellt, wer es eilig hat, wem die Sprache neu ist, wer sich auskennt."
+],
+[
+"On yedisi aynı satırda duruyor: “mücbir sebep hâlinde”. Yerine “elinizde olmayan bir nedenle” yazıyoruz; takılan üçe iniyor.",
+"Seventeen stop at the same line: “in case of force majeure”. We write “for a reason beyond your control” instead; the number who stumble falls to three.",
+"Siebzehn stocken an derselben Zeile: „im Falle höherer Gewalt“. Wir schreiben „aus einem Grund, den Sie nicht beeinflussen können“; nun stocken nur noch drei."
+],
+[
+"Sonra üç gerçek kişiye veriyoruz. Biri, yirmi dördün hiç görmediği satırda duruyor: telefon numarası eski. Yapay okur provadır, onay değildir.",
+"Then we give it to three real people. One stops at a line none of the twenty-four noticed: the phone number is out of date. An artificial reader is a rehearsal, not an approval.",
+"Dann geben wir sie drei echten Menschen. Eine Person stockt an einer Zeile, die keinem der vierundzwanzig auffiel: Die Telefonnummer ist veraltet. Künstliche Leser sind eine Probe, keine Freigabe."
+],
+[
+"o satırda takılan okur",
+"readers who stumble at that line",
+"Leser, die an dieser Zeile stocken"
+],
+[
+"okur sayısı: 24",
+"number of readers: 24",
+"Zahl der Leser: 24"
+],
+[
+"takılma payı",
+"share who stumble",
+"Anteil der Stockenden"
+],
+[
+"satır değiştikten sonra",
+"after the line is changed",
+"nach der Änderung der Zeile"
+],
+[
+"Bin kişinin yapay benzetimi",
+"An artificial simulation of a thousand people",
+"Künstliche Simulation von tausend Menschen"
+],
+[
+"Model kimin görüşünü yansıtıyor?",
+"Whose opinions does a model reflect?",
+"Wessen Meinung gibt ein Modell wieder?"
+],
+[
+"Satır değişince takılma payı düşer.",
+"Once the line changes, fewer readers stumble.",
+"Nach der Änderung stocken weniger Leser."
+],
+[
+"yapay",
+"artificial",
+"künstlich"
+],
+[
+"Yapay okurun payı gerçek okurun payı değildir; yalnız bakılacak yeri gösterir.",
+"The share among artificial readers is not the share among real ones; it only shows where to look.",
+"Der Anteil bei künstlichen Lesern ist nicht der bei echten; er zeigt nur, wo man hinschauen soll."
+],
+[
+"hafta",
+"weeks",
+"Wochen"
+],
+[
+"Uzun görüşmeyle kurulan yapay kişide bulunan oran; görüşme yoksa bu sayı geçerli değildir.",
+"The ratio found for artificial persons built from long interviews; without interviews it does not hold.",
+"Der Wert gilt für künstliche Personen aus langen Interviews; ohne Interviews gilt er nicht."
+],
+[
+"takılan okurun payı",
+"share of readers who stumble",
+"Anteil der stockenden Leser"
+],
+[
+"aynı kişinin iki hafta sonraki cevabı",
+"the same person’s answer two weeks later",
+"Antwort derselben Person zwei Wochen später"
+],
+[
+"Yazımızı okurdan önce kime okuturuz?",
+"Who reads our text before the reader does?",
+"Wer liest unseren Text vor dem Leser?"
+],
+[
+"Yürürken anlattık, plan hazır",
+"We talked while walking, the plan is ready",
+"Im Gehen erzählt, der Plan ist fertig"
+],
+[
+"Sesten plana",
+"From voice to plan",
+"Vom Ton zum Plan"
+],
+[
+"Ses dalgası boynuzun geniş ağzından girer, dar ucundan ayrı ayrı bloklar olarak çıkar.",
+"The sound wave enters the horn’s wide mouth and leaves the narrow end as separate blocks.",
+"Die Schallwelle tritt in die weite Öffnung des Trichters ein und verlässt das enge Ende als einzelne Blöcke."
+],
+[
+"Not kurgudur. Toplantıyı kaydetmek herkesin bilgisine ve iznine bağlıdır. Ses tanıma özel adda ve gürültüde yanılır. Claude Code’daki dikte Türkçe bilir ama sesi sağlayıcının sunucusuna gönderir.",
+"The note is invented. Recording a meeting requires everyone’s knowledge and consent. Speech recognition errs on proper names and in noise. Dictation in Claude Code supports Turkish but sends the audio to the provider’s server.",
+"Die Notiz ist erfunden. Wer eine Besprechung aufnimmt, braucht Wissen und Einwilligung aller. Spracherkennung irrt bei Eigennamen und Lärm. Das Diktat in Claude Code kann Türkisch, schickt den Ton aber an den Server des Anbieters."
+],
+[
+"Anlatmak bizden, listeyi okumak da bizden.",
+"Telling is our job, and so is reading the list.",
+"Erzählen ist unsere Sache, die Liste lesen auch."
+],
+[
+"İyi bir yardımcı, kapıda söylediklerimizi masasında listeye çevirir.",
+"A good assistant turns what we say at the door into a list at the desk.",
+"Eine gute Assistenz macht aus dem, was wir in der Tür sagen, am Schreibtisch eine Liste."
+],
+[
+"Yardımcı o toplantıdaydı, kimin ne demek istediğini bilir. Model yalnız sesi duyar; şakayı görev sanabilir.",
+"The assistant was in that meeting and knows who meant what. The model only hears the sound; it may take a joke for a task.",
+"Die Assistenz saß in der Besprechung und weiß, wer was meinte. Das Modell hört nur den Ton; es hält vielleicht einen Scherz für eine Aufgabe."
+],
+[
+"Toplantıdan çıktık, yürürken telefona altı dakika anlattık: yaklaşık 780 sözcük, yarım cümleler, geri dönüşler.",
+"We left the meeting and talked to the phone for six minutes while walking: about 780 words, half sentences, second thoughts.",
+"Nach der Besprechung haben wir dem Telefon im Gehen sechs Minuten lang erzählt: etwa 780 Wörter, halbe Sätze, Rückgriffe."
+],
+[
+"Ses önce yazıya, yazı da işe dönüyor: dört görev, iki tarih, bir yanıt taslağı. Her birinin yanında sözün geçtiği yer var.",
+"Sound becomes text first, then text becomes work: four tasks, two dates, one draft reply. Next to each is the place where it was said.",
+"Aus Ton wird erst Text, aus Text wird Arbeit: vier Aufgaben, zwei Termine, ein Antwortentwurf. Neben jedem steht, wo es gesagt wurde."
+],
+[
+"Bir parça açıkta: “cuma” hangi cuma? “Emin olmadığını sor” demiştik, tahmin etmedi. Takvime yazmadan önce listeyi biz okuyoruz.",
+"One piece is open: “Friday”, but which Friday? We had said “ask when unsure”, so it did not guess. Before anything goes into the calendar, we read the list.",
+"Ein Teil ist offen: „Freitag“, aber welcher? „Frag, wenn du unsicher bist“, hatten wir gesagt, also hat es nicht geraten. Bevor etwas in den Kalender kommt, lesen wir die Liste."
+],
+[
+"süre ve konuşma hızı: 6 dakika, dakikada 130 sözcük",
+"time and speaking rate: 6 minutes, 130 words per minute",
+"Dauer und Sprechtempo: 6 Minuten, 130 Wörter je Minute"
+],
+[
+"notun yaklaşık sözcük sayısı",
+"approximate word count of the note",
+"ungefähre Wortzahl der Notiz"
+],
+[
+"görev, tarih ve yazı taslağı",
+"tasks, dates and draft texts",
+"Aufgaben, Termine und Textentwürfe"
+],
+[
+"sorulması gereken belirsiz parça",
+"unclear pieces that must be asked about",
+"unklare Teile, nach denen gefragt werden muss"
+],
+[
+"Claude Code: sesle yazdırma",
+"Claude Code: voice dictation",
+"Claude Code: Diktieren"
+],
+[
+"Whisper: konuşmadan yazıya",
+"Whisper: from speech to text",
+"Whisper: von Sprache zu Text"
+],
+[
+"yazı",
+"text",
+"Text"
+],
+[
+"Önce ne söylendiği, sonra ne istendiği çıkarılır.",
+"First what was said is worked out, then what was wanted.",
+"Zuerst wird ermittelt, was gesagt wurde, dann, was gewollt war."
+],
+[
+"doğru plan",
+"correct plan",
+"Plan richtig"
+],
+[
+"doğru yazı",
+"correct text",
+"Text richtig"
+],
+[
+"Yanlış duyulan ad, planda da yanlış kalır; bu yüzden önce yazıya bakılır.",
+"A misheard name stays wrong in the plan; so the text is checked first.",
+"Ein falsch gehörter Name bleibt auch im Plan falsch; darum prüft man zuerst den Text."
+],
+[
+"sor",
+"ask",
+"fragen"
+],
+[
+"Emin olunmayan parça tahmin edilmez, sorulur.",
+"A piece that is not certain is asked about, not guessed.",
+"Was nicht sicher ist, wird gefragt, nicht geraten."
+],
+[
+"sorulması gereken",
+"must be asked",
+"zu erfragen"
+],
+[
+"olası anlam",
+"possible meaning",
+"mögliche Bedeutung"
+],
+[
+"emin sayılma sınırı",
+"threshold for being certain",
+"Grenze, ab der es als sicher gilt"
+],
+[
+"Konuştuklarımız kendiliğinden plana dönüşür mü?",
+"Can what we say turn into a plan?",
+"Wird aus Gesprochenem von selbst ein Plan?"
+],
+[
+"Cümleden elle tutulan parçaya",
+"From a sentence to a part you can hold",
+"Vom Satz zum Teil in der Hand"
+],
+[
+"Cümleden nesneye",
+"From sentence to object",
+"Vom Satz zum Gegenstand"
+],
+[
+"Uç, parçayı kat kat örer. Ayağa kalkan askının ağzına masa girer; masa kalınlaşınca yalnız ağız açılır.",
+"The nozzle builds the part layer by layer. The table slides into the mouth of the upright hook; when the table gets thicker only the mouth opens.",
+"Die Düse baut das Teil Schicht für Schicht. In das Maul des stehenden Hakens schiebt sich der Tisch; wird er dicker, öffnet sich nur das Maul."
+],
+[
+"Askı ve ölçüler kurgudur. Yük, ısı, elektrik, çocuk ve sağlık işin içindeyse uzman onayı gerekir. Claude’daki 3B parça şablonu deneme sürümündedir ve ücretli bireysel paketlerde açılır (01.01.2027).",
+"The hook and its measures are invented. Where load, heat, electricity, children or health are involved, an expert must approve. The 3D part template in Claude is a beta and comes with paid individual plans (01.01.2027).",
+"Haken und Maße sind erfunden. Wo Last, Hitze, Strom, Kinder oder Gesundheit im Spiel sind, muss eine Fachperson zustimmen. Die Vorlage für 3D-Teile in Claude ist eine Testversion und gehört zu bezahlten Einzelpaketen (01.01.2027)."
+],
+[
+"Resim istemiyoruz, ölçüsü değişen parça istiyoruz.",
+"We do not want a picture, we want a part whose measures can change.",
+"Wir wollen kein Bild, sondern ein Teil mit veränderbaren Maßen."
+],
+[
+"Marangoza “şu rafın altına sığsın” deriz, o da metresini çıkarır.",
+"We tell the carpenter “it should fit under that shelf”, and out comes the tape measure.",
+"Dem Tischler sagen wir „Es soll unter das Regal passen“, und er holt das Metermaß heraus."
+],
+[
+"Marangoz tahtanın nerede kırılacağını elinden bilir. Model çizdiği parçaya hiç dokunmadı.",
+"A carpenter knows by hand where wood will break. The model has never touched the part it drew.",
+"Ein Tischler spürt, wo das Holz brechen wird. Das Modell hat sein gezeichnetes Teil nie berührt."
+],
+[
+"Masanın kenarına çanta askısı lazım. Yazıyoruz: “24 milimetrelik masaya geçsin, ucunda kancası olsun.”",
+"We need a bag hook for the edge of the table. We write: “It should fit a 24 millimetre table top and have a hook at the end.”",
+"Wir brauchen einen Taschenhaken für die Tischkante. Wir schreiben: „Er soll auf eine 24 Millimeter dicke Platte passen und unten einen Haken haben.“"
+],
+[
+"Model resim değil, ölçüleri olan bir parça yazıyor. 3B yazıcı onu 0,2 milimetrelik 90 katta örüyor. Ağzı 24,4 milimetre: biraz pay.",
+"The model writes not a picture but a part with measures. A 3D printer builds it in 90 layers of 0.2 millimetres. The mouth is 24.4 millimetres: a little play.",
+"Das Modell schreibt kein Bild, sondern ein Teil mit Maßen. Der 3D-Drucker baut es in 90 Schichten zu 0,2 Millimetern. Das Maul misst 24,4 Millimeter: etwas Spiel."
+],
+[
+"Masa değişti: 30 milimetre. Tek sayıyı değiştiriyoruz, ağız açılıyor, kalanı aynı. Çantadan önce bir torba kumla deniyoruz.",
+"The table has changed: 30 millimetres. We change a single number, the mouth opens, the rest stays. Before the bag we try it with a sack of sand.",
+"Ein neuer Tisch: 30 Millimeter. Wir ändern eine einzige Zahl, das Maul öffnet sich, der Rest bleibt. Vor der Tasche testen wir mit einem Sack Sand."
+],
+[
+"parçanın yüksekliği: 18 mm",
+"height of the part: 18 mm",
+"Höhe des Teils: 18 mm"
+],
+[
+"bir katın kalınlığı: 0,2 mm",
+"thickness of one layer: 0.2 mm",
+"Dicke einer Schicht: 0,2 mm"
+],
+[
+"ağız: masanın kalınlığı artı 0,4 mm pay",
+"mouth: thickness of the table plus 0.4 mm play",
+"Maul: Dicke des Tisches plus 0,4 mm Spiel"
+],
+[
+"Text2CAD: yazıdan teknik çizime",
+"Text2CAD: from text to technical drawing",
+"Text2CAD: vom Text zur technischen Zeichnung"
+],
+[
+"Claude’da 3B parça şablonu",
+"3D part template in Claude",
+"Vorlage für 3D-Teile in Claude"
+],
+[
+"mm",
+"mm",
+"mm"
+],
+[
+"Model bir görüntü değil, ölçüleri değişebilen bir tarif yazar.",
+"The model writes not an image but a description whose measures can change.",
+"Das Modell schreibt kein Bild, sondern eine Beschreibung mit veränderbaren Maßen."
+],
+[
+"Tek ölçü değişince ona bağlı olanlar değişir, kalanı aynı kalır.",
+"When one measure changes, whatever depends on it changes; the rest stays the same.",
+"Ändert sich ein Maß, ändert sich, was davon abhängt; der Rest bleibt gleich."
+],
+[
+"kopma",
+"break",
+"Bruch"
+],
+[
+"Yük taşıyan parçada gerilme, malzemenin dayanımının altında ve payla tutulur; bunu uzman hesaplar.",
+"In a part under load, stress is kept below the strength of the material with a margin; an expert works this out.",
+"In einem belasteten Teil bleibt die Spannung mit Reserve unter der Festigkeit des Materials; das berechnet eine Fachperson."
+],
+[
+"parçanın tarifi",
+"description of the part",
+"Beschreibung des Teils"
+],
+[
+"masanın kalınlığı",
+"thickness of the table",
+"Dicke des Tisches"
+],
+[
+"yükseklik",
+"height",
+"Höhe"
+],
+[
+"ağzın açıklığı",
+"opening of the mouth",
+"Öffnung des Mauls"
+],
+[
+"parçadaki gerilme",
+"stress in the part",
+"Spannung im Teil"
+],
+[
+"yükün bükme etkisi",
+"bending effect of the load",
+"Biegewirkung der Last"
+],
+[
+"kesitin direnci",
+"resistance of the cross-section",
+"Widerstand des Querschnitts"
+],
+[
+"güvenlik payı",
+"safety factor",
+"Sicherheitsfaktor"
+],
+[
+"Yazdığımız cümle elle tutulur mu?",
+"Can we hold a sentence we wrote?",
+"Kann man einen geschriebenen Satz anfassen?"
+],
+[
+"56 yıl sonra eksilen bir çarpma",
+"One multiplication less after 56 years",
+"Eine Multiplikation weniger nach 56 Jahren"
+],
+[
+"Algoritma keşfi",
+"Discovering an algorithm",
+"Entdeckung eines Algorithmus"
+],
+[
+"Her küp bir çarpmadır. 64 küpün on beşi düşer, kalan 49’dan bir tanesi daha yerinden çıkar.",
+"Each cube is one multiplication. Fifteen of 64 cubes fall; of the remaining 49 one more leaves its place.",
+"Jeder Würfel ist eine Multiplikation. Von 64 Würfeln fallen fünfzehn; von den übrigen 49 verlässt noch einer seinen Platz."
+],
+[
+"48, karmaşık sayılı 4 × 4 tablolar içindir; her sayı türünde geçerli diye okunmamalıdır. Tek çarpmanın eksilmesi günlük bilgisayarı duyulur biçimde hızlandırmaz. Bu yol, yalnız sonucu kendiliğinden sınanabilen sorularda işler.",
+"48 holds for 4 × 4 tables of complex numbers; do not read it as valid for every kind of number. One multiplication less does not noticeably speed up an everyday computer. This route works only for questions whose result can be tested automatically.",
+"48 gilt für 4 × 4-Tabellen mit komplexen Zahlen und nicht ohne Weiteres für jede Zahlenart. Eine Multiplikation weniger macht einen Alltagsrechner nicht spürbar schneller. Der Weg taugt nur für Fragen, deren Ergebnis sich automatisch prüfen lässt."
+],
+[
+"Model öneriyor, hesap karar veriyor.",
+"The model proposes, the calculation decides.",
+"Das Modell schlägt vor, die Rechnung entscheidet."
+],
+[
+"Her gün yürüdüğümüz yolda, yıllar sonra bir kestirme buluruz.",
+"On a road we walk every day, we find a shortcut years later.",
+"Auf einem täglichen Weg finden wir nach Jahren eine Abkürzung."
+],
+[
+"Kestirmeyi yürüyüp görürüz. Bu kestirmenin doğruluğu ise yürüyerek değil, her terimi hesaplayarak gösterilir.",
+"We test a shortcut by walking it. This one is shown to be right not by walking but by calculating every term.",
+"Eine Abkürzung prüfen wir, indem wir sie gehen. Diese hier bestätigt man nicht durch Gehen, sondern indem man jeden Term ausrechnet."
+],
+[
+"Dörde dört iki sayı tablosunu çarpmak, okulda öğrenilen yolla 64 çarpma ister. Her küp bir çarpma.",
+"Multiplying two four-by-four tables of numbers takes 64 multiplications the school way. Each cube is one multiplication.",
+"Zwei Zahlentabellen mit vier mal vier Feldern zu multiplizieren kostet auf dem Schulweg 64 Multiplikationen. Jeder Würfel ist eine davon."
+],
+[
+"1969’da Strassen kısa bir yol buldu: 49 çarpma. On beş küp düştü. Sonra bu sayı 56 yıl yerinden kıpırdamadı.",
+"In 1969 Strassen found a shorter way: 49 multiplications. Fifteen cubes fell. Then the number did not move for 56 years.",
+"1969 fand Strassen einen kürzeren Weg: 49 Multiplikationen. Fünfzehn Würfel fielen. Dann rührte sich die Zahl 56 Jahre lang nicht."
+],
+[
+"2025’te AlphaEvolve 48’lik bir yol buldu. Model program öneriyor, bilgisayar sınıyor, iyi olan çoğalıyor. Sonucu isteyen yeniden hesaplayabilir.",
+"In 2025 AlphaEvolve found a way with 48. The model proposes programs, the computer tests them, the good ones multiply. Anyone can recalculate the result.",
+"2025 fand AlphaEvolve einen Weg mit 48. Das Modell schlägt Programme vor, der Computer prüft, die guten vermehren sich. Wer will, kann das Ergebnis nachrechnen."
+],
+[
+"4 × 4 için gereken çarpma: 64, 49, 48",
+"multiplications needed for 4 × 4: 64, 49, 48",
+"nötige Multiplikationen für 4 × 4: 64, 49, 48"
+],
+[
+"büyüme üssü: 3; 2,81; 2,79",
+"growth exponent: 3; 2.81; 2.79",
+"Wachstumsexponent: 3; 2,81; 2,79"
+],
+[
+"büyük tablonun kenarı",
+"side of the large table",
+"Seite der großen Tabelle"
+],
+[
+"ile orantılı: yöntem iç içe uygulanınca",
+"proportional to: when the method is nested",
+"proportional zu: bei verschachtelter Anwendung"
+],
+[
+"AlphaEvolve makalesi",
+"The AlphaEvolve paper",
+"Der Aufsatz zu AlphaEvolve"
+],
+[
+"Sonuçlar ve doğrulama kodu",
+"Results and verification code",
+"Ergebnisse und Prüfcode"
+],
+[
+"4 × 4 yöntemi iç içe uygulanınca küçük fark büyük tabloda büyür.",
+"When the 4 × 4 method is nested, a small difference grows in a large table.",
+"Verschachtelt man das 4 × 4-Verfahren, wächst der kleine Unterschied in der großen Tabelle."
+],
+[
+"Okul yolu, iç içe iki kez Strassen ve 2025’te bulunan yöntem.",
+"The school way, Strassen nested twice, and the method found in 2025.",
+"Der Schulweg, zweimal verschachtelter Strassen und das 2025 gefundene Verfahren."
+],
+[
+"Bulunan yöntem bu eşitliği sağlar; iki yanı hesaplayan herkes doğrulayabilir.",
+"The method found satisfies this equation; anyone who calculates both sides can verify it.",
+"Das gefundene Verfahren erfüllt diese Gleichung; wer beide Seiten ausrechnet, kann es bestätigen."
+],
+[
+"N × N tablo için çarpma",
+"multiplications for an N × N table",
+"Multiplikationen für eine N × N-Tabelle"
+],
+[
+"4 × 4 için çarpma",
+"multiplications for 4 × 4",
+"Multiplikationen für 4 × 4"
+],
+[
+"2 × 2 için yedi çarpma, iki kat iç içe",
+"seven multiplications for 2 × 2, nested two levels deep",
+"sieben Multiplikationen für 2 × 2, zweifach verschachtelt"
+],
+[
+"yöntemin k. çarpmasını tanımlayan sayılar",
+"numbers defining multiplication k of the method",
+"Zahlen, die Multiplikation k des Verfahrens festlegen"
+],
+[
+"4 × 4 çarpımın tanımı",
+"definition of the 4 × 4 product",
+"Definition des 4 × 4-Produkts"
+],
+[
+"Yapay zekâ yeni bir şey bulabilir mi?",
+"Can artificial intelligence find something new?",
+"Kann künstliche Intelligenz etwas Neues finden?"
+],
+[
+"Kanıtı adım adım denetleyen makine",
+"The machine that checks a proof step by step",
+"Die Maschine, die einen Beweis Schritt für Schritt prüft"
+],
+[
+"Makine kanıtı",
+"Machine proof",
+"Maschineller Beweis"
+],
+[
+"Kırk bir taşın sonuncusu devrilir. Ardından tek sayılı köşeler kareyi büyütür; gönye eksik taşta durur.",
+"The last of forty-one stones falls. Then corners of odd numbers grow the square; the set square stops at a missing stone.",
+"Der letzte von einundvierzig Steinen fällt. Dann lassen ungerade Winkel das Quadrat wachsen; das Winkelmaß hält bei einem fehlenden Stein an."
+],
+[
+"Denetlenen şey kanıttır, sorunun doğru yazıldığı değil. Yol hâlâ dar: 2025’te DeepSeek-Prover-V2, üniversite düzeyindeki 658 yarışma sorusunun 47’sini kanıtlayabildi.",
+"What is checked is the proof, not whether the question was written correctly. The path is still narrow: in 2025 DeepSeek-Prover-V2 could prove 47 of 658 university-level competition problems.",
+"Geprüft wird der Beweis, nicht ob die Frage richtig aufgeschrieben ist. Der Weg ist noch schmal: 2025 konnte DeepSeek-Prover-V2 47 von 658 Wettbewerbsaufgaben auf Universitätsniveau beweisen."
+],
+[
+"Kırk örnek umut verir, kanıt söz verir.",
+"Forty examples give hope, a proof gives its word.",
+"Vierzig Beispiele machen Hoffnung, ein Beweis hält Wort."
+],
+[
+"Zincirin kilosunu değil, her halkasını yoklarız.",
+"We test a chain not by its weight but link by link.",
+"Eine Kette prüfen wir nicht nach Gewicht, sondern Glied für Glied."
+],
+[
+"Halka elde kopar. Denetleyici ise yalnız yazılan önermeye bakar; önerme soruyu yanlış anlatıyorsa kanıt doğru, cevap yanlış olur.",
+"A link breaks in the hand. The checker looks only at the statement as written; if it misstates the question, the proof is right and the answer wrong.",
+"Ein Glied bricht in der Hand. Der Prüfer sieht nur die aufgeschriebene Aussage; gibt sie die Frage falsch wieder, ist der Beweis richtig und die Antwort falsch."
+],
+[
+"n² + n + 41 kalıbı kırk sayı boyunca hep asal veriyor. Sonraki bozuyor: 1.681, yani 41 kere 41. Çok örnek, kanıt değildir.",
+"The pattern n² + n + 41 gives primes for forty numbers in a row. The next one breaks it: 1,681, which is 41 times 41. Many examples are not a proof.",
+"Das Muster n² + n + 41 liefert vierzig Zahlen lang nur Primzahlen. Die nächste bricht es: 1.681, also 41 mal 41. Viele Beispiele sind kein Beweis."
+],
+[
+"Kanıt başka işler. 1, 3, 5… her köşe bir sonraki tek sayı ve her seferinde tam kare çıkıyor. Sekizde değil yalnız, her zaman.",
+"A proof works differently. 1, 3, 5… each corner is the next odd number, and every time a perfect square appears. Not only at eight, but always.",
+"Ein Beweis geht anders. 1, 3, 5 … jeder Winkel ist die nächste ungerade Zahl, und jedes Mal entsteht ein volles Quadrat. Nicht nur bei acht, sondern immer."
+],
+[
+"Model kanıtı Lean gibi bir dilde yazıyor, küçük bir denetleyici her adımı sınıyor. Bir taş eksikse geçmiyor. Modele değil, denetime güveniyoruz.",
+"The model writes the proof in a language such as Lean, and a small checker tests every step. If one stone is missing it does not pass. We trust the check, not the model.",
+"Das Modell schreibt den Beweis in einer Sprache wie Lean, ein kleiner Prüfer testet jeden Schritt. Fehlt ein Stein, geht er nicht durch. Wir vertrauen der Prüfung, nicht dem Modell."
+],
+[
+"köşenin sırası",
+"number of the corner",
+"Nummer des Winkels"
+],
+[
+"k. köşedeki taş: 1, 3, 5, 7…",
+"stones in corner k: 1, 3, 5, 7…",
+"Steine im Winkel k: 1, 3, 5, 7 …"
+],
+[
+"karenin kenarı",
+"side of the square",
+"Seite des Quadrats"
+],
+[
+"karedeki bütün taşlar",
+"all the stones in the square",
+"alle Steine im Quadrat"
+],
+[
+"DeepSeek-Prover-V2",
+"DeepSeek-Prover-V2",
+"DeepSeek-Prover-V2"
+],
+[
+"Lean 4 kanıt denetleyicisi",
+"The Lean 4 proof checker",
+"Der Beweisprüfer Lean 4"
+],
+[
+"İlk kırk sayıda tutan kalıp, kırk birincide bozulur.",
+"A pattern that holds for the first forty numbers breaks at the forty-first.",
+"Ein Muster, das für die ersten vierzig Zahlen hält, bricht bei der einundvierzigsten."
+],
+[
+"k kenarlı kareye bir köşe eklenince kenar bir büyür: bu tek adım bütün sayılara yeter.",
+"Adding a corner to a square of side k makes the side one longer: this single step is enough for all numbers.",
+"Ein Winkel an einem Quadrat der Seite k macht die Seite um eins länger: Dieser eine Schritt genügt für alle Zahlen."
+],
+[
+"önerme",
+"statement",
+"Aussage"
+],
+[
+"geçti",
+"pass",
+"bestanden"
+],
+[
+"kaldı",
+"fail",
+"nicht bestanden"
+],
+[
+"Denetleyici küçüktür ve tahmin yapmaz; kanıtı kimin yazdığına bakmaz.",
+"The checker is small and does not guess; it does not care who wrote the proof.",
+"Der Prüfer ist klein und rät nicht; wer den Beweis schrieb, ist ihm gleich."
+],
+[
+"denenen sayı; sıfırdan başlar",
+"the number tried; starts at zero",
+"die geprüfte Zahl; beginnt bei null"
+],
+[
+"eklenen köşedeki taş",
+"stones in the added corner",
+"Steine im hinzugefügten Winkel"
+],
+[
+"karara götürür",
+"leads to the verdict",
+"führt zum Urteil"
+],
+[
+"Cevabın doğruluğu kesin olarak gösterilebilir mi?",
+"Can an answer be shown to be certainly right?",
+"Lässt sich eine Antwort mit Sicherheit als richtig zeigen?"
+],
+[
+"Bu ders böyle yapıldı",
+"How this course was made",
+"So ist dieser Kurs entstanden"
+],
+[
+"Bu dersin yapılışı",
+"The making of this course",
+"Die Entstehung des Kurses"
+],
+[
+"Her basamak bir sahnedir ve 5.338 taş iki yüz basamağa dağılır. Kule, sürümlerin sırasıyla büyür.",
+"Each step is a scene, and 5,338 stones are spread over two hundred steps. The tower grows in the order of the versions.",
+"Jede Stufe ist eine Szene, 5.338 Steine verteilen sich auf zweihundert Stufen. Der Turm wächst in der Reihenfolge der Versionen."
+],
+[
+"Sayılar deponun geçmişinden okundu (27.12.2026 – 01.01.2027). Ses ve müzik kulakla değil, ölçümle denetlendi.",
+"The numbers were read from the repository’s history (27.12.2026 – 01.01.2027). Voice and music were checked by measurement, not by ear.",
+"Die Zahlen stammen aus der Versionsgeschichte (27.12.2026 – 01.01.2027). Stimme und Musik wurden gemessen, nicht mit dem Ohr geprüft."
+],
+[
+"Ustalık, aleti değil işi yönetmektir.",
+"Mastery is managing the work, not the tool.",
+"Meisterschaft heißt, die Arbeit zu führen, nicht das Werkzeug."
+],
+[
+"Açık mutfaklı lokantada yemeğin nasıl piştiğini masadan görürüz.",
+"In a restaurant with an open kitchen we see from the table how the food is made.",
+"Im Lokal mit offener Küche sehen wir vom Tisch aus, wie gekocht wird."
+],
+[
+"Mutfağı görmek yemeği lezzetli yapmaz. Yapılışını bilmek de içeriğin doğruluğunu garanti etmez; kaynakları ayrıca açıp bakmak gerekir.",
+"Seeing the kitchen does not make the food tasty. Knowing how it was made does not guarantee the content is right; the sources must still be opened and read.",
+"Der Blick in die Küche macht das Essen nicht besser. Auch die Kenntnis der Entstehung garantiert keinen richtigen Inhalt; die Quellen muss man eigens öffnen und lesen."
+],
+[
+"Son örnek, içinde oturduğumuz ders. İki yüz basamak, iki yüz sahne. Hepsinin taşı baştaki sayı kadar: 5.338.",
+"The last example is the course we are sitting in. Two hundred steps, two hundred scenes. All of them together have as many stones as the number at the start: 5,338.",
+"Das letzte Beispiel ist der Kurs, in dem wir sitzen. Zweihundert Stufen, zweihundert Szenen. Zusammen haben sie so viele Steine wie die Zahl vom Anfang: 5.338."
+],
+[
+"Altı günde yedi sahneden iki yüze çıktı. Ne istendiğini insan söyledi, kodu ajan yazdı. Beğenilmeyen geri çevrildi, yeniden yapıldı.",
+"In six days it grew from seven scenes to two hundred. A human said what was wanted, an agent wrote the code. What was not liked went back and was made again.",
+"In sechs Tagen wuchs er von sieben auf zweihundert Szenen. Was gewünscht war, sagte ein Mensch, den Code schrieb ein Agent. Was nicht gefiel, ging zurück und wurde neu gemacht."
+],
+[
+"Müzik formülden hesaplandı, anlatıcının sesi yapay, sayılar her sürümde sınandı. Yine de yanlış kalmış olabilir: görürseniz bize yazın.",
+"The music was computed from a formula, the narrator’s voice is artificial, the numbers were tested in every version. Mistakes may still remain: if you see one, write to us.",
+"Die Musik ist aus einer Formel berechnet, die Erzählstimme künstlich, die Zahlen wurden in jeder Version getestet. Fehler können trotzdem geblieben sein: Wenn Sie einen sehen, schreiben Sie uns."
+],
+[
+"modelin ve kulenin taşı: 5.338",
+"stones of the model and of the tower: 5,338",
+"Steine des Modells und des Turms: 5.338"
+],
+[
+"ilk ve son sahne sayısı: 7 ve 200",
+"first and last number of scenes: 7 and 200",
+"erste und letzte Szenenzahl: 7 und 200"
+],
+[
+"basamak başına taş",
+"stones per step",
+"Steine je Stufe"
+],
+[
+"gün sayısı ve günde eklenen sahne",
+"number of days, and scenes added per day",
+"Zahl der Tage und Szenen je Tag"
+],
+[
+"Dersin kaynak kodu",
+"Source code of the course",
+"Quellcode des Kurses"
+],
+[
+"sahne/gün",
+"scenes/day",
+"Szenen/Tag"
+],
+[
+"Taşlar iki yüz basamağa eşit bölünmez: 138 basamak 27, 62 basamak 26 taş alır.",
+"The stones do not divide evenly into two hundred steps: 138 steps get 27, 62 steps get 26.",
+"Die Steine gehen nicht glatt auf: 138 Stufen erhalten 27, 62 Stufen 26 Steine."
+],
+[
+"Sahne sayısının git geçmişindeki basamakları.",
+"The steps of the scene count in the git history.",
+"Die Stufen der Szenenzahl in der Git-Geschichte."
+],
+[
+"Sınama sayıları, bağlantıları ve ekrana sığmayı görür; anlatımın doğruluğunu okuyan görür.",
+"Tests see numbers, links and whether things fit the screen; only a reader sees whether the account is right.",
+"Tests sehen Zahlen, Links und ob alles auf den Bildschirm passt; ob die Darstellung stimmt, sieht nur, wer sie liest."
+],
+[
+"basamaktaki taş sayısı",
+"number of stones in a step",
+"Zahl der Steine in einer Stufe"
+],
+[
+"bir sonraki sürüm",
+"the next version",
+"die nächste Version"
+],
+[
+"Peki bu ders nasıl yapıldı?",
+"And how was this course made?",
+"Und wie ist dieser Kurs entstanden?"
+],
+[
+"İleri kullanım",
+"Advanced use",
+"Für Fortgeschrittene"
+],
+[
+"Bu işin ustaları ne yapıyor?",
+"What do the masters of this craft do?",
+"Was machen die Könner anders?"
+],
+[
+"On dokuz kullanım göreceğiz; çoğunu yarın kendimiz deneyebiliriz.",
+"We will see nineteen uses; most of them we can try ourselves tomorrow.",
+"Wir sehen neunzehn Anwendungen; die meisten können wir morgen selbst ausprobieren."
+],
+[
+"Bu bölümde tek bir amaç, çevresindeki bütün denemeleri kendine doğru yönlendirecek.",
+"In this section a single aim will steer all the attempts around it towards itself.",
+"In diesem Abschnitt lenkt ein einziges Ziel alle Versuche um sich herum auf sich zu."
+],
+[
+"Yeni gişe açmadan, yalnız tek sıraya geçilirse bekleme 32 dakikadan kaça iner?",
+"Without opening a counter, just by moving to a single queue, how low does the 32 minute wait go?",
+"Ohne neuen Schalter, nur mit einer einzigen Schlange: Auf wie viel sinken die 32 Minuten Wartezeit?"
+],
+[
+"“Kaç kutu fayans alacağımı söylesin.”",
+"“Tell me how many boxes of tiles to buy.”",
+"„Sag mir, wie viele Kartons Fliesen ich brauche.“"
+],
+[
+"ama eğri",
+"but crooked",
+"aber schief"
+],
+[
+"plan su tutuyor",
+"the plan holds water",
+"der Plan hält dicht"
+],
+[
+"parça bozuldu",
+"piece broken",
+"Teil beschädigt"
+],
+[
+"son kayda dönüldü",
+"back to the last record",
+"zurück zum letzten Protokoll"
+],
+[
+"kusuru görme payı üçte bir",
+"one chance in three of seeing a flaw",
+"Fehler nur in einem von drei Fällen sichtbar"
+],
+[
+"otobüsteyiz",
+"we are on the bus",
+"wir sitzen im Bus"
+],
+[
+"telefonla",
+"by phone",
+"per Telefon"
+],
+[
+"masaya dönünce",
+"back at the desk",
+"zurück am Schreibtisch"
+],
+[
+"en dipte",
+"at the very bottom",
+"ganz unten"
+],
+[
+"gerekince çağrılır",
+"called when needed",
+"bei Bedarf gerufen"
+],
+[
+"ilk istem",
+"first prompt",
+"erster Prompt"
+],
+[
+"kazanç bitti",
+"no more gain",
+"kein Gewinn mehr"
+],
+[
+"burada duruyoruz",
+"we stop here",
+"hier hören wir auf"
+],
+[
+"biri yanlış geçti",
+"one passed wrongly",
+"eine fiel zu Unrecht durch"
+],
+[
+"sırasız",
+"unsorted",
+"ungeordnet"
+],
+[
+"her konuya ayrı sıra",
+"a separate queue per topic",
+"je Thema eine Schlange"
+],
+[
+"tek sıra",
+"single queue",
+"eine Schlange"
+],
+[
+"dört tip",
+"four types",
+"vier Typen"
+],
+[
+"aynı satırda",
+"at the same line",
+"an derselben Zeile"
+],
+[
+"satır değişince",
+"after the line changed",
+"nach der Änderung"
+],
+[
+"3 gerçek kişi",
+"3 real people",
+"3 echte Menschen"
+],
+[
+"telefon eski",
+"phone number outdated",
+"Telefonnummer veraltet"
+],
+[
+"hangi cuma?",
+"which Friday?",
+"welcher Freitag?"
+],
+[
+"tek sayı değişti",
+"one number changed",
+"eine Zahl geändert"
+],
+[
+"bir taş eksik: geçmez",
+"one stone missing: no pass",
+"ein Stein fehlt: kein Durchgang"
+],
+[
+"her adım sınandı",
+"every step checked",
+"jeder Schritt geprüft"
+],
+[
+"6 kutu",
+"6 boxes",
+"6 Kartons"
+],
+[
+"53 karo",
+"53 tiles",
+"53 Fliesen"
+],
+[
+"8 kutu",
+"8 boxes",
+"8 Kartons"
+],
+[
+"71 karo",
+"71 tiles",
+"71 Fliesen"
+],
+[
+"30 gün dolu",
+"30 days filled",
+"30 Tage belegt"
+],
+[
+"her gün iki kişi",
+"two people a day",
+"täglich zwei Personen"
+],
+[
+"60 nöbet",
+"60 shifts",
+"60 Dienste"
+],
+[
+"3 kusur",
+"3 flaws",
+"3 Fehler"
+],
+[
+"1. bakış",
+"look 1",
+"1. Blick"
+],
+[
+"1 kusur",
+"1 flaw",
+"1 Fehler"
+],
+[
+"2. bakış",
+"look 2",
+"2. Blick"
+],
+[
+"0 kusur",
+"0 flaws",
+"0 Fehler"
+],
+[
+"3. bakış",
+"look 3",
+"3. Blick"
+],
+[
+"salon o gün dolu",
+"hall taken that day",
+"Saal an dem Tag belegt"
+],
+[
+"yedek konuşmacı yok",
+"no stand-in speaker",
+"kein Ersatzredner"
+],
+[
+"6 itiraz",
+"6 objections",
+"6 Einwände"
+],
+[
+"2 tanesi gerçek",
+"2 of them real",
+"2 davon echt"
+],
+[
+"ilk gelen 6,7",
+"first one 6.7",
+"der erste 6,7"
+],
+[
+"planlayan",
+"planner",
+"plant"
+],
+[
+"yapan",
+"doer",
+"führt aus"
+],
+[
+"sınayan",
+"tester",
+"prüft"
+],
+[
+"12 görev",
+"12 tasks",
+"12 Aufgaben"
+],
+[
+"14 yapım",
+"14 runs",
+"14 Durchgänge"
+],
+[
+"2 görev geri döndü",
+"2 tasks came back",
+"2 Aufgaben kamen zurück"
+],
+[
+"3 parçaya bakıldı",
+"3 pieces checked",
+"3 Teile geprüft"
+],
+[
+"166 dk",
+"166 min",
+"166 Min."
+],
+[
+"340 dk",
+"340 min",
+"340 Min."
+],
+[
+"40 belge",
+"40 documents",
+"40 Dokumente"
+],
+[
+"8 belge",
+"8 documents",
+"8 Dokumente"
+],
+[
+"64 ilişki",
+"64 relations",
+"64 Beziehungen"
+],
+[
+"32 belge rafta",
+"32 on the shelf",
+"32 im Regal"
+],
+[
+"240 dosya",
+"240 files",
+"240 Dateien"
+],
+[
+"42 dk",
+"42 min",
+"42 Min."
+],
+[
+"elle 240 dk",
+"240 min by hand",
+"von Hand 240 Min."
+],
+[
+"10.000 mesaj",
+"10,000 messages",
+"10.000 Nachrichten"
+],
+[
+"adres",
+"address",
+"Adresse"
+],
+[
+"fatura",
+"invoice",
+"Rechnung"
+],
+[
+"randevu",
+"appointment",
+"Termin"
+],
+[
+"şikâyet",
+"complaint",
+"Beschwerde"
+],
+[
+"teşekkür",
+"thanks",
+"Dank"
+],
+[
+"aynı asansör",
+"the same lift",
+"derselbe Aufzug"
+],
+[
+"32 dk",
+"32 min",
+"32 Min."
+],
+[
+"24 okur",
+"24 readers",
+"24 Leser"
+],
+[
+"17 kişi takıldı",
+"17 readers stumbled",
+"17 Leser stocken"
+],
+[
+"3 kişi",
+"3 readers",
+"3 Leser"
+],
+[
+"6 dakika",
+"6 minutes",
+"6 Minuten"
+],
+[
+"yaklaşık 780 sözcük",
+"about 780 words",
+"etwa 780 Wörter"
+],
+[
+"görev",
+"tasks",
+"Aufgaben"
+],
+[
+"taslak",
+"draft",
+"Entwurf"
+],
+[
+"24 mm",
+"24 mm",
+"24 mm"
+],
+[
+"90 kat",
+"90 layers",
+"90 Schichten"
+],
+[
+"her biri 0,2 mm",
+"0.2 mm each",
+"je 0,2 mm"
+],
+[
+"30 mm",
+"30 mm",
+"30 mm"
+],
+[
+"64 çarpma",
+"64 multiplications",
+"64 Multiplikationen"
+],
+[
+"okul yolu",
+"the school way",
+"der Schulweg"
+],
+[
+"49 çarpma",
+"49 multiplications",
+"49 Multiplikationen"
+],
+[
+"1969 · Strassen",
+"1969 · Strassen",
+"1969 · Strassen"
+],
+[
+"48 çarpma",
+"48 multiplications",
+"48 Multiplikationen"
+],
+[
+"2025 · AlphaEvolve",
+"2025 · AlphaEvolve",
+"2025 · AlphaEvolve"
+],
+[
+"40 örnek tuttu",
+"40 examples held",
+"40 Beispiele stimmen"
+],
+[
+"200 basamak",
+"200 steps",
+"200 Stufen"
+],
+[
+"5.338 taş",
+"5,338 stones",
+"5.338 Steine"
+],
+[
+"7 sahne",
+"7 scenes",
+"7 Szenen"
+],
+[
+"62 sahne",
+"62 scenes",
+"62 Szenen"
+],
+[
+"100 sahne",
+"100 scenes",
+"100 Szenen"
+],
+[
+"125 sahne",
+"125 scenes",
+"125 Szenen"
+],
+[
+"150 sahne",
+"150 scenes",
+"150 Szenen"
+],
+[
+"164 sahne",
+"164 scenes",
+"164 Szenen"
+],
+[
+"181 sahne",
+"181 scenes",
+"181 Szenen"
+],
+[
+"200 sahne",
+"200 scenes",
+"200 Szenen"
 ]
 ]

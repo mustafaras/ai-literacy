@@ -1882,17 +1882,226 @@
 - Çıkarım: Bugün buradan bir alışkanlıkla çık: iste, hesapla, doğrula.
 - Kaynak: ornek-dosyalar klasörü. · [ETOPLA](https://support.microsoft.com/tr-tr/excel/functions/sumif-function)
 
-## 180. Dersin gökyüzü haritası
-- Öğrenme hedefi: Dersin sekiz bölümünü ve aralarındaki bağı bir bakışta hatırlayabilmek.
+## 180. Tek cümleden çalışan araç
+- Öğrenme hedefi: Küçük bir hesap aracını tek cümleyle tarif edip sonucunu elle sınayabilmek.
+- Ana kavram: Tarif ederek araç yapmak.
+- Görsel mekanizma: Cümlenin harfleri yere iner: kırk sekizi karo, altısı kutu olur. Sürgü çekilince oda büyür, hesap yenilenir.
+- Formül: `n=\lceil 1{,}1\;a\,b\rceil,\qquad k=\Big\lceil\frac{n}{10}\Big\rceil` · semboller: `a,\ b` odanın eninde ve boyunda yan yana duran karo; `1{,}1` kırılan ve kesilen karolar için %10 pay; `n` alınacak karo; `k` kutu sayısı; kutuda 10 karo var; `\lceil\ \rceil` yukarı yuvarlar: yarım kutu satılmaz
+- Günlük örnek: Terziye kumaşı değil, derdimizi anlatırız: “Kolu şurada bitsin, cebi olsun.”
+- Benzetmenin sınırı: Terzi anlamadığını sorar. Araç, yanlış anladığı hesabı da düzgün bir düğmeyle sunar.
+- Bilimsel sınır: Karo 50 santimetre, kutu 10 karo kabul edildi. Artifact ücretsiz pakette de var (01.01.2027) ve paylaşılana kadar yalnız size açıktır; yine de kişisel veri koymayın. Kurum sunucusu isteyen iç araç bu yolla yayımlanmaz.
+- Çıkarım: Aracı tarif ediyoruz, hesabını bildiğimiz örnekle sınıyoruz.
+- Kaynak: [Artifact nedir?](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them) · [Claude Code’da artifact](https://code.claude.com/docs/en/artifacts)
+
+## 181. Önce sınavı yazıyoruz
+- Öğrenme hedefi: Bir işi vermeden önce geçti ya da kaldı diye okunan ölçütler yazabilmek.
+- Ana kavram: Ölçütle biten iş.
+- Görsel mekanizma: Her kapı bir ölçüttür ve gittikçe daralır. Gövde takıldığı kapıdan döner, yontulur, yeniden dener.
+- Formül: `\text{bitti}\iff\sum_{i=1}^{n}g_i=n` · semboller: `g_i` i. ölçüt: geçtiyse 1, kaldıysa 0; `n` yazdığımız ölçüt sayısı: 5; `\sum` geçilen ölçütleri sayar; `\iff` ancak ve ancak: biri eksikse iş sürer
+- Günlük örnek: Anahtarcı, anahtarı kilitte dönene kadar eğeler.
+- Benzetmenin sınırı: Kilit yalan söylemez. Bizim ölçütümüz ise eksik olabilir: ajan, sınavı geçen ama işe yaramayan bir çizelge de getirir.
+- Bilimsel sınır: Çizelge kurgudur. Claude Code’da bu yolun komutu /goal’dür; koşula “en çok 20 tur” gibi bir sınır da yazılır. Her tur ücretlidir. Ölçütleri ajanın değiştirmesine izin vermeyin.
+- Çıkarım: Ölçütü biz yazarız, denemeyi ajan yapar.
+- Kaynak: [Hedefe kadar çalıştırma: /goal](https://code.claude.com/docs/en/goal) · [İyi çalışma alışkanlıkları](https://code.claude.com/docs/en/best-practices)
+
+## 182. Yaptığına bakıp düzelten ajan
+- Öğrenme hedefi: Görünen bir işi ekran görüntüsüyle denetleyen döngüyü kurabilmek.
+- Ana kavram: Görerek doğrulama.
+- Görsel mekanizma: Metal çerçeve panonun önünden geçer; yerinden oynamış karolar işaretlenir, döner ve yerine oturur.
+- Formül: `k_{t+1}=k_t-d_t,\qquad k_T=0` · semboller: `k_t` t. bakışta görülen kusur; `d_t` o turda düzeltilen kusur; `t` kaçıncı bakış olduğu; `k_T=0` son bakışta kusur kalmaması
+- Günlük örnek: Tablo asan iki adım geri çekilip bakar, sonra bir ucunu kaldırır.
+- Benzetmenin sınırı: Biz eğriliği bir bakışta sezeriz. Model görüntüyü okurken küçük kaymaları kaçırabilir; son bakış yine bizimdir.
+- Bilimsel sınır: Pano kurgudur. Tarayıcıyı ajana açmak, o tarayıcıda açık duran hesaplarımızı da açmaktır: bu iş için ayrı bir profil kullanın.
+- Çıkarım: Görülmeden biten iş, yarım iştir.
+- Kaynak: [Claude Code ve tarayıcı](https://code.claude.com/docs/en/chrome) · [Uzun işte görerek sınama](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)
+
+## 183. Planı önce biz delelim
+- Öğrenme hedefi: Bir planın zayıf yerlerini modele buldurup gerçek itirazı boş itirazdan ayırabilmek.
+- Ana kavram: Karşı görüşle sınama.
+- Görsel mekanizma: Su, duvardaki en alçak açığa kadar yükselir ve oradan akar. Açık kapanınca bir sonrakini bulur.
+- Formül: `\text{isabet}=\frac{g}{g+b}=\frac{2}{6}\approx\%33` · semboller: `g` gerçek çıkan itiraz: 2; `b` boş çıkan itiraz: 4; `g+b` modelin yazdığı bütün itirazlar; `\text{isabet}` dikkate değer itirazın payı
+- Günlük örnek: Çadırı kuran, içine girip üstüne bir kova su döktürür.
+- Benzetmenin sınırı: Su yalnız deliği bulur. Model ise kusur sorunca mutlaka bir kusur yazar, delik olmasa da.
+- Bilimsel sınır: Plan ve itirazlar kurgudur. Her itirazı düzeltmeye kalkmak planı gereksiz yere şişirir; hangisinin gerçek olduğuna işi bilen karar verir.
+- Çıkarım: Övgü istemeyin, açık isteyin.
+- Kaynak: [İşi başka bir göze okutma](https://code.claude.com/docs/en/best-practices) · [Kusur aramanın çalışma kalıpları](https://www.anthropic.com/engineering/building-effective-agents)
+
+## 184. Aynı işi beş kez yaptıralım
+- Öğrenme hedefi: Aynı işi bağımsız ajanlara yaptırıp önceden yazılmış ölçütle seçebilmek.
+- Ana kavram: Koşut deneme ve hakem.
+- Görsel mekanizma: Beş kaidede aynı 96 taştan beş ayrı biçim durur. Halka hepsini aynı ölçütle tartar; dördü iner, biri öne çıkar.
+- Formül: `S_j=\sum_{i=1}^{3}w_i\,p_{ij}` · semboller: `S_j` j. adayın puanı; `w_i` ölçütün ağırlığı: 0,5; 0,3; 0,2; `p_{ij}` j. adayın i. ölçütten aldığı puan, 10 üzerinden; `\sum` üç ölçütü toplar
+- Günlük örnek: Logo isteyen firma tek taslağa bakmaz, beşini masaya dizer.
+- Benzetmenin sınırı: Beş tasarımcının beş ayrı gözü vardır. Beş ajan aynı modelse hepsi aynı yerde yanılabilir.
+- Bilimsel sınır: Puanlar kurgudur. Oylamada çoğunluk kazanırdı, burada en iyisi kazanır; bunun için ölçüt baştan yazılmış olmalıdır. Model hakem uzun ve süslü metni kayırabilir, birinciyi siz de okuyun.
+- Çıkarım: Ölçüt önce, aday sonra.
+- Kaynak: [Koşut deneme ve oylama](https://www.anthropic.com/engineering/building-effective-agents) · [Çok ajanlı iş akışları](https://code.claude.com/docs/en/workflows)
+
+## 185. Planlayan, yapan, sınayan
+- Öğrenme hedefi: Üç rolü ayırmanın ne kazandırdığını ve kaça mal olduğunu söyleyebilmek.
+- Ana kavram: Rol ayrımı ve ortak görev listesi.
+- Görsel mekanizma: Dönen masa ortak görev listesidir. Görev yapanın önünde bakır olur, sınayanın önünde damga alır ya da geri döner.
+- Formül: `Y=n+g,\qquad \frac{B_e}{B_a}\approx\frac{15}{4}` · semboller: `n` listedeki görev: 12; `g` geri çevrilen görev: 2; `Y` toplam yapım; `B_e,\ B_a` ekibin ve tek ajanın belirteç harcaması; sohbet 1 sayılır
+- Günlük örnek: Lokantada siparişi alan, pişiren ve tabağa son kez bakan ayrı kişilerdir.
+- Benzetmenin sınırı: Mutfakta herkes aynı kokuyu alır. Ajanların her biri yalnız kendisine yazılanı bilir; eksik yazılan görev eksik yapılır.
+- Bilimsel sınır: Katlar Anthropic’in kendi araştırma sisteminde ölçtüğü değerlerdir. Claude Code’da ajan ekipleri deneyseldir ve kapalı gelir (01.01.2027). Parçalar birbirini bekliyorsa tek ajan daha iyi çalışır.
+- Çıkarım: Yapan ile sınayan ayrı olsun.
+- Kaynak: [Ajan ekipleri](https://code.claude.com/docs/en/agent-teams) · [Çok ajanlı araştırma sistemi](https://www.anthropic.com/engineering/multi-agent-research-system)
+
+## 186. Gece çalışan iş, sabah teslim
+- Öğrenme hedefi: Saatler süren bir işi kayıt, sınav ve sınırla bırakıp sabah denetleyebilmek.
+- Ana kavram: Uzun süren iş ve ara kayıt.
+- Görsel mekanizma: Her saat kemere bir taş konur, önüne bir kayıt düşer. Bozulan taş son kayda dönülerek yeniden konur; sabah kalıp iner.
+- Formül: `P=1-\binom{N-1}{m}\Big/\binom{N}{m}` · semboller: `N` gece konan parça: 9; `m` sabah baktığımız parça: 3; `P` tek kusuru görme olasılığı; `\binom{N}{m}` N parçadan m tanesini seçme yolu
+- Günlük örnek: Vardiya defteri tutulan fabrikada sabah gelen, gecenin ne yaptığını sormaz, okur.
+- Benzetmenin sınırı: Usta deftere yazmadığını da hatırlar. Yeni açılan oturum yalnız yazılanı bilir.
+- Bilimsel sınır: Gece kurgudur. Mart 2025’teki bir ölçümde en iyi model, insanın 50 dakikada bitirdiği işleri yarı yarıya başarıyordu; bu süre yedi ayda bir ikiye katlanıyordu, ama süreceği kesin değil. Geri alınamayan adımı geceye bırakmayın.
+- Çıkarım: Kayıt yoksa gece mesaisi de yok.
+- Kaynak: [Uzun süren ajan işleri](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) · [Ajanların iş süresi ölçümü](https://huggingface.co/papers/2503.14499)
+
+## 187. İş bilgisayarda, onay cepte
+- Öğrenme hedefi: Bilgisayarda süren işi telefondan izleyip hangi onayın yolda verilmeyeceğini söyleyebilmek.
+- Ana kavram: Uzaktan denetim.
+- Görsel mekanizma: Tren uzun iştir, bariyer izin sorusudur. Telefondan giden ışık bariyeri kaldırır.
+- Formül: `T=T_0+n\,b` · semboller: `T_0` işin kendi süresi: 160 dakika; `n` bizden istenen onay: 3; `b` onay başına bekleme: masada 60, telefonda 2 dakika; `T` işin bittiği an
+- Günlük örnek: Kapıcı kargoyu almadan önce bizi arar: “Alayım mı?”
+- Benzetmenin sınırı: Kapıcı paketi görüp bize anlatır. Küçük ekranda ise adımın tamamı görünmeyebilir; anlamadığınızı onaylamayın.
+- Bilimsel sınır: Süreler kurgudur. Bilgisayar açık, program çalışır kalmalıdır. Uzaktan denetim ücretli pakette vardır; kurumda yöneticinin açması gerekir (01.01.2027).
+- Çıkarım: Cepten onaylanan adım da imzadır.
+- Kaynak: [Claude Code: uzaktan denetim](https://code.claude.com/docs/en/remote-control)
+
+## 188. Bavulu biz hazırlıyoruz
+- Öğrenme hedefi: Modele ne vermeyeceğini seçmenin sonucu neden düzelttiğini açıklayabilmek.
+- Ana kavram: Bağlam mühendisliği.
+- Görsel mekanizma: Kırk blok bavula sığmaz ve bakır olan dipte kalır. Otuz ikisi rafa çıkınca sekizi yan yana durur.
+- Formül: `R=n^{2},\qquad \frac{R_0}{R_1}=\Big(\frac{n_0}{n_1}\Big)^{2}` · semboller: `n_0` verilen bütün parçalar: 40; `n_1` seçtiğimiz parçalar: 8; `R` tartılan ikili ilişki sayısı; `R_0/R_1` ayıklamanın hafiflettiği kat
+- Günlük örnek: Tatile kırk parça götüren, aradığı gömleği bulamaz.
+- Benzetmenin sınırı: Bavulda eksik olanı fark ederiz. Model ise kendisine verilmeyen belgenin varlığını bilmez ve eksik olduğunu söylemez.
+- Bilimsel sınır: Belge sayıları kurgudur. Gerçekte ilişki belge değil belirteç başına sayılır. Çok ayıklamak da zarar verir: gereken satırı atarsak cevap güvenli ama yanlış olur.
+- Çıkarım: Neyi vermediğimiz de bir karardır.
+- Kaynak: [Bağlam mühendisliği](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) · [Bağlam penceresi](https://code.claude.com/docs/en/context-window)
+
+## 189. En iyi istem çoğalıyor
+- Öğrenme hedefi: İstemi tahminle değil, örneklerde ölçerek iyileştirmeyi ve nerede durulacağını bilmek.
+- Ana kavram: Ölçüp seçerek istem geliştirme.
+- Görsel mekanizma: Her dal bir istemdir, ucunun yüksekliği puanıdır. En yüksek uç beş yeni dal verir, ötekiler kurur.
+- Formül: `p_{k+1}=\max\big(p_k,\ \max_{j\le 5}s_j\big)` · semboller: `p_k` k. kuşağın en iyi puanı; `s_j` j. yeni istemin elli örnekteki puanı; `j\le5` her kuşakta beş yavru; `\max` en büyüğünü alır: puan geri gitmez
+- Günlük örnek: Bahçıvan en çok meyve veren daldan aşı alır.
+- Benzetmenin sınırı: Ağaç bir yılda meyve verir. İstem ise ölçtüğümüz elli örneği ezberleyebilir; hiç görmediği örneklerde yeniden ölçmek gerekir.
+- Bilimsel sınır: Daldaki puanlar bir benzetimdir. Google’ın sonucu 2023’ten, PaLM 2 modelinden ve tek bir matematik sınavındandır; başka modelde aynı söz işe yaramayabilir.
+- Çıkarım: İstemi beğeniyle değil, ölçüyle seçiyoruz.
+- Kaynak: [Model kendi istemini iyileştiriyor](https://huggingface.co/papers/2309.03409) · [Başarı ölçütü ve sınama](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+
+## 190. Eksik aleti kendisi yapıyor
+- Öğrenme hedefi: Yinelenen bir işte ajana önce alet yaptırmanın ne zaman değdiğini hesaplayabilmek.
+- Ana kavram: Alet yapan ajan.
+- Görsel mekanizma: Tel örgü kurulur, üç örnekle sınanır, gözleri daralır. Sonra 240 taş tek seferde elenir.
+- Formül: `n^{*}=\frac{y}{e-a}` · semboller: `y` aleti yazıp sınama süresi: 30 dakika; `e` bir dosyanın elle süresi: 1 dakika; `a` bir dosyanın aletle süresi: 0,05 dakika; `n^{*}` aletin kendini çıkardığı dosya sayısı
+- Günlük örnek: Bir kilo ceviz elle kırılır. Bir çuval ceviz için önce kıracak alınır.
+- Benzetmenin sınırı: Ceviz kıracağı denenmiş gelir. Ajanın aleti yenidir; hatası varsa aynı hatayı 240 kez, hızla yapar.
+- Bilimsel sınır: Süreler kurgudur. Aleti önce dosyaların kopyasında, silme yetkisi olmadan çalıştırın. 32 dosyanın altında alet yapmaya değmez.
+- Çıkarım: Önce üç örnek, sonra bütün çuval.
+- Kaynak: [Modeller alet yapıcısı olarak](https://huggingface.co/papers/2305.17126) · [Ajanın kodla çalışması](https://www.anthropic.com/engineering/code-execution-with-mcp)
+
+## 191. On bin mesajın haritası
+- Öğrenme hedefi: Çok sayıda metni anlamına göre kümeleyip beklenmeyen konuyu bulabilmek.
+- Ana kavram: Anlam yakınlığıyla kümeleme.
+- Görsel mekanizma: Her taş dört mesajdır. Anlamı yakın olanlar aynı adaya iner; adanın alanı mesaj sayısıdır.
+- Formül: `d(i,j)=1-\frac{v_i\cdot v_j}{\lVert v_i\rVert\,\lVert v_j\rVert}` · semboller: `v_i` i. mesajın anlamını taşıyan sayı dizisi; `v_i\cdot v_j` iki dizinin iç çarpımı; `\lVert v_i\rVert` dizinin uzunluğu; `d(i,j)` iki mesajın anlam uzaklığı: 0 ise yan yana
+- Günlük örnek: Taşınırken eşyayı tek tek saymayız; mutfak, kitap, giysi diye yığarız ve ortada kalan kutuya bakarız.
+- Benzetmenin sınırı: Biz yığına ad koyarken içini biliriz. Adanın adını ise model koyar ve yanlış koyabilir; ada adı değil, içindeki mesaj kanıttır.
+- Bilimsel sınır: Mesajlar ve sayılar kurgudur. Gerçek mesajdan önce adlar ve numaralar ayıklanır. Anthropic’in bu yolla çalışan aracı, konusu bilinen yapay bir kümede konuları %94 doğrulukla yeniden buldu.
+- Çıkarım: Büyük adaya değil, beklenmeyene bakın.
+- Kaynak: [Clio: bir milyon konuşmanın haritası](https://huggingface.co/papers/2412.13678) · [BERTopic: belgeden konuya](https://huggingface.co/papers/2203.05794)
+
+## 192. Kararı önce ikizinde deniyoruz
+- Öğrenme hedefi: Bir düzen değişikliğini önce benzetimde, bugünü tutturduktan sonra deneyebilmek.
+- Ana kavram: Benzetimle karar.
+- Görsel mekanizma: İki masada aynı kişiler aynı anda gelir. Solda her gişenin kendi sırası, sağda hepsinin tek sırası vardır.
+- Formül: `W_{\text{ayrı}}=\frac{\rho}{\mu-\lambda/c},\qquad W_{\text{tek}}=\frac{C}{c\,\mu-\lambda}` · semboller: `\lambda` dakikada gelen kişi: 1,5 dakikada bir; `\mu` bir gişenin dakikada bitirdiği iş: 4 dakikada bir; `c` gişe sayısı: 3; `\rho` gişenin doluluğu: %89; `C` gelen kişinin bekleme olasılığı; `W` ortalama bekleme
+- Günlük örnek: Mobilyayı almadan önce yerine gazete kâğıdı serip ölçüsünü görürüz.
+- Benzetmenin sınırı: Kâğıt yalnız yeri gösterir, rahatlığı göstermez. İkiz de bekleme süresini söyler, memnuniyeti söylemez.
+- Bilimsel sınır: Geliş ve iş süreleri kurgudur; ortalama, yüz bin kişilik benzetimden okunur ve kuyruk kuramıyla sınanır. Her gişenin her konuya bakabildiği kabul edildi. Bu doğru değilse kazanç küçülür.
+- Çıkarım: İkiz bugünü tutturmadıysa yarını da söyleyemez.
+- Kaynak: [SimPy: kuyruk benzetimi](https://pypi.org/project/simpy/)
+
+## 193. Yayımlamadan önce yirmi dört okur
+- Öğrenme hedefi: Bir metni yapay okurlarla prova edip bunun gerçek okurun yerini neden tutmadığını söyleyebilmek.
+- Ana kavram: Yapay okurla prova.
+- Görsel mekanizma: Amfide dört tipten yirmi dört okur oturur. Takılan ayağa kalkar; satır değişince çoğu oturur.
+- Formül: `\hat p=\frac{k}{n},\qquad \frac{17}{24}\to\frac{3}{24}` · semboller: `k` o satırda takılan okur; `n` okur sayısı: 24; `\hat p` takılma payı; `\to` satır değiştikten sonra
+- Günlük örnek: Nikâh konuşmasını önce aynaya, sonra bir arkadaşa okuruz.
+- Benzetmenin sınırı: Ayna da yapay okur da gerçekten anlamaz; yalnız bize kendi metnimizi yeniden duyurur.
+- Bilimsel sınır: Takılma sayıları kurgudur. 2024’teki bir araştırmada, ikişer saatlik görüşmelerden kurulan 1.052 yapay kişi, sahiplerinin iki hafta sonraki kendi tutarlılığının %85’ine ulaştı. Görüşme yoksa model bazı grupların görüşünü belirgin biçimde yanlış yansıtır.
+- Çıkarım: Yapay okurla prova, gerçek okurla karar.
+- Kaynak: [Bin kişinin yapay benzetimi](https://huggingface.co/papers/2411.10109) · [Model kimin görüşünü yansıtıyor?](https://huggingface.co/papers/2303.17548)
+
+## 194. Yürürken anlattık, plan hazır
+- Öğrenme hedefi: Sesli notu görev, tarih ve taslağa çevirtip belirsiz kalanı sordurabilmek.
+- Ana kavram: Sesten yapılı plana.
+- Görsel mekanizma: Ses dalgası boynuzun geniş ağzından girer, dar ucundan ayrı ayrı bloklar olarak çıkar.
+- Formül: `S=t\,h,\qquad i=g+r+y+b` · semboller: `t,\ h` süre ve konuşma hızı: 6 dakika, dakikada 130 sözcük; `S` notun yaklaşık sözcük sayısı; `g,\ r,\ y` görev, tarih ve yazı taslağı; `b` sorulması gereken belirsiz parça
+- Günlük örnek: İyi bir yardımcı, kapıda söylediklerimizi masasında listeye çevirir.
+- Benzetmenin sınırı: Yardımcı o toplantıdaydı, kimin ne demek istediğini bilir. Model yalnız sesi duyar; şakayı görev sanabilir.
+- Bilimsel sınır: Not kurgudur. Toplantıyı kaydetmek herkesin bilgisine ve iznine bağlıdır. Ses tanıma özel adda ve gürültüde yanılır. Claude Code’daki dikte Türkçe bilir ama sesi sağlayıcının sunucusuna gönderir.
+- Çıkarım: Anlatmak bizden, listeyi okumak da bizden.
+- Kaynak: [Claude Code: sesle yazdırma](https://code.claude.com/docs/en/voice-dictation) · [Whisper: konuşmadan yazıya](https://huggingface.co/papers/2212.04356)
+
+## 195. Cümleden elle tutulan parçaya
+- Öğrenme hedefi: Ölçüsü yazılan küçük bir parçayı modele çizdirip basmadan önce sınayabilmek.
+- Ana kavram: Ölçülü tasarımı tarif etmek.
+- Görsel mekanizma: Uç, parçayı kat kat örer. Ayağa kalkan askının ağzına masa girer; masa kalınlaşınca yalnız ağız açılır.
+- Formül: `n=\frac{h}{k},\qquad a=m+p` · semboller: `h` parçanın yüksekliği: 18 mm; `k` bir katın kalınlığı: 0,2 mm; `n` kat sayısı; `a=m+p` ağız: masanın kalınlığı artı 0,4 mm pay
+- Günlük örnek: Marangoza “şu rafın altına sığsın” deriz, o da metresini çıkarır.
+- Benzetmenin sınırı: Marangoz tahtanın nerede kırılacağını elinden bilir. Model çizdiği parçaya hiç dokunmadı.
+- Bilimsel sınır: Askı ve ölçüler kurgudur. Yük, ısı, elektrik, çocuk ve sağlık işin içindeyse uzman onayı gerekir. Claude’daki 3B parça şablonu deneme sürümündedir ve ücretli bireysel paketlerde açılır (01.01.2027).
+- Çıkarım: Resim istemiyoruz, ölçüsü değişen parça istiyoruz.
+- Kaynak: [Text2CAD: yazıdan teknik çizime](https://huggingface.co/papers/2409.17106) · [Claude’da 3B parça şablonu](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them)
+
+## 196. 56 yıl sonra eksilen bir çarpma
+- Öğrenme hedefi: Modelin öneri, bilgisayarın sınav olduğu keşif yolunu gerçek bir sonuçla anlatabilmek.
+- Ana kavram: Denetlenebilir keşif.
+- Görsel mekanizma: Her küp bir çarpmadır. 64 küpün on beşi düşer, kalan 49’dan bir tanesi daha yerinden çıkar.
+- Formül: `\omega=\log_4 r,\qquad \text{iş}\propto N^{\omega}` · semboller: `r` 4 × 4 için gereken çarpma: 64, 49, 48; `\omega` büyüme üssü: 3; 2,81; 2,79; `N` büyük tablonun kenarı; `\propto` ile orantılı: yöntem iç içe uygulanınca
+- Günlük örnek: Her gün yürüdüğümüz yolda, yıllar sonra bir kestirme buluruz.
+- Benzetmenin sınırı: Kestirmeyi yürüyüp görürüz. Bu kestirmenin doğruluğu ise yürüyerek değil, her terimi hesaplayarak gösterilir.
+- Bilimsel sınır: 48, karmaşık sayılı 4 × 4 tablolar içindir; her sayı türünde geçerli diye okunmamalıdır. Tek çarpmanın eksilmesi günlük bilgisayarı duyulur biçimde hızlandırmaz. Bu yol, yalnız sonucu kendiliğinden sınanabilen sorularda işler.
+- Çıkarım: Model öneriyor, hesap karar veriyor.
+- Kaynak: [AlphaEvolve makalesi](https://huggingface.co/papers/2506.13131) · [Sonuçlar ve doğrulama kodu](https://raw.githubusercontent.com/google-deepmind/alphaevolve_results/main/README.md)
+
+## 197. Kanıtı adım adım denetleyen makine
+- Öğrenme hedefi: Çok örnek ile kanıt arasındaki farkı ve biçimsel denetimin neyi güvenceye aldığını söyleyebilmek.
+- Ana kavram: Biçimsel kanıt.
+- Görsel mekanizma: Kırk bir taşın sonuncusu devrilir. Ardından tek sayılı köşeler kareyi büyütür; gönye eksik taşta durur.
+- Formül: `\sum_{k=1}^{n}(2k-1)=n^{2}` · semboller: `k` köşenin sırası; `2k-1` k. köşedeki taş: 1, 3, 5, 7…; `n` karenin kenarı; `n^2` karedeki bütün taşlar
+- Günlük örnek: Zincirin kilosunu değil, her halkasını yoklarız.
+- Benzetmenin sınırı: Halka elde kopar. Denetleyici ise yalnız yazılan önermeye bakar; önerme soruyu yanlış anlatıyorsa kanıt doğru, cevap yanlış olur.
+- Bilimsel sınır: Denetlenen şey kanıttır, sorunun doğru yazıldığı değil. Yol hâlâ dar: 2025’te DeepSeek-Prover-V2, üniversite düzeyindeki 658 yarışma sorusunun 47’sini kanıtlayabildi.
+- Çıkarım: Kırk örnek umut verir, kanıt söz verir.
+- Kaynak: [DeepSeek-Prover-V2](https://huggingface.co/papers/2504.21801) · [Lean 4 kanıt denetleyicisi](https://raw.githubusercontent.com/leanprover/lean4/master/README.md)
+
+## 198. Bu ders böyle yapıldı
+- Öğrenme hedefi: Bölümdeki yolların bu derste nasıl kullanıldığını ve neyin insanda kaldığını söyleyebilmek.
+- Ana kavram: Yapılışını açıkça göstermek.
+- Görsel mekanizma: Her basamak bir sahnedir ve 5.338 taş iki yüz basamağa dağılır. Kule, sürümlerin sırasıyla büyür.
+- Formül: `\bar n=\frac{N}{S},\qquad v=\frac{S-S_0}{g}` · semboller: `N` modelin ve kulenin taşı: 5.338; `S_0,\ S` ilk ve son sahne sayısı: 7 ve 200; `\bar n` basamak başına taş; `g,\ v` gün sayısı ve günde eklenen sahne
+- Günlük örnek: Açık mutfaklı lokantada yemeğin nasıl piştiğini masadan görürüz.
+- Benzetmenin sınırı: Mutfağı görmek yemeği lezzetli yapmaz. Yapılışını bilmek de içeriğin doğruluğunu garanti etmez; kaynakları ayrıca açıp bakmak gerekir.
+- Bilimsel sınır: Sayılar deponun geçmişinden okundu (27.12.2026 – 01.01.2027). Ses ve müzik kulakla değil, ölçümle denetlendi.
+- Çıkarım: Ustalık, aleti değil işi yönetmektir.
+- Kaynak: Git geçmişi: sahne sayıları ve kayıtlar. · [Dersin kaynak kodu](https://github.com/mustafaras/ai-literacy)
+
+## 199. Dersin gökyüzü haritası
+- Öğrenme hedefi: Dersin dokuz bölümünü ve aralarındaki bağı bir bakışta hatırlayabilmek.
 - Ana kavram: Bütünün özeti.
-- Görsel mekanizma: Her düğüm bir sahne, sekiz takımyıldız sekiz bölümdür. Aralarındaki ince çizgiler, bir sahnenin başka sahnede kullanılan fikridir.
+- Görsel mekanizma: Her düğüm bir sahne, dokuz takımyıldız dokuz bölümdür. Aralarındaki ince çizgiler, bir sahnenin başka sahnede kullanılan fikridir.
 - Günlük örnek: Gezi dönüşü fotoğraflara bakarken hangi sokağın nereye çıktığını o zaman anlarsınız.
 - Benzetmenin sınırı: Fotoğraf değişmez. Bu alan değişir; haritanın kenarı her yıl yeniden çizilir.
 - Bilimsel sınır: Bağlantılar öğretim amacıyla seçildi; bilimsel bir atıf ağı değildir.
 - Çıkarım: Anlatabildiğiniz kadarını öğrendiniz.
 - Kaynak: src/sira.ts.
 
-## 181. Karar sizde kalsın
+## 200. Karar sizde kalsın
 - Öğrenme hedefi: Dersin üç alışkanlığını kendi sözleriyle söyleyebilmek.
 - Ana kavram: Doğru soru, doğru araç, doğrulama.
 - Görsel mekanizma: Dersin başındaki 5.338 sayı yeniden şehir olur. Bu kez ne olduklarını biliyorsunuz.

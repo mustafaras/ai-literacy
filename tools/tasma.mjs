@@ -2,7 +2,7 @@
  *  node tools/tasma.mjs [ilk] [son] [dosya] → taşan varsa çıkış kodu 1 · node tools/tasma.mjs [ilk] [son] [dosya] yaz → taşan adımı küçültüp yerleştirir, src/data/yer.json'a yazar; sonra yeniden derleyin.
  *  16:9'dan geniş pencerede düşey, dar pencerede yatay yerleşim 16:9 ile aynıdır: tek boy yeter. Başka boy: BOY=1024x768 */
 import {ac} from './tarayici.mjs';import {resolve} from 'node:path';import {readFileSync,writeFileSync} from 'node:fs';
-const [a='1',z='182',F='dist/index.html',yaz='']=process.argv.slice(2),[BW,BH]=(process.env.BOY??'1600x900').split('x').map(Number),KOL=4;
+const [a='1',z='201',F='dist/index.html',yaz='']=process.argv.slice(2),[BW,BH]=(process.env.BOY??'1600x900').split('x').map(Number),KOL=4;
 /** bilerek taşanlar: şehir, sinir hücresinin ve kutunun içi, yere serili tablo; kamerası değişmeyecek sahneler */const SERBEST=['kapak','noron','kara-kutu','kapanis','ofis','ic-ice','kayip','dikkat'];
 const is=async([a,z])=>{const w=BW,h=BH;const b=await ac(),p=await b.newPage({viewport:{width:w,height:h}}),o=[];p.on('pageerror',e=>o.push('HATA '+e.message));await p.goto('file://'+resolve(F)+'?kayit&hizli');await p.waitForFunction(()=>window.genesis&&document.fonts.status==='loaded'&&document.body.classList.contains('ready'));await p.addStyleTag({content:'*{transition:none!important;animation:none!important}'});
  const r=await p.evaluate(({a,z,SERBEST,yaz})=>{const E=genesis.E,W=innerWidth,H=innerHeight,V=E.cam.position.constructor,o=[];E.post.render=E.post.yakala=E.st.isikla=()=>{};const v=new V();genesis.calar.cal=()=>{};

@@ -1,6 +1,6 @@
 import * as T from 'three';import {N} from '../tiles.ts';import {spots,zeminYap} from './kapak.ts';import {params} from '../model.ts';import {LIGHT,canli,clamp,hash,lerp,ramp,sm,type RGB} from '../theme.ts';import {FL,kar,type Def,type KF} from './ortak.ts';import {POS,NEG,GRI} from './arac.ts';import {CALGI,Denklem,DOGUS,G,KANON,ORAN,zarf,type Nota} from '../denklem-muzik.ts';import {INSAN1,INSAN2,MAKINE1,T_BIR,T_INS,evreNo,insanAn} from '../denklem-ikili.ts';import {kemanKur,type Keman} from './parca/keman.ts';import {ACIK,PERDE,canliSatir,ikiliSatir,odak,parmak,perdeNo} from '../denklem-perde.ts';import {DIL} from '../dil.ts';
 /** Kapanış bölümü, altı adım: dersin üç toplamı → tek telin titreşimi → telin oranları → orkestra → bunu elleriyle hesaplayan insan → başlanan şehir. Taşlar baştan sona aynı 5.338 taştır.
- *  Dersin 181 sahnesinden biri değildir; sayaca ve ders yollarına girmez. */
+ *  Dersin 200 sahnesinden biri değildir; sayaca ve ders yollarına girmez. */
 export const calar=new Denklem();
 /** ışık: temanın bakırından açık */const ISIK:RGB=canli(()=>[Math.min(1,LIGHT.pos.r*1.25+.12),LIGHT.pos.g*1.2+.10,LIGHT.pos.b+.08]);
 const TAU=Math.PI*2,Q=new Float32Array(13);/** x y z | boylar | renk | dördey */

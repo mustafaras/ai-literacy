@@ -671,5 +671,80 @@ T::açık taleplerin toplamı ;; a_i::i. talebin tutarı ;; \mathbb 1[\cdot]::ko
 # kapanis
 -
 f_\theta(x)::modelin x girdisine verdiği cevap ;; \ne::aynı değildir
+# tek-cumle
+f::aracın yaptığı hesap ;; \to::girdiyi sonuca götürür
+x_j::elle saydığımız oda ;; y_j::bildiğimiz sonuç ;; m::sınadığımız örnek ;; \forall::hepsi için
+\not\Rightarrow::bundan çıkmaz
+# once-sinav
+y::ajanın getirdiği iş ;; g_i(y)::i. ölçütün kararı
+y_t::t. deneme ;; \prod::çarpım: biri sıfırsa sonuç sıfırdır
+\not\Rightarrow::bundan çıkmaz
+# goren-dongu
+y_t::t. turdaki sayfa ;; e_t::beklenenden sapma
+y_{t+1}::bir sonraki sayfa
+q::bir bakışta görme olasılığı ;; T::bakış sayısı
+# kirmizi-takim
+h_i::i. açığın yüksekliği ;; h^{*}::suyun durduğu yer
+g::bulunan gerçek açık ;; b::boş itiraz ;; G::plandaki bütün gerçek açıklar
+b::boş itiraz
+# turnuva
+U_i::i. denemenin 0–1 arasındaki puanı ;; n::deneme sayısı ;; \mathbb E::beklenen değer
+n(n+1)::kazancı küçülten bölen
+\hat S_j::hakemin j. adaya verdiği puan ;; \arg\max::en yüksek puanlı aday
+# ajan-ekibi
+T::işin toplam süresi ;; t_i::aynı anda yürüyen parçanın süresi
+n::görev sayısı ;; r::geri dönme olasılığı ;; Y::toplam yapım
+B_k::k. üyenin belirteç harcaması
+# gece-mesaisi
+s_t::t. saatteki sağlam durum ;; \Delta_t::o saat eklenen parça
+\binom{9}{3}::dokuz parçadan üçünü seçme yolu: 84
+H::yarı yarıya başarılan işin insan süresi ;; a::Mart 2025’ten sonra geçen ay
+# uzaktan-onay
+T_0::işin kendi süresi ;; b_i::i. onayda beklenen süre
+Z::yanlış onayın zararı ;; \mathbb E::beklenen değer
+# baglam-secimi
+n::bağlamdaki parça ;; R::tartılan ilişki
+C::modele verdiğimiz parçalar ;; |C|::bağlamın boyu ;; B::bağlam sınırı
+x^{*}::gereken parça ;; \setminus::çıkarılınca ;; \ll::çok daha küçük
+# istem-evrimi
+u::istem ;; f_u(x_i)::o istemle verilen cevap ;; y_i::doğru cevap ;; m::örnek sayısı: 50
+V_k::k. kuşakta yazılan beş istem ;; \cup::ikisini birleştirir
+\mathrm{se}::ölçtüğümüz puanın oynama payı
+# kendi-aleti
+e\,n::hepsi elle ;; y+a\,n::yapım artı aletle geçen süre
+n::dosya sayısı
+n::aletin işlediği dosya
+# belge-haritasi
+x_i::i. mesaj ;; E::metni sayıya çeviren model ;; d::dizinin uzunluğu
+S_k::k. ada ;; \mu_k::adanın ortası ;; K::ada sayısı
+140::aynı asansörü anlatan mesaj
+# dijital-ikiz
+\lambda::dakikada gelen ;; \mu::bir gişenin dakikada bitirdiği ;; c::gişe
+C::gelen kişinin bekleme olasılığı (Erlang) ;; W::ortalama bekleme
+\varepsilon::kabul ettiğimiz sapma
+# yapay-okurlar
+\hat p::takılan okurun payı
+\ne::aynı değildir
++2\ \text{hafta}::aynı kişinin iki hafta sonraki cevabı
+# sesten-plana
+g,r,y::görev, tarih ve yazı taslağı ;; b::sorulması gereken
+P::olasılık
+a::olası anlam ;; \tau::emin sayılma sınırı
+# cumleden-nesne
+F::parçanın tarifi ;; m::masanın kalınlığı ;; p::pay ;; h::yükseklik
+a::ağzın açıklığı
+\sigma::parçadaki gerilme ;; M::yükün bükme etkisi ;; W_e::kesitin direnci ;; \gamma::güvenlik payı
+# algoritma-kesfi
+M(N)::N × N tablo için çarpma ;; r::4 × 4 için çarpma
+7^2::2 × 2 için yedi çarpma, iki kat iç içe
+a_k,b_k,c_k::yöntemin k. çarpmasını tanımlayan sayılar ;; T_{4,4,4}::4 × 4 çarpımın tanımı
+# kanit-makinesi
+n::denenen sayı; sıfırdan başlar
+2k+1::eklenen köşedeki taş ;; k::karenin kenarı
+\to::karara götürür
+# bu-ders
+27,\ 26::basamaktaki taş sayısı
+\to::bir sonraki sürüm
+\not\Rightarrow::bundan çıkmaz
 `;
 export const SEMBOL:Record<string,[string,string][][]>={};{let k='';for(const l of S.trim().split('\n'))if(l.startsWith('# '))SEMBOL[k=l.slice(2)]=[];else SEMBOL[k].push(l==='-'?[]:l.split(' ;; ').map(e=>e.split('::') as [string,string]))}

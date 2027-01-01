@@ -88,7 +88,7 @@ Türkçe, İngilizce ve Almanca aynı dosyadadır. Hesap açılmaz, bir şey kur
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
-## Sekiz bölüm, tek hikâye
+## Dokuz bölüm, tek hikâye
 
 Görsele tıklayınca ders o sahneden açılır.
 
@@ -182,12 +182,24 @@ Masaüstü uygulaması, IDE ve komut satırı, animasyonlu ekranlarla. Önce pla
 
 ### VIII · İş yerinde uygulama
 
-Açık talepleri süzmek, tutmayan toplamı bulmak, cevabın sayfasını göstermek, taslağı yazdırıp imzayı insanda tutmak. Ders, on dakikada yapılacak bir görev ve bütün sahnelerin haritasıyla kapanır.
+Açık talepleri süzmek, tutmayan toplamı bulmak, cevabın sayfasını göstermek, taslağı yazdırıp imzayı insanda tutmak. Bölümün sonunda on dakikada yapılacak bir görev var.
 
-<sub>Sahne 160–181</sub>
+<sub>Sahne 160–179</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#180-1"><img src="yayin/gorsel/tr/harita.jpg" alt="İş yerinde uygulama"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#161-3"><img src="yayin/gorsel/tr/is.jpg" alt="İş yerinde uygulama"></a></td>
+</tr>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=tr#198-1"><img src="yayin/gorsel/tr/ustalik.jpg" alt="İleri kullanım"></a></td>
+<td width="46%" valign="middle">
+
+### IX · İleri kullanım
+
+Tek cümleden çıkan araç, sabaha kadar süren iş, on bin mesajın haritası, önce benzetimde denenen karar, 56 yıl sonra eksilen bir çarpma. Her sahne tek bir kullanımı, ne zaman yaramadığını ve insanın nerede denetlediğini anlatır. Sonda bu dersin nasıl yapıldığı ve bütün sahnelerin haritası var.
+
+<sub>Sahne 180–200</sub>
+
+</td>
 </tr>
 </table>
 
@@ -251,20 +263,20 @@ Fiyatlar 31.12.2026’da resmî sayfalardan okundu; ABD doları, vergi hariç, k
 ## Hemen başlayın
 
 - **[Tarayıcıda](https://mustafaras.github.io/ai-literacy/):** Adresi açın, yeter. Bir kez açılan sayfa internetsiz de çalışır.
-- **[İnternetsiz](https://github.com/mustafaras/ai-literacy/releases/latest):** Sürümler sayfasından tek dosyayı indirip Chrome ya da Edge ile açın. Sesli sürüm 116 MB, sessiz sürüm 6 MB.
+- **[İnternetsiz](https://github.com/mustafaras/ai-literacy/releases/latest):** Sürümler sayfasından tek dosyayı indirip Chrome ya da Edge ile açın. Sesli sürüm 158 MB, sessiz sürüm 6 MB.
 - **Uygulama olarak:** Chrome ya da Edge adres çubuğundaki “Yükle” simgesiyle kurulur.
 
 ### Hazır ders yolları
 
-181 sahne tek oturum için uzundur. Yol seçince ileri ve geri tuşları yalnız o sahnelerde gezer.
+200 sahne tek oturum için uzundur. Yol seçince ileri ve geri tuşları yalnız o sahnelerde gezer.
 
 | Yol | Süre (tahmini) | İçerik |
 |---|---|---|
 | [**Kurulum ve fiyat**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=kurulum) | 30 dk | İndirme, kurulum, paket seçimi |
-| [**Herkes için**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=herkes) | 45 dk | Temel fikirler, riskler, ilk uygulama |
-| [**Yöneticiler için**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=yonetici) | 40 dk | Risk, maliyet, onay ve sorumluluk |
+| [**Herkes için**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=herkes) | 47 dk | Temel fikirler, riskler, ilk uygulama |
+| [**Yöneticiler için**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=yonetici) | 42 dk | Risk, maliyet, onay ve sorumluluk |
 | [**Araç dersi**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=arac) | 60 dk | Masaüstü, IDE ve komut satırı |
-| [**Bilim dersi**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=bilim) | 90 dk | Formüller ve bilim sayfaları açık |
+| [**Bilim dersi**](https://mustafaras.github.io/ai-literacy/?dil=tr&yol=bilim) | 93 dk | Formüller ve bilim sayfaları açık |
 
 ### Klavyeden yönetin
 
@@ -301,7 +313,7 @@ Adresle de yönetilir: `?dil=en` dil, `?tema=koyu` tema, `?yol=herkes` yol, `#48
 
 ```mermaid
 flowchart LR
-  A["İçerik<br/>181 sahne"] --> D["Sahneler<br/>5.338 taş"]
+  A["İçerik<br/>200 sahne"] --> D["Sahneler<br/>5.338 taş"]
   B["Hesap<br/>küçük model"] --> D
   C["Harita ve anatomi<br/>gerçek veri"] --> D
   D --> E["Üç dil"] --> F["Tek HTML dosyası"]

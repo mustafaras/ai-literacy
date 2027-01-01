@@ -6,7 +6,7 @@ const BAG=new Set(('kural noron yapay-noron xor aktivasyon piksel tek-adim kayip
 +'halusinasyon kalibrasyon eksen simpson enjeksiyon ses-klonu mahremiyet kimlik paralel gorev-rontgeni maliyet kademe endeks surum acik-agirlik '
 +'claude-kur vscode-kur claude-cli claude-fiyat chatgpt-fiyat oteki-fiyat fiyat-merdiveni ekip-bedeli '
 +'dort-kapi masaustu yerel-oturum klasor ide plan-kipi satir-goster miras-makro fark-oku izin-kipleri cli-ilk alti-komut hangi-komut izin tek-komut beceri dort-kavram arac-cagrisi dongu ariza kanit tarif-masaustu tarif-ide '
-+'istem ofis mutabakat aykiri pdf yonetmelik-farki sade-dil butce rota kazanc onay-karari akis').split(' '));
++'istem ofis mutabakat aykiri pdf yonetmelik-farki sade-dil butce rota kazanc onay-karari akis once-sinav gece-mesaisi algoritma-kesfi').split(' '));
 /** a sahnesinden b sahnesine geçiş dönüşüm mü? Ders yolunda sahne atlandıysa bağ da kopar */
 export const bagli=(a:string,b:string)=>BAG.has(a)&&SIRA[SIRA.indexOf(a)+1]===b;
 export const BAGLI_SAYISI=BAG.size;export const bilinmeyen=[...BAG].filter(a=>!SIRA.includes(a));

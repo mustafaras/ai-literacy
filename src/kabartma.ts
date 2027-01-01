@@ -22,7 +22,7 @@ float alan(vec2 p,vec4 k,float t){float r=length(p),a=atan(p.y,p.x),q=k.x;const 
  return (floor(fbm(p*(1.5+k.y*.15)+k.zw)*7.)/7.-.5)*1.9;}
 `;
 /** Sahne sırasından alan seçer: art arda iki sahne aynı türü almaz */
-export const alanSec=(i:number,bolum:number):T.Vector4=>{const aile=[[0,7,9,3,2],[8,1,2,6,4],[5,3,0,10,9],[4,6,11,7,1],[11,9,10,5,0],[3,9,0,7,10],[0,11,9,6,10],[7,2,11,8,3]][clamp(bolum,0,7)],q=aile[i%5],h=(k:number)=>hash(i*17+k);
+export const alanSec=(i:number,bolum:number):T.Vector4=>{const aile=[[0,7,9,3,2],[8,1,2,6,4],[5,3,0,10,9],[4,6,11,7,1],[11,9,10,5,0],[3,9,0,7,10],[0,11,9,6,10],[7,2,11,8,3],[10,4,8,1,9]][clamp(bolum,0,8)],q=aile[i%5],h=(k:number)=>hash(i*17+k);
   return q===0?new T.Vector4(0,1+Math.floor(h(1)*4),3+Math.floor(h(2)*4),0):q===5?new T.Vector4(5,2+Math.floor(h(1)*5),h(2)*4,0):q===6?new T.Vector4(6,h(1)*3.1,0,0):q===10?new T.Vector4(10,3+Math.floor(h(1)*5),0,0):new T.Vector4(q,h(1)*4,h(2)*4,h(3)*3)};
 export class Kabartma{readonly rt=new T.WebGLRenderTarget(8,8,{type:T.HalfFloatType,samples:4});private s=new T.Scene();private c=new T.PerspectiveCamera(34,1.78,.1,30);private U:Record<string,{value:any}>;private mz=1;private im=[0,0];
   constructor(){const g=new T.InstancedBufferGeometry(),P:number[]=[],ix:number[]=[];/* üst yüz + dört yan: köşe (x,z) ve taban bayrağı */const q=(a:number[][])=>{const o=P.length/3;a.forEach(v=>P.push(...v));ix.push(o,o+1,o+2,o,o+2,o+3)};

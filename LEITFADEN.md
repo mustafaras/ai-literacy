@@ -42,8 +42,8 @@ Jeder neue Abschnitt beginnt mit einem Titelbild über den ganzen Bildschirm. Es
 **Farbschema:** Es lässt sich auch unten rechts wählen und bleibt gespeichert. Um mit einem bestimmten Schema zu öffnen, hängen Sie `?tema=acik` (hell), `?tema=koyu` (dunkel) oder `?tema=forge` (Smaragd) an. In hellen Räumen nehmen Sie das helle Schema.
 
 ## Fragen ans Publikum, Höhepunkte und die Karte
-- Einmal je Abschnitt hält die Szene an und stellt eine Frage mit drei Antworten (Szenen 8, 33, 48, 83, 92, 111, 133, 176). `→` zeigt die Antwort, `←` schließt die Frage.
-- In den Szenen 1, 33, 48, 52 und 181 treten Nebentexte einige Sekunden zurück, die Kamera kommt näher, die Musik hebt sich. Schweigen Sie dort auch.
+- Einmal je Abschnitt hält die Szene an und stellt eine Frage mit drei Antworten (Szenen 8, 33, 48, 83, 92, 111, 133, 176, 192). `→` zeigt die Antwort, `←` schließt die Frage.
+- In den Szenen 1, 33, 48, 52, 196 und 200 treten Nebentexte einige Sekunden zurück, die Kamera kommt näher, die Musik hebt sich. Schweigen Sie dort auch.
 - Die Karte „Drei Gewohnheiten“ liegt in `kart/de/kart.pdf` (A5). Der QR-Code auf dem letzten Bildschirm „Ihre Fragen“ öffnet Karte und Kursdateien am Handy.
 
 ## Sprache
@@ -69,17 +69,18 @@ Die Schaltflächen **TR · EN · DE** oben rechts wechseln die Sprache; die Seit
 | Modellwahl | 87–101 |
 | Einrichtung und Preise | 102–118 |
 | Werkzeuge führen | 119–159 |
-| Im Betrieb | 160–181 |
+| Im Betrieb | 160–179 |
+| Für Fortgeschrittene | 180–200 |
 
 ## Fertige Wege
-181 Szenen sind für eine Sitzung zu viel.
+200 Szenen sind für eine Sitzung zu viel.
 
-- **Für alle, 45 Minuten** (Hintergrundseiten aus): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 161, 162, 166, 176, 179, 181.
-- **Für Führungskräfte, 40 Minuten** (Hintergrundseiten aus): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 175, 176, 177, 178, 181.
-- **Einrichtung und Preise, 30 Minuten** (Hintergrundseiten aus): 1, 14, 90, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 181.
-- **Werkzeugkurs, 60 Minuten:** 1, 87, 90, 91, 94, 181 und 119–156.
-- **Wissenschaftskurs, 90 Minuten** (Hintergrundseiten an): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 174, 175, 177, 181.
-- **Ganzer Kurs, 8 Sitzungen:** ein Abschnitt je Sitzung.
+- **Für alle, 47 Minuten** (Hintergrundseiten aus): 1, 3, 4, 7, 14, 39, 42, 48, 55, 70, 75, 80, 81, 83, 86, 90, 161, 162, 166, 176, 179, 180, 200.
+- **Für Führungskräfte, 42 Minuten** (Hintergrundseiten aus): 1, 14, 70, 72, 73, 76, 77, 82, 83, 90, 92, 98, 100, 175, 176, 177, 178, 192, 200.
+- **Einrichtung und Preise, 30 Minuten** (Hintergrundseiten aus): 1, 14, 90, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 200.
+- **Werkzeugkurs, 60 Minuten:** 1, 87, 90, 91, 94, 200 und 119–156.
+- **Wissenschaftskurs, 93 Minuten** (Hintergrundseiten an): 1, 7, 8, 9, 16, 17, 18, 19, 25, 26, 32, 33, 34, 35, 36, 43, 44, 48, 51, 54, 55, 57, 64, 67, 73, 76, 84, 89, 174, 175, 177, 197, 200.
+- **Ganzer Kurs, 9 Sitzungen:** ein Abschnitt je Sitzung.
 
 Einen Weg wählen Sie in der Präsentation mit `N` oder mit `?yol=herkes` (alle), `?yol=yonetici` (Führungskräfte), `?yol=arac` (Werkzeuge) oder `?yol=bilim` (Wissenschaft) am Ende der Adresse; die Pfeiltasten besuchen dann nur diese Szenen.
 
@@ -298,8 +299,31 @@ Die Werkzeugbildschirme sind nicht live: Sie brauchen weder Internet noch Konto 
 | 177 | Welche Arbeit einzeln prüfen? | Muss ich jede Ausgabe lesen? |
 | 178 | Sechs Stationen von der Anfrage zur Freigabe | Wie laufen alle Schritte zusammen? |
 | 179 | Eine Aufgabe in zehn Minuten lösen | Können Sie es jetzt selbst? |
-| 180 | Die Sternkarte des Kurses | Welchen Weg sind wir heute gegangen? |
-| 181 | Die Entscheidung bleibt bei Ihnen | Wer hat das letzte Wort? |
+
+### Für Fortgeschrittene
+| Nr. | Szene | Beantwortete Frage |
+|---|---|---|
+| 180 | Ein fertiges Werkzeug aus einem Satz | Können wir ohne Programmieren ein Werkzeug bauen? |
+| 181 | Zuerst schreiben wir die Prüfung | Woher weiß der Agent, dass er fertig ist? |
+| 182 | Der Agent, der seine Arbeit ansieht und korrigiert | Kann der Agent seine eigene Arbeit ansehen? |
+| 183 | Den Plan zuerst selbst durchlöchern | Wer findet die schwache Stelle im Plan? |
+| 184 | Dieselbe Arbeit fünfmal machen lassen | Sind fünf getrennte Versuche besser als einer? |
+| 185 | Planen, ausführen, prüfen | Können Agenten als Team arbeiten? |
+| 186 | Arbeit in der Nacht, Übergabe am Morgen | Geht die Arbeit weiter, während wir schlafen? |
+| 187 | Die Arbeit am Rechner, die Freigabe in der Tasche | Können wir die Arbeit am Rechner unterwegs steuern? |
+| 188 | Den Koffer packen wir selbst | Ist es besser, jedes Dokument zu geben? |
+| 189 | Der beste Prompt vermehrt sich | Kann ein Prompt sich selbst verbessern? |
+| 190 | Das fehlende Werkzeug baut er selbst | Was tut der Agent, wenn das Werkzeug fehlt? |
+| 191 | Eine Karte aus zehntausend Nachrichten | Wie sehen wir, worum es in zehntausend Nachrichten geht? |
+| 192 | Die Entscheidung zuerst am Zwilling erproben | Können wir eine Entscheidung vorher erproben? |
+| 193 | Vierundzwanzig Leser vor der Veröffentlichung | Wer liest unseren Text vor dem Leser? |
+| 194 | Im Gehen erzählt, der Plan ist fertig | Wird aus Gesprochenem von selbst ein Plan? |
+| 195 | Vom Satz zum Teil in der Hand | Kann man einen geschriebenen Satz anfassen? |
+| 196 | Eine Multiplikation weniger nach 56 Jahren | Kann künstliche Intelligenz etwas Neues finden? |
+| 197 | Die Maschine, die einen Beweis Schritt für Schritt prüft | Lässt sich eine Antwort mit Sicherheit als richtig zeigen? |
+| 198 | So ist dieser Kurs entstanden | Und wie ist dieser Kurs entstanden? |
+| 199 | Die Sternkarte des Kurses | Welchen Weg sind wir heute gegangen? |
+| 200 | Die Entscheidung bleibt bei Ihnen | Wer hat das letzte Wort? |
 
 ## Abkürzungen
 | Kurz | Ausgeschrieben | Bedeutung |

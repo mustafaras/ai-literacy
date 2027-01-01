@@ -10,7 +10,7 @@ const RENK:Record<string,{a:[number,number,number][];s:[number,number,number]}>=
  'Açık':{a:[[.138,.150,.144],[.130,.149,.158]],s:[-.090,-.085,-.074]},
  'Koyu':{a:[[.0300,.0305,.0345],[.0225,.0300,.0410]],s:[-.0060,-.0062,-.0066]},
  'Zümrüt':{a:[[.0250,.0400,.0290],[.0150,.0385,.0335]],s:[-.0030,-.0080,-.0062]}};
-/** Bölümün tonu: 0 ilk renk, 1 ikinci renk */const TON=[.2,.45,.8,.1,.5,.7,.9,.3];
+/** Bölümün tonu: 0 ilk renk, 1 ikinci renk */const TON=[.2,.45,.8,.1,.5,.7,.9,.3,.62];
 const P2=Math.PI*2;
 export type Durum={t:number;guc:number;bolum:number;onceki:number;gecis:number;/** dersin açıklığı 0–1: ilk adımda dar, sonuçta geniş */ac:number;/** sahne geçişi sürüyor: ışık hafifçe kabarır */kab:number};
 /** Adımın hedef açıklığı */

@@ -88,7 +88,7 @@ Türkisch, Englisch und Deutsch stecken in derselben Datei. Kein Konto, keine In
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
 
-## Acht Kapitel, eine Geschichte
+## Neun Kapitel, eine Geschichte
 
 Ein Klick auf das Bild öffnet den Kurs an dieser Szene.
 
@@ -182,12 +182,24 @@ Desktop-App, IDE und Kommandozeile auf animierten Bildschirmen. Erst der Plan, d
 
 ### VIII · Am Arbeitsplatz
 
-Offene Anträge filtern, die Summe finden, die nicht aufgeht, die Seite der Antwort zeigen, das Modell entwerfen lassen und selbst unterschreiben. Zum Schluss gibt es eine Zehn-Minuten-Aufgabe und eine Karte aller Szenen.
+Offene Anträge filtern, die Summe finden, die nicht aufgeht, die Seite der Antwort zeigen, das Modell entwerfen lassen und selbst unterschreiben. Am Ende steht eine Zehn-Minuten-Aufgabe.
 
-<sub>Szenen 160–181</sub>
+<sub>Szenen 160–179</sub>
 
 </td>
-<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#180-1"><img src="yayin/gorsel/de/harita.jpg" alt="Am Arbeitsplatz"></a></td>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#161-3"><img src="yayin/gorsel/de/is.jpg" alt="Am Arbeitsplatz"></a></td>
+</tr>
+<tr>
+<td width="54%"><a href="https://mustafaras.github.io/ai-literacy/?dil=de#198-1"><img src="yayin/gorsel/de/ustalik.jpg" alt="Für Fortgeschrittene"></a></td>
+<td width="46%" valign="middle">
+
+### IX · Für Fortgeschrittene
+
+Ein Werkzeug aus einem Satz, Arbeit bis zum Morgen, eine Karte aus zehntausend Nachrichten, eine zuerst simulierte Entscheidung, eine Multiplikation weniger nach 56 Jahren. Jede Szene zeigt eine Anwendung, wann sie versagt und wo der Mensch prüft. Am Ende stehen die Entstehung dieses Kurses und eine Karte aller Szenen.
+
+<sub>Szenen 180–200</sub>
+
+</td>
 </tr>
 </table>
 
@@ -251,20 +263,20 @@ Die Preise stammen vom 31.12.2026 von den offiziellen Seiten: US-Dollar, ohne St
 ## Gleich loslegen
 
 - **[Im Browser](https://mustafaras.github.io/ai-literacy/de/):** Adresse öffnen, fertig. Einmal geöffnet, läuft die Seite auch offline.
-- **[Offline](https://github.com/mustafaras/ai-literacy/releases/latest):** Eine einzige Datei von der Release-Seite laden und in Chrome oder Edge öffnen. Mit Ton 116 MB, ohne Ton 6 MB.
+- **[Offline](https://github.com/mustafaras/ai-literacy/releases/latest):** Eine einzige Datei von der Release-Seite laden und in Chrome oder Edge öffnen. Mit Ton 158 MB, ohne Ton 6 MB.
 - **Als App:** Über das Symbol „Installieren“ in der Adressleiste von Chrome oder Edge.
 
 ### Fertige Lernwege
 
-181 Szenen sind zu viel für eine Sitzung. Mit einem Lernweg führen die Pfeiltasten nur durch dessen Szenen.
+200 Szenen sind zu viel für eine Sitzung. Mit einem Lernweg führen die Pfeiltasten nur durch dessen Szenen.
 
 | Lernweg | Dauer (geschätzt) | Inhalt |
 |---|---|---|
 | [**Einrichtung und Preise**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=kurulum) | 30 Min. | Laden, einrichten, Tarif wählen |
-| [**Für alle**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=herkes) | 45 Min. | Grundideen, Risiken, erste Praxis |
-| [**Für Führungskräfte**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=yonetici) | 40 Min. | Risiko, Kosten, Freigabe und Verantwortung |
+| [**Für alle**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=herkes) | 47 Min. | Grundideen, Risiken, erste Praxis |
+| [**Für Führungskräfte**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=yonetici) | 42 Min. | Risiko, Kosten, Freigabe und Verantwortung |
 | [**Werkzeuge**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=arac) | 60 Min. | Desktop, IDE und Kommandozeile |
-| [**Wissenschaft**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=bilim) | 90 Min. | Formeln, mit Wissenschaftsseiten |
+| [**Wissenschaft**](https://mustafaras.github.io/ai-literacy/?dil=de&yol=bilim) | 93 Min. | Formeln, mit Wissenschaftsseiten |
 
 ### Steuerung per Tastatur
 
@@ -301,7 +313,7 @@ Auch über die Adresse: `?dil=de` Sprache, `?tema=koyu` dunkles Thema, `?yol=her
 
 ```mermaid
 flowchart LR
-  A["Inhalt<br/>181 Szenen"] --> D["Szenen<br/>5.338 Steine"]
+  A["Inhalt<br/>200 Szenen"] --> D["Szenen<br/>5.338 Steine"]
   B["Berechnungen<br/>kleines Modell"] --> D
   C["Karte und Anatomie<br/>echte Daten"] --> D
   D --> E["Drei Sprachen"] --> F["Eine HTML-Datei"]

@@ -1,0 +1,160 @@
+# Dokuzuncu bölüm: ileri kullanım, sonra dersin sonu. Biçim için anlati/1-temeller.txt'e bakın.
+@k8
+k: Dokuzuncu bölüm: ileri kullanım. Bu işin ustaları ne yapıyor? On dokuz kullanım göreceğiz. Çoğunu yarın kendimiz deneyebiliriz.
+
+@tek-cumle
+s: Kod bilmeden küçük bir araç yapabilir miyiz?
+1: Tek cümle yazıyoruz. {.3}Odanın enini boyunu gireyim, {.6}kaç kutu fayans alacağımı söylesin. Kod bilmemiz gerekmiyor.
+2: Az sonra {.25}sürgülü bir araç açılıyor. {.6}Üçe dört metrelik oda için kırk sekiz karo; payıyla elli üç, {.9}yani altı kutu diyor.
+3: Sürgüyü dört metreye çekiyoruz: {.45}yetmiş bir karo, {.7}sekiz kutu. Kimseye vermeden önce, bildiğimiz bir odayı elle sayıp karşılaştırıyoruz.
+b: Araç bir işlevdir: aynı girdi, aynı sonuç. Birkaç örnek yanlışı gösterir ama doğruluğu kanıtlamaz; uç ölçüleri de deneriz.
+
+@once-sinav
+s: Peki ajan, işin bittiğini nereden bilsin?
+1: Nöbet çizelgesi isteyeceğiz. Ama önce {.3}beş ölçüt yazıyoruz: {.5}otuz gün dolu, {.65}her gün iki kişi, {.8}toplam altmış nöbet. Her kapı bir ölçüt.
+2: Ajan ilk denemede {.22}iki kapıdan geçip üçüncüde duruyor. {.45}Nerede kaldığını okuyor, düzeltiyor, {.7}yeniden deniyor: {.88}dört kapı.
+3: Üçüncü denemede {.5}beşinden de geçiyor ve {.75}iş orada bitiyor. Bitti diyen artık ajan değil, bizim yazdığımız sınav.
+b: Döngü, bütün ölçütleri birlikte geçen ilk denemede durur. Ölçüt ise istediğimizin yalnız yazabildiğimiz kadarıdır.
+
+@goren-dongu
+s: Ajan kendi yaptığına dönüp bakabilir mi?
+1: Sayfa hatasız açılıyor, {.5}ama üç karosu eğri. Kod bunu söylemez, ancak bakan görür. {.9}Bu yüzden ajana bir göz veriyoruz: ekran görüntüsü.
+2: Ajan sayfanın fotoğrafını çekiyor, {.28}üç kusuru buluyor, {.55}ikisini düzeltiyor. {.72}Yeniden bakıyor: {.9}biri kalmış.
+3: Onu da düzeltip {.45}bir kez daha bakıyor: {.72}sıfır kusur. Yanına beğendiğimiz bir örnek koyarsak, neye benzeteceğini de bilir.
+b: Ajan işin kendisine değil, ortaya çıkan görüntüye bakar. Her bakış kaçan kusuru azaltır ama sıfırlamaz.
+
+@kirmizi-takim
+s: Planın zayıf yerini kim bulacak?
+1: Tanıtım günü için bir planımız var. Beğendin mi diye sormuyoruz. {.35}Bu plan neden tutmaz, diyoruz. {.7}Su ilk açığı buluyor: {.85}salon o gün dolu.
+2: Onu kapatınca {.3}su yükselip ikinciyi buluyor: {.68}yedek konuşmacı yok. {.85}Altı itirazın ikisi gerçek, dördü laf kalabalığı.
+3: İki açık da kapandı, {.55}havuz doldu. {.8}İtirazı planı yazan sohbete değil, temiz bir sohbete yazdırıyoruz. Kendi işini okuyan, hatasını zor görür.
+b: Plan en zayıf yeri kadar güçlüdür. Kusur istenen model, kusur yokken de yazar; itirazı eleyen biziz.
+
+@turnuva
+s: Beş ayrı deneme, tek denemeden iyi mi?
+1: Afiş metnini bir kez değil, {.3}beş ayrı ajana yazdırıyoruz. {.6}Aynı istek, aynı taşlar. Birbirlerini görmedikleri için {.9}beş ayrı biçim.
+2: Ölçütü baştan yazmıştık: {.25}doğruluk yarısı, {.4}sadelik yüzde otuz, {.55}kısalık yüzde yirmi. {.75}Temiz bir hakem beşini de bununla puanlıyor.
+3: Dördü çekiliyor, {.45}sekiz virgül üç alan öne çıkıyor. {.7}İlk gelene razı olsak altı virgül yedide kalacaktık. Bedeli de beş kat, her işe değmez.
+b: Deneme arttıkça en iyinin puanı yükselir, ama her yeni denemenin kazancı küçülür. Hakem yanılıyorsa seçim de yanılır.
+
+@ajan-ekibi
+s: Ajanlar bir ekip gibi çalışabilir mi?
+1: Kulübün sitesi yenilenecek. {.3}Planlayan, işi on iki küçük göreve bölüp {.7}ortadaki masaya diziyor. Liste herkesin önünde.
+2: Masa dönüyor. {.2}Yapan sıradaki görevi alıyor, {.45}sınayan bakıyor ama elini sürmüyor. {.75}İki görevi geri çeviriyor.
+3: Böylece on iki görev {.6}on dört yapımda bitiyor. {.8}Ama ekip, sohbetin yaklaşık on beş katı belirteç harcar; tek ajan dört katı.
+b: Ekip, yalnız birbirini beklemeyen parçalarda hız kazandırır. Harcama ise üyelerle birlikte artar.
+
+@gece-mesaisi
+s: Biz uyurken iş ilerler mi?
+1: Akşam onda üç şey bırakıyoruz: {.3}görev listesi, sınav ve harcama sınırı. {.65}Ajan her saat tek parça koyacak, altına bir kayıt düşecek.
+2: Saat üçte {.58}bir parça bozuluyor. {.7}Ajan son kayda dönüp onu söküyor, {.85}yeniden koyuyor. Belleği dolsa da yolunu o kayıtlardan buluyor.
+3: Sabah yedide {.5}kemer ayakta. {.7}Rastgele üç parçaya bakmak tek kusuru ancak üçte bir yakalar. Bu yüzden sınavı da yeniden çalıştırıyoruz.
+b: Ara kayıt, bozulan adımın bedelini tek adımla sınırlar. Dokuz parçadan üçüne bakmak ise tek başına yetmez.
+
+@uzaktan-onay
+s: Yoldayken, bilgisayardaki işi yönetebilir miyiz?
+1: Uzun bir iş evdeki bilgisayarda sürüyor, {.45}biz otobüsteyiz. Sıra dosya taşımaya gelince {.7}bariyer kapanıyor. İş bizi bekliyor.
+2: Telefona bildirim düşüyor. {.25}Ne yapacağını okuyup onaylıyoruz, {.5}bariyer kalkıyor. {.85}Dosyalar evde kalıyor, telefona konuşma geliyor.
+3: Üç onay için masaya dönmeyi beklesek iş üç yüz kırk dakika sürerdi, {.65}telefonla yüz altmış altı. {.85}Yine de ödeme ve silme gibi işleri yolda onaylamıyoruz.
+b: Onay bekleyen iş durur, bekleme de süreye eklenir. Ama okumadan verilen onay, kazanılan dakikaları siler.
+
+@baglam-secimi
+s: Her belgeyi vermek daha mı iyi?
+1: Elimizde kırk belge var ve {.35}hepsini veriyoruz. {.6}Bavul taşıyor. {.8}Asıl gereken bakır parça en dipte kaldı.
+2: Çıkarıyoruz: {.2}eski sürümler, {.35}tekrarlar, {.5}konu dışı yazışmalar. {.75}Otuz ikisi rafa gidiyor, sekizi kalıyor.
+3: Model her parçayı ötekilerle birlikte tartar: {.35}bin altı yüz ilişki yerine altmış dört. {.7}Raftakiler silinmedi, gerekince adıyla çağırıyor.
+b: Parça azalınca ilişki karesiyle azalır. Ama gereken tek parçayı atarsak, kalan düzen işe yaramaz.
+
+@istem-evrimi
+s: İstem kendi kendini iyileştirebilir mi?
+1: İlk istemimiz elli örneğin yüzde altmış ikisini doğru yapıyor. {.35}Modele beş değişik hâlini yazdırıp aynı elli örnekte ölçüyoruz. {.7}En iyisi kalıyor: altmış sekiz.
+2: Kalan dal beş yeni dal veriyor, {.3}ötekiler kuruyor: {.4}yetmiş iki, {.8}sonra yetmiş dört. Hangi sözün işe yaradığını biz değil, ölçü söylüyor.
+3: Son kuşak kazandırmadı, {.5}duruyoruz. Gugılın denemesinde de modelin bulduğu istem, aynı sınavda yüzde yetmiş bir virgül sekizi {.8}yüzde seksen virgül ikiye çıkarmıştı.
+b: Her kuşakta en iyi kalır, puan geri gitmez. Ama elli örnekte bir iki puanlık fark, ölçü hatasının içindedir.
+
+@kendi-aleti
+s: Gereken alet yoksa ajan ne yapar?
+1: İki yüz kırk dosyanın içinden {.4}gerekenler ayrılacak. Hepsini tek tek okutmak uzun ve pahalı. {.85}Ajan önce kendine bir elek yapıyor.
+2: Eleği hemen kullanmıyor. {.3}Sonucunu bildiğimiz üç örnek döküyor. {.52}Biri yanlış geçiyor. {.68}Gözleri daraltıyor, yeniden deniyor: {.92}üçte üç.
+3: Şimdi iki yüz kırkı birden. {.45}Elle iki yüz kırk dakika sürecek iş, aletin yapımıyla birlikte {.75}kırk iki dakika. Elek rafta kalıyor, gelecek ay hazır.
+b: Alet, otuz iki dosyadan sonra kendini çıkarır. Yanlış alet ise aynı hatayı iki yüz kırk kez yapar; sınama bu yüzden baştadır.
+
+@belge-haritasi
+s: On bin mesajda ne konuşulduğunu nasıl görürüz?
+1: On bin müşteri mesajı. {.35}Kimse hepsini okuyamaz. {.6}Her taş dört mesaj. Şimdilik hepsi havada, sırasız.
+2: Anlamı yakın olanlar {.3}yan yana iniyor: {.55}adres, {.65}fatura, {.75}randevu. {.9}Bu konuları biz yazmadık, yakınlıktan kendileri çıktı.
+3: Kenarda küçük bir ada kalıyor: {.35}yüz kırk mesaj, hepsi aynı asansör. {.7}Kimsenin sormadığı sorunun cevabı. Adaya gidip mesajları okuyoruz.
+b: Her mesaj bir sayı dizisine döner, birbirine yakın diziler aynı adada toplanır. Küçük pay, önemsiz demek değildir.
+
+@dijital-ikiz
+s: Kararı uygulamadan önce deneyebilir miyiz?
+1: Üç gişe var, her konunun sırası ayrı. {.6}Ortalama bekleme otuz iki dakika. {.8}Modele bu salonun küçük bir ikizini yazdırıyoruz ve önce bugünü tutturmasını istiyoruz.
+q: Sizce yeni gişe açmadan, yalnız tek sıraya geçersek bekleme kaça iner? Yirmi sekiz mi, yirmi mi, yoksa on mu?
+2: Tek şeyi değiştiriyoruz: {.3}herkes tek sırada, {.5}boşalan gişe sıradakini alıyor. Aynı kişiler, aynı işler. {.8}Bekleme on dakika.
+3: Yeni gişe açmadık, çizgiyi değiştirdik. {.5}Ama ikiz yalnız yazdığımız kuralı bilir. Yorulanı, vazgeçip gideni bilmez. {.9}Önce bir hafta deniyoruz.
+b: Tek sırada, bir gişe boşken başka sırada bekleyen kalmaz; kazanç buradan gelir. Bugünü tutturmayan ikizin yarın için sözü olmaz.
+
+@yapay-okurlar
+s: Yazımızı okurdan önce kime okuturuz?
+1: Duyuruyu yayımlamadan önce modele {.3}yirmi dört ayrı okur gibi okutuyoruz: {.5}ilk kez başvuran, acele eden, {.75}Türkçesi yeni, işi bilen.
+2: On yedisi {.3}aynı satırda duruyor: mücbir sebep hâlinde. {.6}Yerine, elinizde olmayan bir nedenle, yazıyoruz. {.9}Takılan üçe iniyor.
+3: Sonra üç gerçek kişiye veriyoruz. {.5}Biri, yirmi dördün hiç görmediği satırda duruyor: {.7}telefon numarası eski. Yapay okur provadır, onay değildir.
+b: Yapay okurun payı gerçek okurun payı değildir. Yalnız nereye bakacağımızı gösterir.
+
+@sesten-plana
+s: Konuştuklarımız kendiliğinden plana dönüşür mü?
+1: Toplantıdan çıktık, {.3}yürürken telefona altı dakika anlattık. {.65}Yaklaşık yedi yüz seksen sözcük, yarım cümleler, geri dönüşler.
+2: Ses önce yazıya, yazı da işe dönüyor: {.5}dört görev, {.7}iki tarih, {.85}bir yanıt taslağı. Her birinin yanında sözün geçtiği yer var.
+3: Bir parça açıkta. {.35}Cuma, hangi cuma? {.6}Emin olmadığını sor demiştik, tahmin etmedi. {.9}Takvime yazmadan önce listeyi biz okuyoruz.
+b: Yanlış duyulan ad, planda da yanlış kalır. Emin olunmayan parça tahmin edilmez, sorulur.
+
+@cumleden-nesne
+s: Yazdığımız cümle elle tutulur mu?
+1: Masanın kenarına çanta askısı lazım. {.35}Yazıyoruz: yirmi dört milimetrelik masaya geçsin, {.75}ucunda kancası olsun.
+2: Model resim değil, ölçüleri olan bir parça yazıyor. {.35}Üç boyutlu yazıcı onu incecik doksan katta örüyor. {.8}Ağzı yirmi dört virgül dört milimetre, yani biraz pay.
+3: Masa değişti: {.4}otuz milimetre. {.62}Tek sayıyı değiştiriyoruz, ağız açılıyor, kalanı aynı. {.85}Çantadan önce bir torba kumla deniyoruz.
+b: Model görüntü değil, ölçüsü değişebilen bir tarif yazar. Yük taşıyan parçanın dayanımını ise uzman hesaplar.
+
+@algoritma-kesfi
+s: Yapay zekâ yeni bir şey bulabilir mi?
+1: Dörde dört iki sayı tablosunu çarpmak, okulda öğrenilen yolla {.55}altmış dört çarpma ister. Her küp bir çarpma.
+2: Bin dokuz yüz altmış dokuzda Ştrassen kısa bir yol buldu: {.35}kırk dokuz çarpma. On beş küp düştü. {.85}Sonra bu sayı elli altı yıl yerinden kıpırdamadı.
+3: İki bin yirmi beşte {.15}bir yapay zekâ sistemi {.45}kırk sekizlik bir yol buldu. |2.4| {.9}Model program öneriyor, bilgisayar sınıyor, iyi olan çoğalıyor. Sonucu isteyen yeniden hesaplayabilir.
+b: Dörde dörtteki küçük fark, yöntem iç içe uygulanınca büyük tabloda büyür. Bulunan yol, iki yanı hesaplanarak doğrulanır.
+
+@kanit-makinesi
+s: Cevabın doğruluğu kesin olarak gösterilebilir mi?
+1: Bir kalıp var, {.35}kırk sayı boyunca hep asal veriyor. {.72}Sonraki bozuyor: bin altı yüz seksen bir, yani kırk bir kere kırk bir. Çok örnek, kanıt değildir.
+2: Kanıt başka işler. {.25}Bir, üç, beş. Her köşe bir sonraki tek sayı, {.65}ve her seferinde tam kare çıkıyor. {.9}Sekizde değil yalnız, her zaman.
+3: Model kanıtı bilgisayarın okuduğu bir dilde yazıyor, {.25}küçük bir denetleyici her adımı sınıyor. {.4}Bir taş eksikse geçmiyor. {.85}Modele değil, denetime güveniyoruz.
+b: Kareye bir köşe eklenince kenar bir büyür; bu tek adım bütün sayılara yeter. Denetleyici, kanıtı kimin yazdığına bakmaz.
+
+@bu-ders
+s: Peki bu ders nasıl yapıldı?
+1: Son örnek, içinde oturduğumuz ders. {.4}İki yüz basamak, iki yüz sahne. {.8}Hepsinin taşı baştaki sayı kadar: beş bin üç yüz otuz sekiz.
+2: Altı günde {.12}yedi sahneden {.5}iki yüze çıktı. {.7}Ne istendiğini insan söyledi, kodu ajan yazdı. {.9}Beğenilmeyen geri çevrildi, yeniden yapıldı.
+3: Müzik formülden hesaplandı, {.35}anlatıcının sesi yapay, {.55}sayılar her sürümde sınandı. {.8}Yine de yanlış kalmış olabilir. Görürseniz bize yazın.
+b: Sınama sayıları ve bağlantıları görür, anlatımın doğruluğunu ise okuyan görür. Dersin yapılışında da son söz insandaydı.
+
+@harita
+s: Bugün hangi yollardan geçtik?
+1: Tek bir nöronla {.45}yola çıktık. {.75}Şemsiye alsak mı diye düşünüyorduk, hatırladınız mı?
+2: Sonra öğrenme geldi, {.35}dil geldi, {.47}riskler, {.57}modeller, {.67}araçlar {.8}ve iş yerinin gündelik işleri. Her bölüm, bir öncekinin taşlarıyla kuruldu.
+3: Şimdi bu haritadan üç sahne seçin {.5}ve yarın bir iş arkadaşınıza anlatın. {.85}Anlatabildiğiniz kadarını öğrendiniz.
+b: Bütün dersten üç formül kalsa yeter: nasıl öğrenir, neye bakar, ne zaman kontrol ederiz.
+
+@kapanis
+s: Peki son söz kimin?
+1: Başladığımız yere döndük. {.4}Aynı sokaklar, aynı kuleler, aynı beş bin üç yüz otuz sekiz sayı. |2.8| {.9}Ama siz aynı değilsiniz. Artık her birinin ne iş yaptığını biliyorsunuz.
+2: Bugünden üç alışkanlık kalsın yeter. {.3}Açık sorun. {.55}Hesabı araca yaptırın. {.8}Sonucu kaynağından doğrulayın.
+3: Yapay zekâ iyi bir yardımcı. {.4}Ama sorumluluk ona devredilmiyor. {.75}Haritayı öğrenen, yolunu kendi seçer.
+b: Karar üç şeyin toplamıdır: hesap, bağlam ve sorumluluk. İlkini makine üstlenir, son ikisi bizde kalır.
+
+@k9
+k: Kapanış. Seksen yılın matematiğini gördünüz. Şimdi aynı matematiği dinleyin.
+
+@kopru
+k: Nöron, girdilerini çarpıp topluyordu. Dikkat, sözcükleri çarpıp topluyordu. Ses de aynısını yapar: titreşimleri çarpar ve toplar. Üçü de aynı işlem.
+
+@bitis
+k: Başladığımız yerdeyiz. Taşlar aynı, bakışımız değil. Bizimle yürüdüğünüz için teşekkür ederiz.

@@ -3,7 +3,7 @@ metin: anlati/*.txt · {.6} = o sözcükte animasyon %60 · |2.6| = doruk sessiz
 import re
 from pathlib import Path
 KOK=Path(__file__).resolve().parent.parent
-DOSYA=['1-temeller','2-ogrenme','3-dil-modeli','4-riskler','5-model-secmek','kurulum','6-araclar','7-belediye']
+DOSYA=['1-temeller','2-ogrenme','3-dil-modeli','4-riskler','5-model-secmek','kurulum','6-araclar','7-belediye','8-ileri']
 AYIR=re.compile(r'\|([\d.]+)\||\{([\d.]+)\}')
 # Okunuş sözlüğü: metin doğru Türkçe yazılır, kadın sesine giderken uzun ünlü çift harfle verilir (o model "â" ve "î" harflerini siler).
 OKUNUS=[(r'\bkira\b','kiraa'),(r'\bhâlâ\b','haalaa'),(r'\bhâl','haal'),(r'\bresmî\b','resmii'),(r'\bmahallî\b','mahallii')]
