@@ -36,6 +36,9 @@ jobs:
       # bilim sayfasından çıkarken kalite değişirse geçiş kapkara kareden başlamamalı
       - name: Karanlık geçiş
         run: CHROMIUM="$(command -v google-chrome)" node tools/karanlik.mjs
+      # soru ekranındaki yedi biçim, müzik arasından geçilerek açılır
+      - name: Soru ekranı biçimleri
+        run: CHROMIUM="$(command -v google-chrome)" node tools/soru_bicim.mjs
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
         with:
