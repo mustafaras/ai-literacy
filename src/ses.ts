@@ -32,6 +32,7 @@ export class Anlatici{
   ac(){this.on=true;this.k='';this.bos=0;this.a.src=SESSIZ;void this.a.play().catch(()=>{})}
   private hata(){if(!this.on)return;this.eksik=true;this.kapat();this.eksik=false}/** ses dosyası bulunamadı */eksik=false;
   kapat(){if(!this.on)return;this.on=false;this.k='';this.a.pause();this.kapaninca()}
+  /** 0–1 */duzey(v:number){this.a.volume=v}
   /** Durdurunca ses hemen susar: gizli sekmede çizim döngüsü çalışmaz, susturmayı ona bırakamayız. Sürdürünce kare() kaldığı yerden çalar */
   sus(){if(!this.a.paused)this.a.pause()}
   /** şu anda konuşuyor mu */get konusuyor(){return this.on&&!this.a.paused&&!this.a.ended&&this.k!=='…'}
@@ -41,6 +42,6 @@ export class Anlatici{
     if(k!==this.k){this.k=k;this.ara=0;this.a.pause();if(!p){this.bos=0;return null}this.bos=0;if(this.url)URL.revokeObjectURL(this.url);this.url=URL.createObjectURL(new Blob([VERI[BOL[k]].slice(p.y[0],p.y[0]+p.y[1])],{type:'audio/mpeg'}));this.a.src=this.url;this.Q=noktalar(p,dogal);this.e=nefes(p,dogal);this.once=0}
     if(!p){/* bu adımın sesi yok: anlatım burada biter */this.bos+=dt;if(this.bos>.6)this.kapat();return null}
     if(durdu){if(!this.a.paused)this.a.pause();return null}
-    if(this.a.ended){if(oturdu&&(this.ara+=dt)>(k.endsWith('.s')?.15:.55)){this.ara=-1e9;this.bitince()}return 1}
+    if(this.a.ended){if(oturdu&&(this.ara+=dt)>(k.endsWith('.s')?.15:/* bilim sayfası: formüle bakacak kadar bekler */k.endsWith('.b')?1.8:.55)){this.ara=-1e9;this.bitince()}return 1}
     if(this.once<this.e){this.once+=dt;return ilerleme(this.Q,this.once)}if(this.a.paused)void this.a.play().catch(()=>this.kapat());return ilerleme(this.Q,this.e+this.a.currentTime)}
 }

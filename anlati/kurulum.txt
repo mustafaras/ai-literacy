@@ -6,54 +6,63 @@ s: Peki hangi uygulamayı indireceğiz?
 1: Sohbet, ay di i ve komut satırı. Bu kapıların her firmada ayrı bir adı var. {.35}Antropik’te Klod, {.5}Opın Ey Ay’da Çet ci pi ti, {.65}Gitab’da Kopaylıt, {.8}Gugıl’da Ceminay.
 2: İkinci sütun, ay di i. {.2}Klod Kod, {.35}Kodeks ve {.5}Kopaylıt, Vi Es Kod’a eklenti olarak giriyor. {.7}Gugıl ise ayrı bir program veriyor: Entigraviti.
 3: Son sütun komut satırı, yalnızca birer sözcük. {.4}Hepsini kurmaya kalkmayın. {.7}Bir firma ve işinize yeten bir kapı seçin. Üç operatörden birden hat almazsınız.
+b: Her uygulama iki seçimin birleşimidir: kimden ve nereden. On iki olasılık var, başlamak için biri yeter.
 
 @sohbet-ekrani
 s: Sohbet ekranında nereye bakmalıyız?
 1: Solda Klod, sağda Çet ci pi ti. {.35}Renkleri farklı, düzenleri kardeş gibi. {.6}Kenarda eski sohbetler ve projeler, {.85}ortada yazı kutusu.
 2: Üç düğmeyi bulun, yeter. {.25}Artı işareti dosya ekler. {.5}Model adı, hangi modelin cevap vereceğini seçer. {.8}Ok ise gönderir.
 3: Bir de ayarlara girin. {.35}Yazdıklarınız eğitimde kullanılsın mı? {.7}Bu seçenek orada duruyor ve kararı siz veriyorsunuz. Kiraladığınız arabanın aynasını ayarlamak gibi: yola çıkmadan.
+b: Ekranlar farklı görünür, düğmelerin işi aynıdır. Gönder dediğinizde yalnız son cümle değil, bütün sohbet işlenir.
 
 @dogru-adres
 s: Peki indirdiğimiz sayfa gerçekten onların mı?
 1: Arama motoruna yazdınız. {.25}En üstte bir reklam çıkabilir. {.5}Adı doğru, rengi doğru, {.75}ama adresi başka.
 2: Adres çubuğunu sağdan sola okuyun. {.3}Son noktadan önceki sözcük, sitenin sahibidir. {.65}Klod nokta com gerçek. Klod tire indir nokta net ise başkasının evi.
 3: Adresi elle yazın, sonra sık kullanılanlara ekleyin. {.4}Komutu da yalnız resmî sayfadan kopyalayın. {.75}Çünkü o komut, bilgisayarınızda ne isterse yapabilir.
+b: Adreste sahibi, uzantının hemen solundaki ad söyler. Sayfanın görünüşü kopyalanabilir, alan adı kopyalanamaz.
 
 @claude-kur
 s: Klod bilgisayara nasıl kurulur?
 1: Adres, klod nokta com, taksim, davnlod. {.35}Vindovs ya da mek seçin, {.6}inen dosyayı açın. {.85}İsterseniz Maykrosoft Stor’dan da kurulur.
 2: Açılınca hesabınızla giriyorsunuz. {.35}Üstte üç bölüm var: {.5}çet, {.62}kovörk {.75}ve kod.
 3: Ücretsiz hesapla sohbet hemen açılır. {.4}Kod bölümü ise ücretli paket istiyor. {.75}Önce ücretsiz deneyin. Ayakkabıyı da almadan önce ayağınıza geçirirsiniz.
+b: İndir, giriş yap, bölümü seç. Uygulama herkeste aynıdır; hangi bölümün açılacağını paketiniz belirler.
 
 @chatgpt-kur
 s: Çet ci pi ti’nin masaüstü uygulaması nerede?
 1: Adres, çet ci pi ti nokta com, taksim, davnlod. {.45}Vindovs’ta indirme sizi {.7}Maykrosoft Stor’a götürür.
 2: Girince solda iki ad görürsünüz. {.35}Çet ci pi ti, yazı ve günlük işler için. {.7}Kodeks, bir klasörün içinde çalışmak için.
 3: Klasörü seçin, izin kipine bakın. {.4}Onay iste seçeneği başlangıç için en doğrusu. {.75}Tam erişimi şimdilik kapalı bırakın. Yeni gelen stajyere kasanın anahtarı ilk gün verilmez.
+b: Kipler artan yetkiye göre dizilir. Vermediğiniz yetkiyle zarar da verilemez; bu yüzden en dar kipten başlarız.
 
 @vscode-kur
 s: Ay di i için önce neyi kuruyoruz?
 1: Vi Es Kod, Maykrosoft’un ücretsiz düzenleyicisi. {.4}Kod yazmasanız da işe yarar: {.7}klasörü, metni ve değişikliği aynı ekranda gösterir.
 2: Vindovs’ta iki kurulum var. {.3}Yuzır setap yönetici izni istemez, çoğu kişiye bu yeter. {.7}Sistem setap bütün makineye kurar, bilgi işlem ister.
 3: Kurunca dosya menüsünden klasörü açın. {.35}Solda dosyalarınız, {.55}ortada belge. {.75}Şimdilik içinde yapay zekâ yok. Mutfak hazır, aşçı birazdan geliyor.
+b: Çalışma masası üç parçadır: dosyalar, düzenleyici ve terminal. Ajan sonradan gelir, masa yerinde kalır.
 
 @eklentiler
 s: Peki bu ekrana yardımcı nasıl eklenir?
 1: Soldaki dört kareye tıklayın, eklentiler açılır. {.35}Arama kutusuna adı yazın: {.6}Klod Kod ya da Kodeks.
 2: Aynı adla başka eklentiler de çıkar. {.3}Kurmadan önce yayıncının adına bakın. {.55}Birinde Antropik yazmalı, {.75}ötekinde Opın Ey Ay.
 3: Kurunca hesabınızla girersiniz ve {.35}belgenin yanında bir sohbet bölmesi açılır. {.65}Kopaylıt ise Gitab hesabıyla çalışır. Kapıya gelenin üstünde kargo yeleği var diye kimliğine bakmamak olmaz.
+b: Eklentinin kimliği iki bilgidir: adı ve yayıncısı. İkisini birlikte okumak, yanılma payını küçültür.
 
 @claude-cli
 s: Klod Kod komut satırına nasıl kurulur?
 1: Pavır Şel’i açın. {.2}Tek satır yapıştırıyorsunuz. {.6}İndirirken ekranda bir şey görünmez, {.85}bozuldu sanmayın.
 2: Bitince pencereyi kapatıp yenisini açın. {.35}Klod, tire tire vörjın yazın. {.7}Bir sürüm numarası geldiyse kurulmuştur.
 3: Şimdi iş klasörüne geçin ve klod yazın. {.4}Tarayıcı açılır, hesabınızla girersiniz. {.7}Ücretsiz hesap burada yetmez. Anahtarı çevirmeden önce doğru arabada olduğunuza bakın: klasör doğru mu?
+b: Kurulumun kanıtı, ekranda sürüm numarasını görmektir. Aynı komut, açıldığı klasöre göre başka dosyaları görür.
 
 @codex-cli
 s: Peki Kodeks için hangi komutu yazacağız?
 1: Yol aynı. {.2}Pavır Şel’e bu kez Kodeks’in satırını yapıştırıyoruz. {.65}En pi em kullananlar için {.85}daha kısa bir komut da var.
 2: Kodeks yazın. {.3}İlk açılışta nasıl gireceğinizi sorar. {.55}Çet ci pi ti ile giriş seçeneğini alın, {.8}böylece var olan aboneliğinizi kullanır.
 3: İlk isteğiniz zararsız olsun: {.35}bana bu klasörü anlat. {.7}Okur, özetler, hiçbir şeyi değiştirmez. Yeni eve taşınınca önce odaları gezersiniz, duvarı hemen yıkmazsınız.
+b: Nasıl giriş yaptığınız, parayı nereden ödeyeceğinizi belirler. İlk istek yalnız okusun; sonunda hiçbir dosya değişmemiş olmalı.
 
 @tek-abonelik
 s: Peki her kapı için ayrı mı para ödeyeceğiz?
@@ -61,45 +70,53 @@ s: Peki her kapı için ayrı mı para ödeyeceğiz?
 q: Söyleyin bakalım, bu üç kapı için kaç abonelik gerekir? Üç mü, iki mi, bir mi?
 2: Bir tane yeter. {.25}Klod Pro üç kapıyı da açıyor. {.55}Çet ci pi ti Plas da öyle. {.8}Aynı hesapla giriyorsunuz.
 3: Ücretsiz paketler ise asıl sohbeti açıyor. {.4}Kopaylıt’ın ücretsiz paketi komut satırına da giriyor, {.7}ama kullanımı sınırlı. Spor salonuna bir kez üye olunur, her alete ayrı bilet kesilmez.
+b: Ücret kapı sayısıyla çoğalmaz, ama bütün kapılar aynı kullanım hakkından yer.
 
 @claude-fiyat
 s: Klod ayda ne kadar?
 1: Ücretsiz paket sıfır dolar: {.25}sohbet, arama, dosya. {.5}Pro yirmi dolar: {.7}Klod Kod burada başlıyor. {.88}Yıllık öderseniz ayı on yediye gelir.
 2: Maks yüz dolar, Pro’nun beş katı kullanım. {.5}Ultra iki yüz dolar, {.75}haftalık kullanımı Pro’nun on katı.
 3: Bu fiyatlara vergi dahil değil. {.4}Paket sınırsız da değil: {.65}beş saatlik ve haftalık sınırlar var. Açık büfede bile tabak bir kerede dolar, sonra sıra beklersiniz.
+b: Yıllık ödeme, aylığa göre yılda kırk dolar az tutar. Karşılığında iki yüz doları peşin verirsiniz.
 
 @chatgpt-fiyat
 s: Çet ci pi ti ayda ne kadar?
 1: Ücretsiz paket sıfır, {.25}Go sekiz dolar. {.5}İkisi de günlük sohbet için. {.75}Kodeks masaüstünde, küçük modelle ve sınırlı.
 2: Plas yirmi dolar. {.3}Kodeks burada bütün kapılara açılıyor: {.5}internet, ay di i, {.7}komut satırı ve telefon.
 3: Pro yüz dolardan başlıyor, {.35}iki yüz ve beş yüz dolarlık basamakları da var. {.7}İlk ayda buraya bakmayın. Mahalle bakkalına kamyonla gidilmez.
+b: Basamaklar eşit aralıklı değildir, yukarıda katlanarak büyür. Kod aracının tamamı yirmi dolarlık basamakta açılır.
 
 @oteki-fiyat
 s: Peki Gugıl ve Gitab ne sunuyor?
 1: Gugıl’da ücretsiz paketin üstünde {.2}Ey Ay Plas var, beş dolardan bir sent az. {.45}Ey Ay Pro yirmi dolara çok yakın. {.65}Ultra yüz dolar civarından başlıyor. {.85}Entigraviti ücretsiz hesapla da deneniyor.
 2: Kopaylıt’ta ücretsiz paket var. {.3}Pro on dolar, {.45}Pro artı otuz dokuz, {.6}Maks yüz dolar. {.82}Yazıdan çok, kod işi için.
 3: Belgeleriniz Gugıl’daysa Ceminay, {.4}işiniz Gitab’daysa Kopaylıt daha az uğraştırır. {.75}Şarj aletini telefonun girişine göre alırsınız, vitrindeki en parlak kutuya göre değil.
+b: İki sağlayıcının basamakları iç içe geçer; adlara değil, kapsama bakarız. Belgeleriniz neredeyse, orada çalışan araç daha az yorar.
 
 @fiyat-merdiveni
 s: Üst pakete ne zaman geçmeli?
 1: Yirmi, yüz ve iki yüz dolar. {.4}Klod’un üç ücretli paketi, {.7}yığınların boyu ödenen para.
 2: Kullanım da bir, beş ve on kat. {.4}Bölün: üçünde de aynı kullanım yirmi dolara geliyor. {.8}Yani üst paket indirimli değil, yalnızca daha büyük.
 3: Diyelim size iki Pro’luk kullanım yetiyor. {.35}Maks’ta birimi elli dolara, {.6}Ultra’da yüz dolara geliyor. {.85}Sınıra gerçekten takılmadan yükseltmeyin. Yarısı çöpe giden büyük boy, ucuz değildir.
+b: Hakkın tamamını kullanırsanız üç paketin birim fiyatı aynıdır. Kullanmadığınız her pay, kullandığınızı pahalılaştırır.
 
 @ekip-bedeli
 s: On kişilik bir ekip ayda ne öder?
 1: On kişi, aylık ödeme. {.25}Klod Tim iki yüz elli dolar, {.5}Çet ci pi ti Biznıs da iki yüz elli, {.75}Kopaylıt Biznıs yüz doksan.
 2: Yıllık söz verirseniz {.3}ilk ikisi iki yüze iniyor. {.6}Yılda altı yüz dolar kalıyor, {.8}ama on iki ayı baştan bağlıyorsunuz.
 3: Ekip paketinde asıl aldığınız şey yönetim: {.35}kim kullanıyor tek yerden görülüyor, {.6}ve içerik varsayılan olarak eğitimde kullanılmıyor. {.85}Kurumda kişisel hesapla çalışmak, şirket evrakını eve taşımaya benzer.
+b: On kişide yıllık söz altı yüz dolar kazandırır. On aydan kısa kalacaksanız aylık ödemek daha güvenlidir.
 
 @hangi-paket
 s: Öyleyse biz hangisiyle başlamalıyız?
 1: Haftada birkaç soru soruyorsanız {.35}ücretsiz sohbet yeter. {.65}Kart bilgisi bile vermeyin.
 2: Her gün dosyayla çalışıyorsanız {.35}yirmi dolarlık tek paket. {.6}Klod Pro ya da Çet ci pi ti Plas, ikisi birden değil. {.85}Bir ay deneyin, sonra karar verin.
 3: Kurum işi yapıyorsanız {.35}ekip paketi ve kurum onayı. {.65}Sınıra her hafta takılan varsa, yalnız onu yükseltin. Herkese aynı beden ceket alınmaz.
+b: İhtiyacı karşılayan en küçük paketi seçeriz. Veri kurumunsa önce kurala, sonra fiyata bakılır.
 
 @ilk-gun
 s: İlk yirmi dakikada ne yapıyoruz?
 1: İlk beş dakika: {.25}resmî adresten indirin, {.45}hesabınızı açın, {.7}iki adımlı doğrulamayı da açın.
 2: Sonraki on dakika: {.25}boş bir deneme klasörü kurun, {.5}içine bir kopya dosya koyun {.75}ve yalnız okuyan bir istek yazın.
 3: Son beş dakika: {.3}ayarlardan veri seçeneğine bakın {.55}ve ödemeyi takviminize not edin. {.8}Yenileme günü siz karar verin, kart değil.
+b: Beş dakika güvenlik, on dakika deneme, beş dakika takvim. Sırayı bozarsak ilk hatayı gerçek dosyada yaparız.

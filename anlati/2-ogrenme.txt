@@ -7,6 +7,7 @@ s: Tek bir sayı, hatasını görüp nasıl düzelir?
 2: Peki ne kadar yanıldı? İki birim. {.45}Bunun karesini alıyoruz: dört. {.7}Kayıp dediğimiz bu. Kare almanın güzelliği şu: küçük hatayı hoş görür, büyük hatayı asla.
 3: Şimdi eğime bakıyoruz: {.2}ayarı büyütürsek hata küçülüyor. {.4}O hâlde ters yöne küçük bir adım. {.85}Ayar ikiden iki virgül dörde çıktı.
 4: Yeni tahmin dört virgül sekiz. Altıya yaklaştık. {.5}Aynı şeyi sekiz kez tekrarlayınca {.75}hata neredeyse sıfırlanıyor. Çorbaya tuz atar gibi: bir çimdik, tat, bir çimdik daha.
+b: Düzeltmenin boyu hatayla orantılıdır. Burada her adımda hatanın onda altısı kalır, bu yüzden hızla erir.
 
 @kayip
 s: Bir ayar kolaydı. İki ayar olunca hangi yöne gideceğiz?
@@ -14,18 +15,21 @@ s: Bir ayar kolaydı. İki ayar olunca hangi yöne gideceğiz?
 2: Gözümüz bağlı, sadece ayağımızın altındaki eğimi hissediyoruz. {.4}Yokuş ne yana iniyorsa oraya bir adım. {.8}Hata on yedi buçuktan beşe düştü.
 3: Aynısını tekrarlıyoruz. {.3}Önce koşar gibi, sonra yavaş yavaş. {.6}Dibe yaklaştıkça eğim azalıyor, adımlar da küçülüyor. {.92}Kırk adım sonra vadinin dibindeyiz. Hata, neredeyse sıfır.
 4: Peki acele etsek? {.3}Adımı çok büyük alırsak top {.55}bir yamaçtan ötekine savruluyor. {.85}Duşta musluğu fazla çevirmek gibi: bir donarsınız, bir yanarsınız.
+b: Bu yüzeyin tek bir dibi vardır, eğim de bize yönü söyler. Ama adım belli bir sınırı aşarsa inmek yerine savruluruz.
 
 @adim-boyu
 s: Öyleyse adım ne kadar büyük olmalı?
 1: Bu haritada {.45}genişlik adım boyunu, derinlik adım sayısını gösteriyor. {.8}Yükseklik de geriye kalan hata. Yani alçak yer iyi yer.
 2: Adım çok küçükse hata iniyor, ama çok yavaş. {.65}Tam yerindeyse {.8}tek adımda iş bitiyor.
 3: Asıl sürpriz şurada: {.45}adım boyu ikiyi geçince hata küçülmüyor, {.75}her adımda büyüyor. Arkadaki o duvar bu işte. Hız, doğru adımla kazanılır. En büyük adımla ancak duvara varılır.
+b: Her adım hatayı sabit bir sayıyla çarpar. Bu sayının büyüklüğü birden küçükse ineriz, büyükse hata patlar.
 
 @momentum
 s: Peki vadi dar ve uzunsa ne yapacağız?
 1: Bu vadinin huyu biraz tuhaf. {.4}Bir yönde dimdik, {.75}öbür yönde neredeyse dümdüz. Yani inmesi kolay, ilerlemesi zor.
 2: Sıradan iniş burada {.45}iki duvar arasında çarpıp duruyor. {.65}Bir sağa, bir sola. {.85}Çok yoruluyor, az yol alıyor.
 3: Çözüm, hızını hatırlamak. Kızak gibi düşünün: {.35}sağa sola savrulmalar birbirini götürüyor, {.65}ileri doğru olan hız ise birikiyor. {.9}Aynı kırk adımda, kalan hata sekiz yüz kat daha küçük. Geçmiş adımların da bir bildiği varmış.
+b: Hız, geçmiş eğimlerin sönen toplamıdır. Zıt yönler birbirini götürür, aynı yönler birikir; top dar vadide zikzak çizmeden ilerler.
 
 @geri-yayilim
 s: Binlerce sayı var, sonuç yanlış. Peki suçlu kim?
@@ -33,30 +37,35 @@ s: Binlerce sayı var, sonuç yanlış. Peki suçlu kim?
 2: Oysa eğitimdeki doğru cevap soğuktu. {.45}Yüzde kırk yedi yetmez. {.75}Kayıp sıfır virgül yetmiş beş.
 3: Şimdi filmi geri sarıyoruz. {.3}Hata, sondan başa doğru yürüyor {.6}ve her sayıya aynı soruyu soruyor: bu işte senin payın ne? {.9}Üstelik hepsini tek geçişte.
 4: Tek bir sayıya bakalım. {.5}Payına düşen düzeltmeyi yaptı, sıfır virgül on altıdan otuz üçe çıktı. {.85}Soğuk ihtimali de yüzde kırk yediden altmış bire fırladı.
+b: Hata, geldiği ağırlıklardan ters yönde geri yürür. Böylece binlerce eğimin hepsi tek bir geri geçişte çıkar.
 
 @egitim
 s: Bu düzeltmeyi yüzlerce kez yaparsak ne olur?
 1: Bunu gerçekten yaptık. {.4}Başlangıçta sayıların çoğu rastgele. {.75}Model hiçbir şey bilmiyor.
 2: Üç yüz yirmi altı cümle gösterdik, {.25}elli adım attık. {.5}Taşlar yükseliyor, {.75}hata üç virgül üçten yarıma iniyor. Asıl öğrenme işte bu ilk elli adımda oldu.
 3: Sonra sekiz yüz adım daha. {.5}Kazanç mı? {.75}Kırıntı kadar. Yeni bir mahalleye taşınmak gibi: ilk hafta yolları öğrenirsiniz, sonraki aylar yalnızca kestirmeleri.
+b: Hiçbir şey bilmeyen model, yirmi altı parçaya eşit pay verir. Kayıp zamanla düşer ama sıfıra inmez, çünkü bir cümlenin birden çok doğru devamı vardır.
 
 @olcek
 s: Daha iyi bir model için onu büyütmek yeter mi?
 1: Sol köşede Gofır. {.4}İki yüz seksen milyar ayar. {.85}Ama okuduğu metin üç yüz milyar parça.
 2: Sağ köşede Çinçilla. {.45}Boyu rakibinin dörtte biri, {.75}yetmiş milyar ayar. {.9}Ama bir virgül dört trilyon parça okumuş.
 3: İkisine de aşağı yukarı aynı bütçe harcandı. {.4}Sınavların çoğunda {.75}küçük olan kazandı. Demek ki kütüphane binasını büyütmek yetmiyormuş, içine kitap da koymak gerekiyormuş.
+b: Harcanan hesap, modelin boyu ile okuduğu metnin çarpımıdır. Araştırmacıların bulduğu denge, ayar başına yaklaşık yirmi parça metindi.
 
 @egitim-hesabi
 s: Bu kadar öğrenmenin faturası ne tutuyor?
 1: Bir kenarda modelin boyu, {.35}öbür kenarda okuduğu metin. {.75}Yükseklik de gereken toplam hesap.
 2: İki tanıdık yine burada. {.35}Gofır: büyük model, az metin. {.6}Çinçilla: küçük model, çok metin. {.9}İkisi de neredeyse aynı yükseklikte.
 3: Mesele bütçenin büyüklüğü kadar, {.5}nasıl paylaştırıldığı. {.85}Aynı parayla kocaman ama bomboş bir ev de alabilirsiniz, küçük ama eşyası tamam bir ev de.
+b: Ayar sayısını metnin uzunluğuyla, sonra altıyla çarpın: eğitimin yaklaşık işlem sayısı budur. Süreyi de kartların sayısı ve hızı belirler.
 
 @veri-bolme
 s: Gerçekten öğrendiğini nereden bileceğiz? Sınavla. Ama kopyasız.
 1: Elimizde {.45}beş bin üç yüz otuz sekiz örnek var. {.8}Hepsini öğretirsek, sınavda soracak soru kalmaz.
 2: Onun için baştan ayırıyoruz. {.3}Büyük kısmı, {.55}dört bin iki yüz yetmişi derse. {.8}Beş yüz otuz dördü de ayar yapmaya. Bu ikincisi, deneme sınavı gibi.
 3: Kalan beş yüz otuz dördü {.25}kasaya kilitliyoruz. {.75}Yalnız bir kez açılacak, o da en sonda. Direksiyon sınavının yolu önceden söylenirse, ölçülen şoförlük değil, hafıza olur.
+b: Modelin hiç görmediği örnekler, gerçek hatanın dürüst ölçüsüdür. Aynı sınavla çok sayıda model denersek birincilik şansa kalır.
 
 @ezber
 s: Eğitimde tam puan almış bir model. Sevinelim mi?
@@ -64,54 +73,63 @@ s: Eğitimde tam puan almış bir model. Sevinelim mi?
 2: Şimdi büyüğü geliyor, yüz doksan üç ayar. {.4}Yüzey kıvrılıyor, bükülüyor, {.8}örneklerin hepsine uyuyor. Yüzde yüz! Ama sınav daha bitmedi.
 3: Çünkü şimdi {.3}hiç görmediği yüz doksan iki soru geliyor. {.7}Bakır renkli direkler, yanlış cevaplar.
 4: Sınav sonucu: {.4}küçük model yüzde elli üç, {.7}büyük model yüzde elli dokuz. Yüzde yüz nereye gitti? Geçen yılın sorularını ezberleyen öğrenci gibi, yeni soruda dondu kaldı.
+b: Yüz doksan üç ayar, kırk sekiz örnek: serbestlik fazla olunca gürültü bile ezberlenir. Eğitim ile sınav arasındaki açığa bakarız.
 
 @yanlilik-varyans
 s: Peki model ne kadar karmaşık olmalı?
 1: Yirmi beş gürültülü örneğimiz var. {.55}Soldan sağa gittikçe model karmaşıklaşıyor.
 2: Fazla basit model gerçeği kaçırıyor. {.45}Buna yanlılık diyoruz. {.75}Fazla karmaşık olan da gürültüyü bile ciddiye alıyor. Ona da varyans. Biri hiç dinlemiyor, öbürü fazla alıngan.
 3: İkisinin toplamı {.45}ortada bir yerde en düşük. {.7}Ama dikkat: {.85}eğitim hatası sağa doğru inmeye devam ediyor ve sizi kandırıyor. Terzi her kırışığın ölçüsünü alırsa, o ceketle oturamazsınız.
+b: Fazla basit model hep aynı yerde yanılır, fazla karmaşık model her örneklemde başka yere savrulur. Aradığımız, ikisinin toplamının en küçük olduğu yerdir.
 
 @duzenlilestirme
 s: Ezberi daha baştan önleyebilir miyiz?
 1: Şu çukur, eğitim hatası. {.45}Dibinde, örneklere en iyi uyan ayarlar duruyor. {.85}Model kendi hâline bırakılsa oraya yerleşir.
 2: Biz de büyük ayarlara {.3}ceza kesiyoruz. {.65}Çukurun dibi merkeze doğru kayıyor. Yani model, her büyük iddiası için bedel ödüyor.
 3: Yeni denge noktası {.35}şurada. {.7}Hata birazcık arttı, ama model sadeleşti. Bavula kilo sınırı koymak gibi. Bir bakmışsınız, o dördüncü ayakkabı gerçekten gerekmiyormuş.
+b: Büyük ağırlıklara küçük bir ceza keseriz. Verinin güçlü desteklediği ayarlar yerinde kalır, zayıf desteklenenler küçülür.
 
 @kumeleme
 s: Peki doğru cevap hiç yoksa? Makine yine de bir şey öğrenebilir mi?
 1: Bin beş yüz nokta. {.5}Hiçbirinin adı yok, {.8}etiketi yok. Sadece nerede durdukları belli.
 2: Üç direği rastgele {.35}bir yerlere dikiyoruz. {.75}Her nokta en yakınındaki direğe bağlanıyor.
 3: Sonra direkler {.3}kendi kalabalığının ortasına yürüyor, {.5}noktalar yeniden seçiyor. {.75}Dört turda herkes yerini buluyor. {.95}Düğünde akrabaların kendiliğinden aynı masada toplanması gibi. Grubu makine bulur, ne anlama geldiğini siz söylersiniz.
+b: İki adım sırayla yinelenir: herkes en yakın merkeze gider, merkez ortaya kayar. Yöntem mutlaka durur, ama en iyi yerde durduğunun sözü yoktur.
 
 @pekistirme
 s: Yalnız ödül vererek bir şey öğretebilir miyiz?
 1: Bir depo, bir taşıyıcı robot. {.65}Şurada başlıyor, {.8}şurada da hedef var. Harita yok, tarif yok. Her adım bir puan götürüyor, hedef yirmi puan getiriyor.
 2: İlk denemede hedefi iki yüz yirmi beş adımda buluyor. {.35}Yani düpedüz şans. {.6}Ama sonra değer, hedeften geriye doğru yayılıyor. {.9}Robot artık hangi yolun daha değerli olduğunu biliyor.
 3: Dört yüz deneme sonra {.5}aynı yol {.85}on bir adım. Kimse kural yazmadı. Yalnız bir uyarı: neyi ödüllendirirseniz onu alırsınız. İstediğinizi değil.
+b: Bir hamlenin değeri, aldığı ödül ile vardığı yerin değerinin toplamıdır. Arada bir rastgele denemezse daha kısa yolu hiç göremeyebilir.
 
 @karar-agaci
 s: Kararını saklamadan gösteren bir yöntem var mı?
 1: Altmış kurgu dosya. {.4}Soru şu: hangisinin incelemesi uzayacak? {.8}Bakır renkliler uzamış olanlar.
 2: Makine bütün soruları deniyor, en iyi ayıranı seçiyor: {.35}eksik belge en az iki mi? {.6}Evet diyenler bir yana. {.85}Otuz sekiz dosyanın otuz üçü uzamış.
 3: Kalanlara ikinci soru: {.3}en az otuz sekiz sayfa mı? {.6}Evet, hayır. {.85}İki soruyla dosyaların yüzde doksan ikisi doğru ayrıldı. Bazen en iyi model, çay molasında anlatabildiğiniz modeldir.
+b: Ölçtüğümüz şey karışıklıktır. Makine, her adımda karışıklığı en çok azaltan soruyu seçer.
 
 @anscombe
 s: Özet sayılara gözümüz kapalı güvenebilir miyiz?
 1: Dört tablo var. Ortalamaları aynı, yedi buçuk. {.5}İlişkileri aynı. {.8}Üzerlerine çizilen doğru bile aynı.
 2: Rapor yalnız bu sayıları yazsa, {.5}dördünü ikiz sanırsınız.
 3: Şimdi noktaları çizelim. {.3}Biri düzgün, {.45}biri eğri, {.6}birinde tek bir kayıt ortalığı karıştırıyor, {.8}birinde de hepsi tek çizgide. Yapay zekâ size özet verdiğinde, grafiği de isteyin.
+b: Yirmi iki sayıyı beş sayıya indirince bilgi kaybolur. Bu yüzden aynı özet, bambaşka dört tablodan çıkabilir.
 
 @orneklem
 s: Bir ortalamaya ne zaman güvenmeliyiz?
 1: Tek bir ölçüm çok oynak. {.65}En arkadaki şu yayvan tepe, onun kararsızlığı.
 2: Örnek sayısı arttıkça {.4}tepe daralıyor, {.6}ortalama yerine oturuyor. {.85}Yirmi beş örnekte epey toparlandı.
 3: Ama kazanç yavaş geliyor. {.3}Belirsizliği yarıya indirmek için {.6}dört kat örnek lazım. {.85}Bir kaşık çorbadan tuzunu anlarsınız. Tek pirinç tanesinden anlayamazsınız.
+b: Örnek sayısı dört katına çıkınca yanılma payı yarıya iner. Ama yanlış seçilmiş örneklemi, kalabalık da düzeltmez.
 
 @bayes
 s: Elimizde az veri varsa, ne kadar emin olabiliriz?
 1: Hiç veri yokken {.4}her oran eşit derecede mümkün. {.7}O yüzden çizgi dümdüz. Dürüst bir bilmiyorum.
 2: Dört denemede üç başarı geldi. {.5}Tepe sağa kayıyor, {.8}ama hâlâ geniş.
 3: Kırk denemede otuz başarı. {.4}Oran aynı, dikkat edin. {.85}Ama tepe artık daracık, inanç çok daha sağlam. Yeni lokantaya ilk yemekte karar vermezsiniz. Onuncu gidişte kanaatiniz sağlamdır.
+b: Yeni inanç, eski inanç ile kanıtın çarpımından doğar. Deneme arttıkça eğri daralır, kanaatimiz sağlamlaşır.
 
 @yanlis-alarm
 s: Sistem yüzde doksan başarılıymış. Kulağa harika geliyor, değil mi?
@@ -119,33 +137,39 @@ s: Sistem yüzde doksan başarılıymış. Kulağa harika geliyor, değil mi?
 2: Sistem yirmi iğnenin on sekizini buluyor, bravo. {.4}Ama bu arada {.75}doksan dokuz masum saman çöpü için de alarm çalıyor.
 q: Söz sizde. Yüz on yedi alarm çaldı. Sizce kaçı gerçek? Yüz beş mi, altmış iki mi, yoksa on sekiz mi?
 3: Yüz on yedi alarmın gerçek olanı |2.8| {.65}yalnız on sekiz. {.8}Doksan dokuzu boşuna çaldı. Alarm öttüğünde haklı olma payı yüzde on beş. Mutfaktaki duman dedektörü gibi: yılda yüz kez kızarmış ekmeğe, bir kez yangına.
+b: Sorun çok seyrekse sağlamların küçük yanılma payı bile büyük bir kalabalık eder. Bu yüzden yüz alarmın yalnız on beşi gerçektir.
 
 @roc
 s: Eşiği oynatsak ne kazanırız, ne kaybederiz?
 1: Eşiği düşürünce daha çok sorun yakalarsınız. {.65}Ama bedava değil: yanlış alarm da çoğalır.
 2: Bu eğri, bütün pazarlıkları birden gösteriyor. {.75}Şu noktada sorunların yüzde altmış dokuzu yakalanıyor, {.95}sağlamların yüzde on altısı da boşuna rahatsız ediliyor.
 3: Derinlere indikçe {.4}sınıflayıcı güçleniyor. En önde yazı tura atıyor, {.65}arkada ise gerçekten ayırıyor. Onun için kaç yakalıyor diye sorduktan sonra, kaç kişiyi boşuna uyandırıyor diye de sorun.
+b: Tek bir eşik iki oranı birlikte oynatır: daha çok yakalarsınız, daha çok yanlış alarm alırsınız. Eğrinin altındaki alan, ayırma gücünü özetler.
 
 @entropi
 s: Belirsizliğin bir ölçü birimi var mı? Hani kilo gibi, metre gibi?
 1: Var: bit. Üç aday düşünün. {.4}Üçgenin her noktası, olasılığın nasıl dağıldığını gösteriyor. {.8}Köşelerde tek bir aday kazanıyor.
 2: Köşede her şey kesin, belirsizlik sıfır. {.45}Ortaya geldikçe kafa karışıyor. {.85}Üçü eşitken bir virgül elli sekiz bit.
 3: Eğitimin yaptığı iş de bu: {.4}gereksiz belirsizliği {.8}bit bit azaltmak. Demek ki kararsızlık yalnız bir his değilmiş, tartılabiliyormuş.
+b: Seyrek olay daha çok şaşırtır, daha çok bilgi taşır. Entropi bu şaşkınlığın ortalamasıdır; en yükseğe, herkes eşit olasılıklıyken çıkar.
 
 @kl-sapma
 s: Tahminle gerçek arasındaki mesafe nasıl ölçülür?
 1: Bir kenarda gerçek oran, {.35}öbür kenarda modelin tahmini. {.65}İkisi aynıysa vadinin dibindesiniz, {.9}bedel sıfır.
 2: Vadiden uzaklaştıkça fatura kabarıyor. {.55}Hele olmaz dediğiniz şey olursa, {.8}bedel duvar gibi yükseliyor. Asla demenin cezası büyük.
 3: Kendi modelimizde ölçtük. {.4}Bugün ile yarın cevapları arasında sıfır virgül otuz altı bitlik fark var. {.8}Yanlış şehrin haritasıyla gezmek gibi: sonunda bir yere varırsınız, ama yolu epey uzatırsınız.
+b: Yanlış dağılımla çalışmanın bedeli hiçbir zaman eksi olmaz; yalnız ikisi aynıysa sıfırdır. Hangisinden baktığınız da sonucu değiştirir.
 
 @uyarlama
 s: Genel bir model, bizim işimize nasıl alışacak?
 1: Ön eğitim bitti. {.4}Model sıradaki sözcük için olasılıkları {.7}böyle paylaştırıyor. Soğuk önde, güzel arka sıralarda.
 2: Şimdi ince ayar yapıyoruz. {.4}Beş kez, doğru cevap güzel diyoruz. {.7}Yüzde on altıdan {.85}yüzde yetmiş dörde çıkıyor.
 3: Üçüncü yol tercih eğitimi. {.3}Cevabı söylemiyoruz, sadece {.55}sıcak, soğuktan iyidir diyoruz. {.9}Beş adımda sıralama tersine döndü. Modelin huyu suyu dediğimiz şey, işte bu son derslerde şekilleniyor.
+b: İnsan iki cevaptan birini seçer, model seçilenin puanını yükseltir. Sıralama zaten doğruysa düzeltme de küçülür.
 
 @lora
 s: Uyarlamak için bütün modeli değiştirmek şart mı?
 1: Büyük bir modelden tek bir tablo. {.35}Dört bine dört bin, {.75}yaklaşık on yedi milyon sayı. Hepsini baştan ayarlamak, evi boyatmak için binayı yıkmak gibi.
 2: Lora bu tabloya elini sürmüyor. {.55}Yanına ince bir şerit koyuyor, {.75}bir de üstüne. {.95}Yalnız bu ikisini eğitiyor.
 3: Eğitilen sayı {.45}altmış beş bin küsur. {.8}Tablonun binde dördü. Palto dar geldiyse yenisini dikmezsiniz, düğmesinin yerini değiştirirsiniz.
+b: Koca tabloya dokunmayız, yanına iki ince şerit ekleriz. Ana hesap aynı kalır; ek, istenince çıkarılır.

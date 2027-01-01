@@ -50,7 +50,9 @@ Sağ üstteki **TR · EN · DE** düğmeleri dili değiştirir; sayfa aynı sahn
 - Bu kılavuzun İngilizcesi `GUIDE.md`, Almancası `LEITFADEN.md`.
 
 ## Anlatıcı
-Alttaki **Anlatıcı** düğmesi ya da `S` tuşu bütün dersi seslendirir: 181 sahne, yaklaşık 85 dakika konuşma. Sahneler sözle birlikte ilerler; bilim sayfaları atlanır.
+Alttaki **Anlatıcı** düğmesi ya da `S` tuşu bütün dersi seslendirir: 181 sahne, yaklaşık 105 dakika konuşma. Sahneler sözle birlikte ilerler; her bilim sayfası bir iki cümleyle açıklanır. `B` ile kapatırsanız anlatıcı o sayfaları atlar.
+
+- **Ses yükseklikleri:** Anlatıcı ve Müzik düğmelerinin yanındaki ince sürgüler ayrı ayrı ayarlanır; seçiminiz hatırlanır. Telefonda sürgü yoktur, cihazın ses tuşu kullanılır.
 
 - **Ses seçimi:** Yanındaki “Erkek ses” düğmesine basın ya da `V` tuşunu kullanın; kadın sese geçer. Erkek ses varsayılandır, seçiminiz hatırlanır. İki ses de yapay zekâ ile üretilmiştir; dinleyicilere söyleyin.
 - Ders yolu seçiliyse anlatıcı yalnız o yolun sahnelerini okur.

@@ -39,6 +39,15 @@ jobs:
       # soru ekranındaki yedi biçim, müzik arasından geçilerek açılır
       - name: Soru ekranı biçimleri
         run: CHROMIUM="$(command -v google-chrome)" node tools/soru_bicim.mjs
+      # her adımda nesne ve etiketler ekranın içinde, fare köşedeyken de
+      - name: Ekrana sığma
+        run: CHROMIUM="$(command -v google-chrome)" node tools/tasma.mjs
+      # sürgüler, klavye ve anlatıcının bilim sayfası akışı
+      - name: Alt çubuk
+        run: CHROMIUM="$(command -v google-chrome)" node tools/bar_dene.mjs
+      # müzik arasının on perdesi, üç dil
+      - name: Müzik arası
+        run: CHROMIUM="$(command -v google-chrome)" node tools/muzik_perde.mjs
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
         with:

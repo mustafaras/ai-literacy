@@ -35,3 +35,5 @@ export const hash=(i:number)=>{let x=Math.imul(i^0x9e3779b9,0x85ebca6b);x^=x>>>1
 export const tr=(v:number,d=2)=>(Math.abs(v)<.5*10**-d?0:v).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d}).replace('-','−');
 /** Kor: ışıldayan küçük parçalar */
 export const EMBER:RGB=canli(()=>[LIGHT.pos.r,LIGHT.pos.g,LIGHT.pos.b]);
+/** Kemanın doğal malzemeleri: ağaç, vernik, abanoz, kemik, çelik. Nesnenin kendi rengidir, temayla değişmez. */
+export const KEMAN_RENK={arka:'#8a3b17',on:'#a9501d',arkaIsik:'#c0662c',onIsik:'#d98a3e',bal:'#bd6a2b',kenar:'#4a1708',golge:'#3a1005',fileto:'#1c0a05',filetoIsik:'#d9a566',delik:'#0b0504',yanlik:'#8a3a17',sap:'#a85a28',abanoz:'#15110f',kemik:'#e6d3ab',celik:'#d9d6cf',kil:'#f1eadb',cubuk:'#4b1c0d',duz:'#ffffff'};
