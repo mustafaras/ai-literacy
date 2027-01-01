@@ -39,7 +39,7 @@ export class Kabartma{readonly rt=new T.WebGLRenderTarget(8,8,{type:T.HalfFloatT
       void main(){float s=clamp(vH,-1.,1.);vec3 c=mix(bg,s>0.?ca:cb,(.05+.24*abs(s)+.22*vC)*guc);float l=dot(normalize(vN),normalize(vec3(-.45,.72,.4)));c*=1.+(l-.72)*mix(.34,1.1,kt)*min(guc,1.4);
        vec2 g=min(vF,1.-vF)/fwidth(vF);float iz=1.-clamp(min(g.x,g.y),0.,1.);c=mix(c,mix(bg,ink,mix(.5,.42,kt)),iz*mix(.16,.26,kt)*guc*(1.+vC));
        if(vC>.03){float ed=min(min(vF.x,1.-vF.x),min(vF.y,1.-vF.y));c=mix(c,bg,(1.-smoothstep(.02,.07,ed))*vC);c=mix(c,ink,smoothstep(.06,.09,ed)*(1.-smoothstep(.09,.15,ed))*.22*vC);}
-       if(vS<.99)c*=mix(.86,.55,kt);float f=smoothstep(2.5,4.1,vD);gl_FragColor=vec4(mix(c,bg,f),1.);}`});
+       if(vS<.99)c*=mix(.86,.55,kt);/* arkada ufka, önde yazıların durduğu yere doğru erir: ön kenar çizgi gibi kesilmez */float f=max(smoothstep(2.5,4.1,vD),1.-smoothstep(2.2,3.05,vD));gl_FragColor=vec4(mix(c,bg,f),1.);}`});
     const o=new T.Mesh(g,m);o.frustumCulled=false;this.s.add(o);temada(()=>{this.U.bg.value.copy(LIGHT.bg);this.U.ink.value.copy(LIGHT.ink);this.U.ca.value.set(TEMA.zp);this.U.cb.value.set(TEMA.zn);this.U.kt.value=TEMA.bloom>0?1:0;this.s.background=LIGHT.bg})}
   size(w:number,h:number){this.rt.setSize(Math.max(2,Math.round(w*.75)),Math.max(2,Math.round(h*.75)));this.c.aspect=w/h;this.c.updateProjectionMatrix()}
   /** ani: dalgasız, doğrudan yeni alan */

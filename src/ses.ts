@@ -32,6 +32,8 @@ export class Anlatici{
   ac(){this.on=true;this.k='';this.bos=0;this.a.src=SESSIZ;void this.a.play().catch(()=>{})}
   private hata(){if(!this.on)return;this.eksik=true;this.kapat();this.eksik=false}/** ses dosyası bulunamadı */eksik=false;
   kapat(){if(!this.on)return;this.on=false;this.k='';this.a.pause();this.kapaninca()}
+  /** Durdurunca ses hemen susar: gizli sekmede çizim döngüsü çalışmaz, susturmayı ona bırakamayız. Sürdürünce kare() kaldığı yerden çalar */
+  sus(){if(!this.a.paused)this.a.pause()}
   /** şu anda konuşuyor mu */get konusuyor(){return this.on&&!this.a.paused&&!this.a.ended&&this.k!=='…'}
   get an(){return this.a.currentTime}
   /** Her karede: k = ekrandaki adım. Dönen değer animasyonun olması gereken yer; null = ses yok. */

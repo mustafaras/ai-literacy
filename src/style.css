@@ -371,8 +371,8 @@ body.sesli::after{content:"Anlatıcı: yapay zekâ ile üretilmiş ses";position
 /* dalışta kamera koyu düzleme yaklaşır: soru açık renge döner */
 .koyu-arka #soru{color:#f3efe6;text-shadow:0 0 .4em #15161acc,0 0 .8em #15161a99}.stu-soru #soru{transition:opacity .7s .15s,color .3s,text-shadow .3s}
 .koyu-arka nav,.koyu-arka #dil{opacity:0}
-/* taş sahnelerinde nesne başlığın ve formül şeridinin altına girmesin: yan ve alt perde kalır */
-.tasli #fade{opacity:1!important}
+/* taş sahnelerinde nesne yazının altına girmesin: perdeyi sahne çizer (glsl.ts, PERDE); bu düz perde yalnız 2B görünümdedir */
+.iki.tasli #fade{opacity:1!important}#fade{opacity:0}.iki #fade{opacity:1}
 #hiz{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9;background:#0b0d11f2;color:#f3efe6;font:15px/1.6 Mono,monospace;padding:1.6em 2em;border-radius:10px;white-space:pre}
 /* araç ekranı stüdyoda: pencere cam levhanın yüzüdür; gövdeyi ve gölgeyi levha verir */
 @media(min-aspect-ratio:21/20){.ekr{top:3.75em;height:26em}}
@@ -385,3 +385,16 @@ body.sesli::after{content:"Anlatıcı: yapay zekâ ile üretilmiş ses";position
 @media(min-aspect-ratio:21/20){.s-yerel-oturum .ekr,.s-resimden .ekr{top:8.95em;height:20.8em}.s-toplu-is .ekr{top:9.45em;height:20.3em}.s-tek-komut .ekr,.s-yonetmelik-farki .ekr{top:10.75em;height:19em}}
 /* telefonda yer olmayan ikincil etiketler */
 @media(max-aspect-ratio:21/20){.lb.gd,.lb .gd{display:none!important}}
+
+/* Etiketin arkasında, zeminin renginde yumuşak bir yatak: nesnenin ya da yansımanın üstünde de okunur, boş zeminde görünmez */
+.lb:not(.pul):not(.levha):not(.ters)>span{--zm:#d6d1c5;--yat:color-mix(in srgb,var(--zm) 52%,transparent);background:var(--yat);box-shadow:0 0 .32em .07em var(--yat);border-radius:.4em;padding:0 .08em;margin:0 -.08em;text-shadow:0 0 .22em var(--zm),0 0 .22em var(--zm)}
+[data-tema=koyu] .lb:not(.pul):not(.levha):not(.ters)>span{--zm:#15171c;--yat:color-mix(in srgb,var(--zm) 72%,transparent)}[data-tema=forge] .lb:not(.pul):not(.levha):not(.ters)>span{--zm:#0c241c;--yat:color-mix(in srgb,var(--zm) 72%,transparent)}
+@media(max-aspect-ratio:21/20){.say p{text-shadow:none}}
+[data-tema=acik] [data-sahne=ide] .lb.ters,[data-tema=acik] [data-sahne=ide] .lb.ters b{color:#fff!important}
+
+/* cila: ince çizgiler soldan sağa çizilir, başlık netleşerek gelir, düğmeler basınca tepki verir */
+@media(min-aspect-ratio:21/20) and (prefers-reduced-motion:no-preference){
+.serit::before{transform:scaleX(0);transform-origin:0 50%;transition:transform .3s,opacity .6s!important;background:linear-gradient(90deg,color-mix(in srgb,var(--pos) 55%,var(--line)),var(--line) 22%,var(--line) 70%,transparent)}.sheet.on .serit:has(.in)::before{transform:none;transition:transform 1.5s .25s var(--sci),opacity .6s!important}
+.sheet h1 .w{filter:blur(5px)}.sheet.on h1 .w{filter:none;transition:opacity .6s calc(.12s + var(--i)*45ms),transform .9s calc(.12s + var(--i)*45ms) var(--sci),filter .7s calc(.12s + var(--i)*45ms)}
+#labels .lb>span{transition:opacity .5s var(--sci)}}
+.ctl button,#tema button,#dil button{transition:color .25s,background .35s var(--sci),transform .25s var(--sci)}.ctl button:active,#tema button:active,#dil button:active{transform:scale(.94)}

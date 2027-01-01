@@ -1,6 +1,14 @@
 /** Stüdyonun ortak gölgelendirici dili. Bütün yüzeyler aynı ışıkları, aynı parça listesini ve aynı zemini görür:
  *  cam öteki parçaları kırarak, metal ve zemin yansıtarak gösterir. Doku yoktur; her şey hesaplanır. */
 export const MP=26;
+/** Arka plan ışığı (atmosfer.ts). kus: u boyunca üç rengin kuşağı; renkler birbirinden ince bir payla kayıktır */
+const HAVA=`uniform float uIg;uniform vec4 uIf;uniform vec3 uIa,uIs;
+vec3 kus(float u){vec3 v=u+vec3(-.055,0.,.055);return smoothstep(.30,.92,.52+.26*sin(v*1.02+uIf.x)+.22*sin(v*2.17-uIf.y));}
+/* zeminde: dünya yerine bağlıdır, kamera dönünce gerçek bir ışık gibi kalır; uzakta erir */
+vec3 isikYer(vec3 p){if(uIg<=0.)return vec3(0.);vec2 q=p.xz-vec2(uOrta.y,-.6);float u=dot(q,vec2(.83,-.56)),v=dot(q,vec2(.56,.83)),m=exp(-dot(q,q)/(uIf.w*uIf.w));if(m<.004)return vec3(0.);u+=.34*sin(v*.52+uIf.z);return mix(uIs,uIa,kus(u))*m;}
+/* duvarda: ufukta başlamaz, yukarı doğru belirip söner */
+vec3 isikDuvar(vec3 rd){if(uIg<=0.||rd.y<=0.)return vec3(0.);float a=atan(rd.x,-rd.z),u=a*7.5+rd.y*1.6;u+=.30*sin(rd.y*5.+uIf.z);return mix(uIs,uIa,kus(u))*smoothstep(.0,.16,rd.y)*exp(-rd.y*2.2)*exp(-a*a*1.6)*.85;}
+`;
 export const ORTAK=`
 #define MP ${MP}
 const float PI=3.14159265;
@@ -8,7 +16,7 @@ uniform int uN;uniform vec4 uA[MP],uB[MP],uQ[MP],uC[MP],uD[MP];/* A: yer, biçim
 uniform vec4 uLp[5],uLu[5],uLv[5];uniform vec3 uLc[5];/* softbox: merkez, eksenler, ışıma */
 uniform vec3 uUfuk,uTepe,uZem,uGok;uniform float uYans,uZpur,uArka,uAcik;uniform sampler2D uLm;uniform vec2 uOrta;
 #define LMB 18.
-float kar(float x){return x*x;}
+${HAVA}float kar(float x){return x*x;}
 /* camın içindeki çizgi ışığın hacme saçılması */float gSis=1.;
 vec3 emi(vec3 c){return -log(max(c,vec3(.02)))*.62;}
 float h13(vec3 p){p=fract(p*.1031);p+=dot(p,p.zyx+31.32);return fract((p.x+p.y)*p.z);}
@@ -17,7 +25,7 @@ vec3 dn(vec4 q,vec3 v){return v+2.*cross(q.xyz,cross(q.xyz,v)+q.w*v);}
 vec3 ge(vec4 q,vec3 v){return v+2.*cross(-q.xyz,cross(-q.xyz,v)+q.w*v);}
 float fr(float c,float f0){return f0+(1.-f0)*pow(clamp(1.-c,0.,1.),5.);}
 /* arka plan: ufukta zemine karışan, dikişsiz fon */
-vec3 fon(vec3 rd){return mix(uUfuk,uTepe,smoothstep(0.,.62,max(rd.y,0.)));}
+vec3 fon(vec3 rd){return max(mix(uUfuk,uTepe,smoothstep(0.,.62,max(rd.y,0.)))+isikDuvar(rd),0.);}
 /* gölgesiz zemin aydınlığı: ışık haritası buna oranlanır, böylece zemin fona dikişsiz karışır */
 vec3 e0(vec3 p){vec3 E=uGok;for(int i=0;i<5;i++){vec3 q=uLp[i].xyz-p;float d=dot(q,q);q/=sqrt(d);E+=uLc[i]*4.*length(uLu[i].xyz)*length(uLv[i].xyz)*max(q.y,0.)*abs(dot(normalize(cross(uLu[i].xyz,uLv[i].xyz)),q))/d;}return E;}
 /* stüdyo: fon ve softbox'lar. rg büyüdükçe ışığın kenarı erir */
@@ -35,7 +43,7 @@ bool vur(int i,vec3 ro,vec3 rd,out float a,out float b,out vec3 o,out vec3 d){o=
 vec4 isin(int i,vec3 ro,vec3 rd,float tmax){vec3 o=ge(uQ[i],ro-uA[i].xyz),d=ge(uQ[i],rd);float L=uB[i].x,r=uB[i].y;float k=dot(d.yz,d.yz);float t=clamp(-dot(o.yz,d.yz)/max(k,1e-4),0.,tmax);vec3 p=o+d*t;p.x-=clamp(p.x,-L,L);float s=dot(p,p)/(r*r);float g=(exp(-s*.9)+.055*gSis/(1.+s*.10/max(gSis*.45,1.))*(1.-.7*uAcik))/sqrt(max(k,.05)),w=mix(uC[i].w,min(uC[i].w,1.)*.95,uAcik);return vec4(uC[i].rgb*w*min(g,mix(9.,1.,uAcik)),clamp(g*1.2,0.,1.)*uAcik*min(uC[i].w,1.));}
 vec2 lmU(vec3 p){return p.xz/LMB+.5;}
 /* zemin: ışık haritası × yüzey; uzakta fona karışır */
-vec3 zem(vec3 p,vec3 rd){vec2 u=lmU(p);vec3 e=texture2D(uLm,clamp(u,.002,.998)).rgb;float r=length(p.xz-vec2(uOrta.y,0.));float g=exp(-r*r/22.)*(1.-smoothstep(1.4,5.0,p.z)*.8);e=mix(vec3(1.),e,1.-smoothstep(6.5,8.8,max(abs(p.x),abs(p.z))));return mix(uUfuk,uZem,g)*e;}
+vec3 zem(vec3 p,vec3 rd){vec2 u=lmU(p);vec3 e=texture2D(uLm,clamp(u,.002,.998)).rgb;float r=length(p.xz-vec2(uOrta.y,0.));float g=exp(-r*r/22.)*(1.-smoothstep(1.4,5.0,p.z)*.8);e=mix(vec3(1.),e,1.-smoothstep(6.5,8.8,max(abs(p.x),abs(p.z))));return max(mix(uUfuk,uZem,g)+isikYer(p),0.)*e;}
 vec4 isinlar(vec3 ro,vec3 rd,float tm){vec4 c=vec4(0.);for(int i=0;i<MP;i++){if(i>=uN)break;if(uA[i].w>1.5){vec4 k=isin(i,ro,rd,tm);c.rgb=c.rgb*(1.-k.a)+k.rgb;c.a=1.-(1.-c.a)*(1.-k.a);}}return c;}
 /* bir parçanın uzaktan görünen kaba rengi (yansımada ve kırılmada) */
 vec3 kaba(int i,vec3 p,vec3 n,vec3 rd){vec3 c=uC[i].rgb;vec3 L=normalize(uLp[0].xyz-p),R=normalize(uLp[1].xyz-p);float a=max(dot(n,L),0.),b=max(dot(n,R),0.);vec3 E=uGok*(.55+.45*n.y)+uLc[0]*.22*a+uLc[1]*.05*b;if(uD[i].x>1.5&&uD[i].x<2.5)return c*(ort(p,reflect(rd,n),.45)*.9+.03)+c*uC[i].w;return c*E/PI*1.4+c*uC[i].w;}
@@ -92,8 +100,14 @@ export const FS_KATI=ORTAK+AYDINLIK+KOSE+TAS+`uniform int uI;void main(){gl_Frag
 /** Listede olmayan özel biçimler: rengi ve türü kendinden */
 export const FS_OZEL=ORTAK+AYDINLIK+KOSE+TAS+`uniform int uI;uniform vec4 uOc,uOd;void main(){vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;gl_FragColor=vec4(yuzey(vP,n,vL,vM,uI,uOc.rgb,uOd.x,uOd.z,uOc.w),1.);}`;
 /** Zemin: ışık haritası ve pürüzlü yansıma */
-export const FS_ZEMIN=ORTAK+`varying vec3 vP;void main(){vec3 rd=normalize(vP-cameraPosition);vec3 c=zem(vP,rd);float r=length(vP.xz-vec2(uOrta.y,0.));float ince=gur(vP*vec3(34.,1.,34.))-.5,iri=gur(vP*vec3(.9,1.,.9)+4.)-.5;c*=1.+(.012*ince+.030*iri)*(1.-smoothstep(5.,14.,r));
- float f=fr(-rd.y,.05)*uYans*(1.-smoothstep(5.,11.,r))*(1.-smoothstep(1.6,4.4,vP.z))*(1.+.35*iri);vec3 n=normalize(vec3((gur(vP*4.)-.5)*.007,1.,(gur(vP*4.+7.)-.5)*.007));if(f>.004){vec3 R=reflect(rd,n);R.y=abs(R.y);c=mix(c,izle(vP+vec3(0.,.002,0.),R,uZpur,-1),min(f,1.));}gl_FragColor=vec4(c,1.);}`;
+const ZEMIN=`vec3 zemin(vec3 vP,vec3 rd){vec3 c=zem(vP,rd);float r=length(vP.xz-vec2(uOrta.y,0.));float ince=gur(vP*vec3(34.,1.,34.))-.5,iri=gur(vP*vec3(.9,1.,.9)+4.)-.5;c*=1.+(.012*ince+.030*iri)*(1.-smoothstep(5.,14.,r));
+ float f=fr(-rd.y,.05)*uYans*(1.-smoothstep(5.,11.,r))*(1.-smoothstep(1.6,4.4,vP.z))*(1.+.35*iri);vec3 n=normalize(vec3((gur(vP*4.)-.5)*.007,1.,(gur(vP*4.+7.)-.5)*.007));if(f>.004){vec3 R=reflect(rd,n);R.y=abs(R.y);c=mix(c,izle(vP+vec3(0.,.002,0.),R,uZpur,-1),min(f,1.));}return c;}`;
+export const FS_ZEMIN=ORTAK+ZEMIN+`varying vec3 vP;void main(){gl_FragColor=vec4(zemin(vP,normalize(vP-cameraPosition)),1.);}`;
+/** Perdenin yeri: yazının durduğu yanlar. uPer: sol, sağ, üst, alt yerleşiminin payı · uPa: alt şeridin payı, tam olduğu ve bittiği yükseklik · uPu: tasarım biriminin ekrandaki payı */
+export const PERDE=`uniform vec4 uPer;uniform vec3 uPa;uniform float uPu;float perde(vec2 v){float m=(1.-uPer.x*(1.-smoothstep(.5-365.*uPu,.5-175.*uPu,v.x)))*(1.-uPer.y*smoothstep(.5+155.*uPu,.5+345.*uPu,v.x))*(1.-uPer.z*smoothstep(.73,.82,v.y))*(1.-uPer.w*(1.-smoothstep(.40,.50,v.y)))*(1.-uPa.x*(1.-smoothstep(uPa.y,uPa.z,v.y)));return 1.-m;}`;
+/** Perde, nesnesiz stüdyodur: yazının arkasında nesne ve yansıma erir, zemin olduğu gibi kalır. Yansımada parça aranmaz */
+export const VS_PERDE=`varying vec3 vW;varying vec2 vUv;void main(){vUv=position.xy*.5+.5;vec4 w=inverse(projectionMatrix*viewMatrix)*vec4(position.xy,.9,1.);vW=w.xyz/w.w;gl_Position=vec4(position.xy,0.,1.);}`;
+export const FS_PERDE=(ORTAK+ZEMIN).replaceAll('if(i>=uN)break;','break;')+PERDE+`varying vec3 vW;varying vec2 vUv;void main(){float a=perde(vUv);if(a<.002)discard;vec3 rd=normalize(vW-cameraPosition),c=fon(rd);if(rd.y<-1e-4){vec3 p=cameraPosition+rd*(-cameraPosition.y/rd.y);if(length(p.xz)<60.)c=zemin(p,rd);}gl_FragColor=vec4(max(c,0.),a);}`;
 /** Işık haritası: zeminin her noktası ana ışığın alanına ve gök kubbeye ışın yollar. Kareden kareye birikir. */
 export const FS_LM=ORTAK+AYDINLIK+`varying vec2 vUv;uniform float uKare;uniform int uOrn;
 float ign(vec2 p){return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715))));}
@@ -124,7 +138,7 @@ export const FS_ISIN=`varying vec2 vS;varying float vR,vBoy,vY;uniform vec4 uKC;
  /* açık stüdyoda ışık çizgisi beyaza karışıp kaybolmasın: çekirdek zemini boyar */float a=clamp(g*1.25,0.,1.)*uAcik*min(uKC.w,1.);gl_FragColor=vec4(uKC.rgb*mix(uKC.w,min(uKC.w,1.)*.95,uAcik)*mix(g,min(g,1.),uAcik),a);}`;
 /** Fon */
 export const VS_FON=`varying vec3 vP;void main(){vP=position;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`;
-export const FS_FON=ORTAK+`varying vec3 vP;void main(){gl_FragColor=vec4(fon(normalize(vP-cameraPosition)),1.);}`;
+export const FS_FON=ORTAK+`varying vec3 vP;void main(){gl_FragColor=vec4(max(fon(normalize(vP-cameraPosition)),0.),1.);}`;
 /** Dolu cam kütle; üst yüzü sigmoid. Işın içeride adım adım yürür, çıktığı yüzde kırılır. uOd: yarı genişlik, yarı derinlik, yükseklik, z başına boy */
 export const FS_SIGMOID=ORTAK+KOSE+`uniform vec4 uOc,uOd;uniform float uKal;float sg(float x){return uOd.z/(1.+exp(-x/uOd.w));}
 vec4 sinir(vec3 p){return vec4(uOd.x-abs(p.x),p.y,sg(p.x)-p.y,uOd.y-abs(p.z));}
