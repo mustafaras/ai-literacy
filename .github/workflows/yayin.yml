@@ -33,6 +33,9 @@ jobs:
       # 181 sahne klavyeyle yürünür: ışık sönerse ya da bir giriş yarıda durursa yayın durur
       - name: Dayanıklılık
         run: CHROMIUM="$(command -v google-chrome)" node tools/kararlilik.mjs
+      # bilim sayfasından çıkarken kalite değişirse geçiş kapkara kareden başlamamalı
+      - name: Karanlık geçiş
+        run: CHROMIUM="$(command -v google-chrome)" node tools/karanlik.mjs
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
         with:

@@ -24908,4 +24908,3570 @@
 "yüzeyin üstünde kalan",
 "what stays above the surface",
 "was über der Fläche bleibt"
-],["faaliyet_raporu — PowerShell","activity_report — PowerShell","taetigkeitsbericht — PowerShell"]]
+],
+[
+"faaliyet_raporu — PowerShell",
+"activity_report — PowerShell",
+"taetigkeitsbericht — PowerShell"
+],
+[
+"modelin bütün ayar sayıları",
+"all of the model's settings",
+"alle Einstellungen des Modells"
+],
+[
+"5.338 gerçek sayılık liste",
+"list of 5,338 real numbers",
+"Liste aus 5.338 reellen Zahlen"
+],
+[
+"ayarları θ olan model",
+"model with settings θ",
+"Modell mit Einstellungen θ"
+],
+[
+"girdiler",
+"inputs",
+"Eingaben"
+],
+[
+"koşul doğruysa 1, değilse 0",
+"1 if the condition holds, else 0",
+"1, wenn die Bedingung gilt, sonst 0"
+],
+[
+"kayıp: hatanın ölçüsü",
+"loss: a measure of the error",
+"Verlust: Maß für den Fehler"
+],
+[
+"ℓ. katmanın ağırlıkları",
+"weights of layer ℓ",
+"Gewichte der Schicht ℓ"
+],
+[
+"sonraki katmandan dönen hata",
+"error coming back from the next layer",
+"Fehler, der aus der nächsten Schicht zurückkommt"
+],
+[
+"ℓ. katmanın çıktısı",
+"output of layer ℓ",
+"Ausgabe der Schicht ℓ"
+],
+[
+"satırla sütunu değiştirir",
+"swaps rows and columns",
+"vertauscht Zeilen und Spalten"
+],
+[
+"anahtar",
+"key",
+"Schlüssel"
+],
+[
+"anahtarın uzunluğu",
+"length of the key",
+"Länge des Schlüssels"
+],
+[
+"içinde yer alır",
+"lies inside",
+"liegt innerhalb"
+],
+[
+"x bu kümenin üyesidir",
+"x is a member of this set",
+"x gehört zu dieser Menge"
+],
+[
+"ise",
+"then",
+"dann"
+],
+[
+"ölçülen özellik: boy",
+"measured feature: height",
+"gemessenes Merkmal: Höhe"
+],
+[
+"insanın yazdığı eşik",
+"threshold written by a person",
+"von einem Menschen festgelegte Schwelle"
+],
+[
+"verilen karar",
+"the decision given",
+"die getroffene Entscheidung"
+],
+[
+"modelin ayarları",
+"the model's settings",
+"Einstellungen des Modells"
+],
+[
+"bulunan en iyi ayar",
+"best setting found",
+"beste gefundene Einstellung"
+],
+[
+"i. örneğin etiketi",
+"label of example i",
+"Etikett des Beispiels i"
+],
+[
+"en küçük yapan değer",
+"the value that makes it smallest",
+"der Wert, der es am kleinsten macht"
+],
+[
+"kaybın ağırlıklara göre eğimi",
+"slope of the loss with respect to the weights",
+"Steigung des Verlusts nach den Gewichten"
+],
+[
+"modelin tahmini",
+"the model's prediction",
+"Vorhersage des Modells"
+],
+[
+"i. örnek",
+"example i",
+"Beispiel i"
+],
+[
+"kullanıcının yazdığı sözcükler",
+"the words the user typed",
+"die eingegebenen Wörter"
+],
+[
+"B bilinirken A’nın olasılığı",
+"probability of A when B is known",
+"Wahrscheinlichkeit von A, wenn B bekannt ist"
+],
+[
+"t anındaki gerilim",
+"voltage at time t",
+"Spannung zum Zeitpunkt t"
+],
+[
+"dinlenme gerilimi",
+"resting voltage",
+"Ruhespannung"
+],
+[
+"sönme süresi",
+"decay time",
+"Abklingzeit"
+],
+[
+"milivolt",
+"millivolt",
+"Millivolt"
+],
+[
+"yeni değerini alır",
+"takes the new value",
+"erhält den neuen Wert"
+],
+[
+"ateşleme eşiği",
+"firing threshold",
+"Feuerschwelle"
+],
+[
+"ağırlıklı toplam",
+"weighted sum",
+"gewichtete Summe"
+],
+[
+"sigmoid: sonucu 0 ile 1 arasına sıkıştırır",
+"sigmoid: squeezes the result between 0 and 1",
+"Sigmoid: bringt das Ergebnis zwischen 0 und 1"
+],
+[
+"sigmoidin eğimi",
+"slope of the sigmoid",
+"Steigung des Sigmoids"
+],
+[
+"iki girdinin ağırlığı",
+"weights of the two inputs",
+"Gewichte der beiden Eingaben"
+],
+[
+"gizli katmandaki iki nöron",
+"two neurons in the hidden layer",
+"zwei Neuronen der verborgenen Schicht"
+],
+[
+"iki girdi",
+"two inputs",
+"zwei Eingaben"
+],
+[
+"ReLU: eksiyi sıfırlar",
+"ReLU: sets negatives to zero",
+"ReLU: setzt Negatives auf null"
+],
+[
+"aktivasyon",
+"activation",
+"Aktivierung"
+],
+[
+"katmanların ağırlıkları",
+"weights of the layers",
+"Gewichte der Schichten"
+],
+[
+"hepsinin çarpımı",
+"product of all of them",
+"Produkt aus allen"
+],
+[
+"eksiyse 0, artıysa kendisi",
+"0 if negative, itself if positive",
+"0 bei negativ, sonst die Zahl selbst"
+],
+[
+"eğimi",
+"its slope",
+"seine Steigung"
+],
+[
+"çan eğrisinde x’in solunda kalan pay",
+"share of the bell curve to the left of x",
+"Anteil der Glockenkurve links von x"
+],
+[
+"ayar sayısı",
+"number of settings",
+"Anzahl der Einstellungen"
+],
+[
+"ℓ. katmandaki nöron sayısı",
+"number of neurons in layer ℓ",
+"Anzahl der Neuronen in Schicht ℓ"
+],
+[
+"aranan işlev",
+"the function we are looking for",
+"die gesuchte Funktion"
+],
+[
+"ağın verdiği cevap",
+"the answer the network gives",
+"die Antwort des Netzes"
+],
+[
+"izin verilen hata",
+"allowed error",
+"erlaubter Fehler"
+],
+[
+"en büyük fark",
+"largest difference",
+"größter Unterschied"
+],
+[
+"resmin sayı tablosu",
+"the image as a table of numbers",
+"das Bild als Zahlentabelle"
+],
+[
+"satır ve sütun sayısı",
+"number of rows and columns",
+"Anzahl der Zeilen und Spalten"
+],
+[
+"tablonun tek sıraya dizilmişi",
+"the table laid out in a single row",
+"die Tabelle in einer einzigen Reihe"
+],
+[
+"modele giren 256 sayı",
+"the 256 numbers fed to the model",
+"die 256 Zahlen für das Modell"
+],
+[
+"girdinin uzunluğu",
+"length of the input",
+"Länge der Eingabe"
+],
+[
+"kırmızı, yeşil, mavi",
+"red, green, blue",
+"Rot, Grün, Blau"
+],
+[
+"kayan küçük pencere",
+"small sliding window",
+"kleines gleitendes Fenster"
+],
+[
+"çıktının satırı ve sütunu",
+"row and column of the output",
+"Zeile und Spalte der Ausgabe"
+],
+[
+"pencerenin içindeki yer",
+"position inside the window",
+"Stelle im Fenster"
+],
+[
+"soldan sağa değişim hızı",
+"rate of change from left to right",
+"Änderung von links nach rechts"
+],
+[
+"resmin kenarı",
+"side of the image",
+"Seitenlänge des Bildes"
+],
+[
+"pencerenin kenarı",
+"side of the window",
+"Seitenlänge des Fensters"
+],
+[
+"çıktının kenarı",
+"side of the output",
+"Seitenlänge der Ausgabe"
+],
+[
+"i ile j arasındaki bağ",
+"connection between i and j",
+"Verbindung zwischen i und j"
+],
+[
+"ezberletilen μ. desen",
+"memorised pattern μ",
+"eingeprägtes Muster μ"
+],
+[
+"nöron sayısı",
+"number of neurons",
+"Anzahl der Neuronen"
+],
+[
+"i. nöronun durumu: +1 ya da −1",
+"state of neuron i: +1 or −1",
+"Zustand des Neurons i: +1 oder −1"
+],
+[
+"sayının işareti",
+"sign of the number",
+"Vorzeichen der Zahl"
+],
+[
+"ağın enerjisi",
+"energy of the network",
+"Energie des Netzes"
+],
+[
+"değişim miktarı",
+"amount of change",
+"Änderung"
+],
+[
+"k. seçeneğin olasılığı",
+"probability of option k",
+"Wahrscheinlichkeit der Option k"
+],
+[
+"sözlükteki sözcük sayısı",
+"number of words in the vocabulary",
+"Anzahl der Wörter im Wortschatz"
+],
+[
+"baştaki kayıp",
+"loss at the start",
+"Verlust am Anfang"
+],
+[
+"kaybın eğimi",
+"slope of the loss",
+"Steigung des Verlusts"
+],
+[
+"i. kayıttaki hata",
+"error on record i",
+"Fehler beim Datensatz i"
+],
+[
+"i. kaydın girdisi",
+"input of record i",
+"Eingabe des Datensatzes i"
+],
+[
+"kayıt sayısı",
+"number of records",
+"Anzahl der Datensätze"
+],
+[
+"yüzeyin eğriliği",
+"curvature of the surface",
+"Krümmung der Fläche"
+],
+[
+"her yönde yukarı kıvrılır",
+"curves upwards in every direction",
+"in jeder Richtung nach oben gekrümmt"
+],
+[
+"en dik yöndeki eğrilik",
+"curvature in the steepest direction",
+"Krümmung in der steilsten Richtung"
+],
+[
+"eğrilik",
+"curvature",
+"Krümmung"
+],
+[
+"sayının büyüklüğü, işaretsiz",
+"size of the number, without its sign",
+"Größe der Zahl ohne Vorzeichen"
+],
+[
+"en dik ile en yatık yönün oranı",
+"ratio of steepest to flattest direction",
+"Verhältnis der steilsten zur flachsten Richtung"
+],
+[
+"en iyi adım boyu",
+"best step size",
+"beste Schrittweite"
+],
+[
+"t. adımdaki hız",
+"speed at step t",
+"Geschwindigkeit bei Schritt t"
+],
+[
+"hızın korunan payı",
+"share of the speed that is kept",
+"beibehaltener Anteil der Geschwindigkeit"
+],
+[
+"s. adımdaki eğim",
+"slope at step s",
+"Steigung bei Schritt s"
+],
+[
+"eğim",
+"slope",
+"Steigung"
+],
+[
+"yönü her adımda değişen",
+"changes direction at every step",
+"wechselt bei jedem Schritt die Richtung"
+],
+[
+"k. sözcüğün skoru",
+"score of word k",
+"Punktzahl des Wortes k"
+],
+[
+"doğruysa 1, değilse 0",
+"1 if correct, else 0",
+"1, wenn richtig, sonst 0"
+],
+[
+"ℓ. katmana düşen hata",
+"error assigned to layer ℓ",
+"Fehleranteil der Schicht ℓ"
+],
+[
+"aktivasyonun eğimi",
+"slope of the activation",
+"Steigung der Aktivierung"
+],
+[
+"karşılıklı çarpma",
+"multiplies matching entries",
+"multipliziert Eintrag für Eintrag"
+],
+[
+"yaklaşık eşit",
+"approximately equal",
+"ungefähr gleich"
+],
+[
+"t. adımdaki ayarlar",
+"settings at step t",
+"Einstellungen bei Schritt t"
+],
+[
+"o adımda bakılan örnekler",
+"examples looked at in that step",
+"in diesem Schritt betrachtete Beispiele"
+],
+[
+"verinin kendi belirsizliği",
+"the data's own uncertainty",
+"Unsicherheit der Daten selbst"
+],
+[
+"toplam işlem sayısı",
+"total number of operations",
+"Gesamtzahl der Rechenschritte"
+],
+[
+"eğitimde okunan parça sayısı",
+"number of tokens read in training",
+"Zahl der im Training gelesenen Tokens"
+],
+[
+"en iyi veri miktarı",
+"best amount of data",
+"beste Datenmenge"
+],
+[
+"en iyi model boyu",
+"best model size",
+"beste Modellgröße"
+],
+[
+"orantılı",
+"proportional to",
+"proportional zu"
+],
+[
+"toplam işlem",
+"total operations",
+"Rechenschritte insgesamt"
+],
+[
+"kart sayısı",
+"number of cards",
+"Anzahl der Karten"
+],
+[
+"bir kartın hızı",
+"speed of one card",
+"Geschwindigkeit einer Karte"
+],
+[
+"hızın kullanılabilen payı",
+"usable share of the speed",
+"nutzbarer Anteil der Geschwindigkeit"
+],
+[
+"artar, azalır",
+"rises, falls",
+"steigt, sinkt"
+],
+[
+"ölçülen ortalama hata",
+"measured average error",
+"gemessener mittlerer Fehler"
+],
+[
+"sınav örneği sayısı",
+"number of test examples",
+"Anzahl der Prüfbeispiele"
+],
+[
+"bir örnekteki hata",
+"error on one example",
+"Fehler bei einem Beispiel"
+],
+[
+"modelin cevabı",
+"the model's answer",
+"Antwort des Modells"
+],
+[
+"ölçümün belirsizliği",
+"uncertainty of the measurement",
+"Unsicherheit der Messung"
+],
+[
+"hata payı",
+"error rate",
+"Fehleranteil"
+],
+[
+"denenen model sayısı",
+"number of models tried",
+"Anzahl der ausprobierten Modelle"
+],
+[
+"j. modelin hatası",
+"error of model j",
+"Fehler des Modells j"
+],
+[
+"yeni örnekteki gerçek hata",
+"true error on new examples",
+"wahrer Fehler bei neuen Beispielen"
+],
+[
+"eğitim örneklerindeki hata",
+"error on the training examples",
+"Fehler bei den Trainingsbeispielen"
+],
+[
+"D verisiyle bulunan eğri",
+"curve found with data D",
+"mit den Daten D gefundene Kurve"
+],
+[
+"rastgele seçilmiş eğitim verisi",
+"randomly chosen training data",
+"zufällig gewählte Trainingsdaten"
+],
+[
+"ortalama cevabın gerçekten uzaklığı",
+"distance of the average answer from the truth",
+"Abstand der mittleren Antwort von der Wahrheit"
+],
+[
+"cevabın veriden veriye oynaması",
+"how much the answer varies with the data",
+"Schwankung der Antwort je nach Daten"
+],
+[
+"verideki gürültü",
+"noise in the data",
+"Rauschen in den Daten"
+],
+[
+"eğrinin derecesi",
+"degree of the curve",
+"Grad der Kurve"
+],
+[
+"cezanın gücü",
+"strength of the penalty",
+"Stärke der Strafe"
+],
+[
+"ayarların toplam büyüklüğü",
+"overall size of the settings",
+"Gesamtgröße der Einstellungen"
+],
+[
+"cezayla bulunan ayar",
+"setting found with the penalty",
+"mit Strafe gefundene Einstellung"
+],
+[
+"cezasız bulunacak ayar",
+"setting that would be found without it",
+"Einstellung ohne Strafe"
+],
+[
+"o yöndeki eğrilik",
+"curvature in that direction",
+"Krümmung in dieser Richtung"
+],
+[
+"veriyi görmeden önceki inanç",
+"belief before seeing the data",
+"Annahme vor Sicht der Daten"
+],
+[
+"toplam uzaklık",
+"total distance",
+"Gesamtabstand"
+],
+[
+"k. küme",
+"cluster k",
+"Gruppe k"
+],
+[
+"k. kümenin ortası",
+"centre of cluster k",
+"Mitte der Gruppe k"
+],
+[
+"bir örnek",
+"an example",
+"ein Beispiel"
+],
+[
+"örneğin gittiği küme",
+"cluster the example goes to",
+"Gruppe, zu der das Beispiel kommt"
+],
+[
+"kümenin ortalaması",
+"average of the cluster",
+"Mittelwert der Gruppe"
+],
+[
+"s durumunda a hamlesinin gerçek değeri",
+"true value of move a in state s",
+"wahrer Wert des Zugs a im Zustand s"
+],
+[
+"beklenen ortalama",
+"expected average",
+"erwarteter Mittelwert"
+],
+[
+"ödül",
+"reward",
+"Belohnung"
+],
+[
+"geleceğin ağırlığı",
+"weight of the future",
+"Gewicht der Zukunft"
+],
+[
+"sonraki durum ve hamle",
+"next state and move",
+"nächster Zustand und Zug"
+],
+[
+"tahminin sapması",
+"how far the estimate was off",
+"Abweichung der Schätzung"
+],
+[
+"şimdiki tahmin",
+"current estimate",
+"aktuelle Schätzung"
+],
+[
+"s durumunda seçilen hamle",
+"move chosen in state s",
+"im Zustand s gewählter Zug"
+],
+[
+"rastgele deneme payı",
+"share of random tries",
+"Anteil zufälliger Versuche"
+],
+[
+"karışıklık ölçüsü",
+"measure of how mixed it is",
+"Maß für die Durchmischung"
+],
+[
+"c sınıfının payı",
+"share of class c",
+"Anteil der Klasse c"
+],
+[
+"iki sınıftan birinin payı",
+"share of one of the two classes",
+"Anteil einer der beiden Klassen"
+],
+[
+"bölmenin kazancı",
+"gain from the split",
+"Gewinn durch die Teilung"
+],
+[
+"sola ve sağa düşen kayıt",
+"records going left and right",
+"Datensätze links und rechts"
+],
+[
+"bütün kayıtlar",
+"all records",
+"alle Datensätze"
+],
+[
+"iki yanın karışıklığı",
+"how mixed the two sides are",
+"Durchmischung beider Seiten"
+],
+[
+"x ve y değerlerinin ortalaması",
+"averages of the x and y values",
+"Mittelwerte der x- und y-Werte"
+],
+[
+"x ve y değerlerinin yayılımı",
+"spread of the x and y values",
+"Streuung der x- und y-Werte"
+],
+[
+"5 ve 22 sayılık liste",
+"lists of 5 and 22 numbers",
+"Listen aus 5 und 22 Zahlen"
+],
+[
+"i. noktanın doğrudan sapması",
+"distance of point i from the line",
+"Abstand des Punktes i von der Geraden"
+],
+[
+"gerçek değer",
+"actual value",
+"tatsächlicher Wert"
+],
+[
+"doğrunun verdiği değer",
+"value given by the line",
+"Wert auf der Geraden"
+],
+[
+"varyans: oynaklık",
+"variance: how much it fluctuates",
+"Varianz: wie stark es schwankt"
+],
+[
+"tek ölçümün varyansı",
+"variance of a single measurement",
+"Varianz einer einzelnen Messung"
+],
+[
+"%95 güven için katsayı",
+"factor for 95% confidence",
+"Faktor für 95 % Sicherheit"
+],
+[
+"standart sapma",
+"standard deviation",
+"Standardabweichung"
+],
+[
+"bilinmeyen oran",
+"unknown rate",
+"unbekannter Anteil"
+],
+[
+"görülen veri",
+"data seen",
+"gesehene Daten"
+],
+[
+"önceki inanç",
+"prior belief",
+"vorherige Annahme"
+],
+[
+"veriden sonraki inanç",
+"belief after the data",
+"Annahme nach den Daten"
+],
+[
+"oran θ iken verinin olasılığı",
+"probability of the data if the rate is θ",
+"Wahrscheinlichkeit der Daten beim Anteil θ"
+],
+[
+"oranlar için olasılık eğrisi",
+"probability curve for rates",
+"Wahrscheinlichkeitskurve für Anteile"
+],
+[
+"olumlu sonuç sayısı",
+"number of positive results",
+"Anzahl positiver Ergebnisse"
+],
+[
+"tahmin edilen oran",
+"estimated rate",
+"geschätzter Anteil"
+],
+[
+"gerçekten sorunlu",
+"really a problem",
+"wirklich ein Problem"
+],
+[
+"alarm çaldı",
+"the alarm rang",
+"der Alarm ging los"
+],
+[
+"sorunsuz",
+"no problem",
+"kein Problem"
+],
+[
+"alarm çalınca sorun olma olasılığı",
+"probability of a problem when the alarm rings",
+"Wahrscheinlichkeit eines Problems bei Alarm"
+],
+[
+"sorunluyu yakalama payı",
+"share of problems caught",
+"Anteil erkannter Probleme"
+],
+[
+"sorunluların payı",
+"share of problem cases",
+"Anteil der Problemfälle"
+],
+[
+"sorunsuzda yanlış alarm payı",
+"false alarm rate among clean cases",
+"Fehlalarmanteil bei Fällen ohne Problem"
+],
+[
+"doğru ve yanlış alarm sayısı",
+"number of true and false alarms",
+"Zahl der richtigen und falschen Alarme"
+],
+[
+"doğru alarm payı",
+"true alarm rate",
+"Anteil richtiger Alarme"
+],
+[
+"yanlış alarm payı",
+"false alarm rate",
+"Anteil falscher Alarme"
+],
+[
+"alarm eşiği",
+"alarm threshold",
+"Alarmschwelle"
+],
+[
+"iki grubun uzaklığı",
+"distance between the two groups",
+"Abstand der beiden Gruppen"
+],
+[
+"çan eğrisinin birikmiş payı",
+"cumulative share of the bell curve",
+"aufsummierter Anteil der Glockenkurve"
+],
+[
+"eşikteki sorunlu ve sorunsuz yoğunluğu",
+"density of problem and clean cases at the threshold",
+"Dichte der Fälle mit und ohne Problem an der Schwelle"
+],
+[
+"eğrinin altında kalan alan",
+"area under the curve",
+"Fläche unter der Kurve"
+],
+[
+"bir sonucun şaşırtma miktarı, bit",
+"how surprising a result is, in bits",
+"wie überraschend ein Ergebnis ist, in Bit"
+],
+[
+"sonucun olasılığı",
+"probability of the result",
+"Wahrscheinlichkeit des Ergebnisses"
+],
+[
+"2 tabanında logaritma",
+"logarithm to base 2",
+"Logarithmus zur Basis 2"
+],
+[
+"belirsizlik: ortalama şaşkınlık",
+"uncertainty: average surprise",
+"Unsicherheit: mittlere Überraschung"
+],
+[
+"seçenek sayısı",
+"number of options",
+"Anzahl der Optionen"
+],
+[
+"bir simge için gereken ortalama bit",
+"average number of bits needed per symbol",
+"mittlere Bitzahl je Zeichen"
+],
+[
+"sonucu belirsiz olay",
+"an event with an uncertain result",
+"Ereignis mit unsicherem Ausgang"
+],
+[
+"q’nun p’den sapması",
+"how far q departs from p",
+"Abweichung von q gegenüber p"
+],
+[
+"ancak ve ancak",
+"if and only if",
+"genau dann, wenn"
+],
+[
+"çapraz entropi: q ile ölçülen şaşkınlık",
+"cross-entropy: surprise measured with q",
+"Kreuzentropie: mit q gemessene Überraschung"
+],
+[
+"gerçeğin kendi belirsizliği",
+"the truth's own uncertainty",
+"Unsicherheit der Wahrheit selbst"
+],
+[
+"a cevabı b’ye yeğlenir",
+"answer a is preferred to b",
+"Antwort a wird b vorgezogen"
+],
+[
+"iki cevabın skoru",
+"scores of the two answers",
+"Punktzahlen der beiden Antworten"
+],
+[
+"kaybın a skoruna göre eğimi",
+"slope of the loss with respect to score a",
+"Steigung des Verlusts nach der Punktzahl a"
+],
+[
+"ağırlıklara eklenen değişiklik",
+"change added to the weights",
+"zu den Gewichten addierte Änderung"
+],
+[
+"ince kenarın uzunluğu",
+"length of the short side",
+"Länge der kurzen Seite"
+],
+[
+"bağımsız yön sayısı",
+"number of independent directions",
+"Anzahl unabhängiger Richtungen"
+],
+[
+"ağırlık tablosunun kenarı",
+"side of the weight table",
+"Seitenlänge der Gewichtstabelle"
+],
+[
+"uyarlanmış ağırlıklar",
+"adapted weights",
+"angepasste Gewichte"
+],
+[
+"i. parçanın numarası",
+"number of token i",
+"Nummer des Tokens i"
+],
+[
+"sözlük boyu",
+"size of the vocabulary",
+"Größe des Wortschatzes"
+],
+[
+"a ile b’nin yan yana gelme sayısı",
+"how often a and b stand side by side",
+"wie oft a und b nebeneinander stehen"
+],
+[
+"birleşen yeni parça",
+"the new merged token",
+"das neue verschmolzene Token"
+],
+[
+"çoğu kez daha büyük",
+"usually larger",
+"meist größer"
+],
+[
+"Unicode numarası, onaltılık",
+"Unicode number, in hexadecimal",
+"Unicode-Nummer, hexadezimal"
+],
+[
+"ğ harfinin numarası",
+"number of the letter g with breve",
+"Nummer des Buchstabens g mit Breve"
+],
+[
+"ikilik yazım",
+"binary notation",
+"binäre Schreibweise"
+],
+[
+"ğ harfinin iki baytı",
+"the two bytes of the letter g with breve",
+"die zwei Bytes des Buchstabens g mit Breve"
+],
+[
+"sözcüğün sıklık sırası",
+"frequency rank of the word",
+"Häufigkeitsrang des Wortes"
+],
+[
+"r. sözcüğün geçme sayısı",
+"how often word r occurs",
+"wie oft das Wort r vorkommt"
+],
+[
+"en sık sözcüğün sayısı",
+"count of the most frequent word",
+"Anzahl des häufigsten Wortes"
+],
+[
+"düşüş hızı",
+"how fast it falls",
+"wie schnell es abfällt"
+],
+[
+"metindeki toplam sözcük",
+"total words in the text",
+"Wörter im Text insgesamt"
+],
+[
+"n. sözcük",
+"word n",
+"Wort n"
+],
+[
+"ondan önceki bütün sözcükler",
+"all the words before it",
+"alle Wörter davor"
+],
+[
+"a’dan sonra b’nin gelme sayısı",
+"how often b follows a",
+"wie oft b auf a folgt"
+],
+[
+"a’nın geçme sayısı",
+"how often a occurs",
+"wie oft a vorkommt"
+],
+[
+"sayarak bulunan olasılık",
+"probability found by counting",
+"durch Zählen gefundene Wahrscheinlichkeit"
+],
+[
+"bakılan önceki sözcük sayısı",
+"number of earlier words looked at",
+"Zahl der betrachteten vorherigen Wörter"
+],
+[
+"i. parçanın sayı listesi",
+"list of numbers for token i",
+"Zahlenliste des Tokens i"
+],
+[
+"bütün sözcüklerin tablosu",
+"table of all words",
+"Tabelle aller Wörter"
+],
+[
+"parçanın numarası",
+"number of the token",
+"Nummer des Tokens"
+],
+[
+"yalnız o satırı seçen liste",
+"list that selects only that row",
+"Liste, die nur diese Zeile auswählt"
+],
+[
+"sütunların birlikte değişimi",
+"how the columns vary together",
+"gemeinsame Schwankung der Spalten"
+],
+[
+"ortalaması çıkarılmış tablo",
+"table with its average removed",
+"Tabelle ohne ihren Mittelwert"
+],
+[
+"yeni eksenler",
+"new axes",
+"neue Achsen"
+],
+[
+"eksenlerin önemi",
+"importance of the axes",
+"Bedeutung der Achsen"
+],
+[
+"en önemli üç eksenin payı",
+"share of the three most important axes",
+"Anteil der drei wichtigsten Achsen"
+],
+[
+"iki sözcüğün sayı listesi",
+"number lists of two words",
+"Zahlenlisten zweier Wörter"
+],
+[
+"aralarındaki açı",
+"angle between them",
+"Winkel zwischen ihnen"
+],
+[
+"boyu 1’e getirilmiş listeler",
+"lists scaled to length 1",
+"auf Länge 1 gebrachte Listen"
+],
+[
+"listedeki sayı adedi",
+"how many numbers are in the list",
+"Anzahl der Zahlen in der Liste"
+],
+[
+"kaç sıra kaydığı",
+"how many places it shifts",
+"um wie viele Plätze verschoben"
+],
+[
+"döndürme",
+"rotation",
+"Drehung"
+],
+[
+"sözcüğün anlam listesi",
+"meaning list of the word",
+"Bedeutungsliste des Wortes"
+],
+[
+"konum listesi",
+"position list",
+"Positionsliste"
+],
+[
+"ikisinin toplamı",
+"sum of the two",
+"Summe der beiden"
+],
+[
+"iki açı",
+"two angles",
+"zwei Winkel"
+],
+[
+"p. ve q. konumun listeleri",
+"lists for positions p and q",
+"Listen der Positionen p und q"
+],
+[
+"yalnız uzaklığa bağlı bir işlev",
+"a function of distance only",
+"eine Funktion nur des Abstands"
+],
+[
+"çarpılan iki tablo",
+"the two tables being multiplied",
+"die zwei multiplizierten Tabellen"
+],
+[
+"sonuç tablosu",
+"result table",
+"Ergebnistabelle"
+],
+[
+"U’nun i. satırı",
+"row i of U",
+"Zeile i von U"
+],
+[
+"W’nun j. sütunu",
+"column j of W",
+"Spalte j von W"
+],
+[
+"tabloların satır ve sütun sayıları",
+"row and column counts of the tables",
+"Zeilen- und Spaltenzahl der Tabellen"
+],
+[
+"i. sözcüğün sorgusu",
+"query of word i",
+"Anfrage des Wortes i"
+],
+[
+"j. sözcüğün anahtarı",
+"key of word j",
+"Schlüssel des Wortes j"
+],
+[
+"i. sözcüğün yeni hâli",
+"new form of word i",
+"neue Form des Wortes i"
+],
+[
+"i’nin j’ye verdiği dikkat payı",
+"attention that i gives to j",
+"Aufmerksamkeit von i für j"
+],
+[
+"j. sözcüğün değeri",
+"value of word j",
+"Wert des Wortes j"
+],
+[
+"m. başlığın çıktısı",
+"output of head m",
+"Ausgabe des Kopfes m"
+],
+[
+"sözcüklerin tablosu",
+"table of the words",
+"Tabelle der Wörter"
+],
+[
+"başlığın sorgu, anahtar ve değer ağırlıkları",
+"the head's query, key and value weights",
+"Anfrage-, Schlüssel- und Wertgewichte des Kopfes"
+],
+[
+"çıktıları birleştiren ağırlıklar",
+"weights that combine the outputs",
+"Gewichte, die die Ausgaben verbinden"
+],
+[
+"bir başlığa düşen pay",
+"share of one head",
+"Anteil eines Kopfes"
+],
+[
+"büyüme hızı",
+"growth rate",
+"Wachstumsrate"
+],
+[
+"üretim adımı",
+"generation step",
+"Erzeugungsschritt"
+],
+[
+"bloğa giren",
+"what enters the block",
+"was in den Block hineingeht"
+],
+[
+"bloğun eklediği",
+"what the block adds",
+"was der Block hinzufügt"
+],
+[
+"bloktan çıkan",
+"what leaves the block",
+"was aus dem Block herauskommt"
+],
+[
+"değiştirmeden geçiren tablo",
+"table that passes things through unchanged",
+"Tabelle, die nichts verändert"
+],
+[
+"ölçekleme katmanı",
+"scaling layer",
+"Skalierungsschicht"
+],
+[
+"ortalama ve varyans",
+"mean and variance",
+"Mittelwert und Varianz"
+],
+[
+"öğrenilen ölçek ve kaydırma",
+"learned scale and shift",
+"gelernte Skalierung und Verschiebung"
+],
+[
+"sıfıra bölmeyi önleyen küçük sayı",
+"small number that prevents division by zero",
+"kleine Zahl gegen Division durch null"
+],
+[
+"son katmanın çıktısı",
+"output of the last layer",
+"Ausgabe der letzten Schicht"
+],
+[
+"çok başlıklı dikkat",
+"multi-head attention",
+"Aufmerksamkeit mit mehreren Köpfen"
+],
+[
+"her sözcüğe ayrı uygulanan iki katman",
+"two layers applied to each word separately",
+"zwei Schichten, auf jedes Wort einzeln angewandt"
+],
+[
+"maske: gelecek sözcüğe bakmayı kapatır",
+"mask: blocks looking at later words",
+"Maske: verhindert den Blick auf spätere Wörter"
+],
+[
+"sözcük tablosu",
+"word table",
+"Worttabelle"
+],
+[
+"konum tablosu",
+"position table",
+"Positionstabelle"
+],
+[
+"bir bloğun ayarları",
+"settings of one block",
+"Einstellungen eines Blocks"
+],
+[
+"son ölçekleme ve sözcük skorları",
+"final scaling and word scores",
+"letzte Skalierung und Wortpunktzahlen"
+],
+[
+"cümlenin son hâli",
+"final form of the sentence",
+"endgültige Form des Satzes"
+],
+[
+"k. sözcüğün listesi",
+"list of word k",
+"Liste des Wortes k"
+],
+[
+"çarpıp toplama",
+"multiply and add up",
+"multiplizieren und addieren"
+],
+[
+"iki kaydırmanın farkı",
+"difference of the two shifts",
+"Unterschied der beiden Verschiebungen"
+],
+[
+"skorlar",
+"scores",
+"Punktzahlen"
+],
+[
+"hepsine eklenen aynı sayı",
+"the same number added to all",
+"dieselbe Zahl, zu allen addiert"
+],
+[
+"i ile j aynıysa 1, değilse 0",
+"1 if i and j are the same, else 0",
+"1, wenn i gleich j, sonst 0"
+],
+[
+"sıcaklık",
+"temperature",
+"Temperatur"
+],
+[
+"seçilme olasılığı",
+"probability of being chosen",
+"Wahrscheinlichkeit der Auswahl"
+],
+[
+"en büyük olanı seçer",
+"picks the largest",
+"wählt das Größte"
+],
+[
+"en olası iki sözcük",
+"the two most likely words",
+"die zwei wahrscheinlichsten Wörter"
+],
+[
+"en büyük olasılık; sonra sırayla",
+"largest probability, then in order",
+"größte Wahrscheinlichkeit, dann der Reihe nach"
+],
+[
+"seçime kalan sözcük sayısı",
+"number of words left to choose from",
+"Zahl der verbleibenden Wörter"
+],
+[
+"toplanacak olasılık sınırı",
+"limit for the summed probability",
+"Grenze der aufsummierten Wahrscheinlichkeit"
+],
+[
+"kaç seçenek arasında kalındığı",
+"how many options it is torn between",
+"zwischen wie vielen Optionen es schwankt"
+],
+[
+"belirsizlik, bit",
+"uncertainty, in bits",
+"Unsicherheit, in Bit"
+],
+[
+"t. sözcük",
+"word t",
+"Wort t"
+],
+[
+"ondan öncekiler",
+"those before it",
+"die davor"
+],
+[
+"sözcük sayısı",
+"number of words",
+"Anzahl der Wörter"
+],
+[
+"e üzeri",
+"e to the power of",
+"e hoch"
+],
+[
+"k. parça",
+"token k",
+"Token k"
+],
+[
+"ondan önceki parçalar",
+"the tokens before it",
+"die Tokens davor"
+],
+[
+"hepsini çarpar",
+"multiplies them all",
+"multipliziert alle"
+],
+[
+"çoğunluğun doğru bilme olasılığı",
+"probability that the majority is right",
+"Wahrscheinlichkeit, dass die Mehrheit recht hat"
+],
+[
+"oy sayısı",
+"number of votes",
+"Anzahl der Stimmen"
+],
+[
+"tek oyun doğru olma olasılığı",
+"probability that a single vote is right",
+"Wahrscheinlichkeit, dass eine Stimme richtig ist"
+],
+[
+"n oydan k tanesini seçme yolu",
+"ways to pick k out of n votes",
+"Möglichkeiten, k aus n Stimmen zu wählen"
+],
+[
+"oyların birbirine benzerliği",
+"how alike the votes are",
+"Ähnlichkeit der Stimmen"
+],
+[
+"tek oyun varyansı",
+"variance of a single vote",
+"Varianz einer Stimme"
+],
+[
+"ilk katmandaki sayı listesi",
+"number list in the first layer",
+"Zahlenliste der ersten Schicht"
+],
+[
+"ilk bloktan sonraki liste",
+"list after the first block",
+"Liste nach dem ersten Block"
+],
+[
+"j. sözcüğe verilen dikkat",
+"attention given to word j",
+"Aufmerksamkeit für Wort j"
+],
+[
+"iki listenin uzaklığı",
+"distance between the two lists",
+"Abstand der beiden Listen"
+],
+[
+"değişikliğin toplam etkisi",
+"total effect of the change",
+"Gesamtwirkung der Änderung"
+],
+[
+"ilk cümle",
+"first sentence",
+"erster Satz"
+],
+[
+"bir sözcüğü değişmiş cümle",
+"the sentence with one word changed",
+"Satz mit einem geänderten Wort"
+],
+[
+"iki sözcüğün skor farkı",
+"score difference of the two words",
+"Punktunterschied der beiden Wörter"
+],
+[
+"ara katmandaki sayılar",
+"numbers in the middle layer",
+"Zahlen der mittleren Schicht"
+],
+[
+"yerine konur",
+"is put in its place",
+"wird an diese Stelle gesetzt"
+],
+[
+"bu sonuç çıkmaz",
+"does not follow",
+"folgt daraus nicht"
+],
+[
+"üretilen parça sırası",
+"order of the generated token",
+"Reihenfolge des erzeugten Tokens"
+],
+[
+"her parçada yapılan hesap",
+"work done for each token",
+"Rechnung je Token"
+],
+[
+"gereken bellek",
+"memory needed",
+"benötigter Speicher"
+],
+[
+"katman sayısı",
+"number of layers",
+"Anzahl der Schichten"
+],
+[
+"uzmanların payı",
+"share of each expert",
+"Anteil der Experten"
+],
+[
+"yönlendiricinin ağırlıkları",
+"weights of the router",
+"Gewichte des Verteilers"
+],
+[
+"o an çalışan ayar sayısı",
+"number of settings in use at that moment",
+"Zahl der gerade arbeitenden Einstellungen"
+],
+[
+"seçilen uzman",
+"experts chosen",
+"gewählte Experten"
+],
+[
+"bütün uzmanlar",
+"all experts",
+"alle Experten"
+],
+[
+"bütün ayarlar",
+"all settings",
+"alle Einstellungen"
+],
+[
+"iki basamak arası",
+"gap between two levels",
+"Abstand zweier Stufen"
+],
+[
+"bir sayıya ayrılan bit",
+"bits used for one number",
+"Bits je Zahl"
+],
+[
+"ortalama yuvarlama hatası",
+"average rounding error",
+"mittlerer Rundungsfehler"
+],
+[
+"sözcüğün ayırt ediciliği",
+"how distinctive the word is",
+"wie kennzeichnend das Wort ist"
+],
+[
+"belge sayısı",
+"number of documents",
+"Anzahl der Dokumente"
+],
+[
+"sözcüğün geçtiği belge sayısı",
+"number of documents containing the word",
+"Zahl der Dokumente mit dem Wort"
+],
+[
+"bulunan belge",
+"document found",
+"gefundenes Dokument"
+],
+[
+"yön benzerliği",
+"similarity of direction",
+"Ähnlichkeit der Richtung"
+],
+[
+"en az benzerlik sınırı",
+"lowest similarity allowed",
+"kleinste erlaubte Ähnlichkeit"
+],
+[
+"p. resim parçasının listesi",
+"list of image patch p",
+"Liste des Bildteils p"
+],
+[
+"parçadaki kareler",
+"pixels in the patch",
+"Pixel des Bildteils"
+],
+[
+"çevirme ağırlıkları",
+"conversion weights",
+"Umwandlungsgewichte"
+],
+[
+"yazı parçaları",
+"text tokens",
+"Texttokens"
+],
+[
+"resim parçaları",
+"image patches",
+"Bildteile"
+],
+[
+"t. adımdaki gürültülü veri",
+"noisy data at step t",
+"verrauschte Daten bei Schritt t"
+],
+[
+"o adımda eklenen gürültü",
+"noise added at that step",
+"in diesem Schritt zugefügtes Rauschen"
+],
+[
+"çan eğrisinden çekilen sayı",
+"number drawn from a bell curve",
+"aus einer Glockenkurve gezogene Zahl"
+],
+[
+"her yöne eşit",
+"equal in every direction",
+"in jeder Richtung gleich"
+],
+[
+"baştan kalan işaret payı",
+"share of the signal left since the start",
+"seit Beginn verbliebener Signalanteil"
+],
+[
+"işaretin gürültüye oranı",
+"ratio of signal to noise",
+"Verhältnis von Signal zu Rauschen"
+],
+[
+"eklenen gerçek gürültü",
+"the real noise that was added",
+"das wirklich zugefügte Rauschen"
+],
+[
+"modelin gürültü tahmini",
+"the model's estimate of the noise",
+"Rauschschätzung des Modells"
+],
+[
+"temiz verinin tahmini",
+"estimate of the clean data",
+"Schätzung der sauberen Daten"
+],
+[
+"kalan işaret payı",
+"share of the signal left",
+"verbliebener Signalanteil"
+],
+[
+"karışım katsayıları",
+"mixing factors",
+"Mischungsfaktoren"
+],
+[
+"yeniden eklenen küçük gürültü",
+"small noise added back",
+"wieder zugefügtes kleines Rauschen"
+],
+[
+"konuşmanın bütün parçaları",
+"all tokens of the conversation",
+"alle Tokens des Gesprächs"
+],
+[
+"bağlam penceresinin boyu",
+"size of the context window",
+"Größe des Kontextfensters"
+],
+[
+"sağdaki bilinirken soldakinin olasılığı",
+"probability of the left when the right is known",
+"Wahrscheinlichkeit des Linken, wenn das Rechte bekannt ist"
+],
+[
+"seçilen sözcük",
+"chosen word",
+"gewähltes Wort"
+],
+[
+"bağlama göre sözcüğün olasılığı",
+"probability of the word given the context",
+"Wahrscheinlichkeit des Wortes im Kontext"
+],
+[
+"n adımın hepsinin doğru olma olasılığı",
+"probability that all n steps are right",
+"Wahrscheinlichkeit, dass alle n Schritte stimmen"
+],
+[
+"tek adımın doğruluğu",
+"accuracy of a single step",
+"Richtigkeit eines Schritts"
+],
+[
+"olasılığın yarıya indiği adım",
+"step where the probability has halved",
+"Schritt, bei dem die Wahrscheinlichkeit halbiert ist"
+],
+[
+"denetimin hatayı yakalama payı",
+"share of errors the check catches",
+"Anteil der Fehler, den die Prüfung findet"
+],
+[
+"modelin söylediği güven",
+"confidence stated by the model",
+"vom Modell angegebene Sicherheit"
+],
+[
+"ortalama güven sapması",
+"average gap in confidence",
+"mittlere Abweichung der Sicherheit"
+],
+[
+"b. gruptaki cevap sayısı",
+"number of answers in group b",
+"Zahl der Antworten in Gruppe b"
+],
+[
+"grubun ortalama güveni",
+"average confidence of the group",
+"mittlere Sicherheit der Gruppe"
+],
+[
+"grubun gerçek doğruluğu",
+"actual accuracy of the group",
+"tatsächliche Richtigkeit der Gruppe"
+],
+[
+"düzeltilmiş güven",
+"corrected confidence",
+"korrigierte Sicherheit"
+],
+[
+"düzeltme katsayısı",
+"correction factor",
+"Korrekturfaktor"
+],
+[
+"örnekte ölçülen oran",
+"rate measured in the sample",
+"in der Stichprobe gemessener Anteil"
+],
+[
+"gerçek oran",
+"true rate",
+"wahrer Anteil"
+],
+[
+"standart çan eğrisi",
+"standard bell curve",
+"Standard-Glockenkurve"
+],
+[
+"güven katsayısı: %95 için 1,96",
+"confidence factor: 1.96 for 95%",
+"Sicherheitsfaktor: 1,96 für 95 %"
+],
+[
+"istenen hata payı",
+"margin of error wanted",
+"gewünschte Fehlerspanne"
+],
+[
+"bilginin belgedeki yeri: 0 baş, 1 son",
+"place of the information in the document: 0 start, 1 end",
+"Stelle der Information im Dokument: 0 Anfang, 1 Ende"
+],
+[
+"iki gerçek değer",
+"two actual values",
+"zwei tatsächliche Werte"
+],
+[
+"eksenin başladığı sayı",
+"number where the axis starts",
+"Zahl, bei der die Achse beginnt"
+],
+[
+"a’ya alttan yaklaşmak",
+"approaching a from below",
+"Annäherung an a von unten"
+],
+[
+"sınırsız büyüme",
+"growth without limit",
+"unbegrenztes Wachstum"
+],
+[
+"g masasında başarı olasılığı",
+"probability of success at desk g",
+"Erfolgswahrscheinlichkeit an Schalter g"
+],
+[
+"işin türü: kolay ya da zor",
+"type of case: easy or hard",
+"Art des Falls: leicht oder schwer"
+],
+[
+"o masaya gelen işlerde türün payı",
+"share of that type among the desk's cases",
+"Anteil dieser Art an den Fällen des Schalters"
+],
+[
+"türlere göre başarı",
+"success by type",
+"Erfolg nach Art"
+],
+[
+"türlerin payı",
+"shares of the types",
+"Anteile der Arten"
+],
+[
+"bütün işlerde türün payı",
+"share of the type among all cases",
+"Anteil der Art an allen Fällen"
+],
+[
+"iki masanın sonucu",
+"results of the two desks",
+"Ergebnisse der beiden Schalter"
+],
+[
+"g grubu için kestirilen oran",
+"estimated rate for group g",
+"geschätzter Anteil für Gruppe g"
+],
+[
+"gruptaki olumlu örnek",
+"positive examples in the group",
+"positive Beispiele der Gruppe"
+],
+[
+"gruptaki bütün örnekler",
+"all examples in the group",
+"alle Beispiele der Gruppe"
+],
+[
+"iki grubun oranı",
+"rates of the two groups",
+"Anteile der beiden Gruppen"
+],
+[
+"modelin kararı",
+"the model's decision",
+"Entscheidung des Modells"
+],
+[
+"grup",
+"group",
+"Gruppe"
+],
+[
+"işle ilgili bilgiler",
+"information relevant to the job",
+"für die Stelle wichtige Angaben"
+],
+[
+"bağımsız",
+"independent",
+"unabhängig"
+],
+[
+"g. kuşağın çeşitliliği (varyans)",
+"variety (variance) of generation g",
+"Vielfalt (Varianz) der Generation g"
+],
+[
+"kuşak sayısı",
+"number of generations",
+"Anzahl der Generationen"
+],
+[
+"soranın belli ettiği beklenti",
+"expectation hinted at by the asker",
+"angedeutete Erwartung der fragenden Person"
+],
+[
+"yönlendirmenin etkisi",
+"effect of the nudge",
+"Wirkung der Beeinflussung"
+],
+[
+"olumlu ve olumsuz ima",
+"positive and negative hint",
+"positive und negative Andeutung"
+],
+[
+"art arda eklenmiş metin",
+"texts joined one after the other",
+"aneinandergehängte Texte"
+],
+[
+"değil: yokluğu",
+"not: its absence",
+"nicht: das Fehlen"
+],
+[
+"sesin kanıt gücü; 1 ise ayırt ettirmez",
+"evidential value of the voice; 1 tells nothing apart",
+"Beweiskraft der Stimme; 1 unterscheidet nichts"
+],
+[
+"her kanıtın sahte olma olasılığı",
+"probability that each piece of evidence is fake",
+"Wahrscheinlichkeit, dass ein Beleg gefälscht ist"
+],
+[
+"çok daha küçük",
+"much smaller",
+"viel kleiner"
+],
+[
+"gönderilen alanlar",
+"fields that are sent",
+"gesendete Felder"
+],
+[
+"j. alan",
+"field j",
+"Feld j"
+],
+[
+"altı satır, dört sütun",
+"six rows, four columns",
+"sechs Zeilen, vier Spalten"
+],
+[
+"bütün tablo",
+"the whole table",
+"die ganze Tabelle"
+],
+[
+"istenen hesap",
+"the calculation wanted",
+"die gewünschte Rechnung"
+],
+[
+"ayırt edici bilgi, bit",
+"identifying information, in bits",
+"unterscheidende Information, in Bit"
+],
+[
+"üç özelliğin olası birleşimleri",
+"possible combinations of the three features",
+"mögliche Kombinationen der drei Merkmale"
+],
+[
+"bir grupta birbirinden ayırt edilemeyen en az kişi",
+"fewest people in a group who cannot be told apart",
+"kleinste Zahl nicht unterscheidbarer Personen in einer Gruppe"
+],
+[
+"açıklanan sonuç",
+"published result",
+"veröffentlichtes Ergebnis"
+],
+[
+"gerçek sonuç",
+"true result",
+"wahres Ergebnis"
+],
+[
+"eklenen rastgele gürültü",
+"random noise added",
+"zugefügtes zufälliges Rauschen"
+],
+[
+"bir kişinin sonucu değiştirme payı",
+"how much one person can change the result",
+"wie stark eine Person das Ergebnis ändert"
+],
+[
+"gizlilik bütçesi",
+"privacy budget",
+"Datenschutzbudget"
+],
+[
+"i. sorguda harcanan bütçe",
+"budget spent on query i",
+"bei Abfrage i verbrauchtes Budget"
+],
+[
+"enerji",
+"energy",
+"Energie"
+],
+[
+"güç",
+"power",
+"Leistung"
+],
+[
+"soğutma dâhil ek tüketim çarpanı",
+"overhead factor, including cooling",
+"Zuschlagsfaktor, auch für Kühlung"
+],
+[
+"ilk ve son yılın tüketimi, TWh",
+"use in the first and last year, TWh",
+"Verbrauch im ersten und letzten Jahr, TWh"
+],
+[
+"beş yıla bölmek için üs",
+"exponent that spreads it over five years",
+"Exponent zur Verteilung auf fünf Jahre"
+],
+[
+"işlenen parça sayısı",
+"number of tokens processed",
+"Zahl der verarbeiteten Tokens"
+],
+[
+"çalışan ayar sayısı",
+"number of working settings",
+"Zahl der arbeitenden Einstellungen"
+],
+[
+"modelin söylediği toplam",
+"total stated by the model",
+"vom Modell genannte Summe"
+],
+[
+"gerçek toplam",
+"true total",
+"wahre Summe"
+],
+[
+"i. kaydın tutarı",
+"amount of record i",
+"Betrag des Datensatzes i"
+],
+[
+"hepsini toplar",
+"adds them all up",
+"addiert alle"
+],
+[
+"tablodaki üç tutar",
+"the three amounts in the table",
+"die drei Beträge der Tabelle"
+],
+[
+"sonraki durum",
+"next state",
+"nächster Zustand"
+],
+[
+"t. adımda seçilen eylem",
+"action chosen at step t",
+"in Schritt t gewählte Aktion"
+],
+[
+"o ana kadar görülenler",
+"everything seen up to then",
+"alles bis dahin Gesehene"
+],
+[
+"izin verilen eylemler",
+"allowed actions",
+"erlaubte Aktionen"
+],
+[
+"içindedir",
+"is in the set",
+"ist darin enthalten"
+],
+[
+"gereken tur",
+"rounds needed",
+"benötigte Runden"
+],
+[
+"iş sayısı",
+"number of jobs",
+"Anzahl der Aufgaben"
+],
+[
+"aynı anda çalışan birim",
+"units working at the same time",
+"gleichzeitig arbeitende Einheiten"
+],
+[
+"yukarı yuvarlar",
+"rounds up",
+"rundet auf"
+],
+[
+"taş sayısı",
+"number of tiles",
+"Anzahl der Steine"
+],
+[
+"birimlerin dolu geçen payı",
+"share of time the units are busy",
+"ausgelasteter Anteil der Einheiten"
+],
+[
+"n birimle süre",
+"time with n units",
+"Zeit mit n Einheiten"
+],
+[
+"tek birimle süre",
+"time with one unit",
+"Zeit mit einer Einheit"
+],
+[
+"birim sayısı",
+"number of units",
+"Anzahl der Einheiten"
+],
+[
+"sınırsız birimle en büyük hızlanma",
+"greatest speed-up with unlimited units",
+"größte Beschleunigung bei unbegrenzt vielen Einheiten"
+],
+[
+"iş de büyüyünce hızlanma",
+"speed-up when the job grows too",
+"Beschleunigung, wenn auch die Aufgabe wächst"
+],
+[
+"görevin altı puanı",
+"six scores of the task",
+"sechs Werte der Aufgabe"
+],
+[
+"en az 1, en çok 5",
+"at least 1, at most 5",
+"mindestens 1, höchstens 5"
+],
+[
+"seçilen model",
+"chosen model",
+"gewähltes Modell"
+],
+[
+"modelin maliyeti",
+"cost of the model",
+"Kosten des Modells"
+],
+[
+"modelin bu görevdeki başarısı",
+"the model's success at this task",
+"Erfolg des Modells bei dieser Aufgabe"
+],
+[
+"yeterli başarı",
+"sufficient success",
+"ausreichender Erfolg"
+],
+[
+"sonucu belirleyen ilişki",
+"the relation that determines the result",
+"Zusammenhang, der das Ergebnis bestimmt"
+],
+[
+"maliyet",
+"cost",
+"Kosten"
+],
+[
+"girdi ve çıktı birim fiyatı",
+"unit price of input and output",
+"Stückpreis für Ein- und Ausgabe"
+],
+[
+"girdi, cevap ve düşünme parçaları",
+"input, answer and thinking tokens",
+"Eingabe-, Antwort- und Denktokens"
+],
+[
+"küçük bir değişikliğin etkisi",
+"effect of a small change",
+"Wirkung einer kleinen Änderung"
+],
+[
+"girdi ve çıktı parça sayısı",
+"number of input and output tokens",
+"Zahl der Ein- und Ausgabetokens"
+],
+[
+"bir milyon parçanın fiyatı",
+"price of one million tokens",
+"Preis für eine Million Tokens"
+],
+[
+"bir işin ortalama maliyeti",
+"average cost of one job",
+"mittlere Kosten einer Aufgabe"
+],
+[
+"küçük ve büyük modelin bedeli",
+"price of the small and the large model",
+"Preis des kleinen und des großen Modells"
+],
+[
+"büyüğe giden pay",
+"share passed to the large model",
+"an das große Modell weitergegebener Anteil"
+],
+[
+"kademenin kârlı kaldığı en büyük pay",
+"largest share at which the cascade still pays",
+"größter Anteil, bei dem sich die Stufung lohnt"
+],
+[
+"küçük modelin hatası",
+"error of the small model",
+"Fehler des kleinen Modells"
+],
+[
+"toplam maliyet",
+"total cost",
+"Gesamtkosten"
+],
+[
+"j. parça iş",
+"subtask j",
+"Teilaufgabe j"
+],
+[
+"o işe seçilen model",
+"model chosen for that task",
+"für diese Aufgabe gewähltes Modell"
+],
+[
+"modelin bedeli",
+"price of the model",
+"Preis des Modells"
+],
+[
+"tek modelin ve bölünmüş işin bedeli",
+"price with one model and with the task split",
+"Preis mit einem Modell und mit geteilter Aufgabe"
+],
+[
+"endeks puanı",
+"index score",
+"Indexwert"
+],
+[
+"j. sınavın puanı",
+"score on test j",
+"Wert im Test j"
+],
+[
+"sınavın ağırlığı",
+"weight of the test",
+"Gewicht des Tests"
+],
+[
+"karşılaştırılan iki model",
+"the two models compared",
+"die zwei verglichenen Modelle"
+],
+[
+"yaklaşık olarak küçük ya da eşit",
+"roughly less than or equal to",
+"ungefähr kleiner oder gleich"
+],
+[
+"A, B’den üstündür",
+"A is superior to B",
+"A ist B überlegen"
+],
+[
+"sınırdaki modeller",
+"models on the frontier",
+"Modelle auf der Grenze"
+],
+[
+"yoktur",
+"there is none",
+"es gibt keines"
+],
+[
+"başarı ve maliyet artışı",
+"increase in success and cost",
+"Zunahme von Erfolg und Kosten"
+],
+[
+"başarıdaki değişim",
+"change in success",
+"Änderung des Erfolgs"
+],
+[
+"eski ve yeni sürümün bildiği",
+"what the old and new versions got right",
+"richtige Antworten der alten und neuen Version"
+],
+[
+"soru sayısı",
+"number of questions",
+"Anzahl der Fragen"
+],
+[
+"bildi, bilemedi",
+"right, wrong",
+"richtig, falsch"
+],
+[
+"eskisi bildi, yenisi bilemedi",
+"old one right, new one wrong",
+"alte richtig, neue falsch"
+],
+[
+"soru sırası",
+"order of the question",
+"Nummer der Frage"
+],
+[
+"şansla iyileşen soru sayısı",
+"questions improved by chance",
+"durch Zufall verbesserte Fragen"
+],
+[
+"dört yazı tura atışı",
+"four coin tosses",
+"vier Münzwürfe"
+],
+[
+"ortadan uzaklık",
+"distance from the middle",
+"Abstand von der Mitte"
+],
+[
+"altısının da aynı yöne düşme olasılığı",
+"probability that all six fall the same way",
+"Wahrscheinlichkeit, dass alle sechs gleich ausfallen"
+],
+[
+"bir bayttaki bit",
+"bits in a byte",
+"Bits in einem Byte"
+],
+[
+"35 milyar parametre",
+"35 billion parameters",
+"35 Milliarden Parameter"
+],
+[
+"aynı değildir",
+"is not the same",
+"ist nicht dasselbe"
+],
+[
+"daha basittir, önce denenir",
+"is simpler, tried first",
+"ist einfacher, zuerst versuchen"
+],
+[
+"seçilecek model",
+"model to choose",
+"zu wählendes Modell"
+],
+[
+"en küçüğü",
+"the smallest",
+"das kleinste"
+],
+[
+"hata olasılığı",
+"probability of error",
+"Fehlerwahrscheinlichkeit"
+],
+[
+"sağlayıcı sayısı",
+"number of providers",
+"Anzahl der Anbieter"
+],
+[
+"kapı sayısı",
+"number of entry points",
+"Anzahl der Zugänge"
+],
+[
+"farklıdır",
+"is different",
+"ist verschieden"
+],
+[
+"aynı işi görür",
+"does the same job",
+"erfüllt dieselbe Aufgabe"
+],
+[
+"iki ayrı uygulama",
+"two separate apps",
+"zwei verschiedene Programme"
+],
+[
+"birlikte",
+"together",
+"zusammen"
+],
+[
+"sonraki adım",
+"next step",
+"nächster Schritt"
+],
+[
+"pakette açık olan bölümler",
+"sections open in the plan",
+"im Paket freigeschaltete Bereiche"
+],
+[
+"daha az yetkilidir",
+"has less authority",
+"hat weniger Rechte"
+],
+[
+"en çok o kadardır",
+"is at most that much",
+"ist höchstens so groß"
+],
+[
+"dosya, düzenleyici ve terminalin tek pencerede olduğu program",
+"program with files, editor and terminal in one window",
+"Programm mit Dateien, Editor und Terminal in einem Fenster"
+],
+[
+"komut satırına yazılan ad",
+"name typed on the command line",
+"auf der Befehlszeile eingegebener Name"
+],
+[
+"değişiklik; 0 ise hiçbir dosya değişmedi",
+"change; 0 means no file was changed",
+"Änderung; 0 heißt, keine Datei wurde geändert"
+],
+[
+"hesaba göre belirlenen bedel",
+"price set by the account",
+"vom Konto bestimmter Preis"
+],
+[
+"bütün kapılar için toplam",
+"total over all entry points",
+"Summe über alle Zugänge"
+],
+[
+"aylık ödeme, dolar",
+"monthly payment, dollars",
+"monatliche Zahlung, Dollar"
+],
+[
+"yıllık ödeme, dolar",
+"yearly payment, dollars",
+"jährliche Zahlung, Dollar"
+],
+[
+"paketlerin aylık fiyatı, dolar",
+"monthly prices of the plans, dollars",
+"Monatspreise der Pakete, Dollar"
+],
+[
+"aylık fiyat, dolar",
+"monthly price, dollars",
+"Monatspreis, Dollar"
+],
+[
+"ikisinde de olan",
+"what both have in common",
+"was in beiden vorkommt"
+],
+[
+"kullanım hakkının katı",
+"multiple of the usage allowance",
+"Vielfaches des Nutzungskontingents"
+],
+[
+"gerçekten kullanılan kat",
+"multiple actually used",
+"tatsächlich genutztes Vielfaches"
+],
+[
+"satın alınan kat",
+"multiple paid for",
+"gekauftes Vielfaches"
+],
+[
+"aylık fiyat",
+"monthly price",
+"Monatspreis"
+],
+[
+"kullanılan her katın bedeli",
+"price per multiple used",
+"Preis je genutztem Vielfachen"
+],
+[
+"üst paketin kârlı olduğu kullanım",
+"usage at which the higher plan pays",
+"Nutzung, ab der sich das größere Paket lohnt"
+],
+[
+"iki paketin fiyatı",
+"prices of the two plans",
+"Preise der beiden Pakete"
+],
+[
+"aylık ve yıllık ödemede kişi başı aylık bedel",
+"monthly price per person, paid monthly and yearly",
+"Monatspreis je Person bei monatlicher und jährlicher Zahlung"
+],
+[
+"yıllık ödemenin toplamı",
+"total of the yearly payment",
+"Summe der Jahreszahlung"
+],
+[
+"ay ay ödemede bir aylık toplam",
+"one month's total when paid monthly",
+"Monatssumme bei monatlicher Zahlung"
+],
+[
+"seçilecek paket",
+"plan to choose",
+"zu wählendes Paket"
+],
+[
+"paketin kullanım hakkı",
+"usage allowance of the plan",
+"Nutzungskontingent des Pakets"
+],
+[
+"gereken kullanım",
+"usage needed",
+"benötigte Nutzung"
+],
+[
+"üç işin süresi",
+"time for the three jobs",
+"Dauer der drei Aufgaben"
+],
+[
+"bütün kapılardaki aynı model",
+"the same model behind every entry point",
+"dasselbe Modell hinter allen Zugängen"
+],
+[
+"o kapıdan yapılabilen eylemler",
+"actions possible from that entry point",
+"von diesem Zugang aus mögliche Aktionen"
+],
+[
+"yapılabilen eylem sayısı",
+"number of possible actions",
+"Zahl der möglichen Aktionen"
+],
+[
+"bağlama konan metin",
+"text put into the context",
+"in den Kontext gegebener Text"
+],
+[
+"sohbet sayısı",
+"number of chats",
+"Anzahl der Chats"
+],
+[
+"aynı bilgiyi yazmanın bedeli",
+"cost of typing the same information",
+"Aufwand, dieselbe Angabe zu schreiben"
+],
+[
+"ikisi birlikte belirler",
+"both decide together",
+"beide bestimmen gemeinsam"
+],
+[
+"verilen yetkiler",
+"permissions granted",
+"erteilte Rechte"
+],
+[
+"zaman",
+"time",
+"Zeit"
+],
+[
+"bilgisayar açıksa 1, kapalıysa 0",
+"1 if the computer is on, 0 if off",
+"1, wenn der Computer an ist, sonst 0"
+],
+[
+"iki oturumun dosyaları",
+"files of the two sessions",
+"Dateien der beiden Sitzungen"
+],
+[
+"hiçbiri",
+"nothing",
+"nichts"
+],
+[
+"toplam süre",
+"total time",
+"Gesamtzeit"
+],
+[
+"iki işin süresi",
+"time for the two jobs",
+"Dauer der beiden Aufgaben"
+],
+[
+"uzun olanı",
+"the longer one",
+"die längere"
+],
+[
+"k. çalışmanın zamanı",
+"time of run k",
+"Zeitpunkt des Laufs k"
+],
+[
+"ilk çalışma",
+"first run",
+"erster Lauf"
+],
+[
+"iki çalışma arası",
+"time between two runs",
+"Zeit zwischen zwei Läufen"
+],
+[
+"zamanı gelen çalışma sayısı",
+"number of runs that are due",
+"Zahl der fälligen Läufe"
+],
+[
+"daha güvenlidir, önce denenir",
+"is safer, tried first",
+"ist sicherer, zuerst versuchen"
+],
+[
+"bir tıklamanın doğru olma olasılığı",
+"probability that one click is right",
+"Wahrscheinlichkeit, dass ein Klick stimmt"
+],
+[
+"tıklama sayısı",
+"number of clicks",
+"Anzahl der Klicks"
+],
+[
+"alt çizgi: bölümleri ayırır",
+"underscore: separates the parts",
+"Unterstrich: trennt die Teile"
+],
+[
+"benzer adlı dosya sayısı",
+"number of files with similar names",
+"Zahl der Dateien mit ähnlichem Namen"
+],
+[
+"kural: çıktıya bakıp 1 (uyuyor) ya da 0 der",
+"rule: looks at the output and says 1 (complies) or 0",
+"Regel: prüft die Ausgabe und sagt 1 (erfüllt) oder 0"
+],
+[
+"kural sayısı",
+"number of rules",
+"Anzahl der Regeln"
+],
+[
+"j. kuralın sonucu",
+"result of rule j",
+"Ergebnis der Regel j"
+],
+[
+"yalnız birinde bulunan satırlar",
+"lines found in only one of them",
+"Zeilen, die nur in einer Fassung stehen"
+],
+[
+"plan kipinde izinli eylemler",
+"actions allowed in plan mode",
+"im Planmodus erlaubte Aktionen"
+],
+[
+"dosyadaki satır sayısı",
+"number of lines in the file",
+"Zahl der Zeilen in der Datei"
+],
+[
+"ilk ve son satırın numarası",
+"number of the first and last line",
+"Nummer der ersten und letzten Zeile"
+],
+[
+"o bilgi varken nedenin belirsizliği",
+"uncertainty about the cause given that information",
+"Unsicherheit über die Ursache mit dieser Information"
+],
+[
+"hatanın nedeni",
+"cause of the error",
+"Ursache des Fehlers"
+],
+[
+"görülen hata iletisi",
+"error message seen",
+"angezeigte Fehlermeldung"
+],
+[
+"yeni makro",
+"new macro",
+"neues Makro"
+],
+[
+"i. örnek girdi",
+"example input i",
+"Beispieleingabe i"
+],
+[
+"beklenen sonuç",
+"expected result",
+"erwartetes Ergebnis"
+],
+[
+"eski makro",
+"old macro",
+"altes Makro"
+],
+[
+"düzeltilmesi istenen örnek: eksi tutar",
+"the example to be fixed: negative amount",
+"das zu korrigierende Beispiel: negativer Betrag"
+],
+[
+"boş değer",
+"empty value",
+"leerer Wert"
+],
+[
+"bir satırda gözden kaçırma olasılığı",
+"probability of missing it in one look",
+"Wahrscheinlichkeit, es einmal zu übersehen"
+],
+[
+"aynı hatayı arayan göz sayısı",
+"number of eyes looking for the same error",
+"Zahl der Augen, die denselben Fehler suchen"
+],
+[
+"bire bir eşleşir",
+"matches one to one",
+"eins zu eins zugeordnet"
+],
+[
+"yapılan değişiklik sayısı",
+"number of changes made",
+"Zahl der Änderungen"
+],
+[
+"bırakılan not sayısı",
+"number of notes left",
+"Zahl der Anmerkungen"
+],
+[
+"yapılmak istenen eylem",
+"action requested",
+"gewünschte Aktion"
+],
+[
+"kipin sormadan yaptıkları",
+"what the mode does without asking",
+"was der Modus ohne Rückfrage tut"
+],
+[
+"içinde değildir",
+"is not in the set",
+"ist nicht darin enthalten"
+],
+[
+"iki kipte gelen soru sayısı",
+"number of questions in two modes",
+"Zahl der Rückfragen in zwei Modi"
+],
+[
+"riske verdiğiniz ağırlık",
+"weight you give to risk",
+"Gewicht, das Sie dem Risiko geben"
+],
+[
+"dosyaların t. adımdaki durumu",
+"state of the files at step t",
+"Zustand der Dateien bei Schritt t"
+],
+[
+"dışarıya giden eylem",
+"action that reaches outside",
+"Aktion nach außen"
+],
+[
+"geri alma",
+"undoing it",
+"Rückgängigmachen"
+],
+[
+"komuttan sonraki durum",
+"state after the command",
+"Zustand nach dem Befehl"
+],
+[
+"yazdığınız satır",
+"line you type",
+"eingegebene Zeile"
+],
+[
+"konuşmanın tamamı",
+"the whole conversation",
+"das ganze Gespräch"
+],
+[
+"özeti",
+"its summary",
+"seine Zusammenfassung"
+],
+[
+"boş sayfa",
+"blank page",
+"leere Seite"
+],
+[
+"t anındaki konuşma",
+"conversation at time t",
+"Gespräch zum Zeitpunkt t"
+],
+[
+"resimden okunan tutar",
+"amount read from the image",
+"aus dem Bild gelesener Betrag"
+],
+[
+"belgedeki toplam",
+"total on the document",
+"Summe auf dem Beleg"
+],
+[
+"aradaki fark",
+"difference between them",
+"Unterschied"
+],
+[
+"270, 9’a tam bölünür",
+"270 is divisible by 9",
+"270 ist durch 9 teilbar"
+],
+[
+"gerçek tutar",
+"true amount",
+"wahrer Betrag"
+],
+[
+"pencerenin dolu olan payı",
+"share of the window that is full",
+"gefüllter Anteil des Fensters"
+],
+[
+"özetin taşıdığı bilgi",
+"information the summary carries",
+"Information in der Zusammenfassung"
+],
+[
+"geçmişteki bütün bilgi",
+"all the information in the history",
+"gesamte Information im Verlauf"
+],
+[
+"zarar olasılığı",
+"probability of harm",
+"Schadenswahrscheinlichkeit"
+],
+[
+"daha az risklidir",
+"is less risky",
+"ist weniger riskant"
+],
+[
+"dosyadan rapor üreten betik",
+"script that turns the file into a report",
+"Skript, das aus der Datei einen Bericht macht"
+],
+[
+"aynı dosya",
+"the same file",
+"dieselbe Datei"
+],
+[
+"o koşulda kuralın çiğnenme olasılığı",
+"probability of breaking the rule in that case",
+"Wahrscheinlichkeit eines Regelbruchs in diesem Fall"
+],
+[
+"kancanın döndürdüğü çıkış kodu",
+"exit code returned by the hook",
+"vom Hook gelieferter Rückgabewert"
+],
+[
+"çalıştırılmak istenen komut",
+"command to be run",
+"auszuführender Befehl"
+],
+[
+"o koşulda kurala uyulma olasılığı",
+"probability of following the rule in that case",
+"Wahrscheinlichkeit, dass die Regel dann befolgt wird"
+],
+[
+"boru: soldakinin çıktısı sağdakine girer",
+"pipe: the left output feeds the right",
+"Pipe: die linke Ausgabe geht nach rechts"
+],
+[
+"raporun toplamı",
+"total in the report",
+"Summe im Bericht"
+],
+[
+"betiğin bulduğu toplam",
+"total found by the script",
+"vom Skript gefundene Summe"
+],
+[
+"dosya sayısı",
+"number of files",
+"Anzahl der Dateien"
+],
+[
+"dosya başına en çok tur",
+"maximum turns per file",
+"höchste Rundenzahl je Datei"
+],
+[
+"bir turun bedeli",
+"price of one turn",
+"Preis einer Runde"
+],
+[
+"bir dosyanın doğru olma olasılığı",
+"probability that one file is right",
+"Wahrscheinlichkeit, dass eine Datei stimmt"
+],
+[
+"tekrar sayısı",
+"number of repetitions",
+"Anzahl der Wiederholungen"
+],
+[
+"her seferinde anlatma süresi",
+"time to explain it each time",
+"Zeit, es jedes Mal zu erklären"
+],
+[
+"beceriyi yazma süresi",
+"time to write the skill",
+"Zeit, die Fähigkeit zu schreiben"
+],
+[
+"çağırma süresi",
+"time to call it",
+"Zeit für den Aufruf"
+],
+[
+"başa baş tekrar sayısı",
+"repetitions needed to break even",
+"Wiederholungen bis zum Gleichstand"
+],
+[
+"bir girdiden bir çıktı",
+"one input gives one output",
+"eine Eingabe ergibt eine Ausgabe"
+],
+[
+"sırası belli adımlar",
+"steps in a fixed order",
+"Schritte in fester Reihenfolge"
+],
+[
+"seçme kuralı",
+"rule for choosing",
+"Auswahlregel"
+],
+[
+"modelin yazdığı istek",
+"request written by the model",
+"vom Modell geschriebene Anfrage"
+],
+[
+"n denemede en az bir doğru olasılığı",
+"probability of at least one success in n tries",
+"Wahrscheinlichkeit von mindestens einem Erfolg in n Versuchen"
+],
+[
+"bir denemenin başarı olasılığı",
+"probability that one try succeeds",
+"Erfolgswahrscheinlichkeit eines Versuchs"
+],
+[
+"ortalama deneme sayısı",
+"average number of tries",
+"mittlere Zahl der Versuche"
+],
+[
+"sınamanın hatayı yakalama olasılığı",
+"probability that the test catches the error",
+"Wahrscheinlichkeit, dass der Test den Fehler findet"
+],
+[
+"j. alt ajanın süresi",
+"time of subagent j",
+"Dauer des Unteragenten j"
+],
+[
+"j. alt ajanın maliyeti",
+"cost of subagent j",
+"Kosten des Unteragenten j"
+],
+[
+"ana konuşmaya giren metin",
+"text entering the main conversation",
+"Text, der ins Hauptgespräch kommt"
+],
+[
+"bir işin bütün dökümü",
+"full log of one job",
+"vollständiges Protokoll einer Aufgabe"
+],
+[
+"o işin kısa özeti",
+"short summary of that job",
+"kurze Zusammenfassung davon"
+],
+[
+"i. olası neden",
+"possible cause i",
+"mögliche Ursache i"
+],
+[
+"belirti görülünce nedenin olasılığı",
+"probability of the cause given the symptom",
+"Wahrscheinlichkeit der Ursache bei diesem Symptom"
+],
+[
+"i. denemenin bedeli",
+"cost of try i",
+"Aufwand des Versuchs i"
+],
+[
+"j. denemenin sorunu bulma olasılığı",
+"probability that try j finds the fault",
+"Wahrscheinlichkeit, dass Versuch j den Fehler findet"
+],
+[
+"dosyanın parmak izi",
+"fingerprint of the file",
+"Fingerabdruck der Datei"
+],
+[
+"her aracın hatayı kaçırma olasılığı",
+"probability that each tool misses the error",
+"Wahrscheinlichkeit, dass ein Werkzeug den Fehler übersieht"
+],
+[
+"iki aracın birlikte yanılma eğilimi",
+"tendency of the two tools to err together",
+"Neigung beider Werkzeuge, gemeinsam zu irren"
+],
+[
+"sağdaki bilinirken",
+"when the right-hand side is known",
+"wenn das Rechte bekannt ist"
+],
+[
+"o ayın kayıt sayısı",
+"records in that month",
+"Datensätze dieses Monats"
+],
+[
+"birleşik dosyanın kayıt sayısı",
+"records in the combined file",
+"Datensätze der Gesamtdatei"
+],
+[
+"bilerek bozulmuş kod",
+"code broken on purpose",
+"absichtlich fehlerhafter Code"
+],
+[
+"sınama geçmedi",
+"the test did not pass",
+"der Test wurde nicht bestanden"
+],
+[
+"g. gruptaki hata sayısı",
+"number of errors in group g",
+"Zahl der Fehler in Gruppe g"
+],
+[
+"bütün hatalar",
+"all errors",
+"alle Fehler"
+],
+[
+"harcanan bütçe",
+"budget spent",
+"verbrauchtes Budget"
+],
+[
+"izin verilen üst sınırlar",
+"upper limits allowed",
+"erlaubte Obergrenzen"
+],
+[
+"o bilgi verilince sonucun belirsizliği",
+"uncertainty of the result given that information",
+"Unsicherheit des Ergebnisses mit dieser Information"
+],
+[
+"istenen sonuç",
+"the result wanted",
+"gewünschtes Ergebnis"
+],
+[
+"eşit olasılıklı seçenek sayısı",
+"number of equally likely options",
+"Zahl gleich wahrscheinlicher Optionen"
+],
+[
+"açık taleplerin toplamı",
+"total of the open requests",
+"Summe der offenen Anträge"
+],
+[
+"i. talebin tutarı",
+"amount of request i",
+"Betrag des Antrags i"
+],
+[
+"i. talebin durumu",
+"status of request i",
+"Status des Antrags i"
+],
+[
+"T-203’ün tutarı",
+"amount of T-203",
+"Betrag von T-203"
+],
+[
+"en az o kadardır",
+"is at least that much",
+"ist mindestens so groß"
+],
+[
+"yan yana iki rakam",
+"two neighbouring digits",
+"zwei benachbarte Ziffern"
+],
+[
+"iki listedeki tutar",
+"amounts in the two lists",
+"Beträge in den beiden Listen"
+],
+[
+"fark 9’a tam bölünür",
+"the difference is divisible by 9",
+"die Differenz ist durch 9 teilbar"
+],
+[
+"ortancadan tipik uzaklık",
+"typical distance from the median",
+"typischer Abstand vom Median"
+],
+[
+"i. değer",
+"value i",
+"Wert i"
+],
+[
+"ortanca",
+"median",
+"Median"
+],
+[
+"çan eğrisinde verilen paya karşılık gelen yer",
+"point of the bell curve for a given share",
+"Stelle der Glockenkurve zu einem Anteil"
+],
+[
+"düzeltilmiş uzaklık puanı",
+"adjusted distance score",
+"angepasster Abstandswert"
+],
+[
+"temizleme adımları",
+"cleaning steps",
+"Schritte der Bereinigung"
+],
+[
+"i. kaydın numarası",
+"number of record i",
+"Nummer des Datensatzes i"
+],
+[
+"çevrilmez",
+"is not converted",
+"wird nicht umgewandelt"
+],
+[
+"haftanın 7 günü, 5 iş günü",
+"7 days in a week, 5 working days",
+"7 Wochentage, 5 Arbeitstage"
+],
+[
+"iki metin arasındaki uzaklık",
+"distance between the two texts",
+"Abstand der beiden Texte"
+],
+[
+"çok daha büyük",
+"much larger",
+"viel größer"
+],
+[
+"cümle başına ortalama sözcük",
+"average words per sentence",
+"mittlere Wortzahl je Satz"
+],
+[
+"okunabilirlik puanı",
+"readability score",
+"Lesbarkeitswert"
+],
+[
+"sözcük başına ortalama hece",
+"average syllables per word",
+"mittlere Silbenzahl je Wort"
+],
+[
+"seçilen ekip",
+"team chosen",
+"gewähltes Team"
+],
+[
+"gelen mesaj",
+"incoming message",
+"eingehende Nachricht"
+],
+[
+"mesajın b ekibine ait olma olasılığı",
+"probability that the message belongs to team b",
+"Wahrscheinlichkeit, dass die Nachricht zu Team b gehört"
+],
+[
+"güven sınırı",
+"confidence limit",
+"Sicherheitsgrenze"
+],
+[
+"modelin yönlendirdiği mesaj",
+"messages routed by the model",
+"vom Modell zugeteilte Nachrichten"
+],
+[
+"bütün mesajlar",
+"all messages",
+"alle Nachrichten"
+],
+[
+"toplam gider, milyon TL",
+"total spending, million TL",
+"Gesamtausgaben, Millionen TL"
+],
+[
+"t ayı için tahmin",
+"forecast for month t",
+"Prognose für Monat t"
+],
+[
+"yıllık artış",
+"yearly increase",
+"jährlicher Anstieg"
+],
+[
+"tahminin tipik hatası",
+"typical error of the forecast",
+"typischer Fehler der Prognose"
+],
+[
+"gerçekleşen değer",
+"value that occurred",
+"eingetretener Wert"
+],
+[
+"gelecek ayın tahmini",
+"forecast for next month",
+"Prognose für den nächsten Monat"
+],
+[
+"yaklaşık %95’lik aralık",
+"range of about 95%",
+"Bereich von etwa 95 %"
+],
+[
+"1’den o sayıya kadar hepsinin çarpımı",
+"product of all numbers from 1 up to it",
+"Produkt aller Zahlen von 1 bis dahin"
+],
+[
+"durak sayısı",
+"number of stops",
+"Anzahl der Stationen"
+],
+[
+"a ile c arasındaki yol",
+"distance between a and c",
+"Weg zwischen a und c"
+],
+[
+"dört durak",
+"four stops",
+"vier Stationen"
+],
+[
+"ilk ve son rotanın uzunluğu",
+"length of the first and last route",
+"Länge der ersten und letzten Route"
+],
+[
+"birim sürede gelen kişi",
+"people arriving per unit of time",
+"ankommende Personen je Zeiteinheit"
+],
+[
+"birim sürede işi biten kişi",
+"people served per unit of time",
+"bediente Personen je Zeiteinheit"
+],
+[
+"gişenin doluluğu",
+"how busy the counter is",
+"Auslastung des Schalters"
+],
+[
+"içeride n kişi olma olasılığı",
+"probability of n people inside",
+"Wahrscheinlichkeit von n Personen im System"
+],
+[
+"içerideki ortalama kişi sayısı",
+"average number of people inside",
+"mittlere Personenzahl im System"
+],
+[
+"bir kişinin ortalama geçirdiği süre",
+"average time a person spends there",
+"mittlere Verweildauer einer Person"
+],
+[
+"beklenen maliyet",
+"expected cost",
+"erwartete Kosten"
+],
+[
+"çan eğrisi",
+"bell curve",
+"Glockenkurve"
+],
+[
+"en ucuz eşik",
+"cheapest threshold",
+"günstigste Schwelle"
+],
+[
+"yeni yöntemin süresi",
+"time of the new method",
+"Dauer der neuen Methode"
+],
+[
+"üç adımın dakikası",
+"minutes of the three steps",
+"Minuten der drei Schritte"
+],
+[
+"hatayı düzeltme süresi, dk",
+"time to fix an error, min",
+"Zeit zur Fehlerkorrektur, Min."
+],
+[
+"okumanın bedeli",
+"cost of reading",
+"Aufwand des Lesens"
+],
+[
+"küçük olanı",
+"the smaller one",
+"das kleinere"
+],
+[
+"okumanın kazandırdığı",
+"what reading gains you",
+"was das Lesen bringt"
+],
+[
+"i. adımın doğru olma olasılığı",
+"probability that step i is right",
+"Wahrscheinlichkeit, dass Schritt i stimmt"
+],
+[
+"altı adımın hepsinin doğru olma olasılığı",
+"probability that all six steps are right",
+"Wahrscheinlichkeit, dass alle sechs Schritte stimmen"
+],
+[
+"değerler",
+"values",
+"Werte"
+],
+[
+"yeni temsil",
+"new representation",
+"neue Darstellung"
+],
+[
+"hata olasılığı, hatanın bedeli, okumanın bedeli",
+"probability of error, cost of an error, cost of reading",
+"Fehlerwahrscheinlichkeit, Fehlerkosten, Leseaufwand"
+],
+[
+"modelin x girdisine verdiği cevap",
+"the model's answer to input x",
+"Antwort des Modells auf Eingabe x"
+]
+]

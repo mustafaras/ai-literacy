@@ -6,7 +6,7 @@ authors:
   - given-names: "Mustafa Raşit"
     family-names: "Şahin"
     orcid: "https://orcid.org/0009-0001-4809-3950"
-version: 2.2.0
+version: 2.3.0
 date-released: 2027-01-01
 license: MIT
 url: "https://mustafaras.github.io/ai-literacy/"

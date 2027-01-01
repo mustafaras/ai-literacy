@@ -378,7 +378,7 @@ body.sesli::after{content:"Anlatıcı: yapay zekâ ile üretilmiş ses";position
 @media(min-aspect-ratio:21/20){.ekr{top:3.75em;height:26em}}
 /* iki levha boyundan büyüğü: her şey aynı oranda büyür */@media(min-aspect-ratio:21/20){.ekr.genis{font-size:1.04em;left:27.6em;top:3.2em}.s-yerel-oturum .ekr.genis,.s-resimden .ekr.genis{top:8em}.s-toplu-is .ekr.genis{top:8.5em}.s-tek-komut .ekr.genis,.s-yonetmelik-farki .ekr.genis{top:9.8em}}
 .ekr.lev .cam{background:color-mix(in srgb,var(--yuz) 34%,transparent);border-color:transparent;box-shadow:none;border-radius:.3em;will-change:transform;backface-visibility:hidden}
-.ekr.lev figcaption{top:calc(100% + 2.45em);left:auto;right:.3em;color:#d3cdc1}
+.ekr.lev figcaption{top:calc(100% + 2.45em);left:auto;right:.3em;color:var(--soft)}
 /* telefonda soru satırı dil düğmelerinin altına girmesin */
 @media(max-aspect-ratio:21/20){.sheet:has(.ekr) .ust{max-width:calc(100% - 112px)}}
 [data-tema=koyu] .ekr.lev .cam,[data-tema=forge] .ekr.lev .cam{background:color-mix(in srgb,var(--yuz) 62%,transparent)}
@@ -422,10 +422,6 @@ body.acilis{background:#060606}body #sheets,body nav,body #dil,body #labels{tran
 
 /* formülün harfi nesnesiyle birlikte parlar (engine.ts, nabiz) */
 .math .fp,#labels .pos{--v:var(--vp,0)}.math .fn,#labels .neg{--v:var(--vn,0)}.math .fv,#labels .vio{--v:var(--vv,0)}.math :is(.fp,.fn,.fv),#labels :is(.pos,.neg,.vio){-webkit-text-stroke:calc(.045em*var(--v)) currentColor;text-shadow:0 0 calc(.55em*var(--v)) color-mix(in srgb,currentColor calc(85%*var(--v)),transparent)}
-/* bölüm kapağı: yazının durduğu buzlu cam levha */
-@media(min-aspect-ratio:21/20){#bolum .bk{position:relative}#bolum .bk::before{content:"";position:absolute;inset:-2.1em auto -1.9em -2.6em;width:min(44em,calc(100% + 1em));border-radius:1.1em;z-index:-1;background:linear-gradient(118deg,color-mix(in srgb,var(--yuz) 62%,transparent),color-mix(in srgb,var(--yuz) 30%,transparent) 62%,color-mix(in srgb,var(--yuz) 46%,transparent));backdrop-filter:blur(14px) saturate(1.25);border:1px solid color-mix(in srgb,var(--ink) 9%,transparent);box-shadow:inset 1px 1px 0 color-mix(in srgb,#fff 46%,transparent),inset 0 0 2.6em color-mix(in srgb,#fff 10%,transparent),0 1.6em 3.2em -1.8em #0006}[data-tema=koyu] #bolum .bk::before,[data-tema=forge] #bolum .bk::before{box-shadow:inset 1px 1px 0 #ffffff2e,inset 0 0 3em #ffffff0a,0 1.8em 3.6em -1.8em #000b}}
-#bolum ol::after{height:3px;top:calc(.42em - .5px);background:linear-gradient(90deg,color-mix(in srgb,var(--pos) 30%,transparent),var(--pos));box-shadow:0 0 .7em color-mix(in srgb,var(--pos) 60%,transparent)}#bolum li,#bolum li small,#bolum li.gecti{color:var(--soft)}#bolum li.simdi,#bolum li.simdi small{color:var(--ink)}#bolum li small{font-size:max(15px,1.06em)}.bk .bz,#bolum .yasa em{color:var(--ink)}#bolum li{text-shadow:0 0 .5em var(--paper),0 0 .5em var(--paper)}
-
 /* komut penceresi: macOS dilinde. Yüzey beyaz değil, stüdyonun ışığını alan hafif saydam kâğıt tonu; üstünde ince ışık çizgisi, altında iki katlı gölge */
 .pencere{--yz:#ece7dc;--yz2:#e2dccf;--ka:#00000014;--is:#fffffff0;--go:0 .1em .25em #2a24181c,0 1.1em 2.4em -.7em #2a241852,0 2.8em 5em -2.2em #2a241866;border-radius:.72em;overflow:hidden;background:linear-gradient(172deg,color-mix(in srgb,var(--yz) 94%,transparent),color-mix(in srgb,var(--yz2) 92%,transparent));backdrop-filter:blur(18px) saturate(1.3);box-shadow:inset 0 1px 0 var(--is),inset 0 0 0 1px var(--ka),var(--go)}
 .pencere .pb{position:relative;display:flex;align-items:center;gap:.46em;height:1.72em;padding:0 .85em;background:linear-gradient(color-mix(in srgb,#fff 34%,transparent),color-mix(in srgb,#fff 6%,transparent));border-bottom:1px solid var(--ka)}
@@ -440,3 +436,10 @@ body.acilis{background:#060606}body #sheets,body nav,body #dil,body #labels{tran
 /* araç ekranlarının başlık çubuğu aynı pencere dilinde */
 .ekr .bar i{width:.72em;height:.72em;background:#61c454;box-shadow:inset 0 0 0 .5px #00000030,inset 0 .09em .12em #ffffff66}.ekr .bar i:first-child{background:#ee6a5f}.ekr .bar i:nth-child(2){background:#f5bd4f}
 @media(max-aspect-ratio:8/5) and (min-aspect-ratio:21/20){.s-terminal .fig{width:41.5em!important}}
+
+/* bilim sayfası: her formülün altında, o satırda ilk kez geçen simgelerin anlamı */
+.bilim li dl{display:flex;flex-wrap:wrap;gap:.22em 1.5em;margin:0;max-width:62em}.bilim li dl>div{opacity:1;transform:none;transition:none;display:flex;align-items:baseline;gap:.5em}.bilim li dt{min-width:0;font-size:1.02em;color:var(--pos);white-space:nowrap}.bilim li dd{margin:0;font:400 max(15px,1.06em)/1.3 'Instrument Sans Variable',system-ui,sans-serif;color:var(--soft)}.bilim li dl .katex .base{margin-block:0}
+@media(min-aspect-ratio:21/20){.bilim ol{gap:.5em}.bilim li{gap:.42em;padding-top:.3em}.bilim li p{font-size:1.42em}.bt{font-size:1.58em}}
+@media(max-aspect-ratio:21/20){.bilim li dl{flex-direction:column;gap:.3em}.bilim li dd{font-size:14px}}
+@media(max-aspect-ratio:3/2) and (min-aspect-ratio:21/20){.s-kural-dosyasi .ekr .st{margin-block:0;padding-block:.06em;line-height:1.24}}
+@media(max-aspect-ratio:3/2) and (min-aspect-ratio:21/20){.bilim li dd{font-size:max(12.5px,1em)}.bilim li dl{gap:.1em 1.2em}.bilim li{gap:.3em;padding-top:.2em}.bilim ol{gap:.25em}}

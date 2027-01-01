@@ -16,7 +16,7 @@ function tubes(filter:(t:number)=>boolean){const P:number[]=[],Nn:number[]=[],D:
   const ds=segs.map(s=>s.d);return {g,grow:(d:number)=>{let lo=0,hi=ds.length;while(lo<hi){const m=lo+hi>>1;ds[m]<d?lo=m+1:hi=m}g.setDrawRange(0,lo*R*6)}}}
 /** Uç dendritten gövdeye giden gerçek yol */
 function route(leaf:number){const pts:V3[]=[];const key=(k:number)=>at(k).map(v=>v.toFixed(4)).join();let b=leaf;const ends=new Map(brs.map((q,i)=>[key(q.from+q.n-1),i]));for(let g=0;g<60;g++){const q=brs[b];for(let k=q.n-1;k>=0;k--)pts.push(at(q.from+k));const up=ends.get(key(q.from));if(up===undefined||up===b)break;b=up}return new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p)),false,'centripetal')}
-const V=lif();
+const V=lif();/** beynin ön arka genişliği */let bW=0;{let a=9,b=-9;for(let i=0;i<bV.length;i+=3){a=Math.min(a,bV[i]);b=Math.max(b,bV[i])}bW=2*Math.max(-a,b)}
 export class Noron extends Scene{id='noron';beats=[5,7,7,9];wall=1;camTime=4;
   poses:Pose[]=[{p:[-1.8,3.5,14.5],t:[0,3.1,0],fov:27,shift:[.175,.13]},{p:[.8,4.1,22],t:[-.1,3.75,0],fov:27,shift:[.15,.09]},{p:[1.7,5.3,8.6],t:[-.2,5.3,0],fov:30,shift:[.1,.13]},{p:[-1.3,5.1,11.4],t:[-.1,4.6,0],fov:30,shift:[.085,.13]}];
   private U={uB:{value:Array.from({length:5},()=>new T.Vector4())},uA:{value:-99},uS:{value:0},uCol:{value:LIGHT.pos}};
@@ -30,6 +30,7 @@ export class Noron extends Scene{id='noron';beats=[5,7,7,9];wall=1;camTime=4;
     this.soma=new T.Mesh(sg,d);this.cellG.add(dm,am,this.soma);
     const bg=new T.BufferGeometry();bg.setAttribute('position',new T.BufferAttribute(bV,3));bg.setIndex(new T.BufferAttribute(bF,1));bg.computeVertexNormals();
     this.brain=new T.Mesh(bg,new T.MeshStandardMaterial({color:'#fff',roughness:.58,envMapIntensity:.5}));
+    /* yüzey bir anda belirmez: taşların ardından soldan sağa örülür, çıkışta aynı yönde çözülür. Gölgesi de aynı eşikle kesilir */const ac=(m:T.Material)=>{m.onBeforeCompile=s=>{s.uniforms.uAc=this.ac;s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vB;').replace('#include <begin_vertex>','#include <begin_vertex>\nvB=position;');s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vB;uniform vec2 uAc;').replace('#include <clipping_planes_fragment>','#include <clipping_planes_fragment>\n{vec3 q=vB*26.;float g=(sin(q.x+1.7*sin(q.y*.8))+sin(q.y*1.3+1.1*sin(q.z))+sin(q.z*1.1+1.3*sin(q.x*.7)))/6.+.5,e=(vB.x/uB0+.5)*.74+g*.26;if(e>uAc.x||e<uAc.y)discard;}').replace('uniform vec2 uAc;','uniform vec2 uAc;const float uB0='+bW.toFixed(4)+';')};return m};ac(this.brain.material as T.Material);this.brain.customDepthMaterial=ac(new T.MeshDepthMaterial({depthPacking:T.RGBADepthPacking,side:T.DoubleSide}));
     temada(()=>(this.brain.material as T.MeshStandardMaterial).color.setRGB(...mix(DARK.tile,LIGHT.ink,.08)));
     for(const m of [dm,am,this.soma,this.brain]){m.castShadow=m.receiveShadow=true;m.frustumCulled=false}this.group.add(this.cellG,this.brain);
     const leaves=brs.map((b,i)=>({i,t:b.type,p:at(b.from+b.n-1),d:cell[(b.from+b.n-1)*5+4]})).filter(l=>l.t!==2);
@@ -45,13 +46,13 @@ export class Noron extends Scene{id='noron';beats=[5,7,7,9];wall=1;camTime=4;
     this.label('<b>Gövde (soma)</b><small>gelenlerin biriktiği yer</small>','l',()=>[-1.25,OY+.5,.1],()=>c()*(1-this.K(2,0,.15)));
     this.label('<b>Akson</b><small>kararı ileten uzantı</small>','r',()=>[.75,2.75,0],()=>c()*(1-this.K(2,0,.3))+this.K(3,.6,.75));
   }
-  private nrm!:Float32Array;private s!:State;private K=(b:number,a:number,c:number)=>this.s?.P(b,a,c)??0;
+  /** yüzeyin açık aralığı: [örülen, çözülen] */private ac={value:new T.Vector2(1.01,-.01)};readonly belir:[number,number]=[.30,1];/** girişini kendi çizer */readonly kendi=true;private nrm!:Float32Array;private s!:State;private K=(b:number,a:number,c:number)=>this.s?.P(b,a,c)??0;
   tiles(f:TileField,s:State){const q=new T.Quaternion(),up=new T.Vector3(0,1,0),n=new T.Vector3(),k=s.b[1],fade=1-sm((k-.5)/.35);const BS=5.4,BY=3.1;
-    for(let i=0;i<N;i++){const v=(i*1973)%10242;const d=hash(i)*.3,e=sm((k-d*.6)/.42);n.set(this.nrm[v*3],this.nrm[v*3+1],this.nrm[v*3+2]);q.setFromUnitVectors(up,n).slerp(ID,e);
+    for(let i=0;i<N;i++){const v=(i*1973)%10242;const d=.52*(bV[v*3]/bW+.5)+.10*hash(i),e=sm((k-d*.6)/.42);n.set(this.nrm[v*3],this.nrm[v*3+1],this.nrm[v*3+2]);q.setFromUnitVectors(up,n).slerp(ID,e);
       const x=bV[v*3]*BS+n.x*.02,y=bV[v*3+1]*BS+BY+n.y*.02,z=bV[v*3+2]*BS+n.z*.02,o=i*3,arc=Math.sin(Math.PI*e);
       const z0=lerp(.062,.03,e)*lerp(1,fade,e);f.set(i,lerp(x,this.mc[o],e)+arc*.5*(hash(i+3)-.5),lerp(y,this.mc[o+1],e)+arc*.4,lerp(z,this.mc[o+2],e)+arc*1.2,z0,lerp(.03,.03,e)*lerp(1,fade,e),z0,mix(LIGHT.tile,LIGHT.ink,.05+.5*e),q.x,q.y,q.z,q.w)}}
   update(s:State){this.s=s;const ex=s.vis;const k=s.b[1];
-    this.brain.visible=k<.4;const bs=5.4*(1-sm(k/.38))*sm(ex*1.2);this.brain.scale.setScalar(Math.max(bs,.001));this.brain.position.set(0,3.1,0);
+    this.brain.visible=k<.44&&ex>.004;this.ac.value.set(ex*1.02,k<=0?-.01:clamp(k/.43)*1.02);this.brain.scale.setScalar(5.4);this.brain.position.set(0,3.1,0);
     const g=clamp((k-.4)/.55);this.cellG.visible=g>0;const D=sm(g)*ex;this.den.grow(620*D);this.axo.grow(1050*D);this.soma.scale.setScalar(1);this.soma.visible=D>0;
     // LIF zaman ekseni: evre 2 → 0–75 ms, evre 3 → 75–130 ms
     const t=s.b[3]>0?75+55*s.b[3]:75*s.b[2],on=(s.b[2]>0?1:0);const TR=[9,9,9,9,9];
