@@ -14,7 +14,8 @@ export const YASA:Yasa[]=[
  {ad:'Titreşen levha',tex:R`w=\cos\tfrac{n\pi x}{2}\cos\tfrac{m\pi y}{2}-\cos\tfrac{m\pi x}{2}\cos\tfrac{n\pi y}{2}`,soz:'Bakır çizgiler, levhanın hiç kıpırdamadığı yerlerdir.',kapak:'Bu bölümde dağınık işlerin altındaki düzeni bulacağız.'}];
 /** Bölüm → yasa. Kurulum bölümü soru yasalarından Kepler yörüngelerini (11) kullanır. */
 export const BOLUM_YASA=[0,1,2,3,4,11,5,6];
-export const bolumYasa=(b:number):Yasa=>{const k=BOLUM_YASA[b];return k<7?YASA[k]:{...EK[k-7],kapak:'Bu bölümde bütün uygulamalar tek bir merkezin, sizin işinizin çevresinde dönecek.'}};
+/** kapanış bölümünün taşları: dalga girişimi */export const KAPANIS=8,KAPANIS_YASA=9;
+export const bolumYasa=(b:number):Yasa=>{if(b===KAPANIS)return {...EK[KAPANIS_YASA-7],kapak:'Son bölümde dalgalar üst üste binip sese dönüşecek.'};const k=BOLUM_YASA[b];return k<7?YASA[k]:{...EK[k-7],kapak:'Bu bölümde bütün uygulamalar tek bir merkezin, sizin işinizin çevresinde dönecek.'}};
 /* parametre dizileri: [değerler, okunuşu] */
 export const HARM:[number,number][]=[[3,2],[4,3],[5,2],[6,4],[4,2],[7,3],[5,4],[6,2],[8,5]],DUGUM:[number,number][]=[[2,3],[3,4],[2,5],[3,5],[2,7],[4,5]],LEVHA:[number,number][]=[[1,4],[2,5],[3,5],[1,6],[2,7],[3,8],[4,7]],BICIM=['İsviçre rulosu','çift sarmal','simit','iki ay'],CEKICI=['Lorenz','Thomas','Halvorsen','Aizawa'],YUZEY=['ayçiçeği','küre','vazo'];
 export const CEKTEX=[YASA[3].tex,R`\dot x=\sin y-bx,\ \ \dot y=\sin z-by,\ \ \dot z=\sin x-bz`,R`\dot x=-ax-4y-4z-y^2,\ \ \dots`,R`\dot x=(z-b)x-dy,\ \ \dot y=dx+(z-b)y,\ \ \dots`];

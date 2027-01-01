@@ -48,6 +48,9 @@ jobs:
       # müzik arasının on perdesi, üç dil
       - name: Müzik arası
         run: CHROMIUM="$(command -v google-chrome)" node tools/muzik_perde.mjs
+      # ders biter › kapak › müzik › teşekkür › sorular; tuşla ve anlatıcıyla
+      - name: Kapanış bölümü
+        run: CHROMIUM="$(command -v google-chrome)" node tools/kapanis_dene.mjs
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
         with:

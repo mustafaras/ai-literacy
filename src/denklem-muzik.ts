@@ -87,5 +87,6 @@ export class Denklem{private ctx?:AudioContext;private src?:AudioBufferSourceNod
   bekle(v:boolean){if(!this.caliyor)return;const n=performance.now()/1000;if(v){this.durdu=n;void this.ctx?.suspend()}else if(this.durdu){this.duv+=n-this.durdu;this.durdu=0;void this.ctx?.resume()}}
   /** parçanın o anki saniyesi; başlamadan önce eksi. Denetim için elle verilebilir */elle:number|null=null;
   get an(){if(this.elle!==null)return this.elle;if(this.sabit)return this.parca===2?16*G+2.2:this.parca===3?IKILI_SN-5:6;if(this.bek)return -this.bek[1];if(!this.caliyor)return 0;if(this.ctx?.state==='running'||this.ctx&&this.durdu)return this.ctx.currentTime-this.t0-(this.ctx.outputLatency||0);return (this.durdu||performance.now()/1000)-this.duv}
+  /** o anki saniyesi geçerli mi */get acik(){return this.caliyor||!!this.bek||this.sabit||this.elle!==null}
   get bitti(){return this.caliyor&&!this.sabit&&this.an>=SURE[this.parca]}
   /** o an hoparlöre giden sayı, iki kulağın ortası */deger(t:number){const o=this.P[this.parca];if(!o||t<0)return 0;const x=t*this.sr,i=Math.floor(x),y=(k:number)=>((o.L[k]??0)+(o.R[k]??0))/2;return y(i)+(y(i+1)-y(i))*(x-i)}}

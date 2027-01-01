@@ -27,7 +27,7 @@ Yeni bölümde tam ekran bölüm kapağı açılır ve siz ilerletene kadar bekl
 | Home / End | İlk / son sahne |
 | B | Bilim sayfalarını göster ya da atla |
 | N veya rakam | Sahne bulucu: numara ya da sözcükle sahneye gider, ders yolunu seçer |
-| D | Müzik arası: tek telin titreşimi, telin oranları, on çalgılık orkestra (Pachelbel, Kanon; yaklaşık 2 dakika 45 saniye) ve kemancı. Bütün ses sayfada tek formülden hesaplanır. Son sahneden sonra, soru ekranından hemen önce kendiliğinden gelir; → ile ilerler |
+| D | Kapanış bölümü: kapak, dersin üç toplamı, ardından müzik ve teşekkür. Müzikte tek telin titreşimi, telin oranları, on çalgılık orkestra (Pachelbel, Kanon; yaklaşık 2 dakika 45 saniye) ve kemancı. Bütün ses sayfada tek formülden hesaplanır. Son sahneden sonra, soru ekranından hemen önce kendiliğinden gelir; → ile ilerler |
 | G | Ara ve soru ekranı: taşlar yedi denklemi sırayla çizer. Aynı tuş, Esc ya da oklar kapatır |
 | T | Tema: Açık → Koyu → Zümrüt |
 | F | Tam ekran |

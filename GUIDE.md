@@ -27,7 +27,7 @@ Each new section opens with a full-screen cover, which waits until you move on.
 | Home / End | First / last scene |
 | B | Show or skip the science pages |
 | N or a digit | Scene finder: go to a scene by number or word, choose a route |
-| D | Music interlude: one vibrating string, its ratios, an orchestra of ten instruments (Pachelbel, Canon; about 2 minutes 45 seconds) and the violinist. All sound is computed on the page from one formula. It comes by itself after the last scene, just before the question screen; → moves on |
+| D | Finale: cover, the three sums of the lesson, then music and thanks. The music has one vibrating string, its ratios, an orchestra of ten instruments (Pachelbel, Canon; about 2 minutes 45 seconds) and the violinist. All sound is computed on the page from one formula. It comes by itself after the last scene, just before the question screen; → moves on |
 | G | Break and question screen: the tiles draw the seven equations in turn. The same key, Esc or the arrows close it |
 | T | Theme: Light → Dark → Emerald |
 | F | Full screen |
