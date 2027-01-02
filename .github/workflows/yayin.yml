@@ -79,7 +79,7 @@ jobs:
         run: git fetch --depth 1 origin refs/tags/v2.7.1:refs/tags/v2.7.1 && git worktree add _eski v2.7.1 && cd _eski && npm ci && npm run build
       - name: Kare süresini ne belirliyor
         if: github.event_name == 'workflow_dispatch'
-        run: node tools/kent_tani.mjs dist/index.html _eski/dist/index.html | tee tani.txt
+        run: SAF=1 node tools/kent_tani.mjs dist/index.html _eski/dist/index.html | tee tani.txt
       - name: Açılış, 200 ve final
         run: KENT=1 ONCEKI="$([ -f _eski/dist/index.html ] && echo _eski/dist/index.html)" node tools/ekran_karti.mjs _ekran
       - run: KENT=0 node tools/ekran_karti.mjs _ekran
