@@ -76,7 +76,7 @@ Beş sahnede (1, 33, 48, 52 ve 196) ikincil yazılar çekilir, müzik yükselir.
 Kent derste yalnız iki kez görünür:
 
 - **Açılış (1. sahne, 14 saniye):** Tek taş yerine oturur, 5.338 taş onun çevresinde halka halka iner. Anlatıcı açıkken hareket sözü izler. İlk tuş ya da dokunuş filmi hızla sonuna götürür, sıradaki sahneye geçmez.
-- **Dönüş (müzikten sonra):** Müziğin taşları aynı kenti yeniden kurar, kamera iner ve ilk taşın yanında durur. Bakır renkli tek taş odur. Ardından teşekkür gelir.
+- **Dönüş (müzikten sonra):** Müziğin taşları aynı kenti dıştan içe yeniden kurar. Kamera tam tepeden bakarken kent kendi planına dönüşür, sonra iner ve ilk taşın yanında durur. Bakır renkli tek taş odur. Ardından teşekkür gelir.
 
 ## Elde kalan kart
 “Üç alışkanlık” kartı `kart/kart.pdf` dosyasındadır (A5, yazdırılabilir). Son “Sorularınız” ekranındaki karekod aynı kartı ve ders dosyalarını telefonda açar.

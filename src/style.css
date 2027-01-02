@@ -494,3 +494,5 @@ nav svg{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-
 /* araç levhaları: yazı üç dilde de levhanın içinde kalır */
 @media(min-aspect-ratio:21/20){.s-tarif-ide .ekr .ic{font-size:.93em}.s-yonetmelik-farki .ekr .ic{font-size:.92em}.s-satira-yorum .ekr .ic{padding-block:.7em .5em}.s-hangi-komut .ekr .ks .muhur{top:50%;translate:0 -50%;rotate:-3deg;font-size:1.12em}}
 @media(max-aspect-ratio:21/20){.s-hangi-komut .ekr .ks{padding-right:9em}.s-hangi-komut .ekr .ks .muhur{font-size:1em;rotate:-3deg}}
+
+/* dönüşte dik telefon: yazının altında kent görünmez */@media(max-aspect-ratio:21/20){body.finalde nav::before{height:13vh;background:linear-gradient(0deg,var(--paper) 88%,transparent)}}
