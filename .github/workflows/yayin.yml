@@ -70,7 +70,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci && npm run build
-      - run: node tools/ekran_karti.mjs _ekran
+      - name: Açılış, 200 ve final (kent.txt)
+        run: KENT=1 node tools/ekran_karti.mjs _ekran
       - if: always()
         uses: actions/upload-artifact@v7
         with:
