@@ -820,7 +820,7 @@
 - Öğrenme hedefi: Toplam doğru, sonuç ters konusunu sayıyla açıklayabilmek.
 - Ana kavram: Simpson paradoksu.
 - Görsel mekanizma: Her taş bir başvurudur; renkli olanlar aynı gün bitenlerdir.
-- Formül: `\frac{a_1}{n_1}>\frac{b_1}{m_1},\;\frac{a_2}{n_2}>\frac{b_2}{m_2}\;\not\Rightarrow\;\frac{a_1+a_2}{n_1+n_2}>\frac{b_1+b_2}{m_1+m_2}` · semboller: `a_i` A masasınde biten iş; `n_i` A masasıne gelen iş; `b_i` B masasınde biten iş; `m_i` B masasıne gelen iş
+- Formül: `\frac{a_1}{n_1}>\frac{b_1}{m_1},\;\frac{a_2}{n_2}>\frac{b_2}{m_2}\;\not\Rightarrow\;\frac{a_1+a_2}{n_1+n_2}>\frac{b_1+b_2}{m_1+m_2}` · semboller: `a_i` A masasında biten iş; `n_i` A masasına gelen iş; `b_i` B masasında biten iş; `m_i` B masasına gelen iş
 - Günlük örnek: Ağır hastaları kabul eden hastanenin ölüm oranı yüksek görünür; sebep kötü bakım değildir.
 - Benzetmenin sınırı: Hastanede hastanın durumu ölçülür. Kayıtta “işin zorluğu” sütunu yoksa bunu fark edemezsiniz.
 - Bilimsel sınır: Sayılar anlatım için kurgudur.
