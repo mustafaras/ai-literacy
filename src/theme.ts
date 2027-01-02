@@ -1,4 +1,4 @@
-import {Color} from 'three';
+import {Color} from 'three';import {clamp} from './mat.ts';export {clamp,sm,span,lerp,hash} from './mat.ts';
 const c=(h:string)=>new Color(h);
 /** Üç tema: renkler mustafaras.github.io (assets/css/main.css) ile aynıdır; malzeme ve ışık burada belirlenir. */
 export type TemaAd='acik'|'koyu'|'forge';
@@ -26,12 +26,6 @@ export const mix=(a:Color,b:Color,t:number):RGB=>[a.r+(b.r-a.r)*t,a.g+(b.g-a.g)*
 /** kemik → kum → bakır / kemik → adaçayı → petrol: ara tonlar pembeleşmez */
 export const ramp=(t:number,pos=true,th=LIGHT):RGB=>{const m=pos?MID.p:MID.n,e=pos?th.pos:th.neg;return t<.45?mix(th.tile,m,t/.45):mix(m,e,(t-.45)/.55)};
 export const signed=(v:number,max:number,th=LIGHT,floor=0):RGB=>ramp(Math.min(1,floor+(1-floor)*Math.pow(Math.min(1,Math.abs(v)/max),.85)),v>=0,th);
-export const clamp=(x:number,a=0,b=1)=>x<a?a:x>b?b:x;
-export const sm=(x:number)=>{x=clamp(x);return x*x*x*(x*(6*x-15)+10)};
-export const span=(x:number,a:number,b:number)=>sm((x-a)/(b-a));
-export const lerp=(a:number,b:number,t:number)=>a+(b-a)*t;
-/** tekrarlanabilir karma (0..1) */
-export const hash=(i:number)=>{let x=Math.imul(i^0x9e3779b9,0x85ebca6b);x^=x>>>13;x=Math.imul(x,0xc2b2ae35);return ((x^x>>>16)>>>0)/4294967296};
 export const tr=(v:number,d=2)=>(Math.abs(v)<.5*10**-d?0:v).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d}).replace('-','−');
 /** Kor: ışıldayan küçük parçalar */
 export const EMBER:RGB=canli(()=>[LIGHT.pos.r,LIGHT.pos.g,LIGHT.pos.b]);

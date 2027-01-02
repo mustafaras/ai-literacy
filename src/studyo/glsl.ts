@@ -107,6 +107,7 @@ export const FS_OZEL=ORTAK+AYDINLIK+KOSE+TAS+`uniform int uI;uniform vec4 uOc,uO
 /** Zemin: ışık haritası ve pürüzlü yansıma */
 const ZEMIN=`vec3 zemin(vec3 vP,vec3 rd){vec3 c=zem(vP,rd);float r=length(vP.xz-vec2(uOrta.y,0.));float ince=gur(vP*vec3(34.,1.,34.))-.5,iri=gur(vP*vec3(.9,1.,.9)+4.)-.5;c*=1.+(.012*ince+.030*iri)*(1.-smoothstep(5.,14.,r));
  float f=fr(-rd.y,.05)*uYans*(1.-smoothstep(5.,11.,r))*(1.-smoothstep(1.6,4.4,vP.z))*(1.+.35*iri);vec3 n=normalize(vec3((gur(vP*4.)-.5)*.007,1.,(gur(vP*4.+7.)-.5)*.007));if(f>.004){vec3 R=reflect(rd,n);R.y=abs(R.y);c=mix(c,izle(vP+vec3(0.,.002,0.),R,uZpur,-1),min(f,1.));}return c;}`;
+/** nesnesiz stüdyo zemini; kent ve üç basamak kendi zeminlerini bunun üstüne kurar */export const ZEMINLI=(ORTAK+ZEMIN).replaceAll('if(i>=uN)break;','break;');
 export const FS_ZEMIN=ORTAK+ZEMIN+`varying vec3 vP;void main(){gl_FragColor=vec4(zemin(vP,normalize(vP-cameraPosition)),1.);}`;
 /** Perdenin yeri: yazının durduğu yanlar. uPer: sol, sağ, üst, alt yerleşiminin payı · uPa: alt şeridin payı, tam olduğu ve bittiği yükseklik · uPu: tasarım biriminin ekrandaki payı */
 export const PERDE=`uniform vec4 uPer;uniform vec3 uPa;uniform float uPu;float perde(vec2 v){float m=(1.-uPer.x*(1.-smoothstep(.5-365.*uPu,.5-175.*uPu,v.x)))*(1.-uPer.y*smoothstep(.5+155.*uPu,.5+345.*uPu,v.x))*(1.-uPer.z*smoothstep(.73,.82,v.y))*(1.-uPer.w*(1.-smoothstep(.40,.50,v.y)))*(1.-uPa.x*(1.-smoothstep(uPa.y,uPa.z,v.y)));return 1.-m;}`;

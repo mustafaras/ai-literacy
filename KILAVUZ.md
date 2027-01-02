@@ -27,7 +27,7 @@ Yeni bölümde tam ekran bölüm kapağı açılır ve siz ilerletene kadar bekl
 | Home / End | İlk / son sahne |
 | B | Bilim sayfalarını göster ya da atla |
 | N veya rakam | Sahne bulucu: numara ya da sözcükle sahneye gider, ders yolunu seçer |
-| D | Kapanış bölümü: kapak, dersin üç toplamı, ardından müzik ve teşekkür. Müzikte tek telin titreşimi, telin oranları, on çalgılık orkestra (Pachelbel, Kanon; yaklaşık 2 dakika 45 saniye) ve kemancı. Bütün ses sayfada tek formülden hesaplanır. Son sahneden sonra, soru ekranından hemen önce kendiliğinden gelir; → ile ilerler |
+| D | Kapanış bölümü: kapak, dersin üç toplamı, ardından müzik, kente dönüş ve teşekkür. Müzikte tek telin titreşimi, telin oranları, on çalgılık orkestra (Pachelbel, Kanon; yaklaşık 2 dakika 45 saniye) ve kemancı. Bütün ses sayfada tek formülden hesaplanır. Son sahneden sonra, soru ekranından hemen önce kendiliğinden gelir; → ile ilerler. Müziği → ile geçen de dönüşü baştan görür |
 | G | Ara ve soru ekranı: taşlar yedi denklemi sırayla çizer. Aynı tuş, Esc ya da oklar kapatır |
 | T | Tema: Açık → Koyu → Zümrüt |
 | F | Tam ekran |
@@ -71,7 +71,12 @@ Alttaki **Anlatıcı** düğmesi ya da `S` tuşu bütün dersi seslendirir: 200 
 Her bölümde bir kez sahne durur ve salona üç seçenekli bir soru sorulur (8, 33, 48, 83, 92, 111, 133, 176 ve 192. sahneler). Sekiz saniyelik geri sayım akar; `→` cevabı gösteren adıma geçer, `←` soruyu kapatır. Anlatıcı açıkken soruyu o sorar ve sonra kendi ilerler.
 
 ## Doruk anlar
-Altı yerde (1, 33, 48, 52, 196 ve 200. sahneler) ikincil yazılar çekilir, kamera ağır ağır yaklaşır, müzik yükselir. Bu birkaç saniyede siz de susun.
+Beş sahnede (1, 33, 48, 52 ve 196) ikincil yazılar çekilir, müzik yükselir. Altıncısı müzikten sonraki dönüştür. Bu birkaç saniyede siz de susun.
+
+Kent derste yalnız iki kez görünür:
+
+- **Açılış (1. sahne, 14 saniye):** Tek taş yerine oturur, 5.338 taş onun çevresinde halka halka iner. Anlatıcı açıkken hareket sözü izler. İlk tuş ya da dokunuş filmi hızla sonuna götürür, sıradaki sahneye geçmez.
+- **Dönüş (müzikten sonra):** Müziğin taşları aynı kenti yeniden kurar, kamera iner ve ilk taşın yanında durur. Bakır renkli tek taş odur. Ardından teşekkür gelir.
 
 ## Elde kalan kart
 “Üç alışkanlık” kartı `kart/kart.pdf` dosyasındadır (A5, yazdırılabilir). Son “Sorularınız” ekranındaki karekod aynı kartı ve ders dosyalarını telefonda açar.

@@ -2104,7 +2104,7 @@
 ## 200. Karar sizde kalsın
 - Öğrenme hedefi: Dersin üç alışkanlığını kendi sözleriyle söyleyebilmek.
 - Ana kavram: Doğru soru, doğru araç, doğrulama.
-- Görsel mekanizma: Dersin başındaki 5.338 sayı yeniden şehir olur. Bu kez ne olduklarını biliyorsunuz.
+- Görsel mekanizma: Üç iri basamak taşı yerine oturur: açık soru, araçla hesap, kaynaktan doğrulama. Üçüncüden sonra yol üç yöne açılır ve boş kalır; oradan sonrası izleyenindir.
 - Günlük örnek: Haritayı öğrenen yolunu kendi seçer; harita onun yerine yürümez.
 - Benzetmenin sınırı: Haritadaki yol pek değişmez. Yapay zekâ araçları hızla değişir; bu dersin tarihini aklınızda tutun.
 - Bilimsel sınır: Modeller, fiyatlar ve özellikler 27.12.2026 ile 01.01.2027 arasında doğrulanmıştır. Kaynakların tamamı sunumla birlikte verilen kaynak listesindedir.

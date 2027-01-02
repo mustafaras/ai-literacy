@@ -1,0 +1,2 @@
+/** Görüntünün saati: hedefi izler, hiç sıçramaz. Atlanınca hızlanarak yetişir ve yumuşakça durur; geri alınınca hemen oraya gider */
+export class Saat{t=0;private v=1;kare(hedef:number,dt:number,ani=false){const f=hedef-this.t;if(ani||f<-.35||!(dt>0)&&f<0){this.t=hedef;this.v=1;return this.t}if(dt<=0)return this.t;const w=1+Math.max(0,f-.06)*1.9;this.v+=(w-this.v)*Math.min(1,dt*6);this.t=Math.min(Math.max(hedef,this.t),this.t+this.v*dt);return this.t}}

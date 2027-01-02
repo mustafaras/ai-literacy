@@ -21,6 +21,7 @@ export const nefes=(p:Parca,dogal:number)=>Math.min(NEFES,Math.max(0,...p.n.filt
 export const noktalar=(p:Parca,dogal:number):number[][]=>{const e=nefes(p,dogal),h=TAVAN/dogal,N=p.n.filter(b=>b[1]<1).map(b=>[b[0]+e,b[1]]),son=(p.n.find(b=>b[1]>=1)?.[0]??Math.max(p.t*.92,(N.at(-1)?.[0]??0)+.01-e))+e,H=[...N,[son,1]];for(let i=H.length-2;i>=0;i--)H[i][1]=Math.max(H[i][1],H[i+1][1]-(H[i+1][0]-H[i][0])*h);const Q=[[0,0]];for(const [t,v] of H){const [a,b]=Q.at(-1)!;Q.push([Math.max(t,a+(v-b)/h),v])}return Q};
 /** Konuşmanın t anında animasyon nerede olmalı (0–1) */
 export const ilerleme=(Q:number[][],t:number)=>{let a=Q[0];for(const b of Q.slice(1)){if(t<b[0])return a[1]+(b[1]-a[1])*Math.max(0,(t-a[0])/Math.max(.01,b[0]-a[0]));a=b}return 1};
+/** Zamanı sözün işaretleriyle değil saniyeyle yürüyen adımlar: [sözden önceki süre, görüntünün bittiği an] */export const DUZ:Record<string,()=>[number,number]>={};
 export class Anlatici{
   on=false;/** çalan parça */k='';private a=new Audio();private url='';private bos=0;private ara=0;private Q:number[][]=[[0,0]];private e=0;private once=0;
   /** Sesi değiştirir; konuşuyorsa bulunulan adımı yeni sesle baştan söyler. */
@@ -39,7 +40,7 @@ export class Anlatici{
   get an(){return this.a.currentTime}
   /** Her karede: k = ekrandaki adım. Dönen değer animasyonun olması gereken yer; null = ses yok. */
   kare(k:string,b:number,dt:number,durdu:boolean,oturdu:boolean,dogal:number):number|null{if(!this.on)return null;if(!hazir[b]){if(this.k!=='…'){this.k='…';this.a.pause()}yukle(b).catch(()=>{durum[b]=undefined;this.hata()});return 0}/* sonraki bölüm önceden iner */if(b<DOSYA.length-1&&!durum[b+1])yukle(b+1).catch(()=>{durum[b+1]=undefined});const p=PARCA[k];
-    if(k!==this.k){this.k=k;this.ara=0;this.a.pause();if(!p){this.bos=0;return null}this.bos=0;if(this.url)URL.revokeObjectURL(this.url);this.url=URL.createObjectURL(new Blob([VERI[BOL[k]].slice(p.y[0],p.y[0]+p.y[1])],{type:'audio/mpeg'}));this.a.src=this.url;this.Q=noktalar(p,dogal);this.e=nefes(p,dogal);this.once=0}
+    if(k!==this.k){this.k=k;this.ara=0;this.a.pause();if(!p){this.bos=0;return null}this.bos=0;if(this.url)URL.revokeObjectURL(this.url);this.url=URL.createObjectURL(new Blob([VERI[BOL[k]].slice(p.y[0],p.y[0]+p.y[1])],{type:'audio/mpeg'}));this.a.src=this.url;this.Q=noktalar(p,dogal);this.e=nefes(p,dogal);this.once=0}{const z=DUZ[k]?.();if(z&&p){this.e=z[0];this.Q=[[0,0],[z[1],1]]}}
     if(!p){/* bu adımın sesi yok: anlatım burada biter */this.bos+=dt;if(this.bos>.6)this.kapat();return null}
     if(durdu){if(!this.a.paused)this.a.pause();return null}
     if(this.a.ended){if(oturdu&&(this.ara+=dt)>(k.endsWith('.s')?.15:/* bilim sayfası: formüle bakacak kadar bekler */k.endsWith('.b')?1.8:.55)){this.ara=-1e9;this.bitince()}return 1}

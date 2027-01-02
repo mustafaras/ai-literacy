@@ -145,7 +145,7 @@ b: Bütün dersten üç formül kalsa yeter: nasıl öğrenir, neye bakar, ne za
 
 @kapanis
 s: Peki son söz kimin?
-1: Başladığımız yere döndük. {.4}Aynı sokaklar, aynı kuleler, aynı beş bin üç yüz otuz sekiz sayı. |2.8| {.9}Ama siz aynı değilsiniz. Artık her birinin ne iş yaptığını biliyorsunuz.
+1: Sahneler bitti. {.45}Geriye üç adım kalıyor.
 2: Bugünden üç alışkanlık kalsın yeter. {.3}Soruyu açık kurun. {.55}Hesabı araca yaptırın. {.8}Sonucu kaynağından doğrulayın.
 3: Yapay zekâ iyi bir yardımcı. {.4}Ama sorumluluk ona devredilmiyor. {.75}Haritayı öğrenen, yolunu kendi seçer.
 b: Karar üç şeyin toplamıdır: hesap, bağlam ve sorumluluk. İlkini makine üstlenir, son ikisi bizde kalır.
@@ -156,5 +156,8 @@ k: Kapanış. Seksen yılın matematiğini gördünüz. Şimdi aynı matematiği
 @kopru
 k: Nöron, girdilerini çarpıp topluyordu. Dikkat, sözcükleri çarpıp topluyordu. Ses de aynısını yapar: titreşimleri çarpar ve toplar. Üçü de aynı işlem.
 
+@final
+k: Başladığımız yere döndük. {.4}Aynı sokaklar, aynı kuleler, aynı beş bin üç yüz otuz sekiz sayı. |2.8| {.9}Ama siz aynı değilsiniz. Artık her birinin ne iş yaptığını biliyorsunuz.
+
 @bitis
-k: Başladığımız yerdeyiz. Taşlar aynı, bakışımız değil. Bizimle yürüdüğünüz için teşekkür ederiz.
+k: Bizimle yürüdüğünüz için teşekkür ederiz.

@@ -27,7 +27,7 @@ Jeder neue Abschnitt beginnt mit einem Titelbild über den ganzen Bildschirm. Es
 | Pos1 / Ende | Erste / letzte Szene |
 | B | Hintergrundseiten zeigen oder überspringen |
 | N oder eine Ziffer | Szenensuche: per Nummer oder Wort zur Szene, Weg wählen |
-| D | Finale: Titelbild, die drei Summen des Kurses, dann Musik und Dank. Die Musik hat eine schwingende Saite, ihre Verhältnisse, ein Orchester aus zehn Instrumenten (Pachelbel, Kanon; etwa 2 Minuten 45 Sekunden) und die Geigerin. Der ganze Klang wird auf der Seite aus einer Formel berechnet. Erscheint von selbst nach der letzten Szene, direkt vor dem Fragenbildschirm; weiter mit → |
+| D | Finale: Titelbild, die drei Summen des Kurses, dann Musik, die Rückkehr in die Stadt und Dank. Die Musik hat eine schwingende Saite, ihre Verhältnisse, ein Orchester aus zehn Instrumenten (Pachelbel, Kanon; etwa 2 Minuten 45 Sekunden) und die Geigerin. Der ganze Klang wird auf der Seite aus einer Formel berechnet. Erscheint von selbst nach der letzten Szene, direkt vor dem Fragenbildschirm; weiter mit →. Die Stadt erscheint nur zweimal: in Szene 1, wo sich 5.338 Steine um den ersten setzen, und hier, neu gebaut aus den Steinen der Musik |
 | G | Pausen- und Fragenbildschirm: Die Steine zeichnen nacheinander die sieben Gleichungen. Dieselbe Taste, Esc oder die Pfeile schließen ihn |
 | T | Farbschema: Hell → Dunkel → Smaragd |
 | F | Vollbild |

@@ -1,0 +1,4 @@
+/** Kentin hesabı ayrı iş parçacığında: açılış oynarken ana iş parçacığı hiç beklemez */
+import {GEX,GEZ,YAR,kur,planla,type Girdi} from './maket.ts';
+const S=self as any;S.onmessage=(e:MessageEvent<Girdi>)=>{const g=e.data;try{const C=(W:number,H:number,x0:number,z0:number,s:number)=>{if(typeof OffscreenCanvas==='undefined')return null;const c=new OffscreenCanvas(W,H),x=c.getContext('2d');if(!x)return null;for(const _ of planla(x,g,W,H,x0,z0,s));return c.transferToImageBitmap()};
+ const k=kur(g);let r=k.next();while(!r.done)r=k.next();const K=r.value,W=2048,H=Math.round(W*GEZ/GEX),P=C(W,H,-GEX,-GEZ,W/2/GEX),x0=g.tas[g.ILK*7],z0=g.tas[g.ILK*7+1],Q=C(2048,2048,x0-YAR,z0-YAR,1024/YAR);S.postMessage({K,P,Q},[K.maket.yer.buffer,K.maket.ek.buffer,K.maket.dizin.buffer,K.genis.v.buffer,K.yakin.v.buffer,...[P,Q].filter(Boolean) as any[]])}catch(x){S.postMessage({hata:String(x)})}};

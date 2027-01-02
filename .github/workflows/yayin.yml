@@ -51,7 +51,10 @@ jobs:
       # müzik arasının on perdesi, üç dil
       - name: Müzik arası
         run: CHROMIUM="$(command -v google-chrome)" node tools/muzik_perde.mjs
-      # ders biter › kapak › müzik › teşekkür › sorular; tuşla ve anlatıcıyla
+      # kent yalnız 1. sahnede ve finalde; yük sınırı, duran kentte veri gönderimi 0, atlama sıçramasız
+      - name: Kent
+        run: CHROMIUM="$(command -v google-chrome)" node tools/kent_dene.mjs
+      # ders biter › kapak › müzik › kente dönüş › teşekkür › sorular; tuşla ve anlatıcıyla
       - name: Kapanış bölümü
         run: CHROMIUM="$(command -v google-chrome)" node tools/kapanis_dene.mjs
       - if: github.event_name != 'pull_request'
@@ -62,7 +65,7 @@ jobs:
   ekran-karti:
     if: github.event_name != 'pull_request'
     runs-on: macos-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -70,8 +73,13 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci && npm run build
-      - name: Açılış, 200 ve final (kent.txt)
-        run: KENT=1 node tools/ekran_karti.mjs _ekran
+      # açılış, 200. sahne ve final: aynı makinede önceki sürümle yan yana (kent.txt)
+      - name: Önceki sürüm
+        if: github.event_name == 'workflow_dispatch'
+        run: git fetch --depth 1 origin refs/tags/v2.7.1:refs/tags/v2.7.1 && git worktree add _eski v2.7.1 && cd _eski && npm ci && npm run build
+      - name: Açılış, 200 ve final
+        run: KENT=1 ONCEKI="$([ -f _eski/dist/index.html ] && echo _eski/dist/index.html)" node tools/ekran_karti.mjs _ekran
+      - run: KENT=0 node tools/ekran_karti.mjs _ekran
       - if: always()
         uses: actions/upload-artifact@v7
         with:
