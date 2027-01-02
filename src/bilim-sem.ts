@@ -473,7 +473,7 @@ n::zamanı gelen çalışma sayısı
 \succ::daha güvenlidir, önce denenir
 p::bir tıklamanın doğru olma olasılığı ;; n::tıklama sayısı
 # klasor
-\_::alt çizgi: bölümleri ayırır
+\text{-}::kısa çizgi: bölümleri ayırır
 \cap::ikisinde de olan ;; \varnothing::hiçbiri
 H::belirsizlik, bit ;; 4::benzer adlı dosya sayısı
 # kural-dosyasi

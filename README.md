@@ -110,7 +110,7 @@ Seksen yıllık yolculuk, kural ile öğrenmenin farkı, sinir hücresi ve ondan
 
 ### II · Öğrenme
 
-Öğrenmek, hatayı küçülten yönde adım atmaktır. Adım boyu, ezber ile öğrenme arasındaki fark, yetersiz örnek ve %90 doğru görünen sistemin neden çoğu alarmda yanıldığı.
+Öğrenmek, hatayı küçülten yönde adım atmaktır. Adım boyu, ezber ile öğrenme arasındaki fark, yetersiz örnek ve sorunların %90’ını yakalayan bir sistemin neden çoğu alarmda yanıldığı.
 
 <sub>Sahne 15–38</sub>
 
@@ -219,7 +219,7 @@ z=\sum_j a_j v_j,\qquad a=\mathrm{softmax}\!\left(\frac{q\cdot k_j}{\sqrt{8}}\ri
 p_{k}=\frac{e^{s_k}}{\sum_j e^{s_j}}=\frac{1466}{3099}\approx 0.47
 ```
 
-**Yanlış alarm.** Sistem %90 doğru, ama 117 alarmın yalnız 18’i gerçek. [Sahneyi aç →](https://mustafaras.github.io/ai-literacy/?dil=tr#33-1)
+**Yanlış alarm.** Sistem sorunların %90’ını yakalıyor, ama 117 alarmın yalnız 18’i gerçek. [Sahneyi aç →](https://mustafaras.github.io/ai-literacy/?dil=tr#33-1)
 
 ```math
 P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
@@ -365,6 +365,7 @@ node tools/paketle.mjs       # iki sesli internetsiz dosya
 |---|---|
 | `node tools/belge.mjs` | `kaynak/MANIFEST.md`, kapsam envanteri ve kılavuzdaki tablolar |
 | `node tools/denetle.mjs` | bütün adımlarda yazı çakışması, çevrimdışı ve az hareket denetimi |
+| `node tools/cakisma.mjs` | üç dilde yazı çakışması; araç levhasından taşan yazı varsa durur |
 | `node tools/dil.mjs en` | çevrilmemiş metinler (`en` ya da `de`) |
 | `node tools/kadraj.mjs` | kamerayı yeniden ölçer; ardından yeniden derleyin |
 | `node tools/telefon.mjs` | sahnelerin telefondaki yakınlığı |
@@ -402,6 +403,7 @@ Bu projenin kendi kodu ve ders içeriği [MIT lisansı](LICENSE) ile açıktır:
 | Piyano, çello, arp | Alexander Holm, Nicholaus Brosowsky | [CC BY 3.0](kaynak/lisans/ses-kaynaklari.txt) |
 | Anlatıcı sesleri | Trendyol-TTS, EMA Lightning | [MIT, Apache 2.0; model notlarına bakın](kaynak/lisans/ses-kaynaklari.txt) |
 | Yazı tipleri | Instrument Serif, Instrument Sans, JetBrains Mono | [SIL OFL 1.1](kaynak/lisans/) |
+| Kod kitaplıkları | Three.js, KaTeX | [MIT](kaynak/lisans/Three-MIT.txt) · [KaTeX](kaynak/lisans/KaTeX-MIT.txt) |
 
 > [!IMPORTANT]
 > Projeyi ücretli bir üründe kullanacaksanız sinir hücresi verisini çıkarın ya da Allen Institute’tan izin alın.
@@ -414,7 +416,7 @@ Derste ya da yayında kullanırsanız sağ üstteki **Cite this repository** dü
 
 <div align="center">
 
-*Açık sor. Araçla hesapla. Kaynağından doğrula.*
+*Soruyu açık kurun. Araçla hesaplayın. Kaynağından doğrulayın.*
 
 [**Dersi aç →**](https://mustafaras.github.io/ai-literacy/)
 

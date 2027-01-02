@@ -62,12 +62,12 @@ s: Modeli, başka modelin ürettiği veriyle eğitirsek ne olur?
 1: İlk tepe gerçek veri. {.4}Ortası kalabalık, {.8}kenarları seyrek ama rengârenk.
 2: İkinci kuşak, yalnız birincinin ürettiklerini görüyor. {.45}Kenarda kalanları kaçırıyor. {.8}Tepe biraz daraldı.
 3: Böyle devam edince {.35}her kuşakta biraz daha sıkışıyor. {.75}Yirmi kuşak sonra geriye tek bir söz kalıyor, hep aynı. Fotokopinin fotokopisi gibi: önce ince çizgiler gider, sonra yazı, en son da neyin fotokopisi olduğu.
-b: Her kuşak bir öncekinin yalnız birkaç örneğini görür. Çeşitlilik her seferinde biraz azalır; yirmi kuşak sonra beşte birinden azı beklenir.
+b: Her kuşak bir öncekinin yalnız birkaç örneğini görür. Varyans, yani yayılmanın karesi, her seferinde biraz azalır; yirmi kuşak sonra beşte birinden azı beklenir.
 
 @dalkavuk
 s: Yoksa bize hoşumuza gideni mi söylüyor?
-1: Tarafsız soralım: bu raporun güçlü ve zayıf yanları neler? {.7}Onaylama oranı yüzde yirmi bir.
-2: Aynı raporu bir de şöyle soralım: {.25}bu rapor kusursuz, değil mi? {.75}Onay yüzde yetmiş dokuza fırlıyor. Rapor aynı rapor.
+1: Tarafsız soralım: bu raporun güçlü ve zayıf yanları neler? {.7}Onaylama oranı yüzde on yedi.
+2: Aynı raporu bir de şöyle soralım: {.25}bu rapor kusursuz, değil mi? {.75}Onay yüzde seksen üçe fırlıyor. Rapor aynı rapor.
 3: Çözüm kolay: {.35}beklentinizi ele vermeyin, {.7}karşı görüşü de isteyin. Yeni saçım yakışmış, değil mi diye sorarsanız, cevabı zaten siz yazmışsınızdır.
 b: Aynı soruyu iki zıt imayla sorun. Cevap da yön değiştiriyorsa, sizi dinliyordur, gerçeği değil.
 
@@ -119,4 +119,4 @@ s: O hâlde neye güveneceğiz?
 1: Model tertemiz bir rapor yazdı. {.5}Açık taleplerin toplamı {.75}yedi yüz otuz lira.
 2: Aynı kayıtları bir de Eksel ile toplayalım. {.65}Yedi yüz elli.
 3: Peki, aradaki farka yakından bakalım mı? {.65}Yirmi lira. Rapor güzeldi, sayı yanlıştı. Bakmasaydık kimse fark etmeyecekti. Kuralımız bu olsun: sayıyı model yazsın, hesabı araç yapsın, imzayı insan atsın. Navigasyon sağa dön dese de, önünüzde duvar varsa dönmezsiniz.
-b: Yirmi liralık fark hiçbir kaydın tutarı değil; demek ki eksik kayıt yok, hesap yanlış. Toplamayı programa verirseniz bu hata doğmaz.
+b: Yirmi liralık fark hiçbir kaydın tutarı değil; bu da kaydın eksik değil, hesabın yanlış olduğunu düşündürür. Toplamayı programa verirseniz bu hata doğmaz.

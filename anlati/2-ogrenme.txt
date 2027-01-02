@@ -5,7 +5,7 @@ k: İkinci bölüm: öğrenme. Bir önceki bölümde beş bin küsur sayımız v
 s: Tek bir sayı, hatasını görüp nasıl düzelir?
 1: Dünyanın en küçük modeliyle tanışın. {.55}Tek bir ayarı var, o da iki. Girdi iki, doğru cevap altı. {.9}Model ise dört diyor. Yani iki birim eksik.
 2: Peki ne kadar yanıldı? İki birim. {.45}Bunun karesini alıyoruz: dört. {.7}Kayıp dediğimiz bu. Kare almanın güzelliği şu: küçük hatayı hoş görür, büyük hatayı asla.
-3: Şimdi eğime bakıyoruz: {.2}ayarı büyütürsek hata küçülüyor. {.4}O hâlde ters yöne küçük bir adım. {.85}Ayar ikiden iki virgül dörde çıktı.
+3: Şimdi eğime bakıyoruz. {.2}Eğim eksi, yani ayarı büyütürsek hata küçülüyor. {.4}O hâlde eğimin tersine, büyütme yönüne küçük bir adım. {.85}Ayar ikiden iki virgül dörde çıktı.
 4: Yeni tahmin dört virgül sekiz. Altıya yaklaştık. {.5}Aynı şeyi sekiz kez tekrarlayınca {.75}hata neredeyse sıfırlanıyor. Çorbaya tuz atar gibi: bir çimdik, tat, bir çimdik daha.
 b: Düzeltmenin boyu hatayla orantılıdır. Burada her adımda hatanın onda altısı kalır, bu yüzden hızla erir.
 
@@ -132,7 +132,7 @@ s: Elimizde az veri varsa, ne kadar emin olabiliriz?
 b: Yeni inanç, eski inanç ile kanıtın çarpımından doğar. Deneme arttıkça eğri daralır, kanaatimiz sağlamlaşır.
 
 @yanlis-alarm
-s: Sistem yüzde doksan başarılıymış. Kulağa harika geliyor, değil mi?
+s: Sistem, sorunların yüzde doksanını yakalıyormuş. Kulağa harika geliyor, değil mi?
 1: Hemen sevinmeyelim. İki bin işlemimiz var. {.75}Bunların yalnız yirmisi gerçekten sorunlu. Yani samanlıkta yirmi iğne.
 2: Sistem yirmi iğnenin on sekizini buluyor, bravo. {.4}Ama bu arada {.75}doksan dokuz masum saman çöpü için de alarm çalıyor.
 q: Söz sizde. Yüz on yedi alarm çaldı. Sizce kaçı gerçek? Yüz beş mi, altmış iki mi, yoksa on sekiz mi?

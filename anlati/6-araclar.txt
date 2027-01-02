@@ -160,14 +160,14 @@ b: Okunan satırları toplar, görüntüdeki toplamla karşılaştırırız. Far
 s: Oturum doldu. Şimdi ne yapmalı?
 1: Uzun bir oturum, masanın yüzde seksen ikisi dolu. Eski denemeler yeni işe karışmaya başladı.
 2: Aynı işe devam edecekseniz özetleyin, komutu kompakt. Kararları koru diye de tembihleyebilirsiniz.
-3: Yeni bir işe geçiyorsanız temizleyin, komutu kılir. Özet bile kalmasın, kurallar dosyadan yeniden okunur. Aynı iş, özetle. Yeni iş, temizle.
+3: Yeni bir işe geçiyorsanız temizleyin, komutu kılir. Özet bile kalmasın, kurallar dosyadan yeniden okunur. Aynı iş sürüyorsa özetleyin, yeni işse temizleyin.
 b: Özet yer açar, ama ayrıntı kaybettirir; gerekeni önce dosyaya yazın. Yeni işe başlarken ise sayfayı bütünüyle temizleyin.
 
 @hangi-komut
 s: Hangi izne gönül rahatlığıyla evet denir?
 1: Klasörü listelemek yalnız okumak demek. Yanlışlıkla evet deseniz de bir şey bozulmaz.
 2: Betik çalıştırmak dosya yazabilir. Önce ne yaptığına bakın, sonra evet deyin.
-3: Kaynak klasörünü silmek mi? Dur! Dışarı göndermek mi? Dur ve sor. Bu ikisinin dönüşü yok. Çocuk bakabilir miyim derse evet. Kesebilir miyim derse, önce neyi diye sorarsınız.
+3: Kaynak klasörünü silmek mi? Durun! Dışarı göndermek mi? Durun ve sorun. Bu ikisinin dönüşü yok. Çocuk bakabilir miyim derse evet. Kesebilir miyim derse, önce neyi diye sorarsınız.
 b: Riski üç soru belirler: zarar ne kadar olası, ne kadar büyük, geri alınabilir mi? Okumak ile göndermek aynı onayı hak etmez.
 
 @terminal

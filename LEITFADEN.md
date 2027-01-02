@@ -52,6 +52,22 @@ Die Schaltflächen **TR · EN · DE** oben rechts wechseln die Sprache; die Seit
 - Das kleine Beispielmodell wurde mit türkischen Sätzen trainiert. In den anderen Sprachen erscheinen seine Wörter übersetzt; die Zahlen sind dieselben.
 - Die Beispieldateien gibt es in drei Sprachen: `ornek-dosyalar`, `sample-files`, `beispieldateien`. Datensätze und Summen sind gleich.
 
+## Erzähler
+Der Erzähler liest den Kurs auf Türkisch vor: 200 Szenen, etwa 118 Minuten. Der Knopf und die Taste `S` erscheinen nur in der türkischen Fassung; dort wechselt `V` zwischen zwei KI-erzeugten Stimmen. Auf Deutsch sprechen Sie selbst; die Notizen in der Referentenansicht helfen dabei.
+
+## Referentenansicht
+`W` oder der Knopf im Fenster `N` öffnet ein zweites Fenster. Lassen Sie es auf Ihrem eigenen Bildschirm und zeigen Sie die Präsentation auf dem Projektor.
+
+- Es zeigt die Sprechnotiz, den aktuellen Schritt und die nächste Szene mit ihrer Frage.
+- Mit gewähltem Lernweg zeigt es auch die Restzeit und Ihr Tempo. Beim Anhalten steht auch die Uhr.
+- Die Pfeile und `P` wirken auch dort. Öffnet sich das Fenster nicht, erlauben Sie Pop-ups im Browser.
+
+## Musik und Effekte
+Der Knopf **Musik** oder die Taste `M` schaltet eine sehr leise Hintergrundmusik und die Übergangseffekte ein und aus, in allen drei Sprachen.
+
+- Die Musik ist keine Schleife: Sie entsteht im Moment aus Aufnahmen von Klavier, Streichern und Cello. Die Zahlen des kleinen Modells im Kurs wählen die Noten.
+- Jeder Abschnitt hat seine eigene Tonart. Lenkt sie beim Sprechen ab, schalten Sie sie mit `M` aus.
+
 ## Auf dem Handy
 - **Quer gehalten ist es am besten:** Sie sehen dieselbe Anordnung wie am Rechner.
 - **Hochkant** steht das Objekt oben und der Text unten; der Text lässt sich nach unten schieben.
@@ -128,7 +144,7 @@ Die Werkzeugbildschirme sind nicht live: Sie brauchen weder Internet noch Konto 
 | 30 | Gleiche Kennzahlen, vier Geschichten | Kann man Kennzahlen trauen? |
 | 31 | Wie viele Beispiele genügen? | Wann kann man dem Mittelwert trauen? |
 | 32 | Mit Belegen ändert sich die Überzeugung | Wie sicher sind wir bei wenig Daten? |
-| 33 | Zu 90 % richtig, doch die meisten Alarme sind falsch | Was heißt 90 % Güte wirklich? |
+| 33 | Es findet 90 %, doch die meisten Alarme sind falsch | Was heißt 90 % Trefferquote wirklich? |
 | 34 | Jeder Treffer hat seinen Fehlalarm | Was gewinnt und verliert man mit der Schwelle? |
 | 35 | Unsicherheit ist messbar | Hat Unsicherheit eine Einheit? |
 | 36 | Wie verschieden sind zwei Verteilungen? | Wie misst man den Abstand von Schätzung und Wahrheit? |
@@ -140,7 +156,7 @@ Die Werkzeugbildschirme sind nicht live: Sie brauchen weder Internet noch Konto 
 |---|---|---|
 | 39 | Text wird in Teile zerlegt | Wie sieht ein Modell einen Satz? |
 | 40 | Buchstaben werden zuerst zu Bytes | Wie speichert die Maschine Buchstaben? |
-| 41 | Wenige Wörter sind der halbe Text | Kommt jedes Wort gleich oft vor? |
+| 41 | Jedes siebte Wort ergibt den halben Text | Kommt jedes Wort gleich oft vor? |
 | 42 | Wenn man nur das letzte Wort beachtet | Findet man das nächste Wort durch Zählen? |
 | 43 | Jedes Wort hat eine Adresse | Kann Bedeutung eine Zahl sein? |
 | 44 | Nähe ist der Winkel dazwischen | Wie misst man die Nähe zweier Bedeutungen? |
@@ -282,7 +298,7 @@ Die Werkzeugbildschirme sind nicht live: Sie brauchen weder Internet noch Konto 
 | 160 | Fünf Teams, ähnliche Arbeit | Wem nützt das im Betrieb? |
 | 161 | Eine gute Anfrage steht auf vier Beinen | Wie schreibt man eine gute Anfrage? |
 | 162 | Offene Anträge: filtern und prüfen | Erste Aufgabe: Wie hoch sind die offenen Anträge? |
-| 163 | Wo sind die 270 Lira geblieben? | Warum passen die zwei Listen nicht? |
+| 163 | Welche zwei Zeilen passen nicht? | Warum passen die zwei Listen nicht? |
 | 164 | Welche von sechzig Zahlungen ansehen? | Welche Zahlung sehe ich zuerst an? |
 | 165 | Bereinigen ist nicht Löschen | Wie repariere ich eine Tabelle ohne Löschen? |
 | 166 | Auf welcher Seite steht die Antwort? | Kann es auch die Fundstelle zeigen? |

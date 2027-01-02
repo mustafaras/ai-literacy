@@ -12,7 +12,7 @@ concurrency:
 jobs:
   derle:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -42,6 +42,9 @@ jobs:
       # her adımda nesne ve etiketler ekranın içinde, fare köşedeyken de
       - name: Ekrana sığma
         run: CHROMIUM="$(command -v google-chrome)" node tools/tasma.mjs
+      # araç levhalarındaki yazı levhanın içinde kalmalı; üç dil
+      - name: Levhaya sığma
+        run: CHROMIUM="$(command -v google-chrome)" BOY=1366x768 node tools/cakisma.mjs
       # sürgüler, klavye ve anlatıcının bilim sayfası akışı
       - name: Alt çubuk
         run: CHROMIUM="$(command -v google-chrome)" node tools/bar_dene.mjs
@@ -69,7 +72,7 @@ jobs:
       - run: npm ci && npm run build
       - run: node tools/ekran_karti.mjs _ekran
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ekran-karti
           path: _ekran

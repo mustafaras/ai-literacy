@@ -110,7 +110,7 @@ An eighty-year journey, the difference between rules and learning, the neuron an
 
 ### II · Learning
 
-Learning means stepping in the direction that shrinks the error. Step size, memorising versus learning, too few examples, and why a system that is 90% accurate can be wrong on most of its alarms.
+Learning means stepping in the direction that shrinks the error. Step size, memorising versus learning, too few examples, and why a system that catches 90% of the problems can be wrong on most of its alarms.
 
 <sub>Scenes 15–38</sub>
 
@@ -219,7 +219,7 @@ z=\sum_j a_j v_j,\qquad a=\mathrm{softmax}\!\left(\frac{q\cdot k_j}{\sqrt{8}}\ri
 p_{k}=\frac{e^{s_k}}{\sum_j e^{s_j}}=\frac{1466}{3099}\approx 0.47
 ```
 
-**False alarm.** The system is 90% accurate, yet only 18 of its 117 alarms are real. [Open the scene →](https://mustafaras.github.io/ai-literacy/?dil=en#33-1)
+**False alarm.** The system catches 90% of the problems, yet only 18 of its 117 alarms are real. [Open the scene →](https://mustafaras.github.io/ai-literacy/?dil=en#33-1)
 
 ```math
 P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
@@ -359,6 +359,25 @@ Every change on `main` is tested, built, tried in a browser and published. If a 
 | `tools/` | audio, map, checking and publishing tools |
 | `kaynak/` | sources and third-party licences |
 
+**Other tools**
+
+| Command | What it does |
+|---|---|
+| `node tools/belge.mjs` | `kaynak/MANIFEST.md`, the coverage inventory and the tables in the guides |
+| `node tools/denetle.mjs` | overlapping text on every step, offline use and reduced motion |
+| `node tools/cakisma.mjs` | overlapping text in three languages; stops if text leaves a tool screen |
+| `node tools/dil.mjs en` | untranslated text (`en` or `de`) |
+| `node tools/kadraj.mjs` | measures the camera again; rebuild afterwards |
+| `node tools/telefon.mjs` | how close scenes sit on a phone |
+| `node tools/gecis.mjs`, `node tools/olc.mjs` | transitions and frame time |
+| `node tools/baglanti.mjs` | source links |
+| `node tools/canli.mjs <address>` | the published page: voices, languages, downloads |
+| `python tools/egitim_izi.py` | trains the small model again |
+| `python tools/anatomi.py` | rebuilds the anatomy data |
+| `python yayin/readme.py` | the number strip and divider in the README |
+
+Browser tools use the installed Chrome on Windows, and the browser in the `CHROMIUM` variable elsewhere.
+
 </details>
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
@@ -384,6 +403,7 @@ The project’s own code and course content are open under the [MIT licence](LIC
 | Piano, cello, harp | Alexander Holm, Nicholaus Brosowsky | [CC BY 3.0](kaynak/lisans/ses-kaynaklari.txt) |
 | Narrator voices | Trendyol-TTS, EMA Lightning | [MIT, Apache 2.0; see the model notes](kaynak/lisans/ses-kaynaklari.txt) |
 | Fonts | Instrument Serif, Instrument Sans, JetBrains Mono | [SIL OFL 1.1](kaynak/lisans/) |
+| Code libraries | Three.js, KaTeX | [MIT](kaynak/lisans/Three-MIT.txt) · [KaTeX](kaynak/lisans/KaTeX-MIT.txt) |
 
 > [!IMPORTANT]
 > If you use the project in a paid product, remove the neuron data or obtain permission from the Allen Institute.

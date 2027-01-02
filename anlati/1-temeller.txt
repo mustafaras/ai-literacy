@@ -33,7 +33,7 @@ b: Kuralda sınırı biz yazarız. Öğrenmede sınırı örnekler çizer; biz y
 
 @eliza
 s: Sadece kuralla sohbet eden bir program olabilir mi? Oldu bile, hem de altmışlarda.
-1: Bin dokuz yüz altmış altı. {.4}Cozıf Vayzınbaum bir program yazıyor, {.7}adı da Elayza. Karşınıza bir terapist gibi geçip size soru soruyor.
+1: Bin dokuz yüz altmış altı. {.4}Yozef Vayzenbaum bir program yazıyor, {.7}adı da Elayza. Karşınıza bir terapist gibi geçip size soru soruyor.
 2: Numarası çok basit. {.1}Siz bugün yorgunum yazıyorsunuz, {.4}cümle kalıptan geçiyor, {.75}karşınıza neden yorgunsunuz diye çıkıyor. {.95}Hepsi bu. Anladığı bir şey yok, cümleyi ters çevirip size geri veriyor.
 3: Ama insanlar {.2}ona içini döktü. {.5}Bağ kuran program değildi, karşısındaki insandı. {.85}Papağan günaydın deyince gülümseriz, ama saati ona sormayız. Aklınızda kalsın: anlaşıldığını hissetmek, anlaşıldığının kanıtı değildir.
 b: Programın bütün hüneri tek satır: kalıbı bul, sözcüğü yerine koy. Akıcı cevap, anlamanın kanıtı değildir.
@@ -43,7 +43,7 @@ s: Öğrenen makinenin ilhamı neydi dersiniz?
 1: Beynimiz. {.6}Gördüğünüz, beynin en dıştaki kabuğu. {.95}Burada milyarlarca sinir hücresi sürekli birbiriyle konuşuyor.
 2: İçinden tek bir hücreyi {.2}çıkarıp büyütelim. Bu bir çizim değil, {.5}insan beyninden alınmış gerçek bir nöronun ölçülmüş hâli. {.75}Üstte sinyali toplayan dallar, ortada gövde, aşağıda da haberi ileten uzun kablo: akson.
 3: Şimdi hücreye {.1}bir sinyal geliyor. {.4}Biraz sonra bir tane daha. {.7}Arası uzun olunca birikim sızıp kayboluyor. Hücre susuyor.
-4: Ama üç sinyal {.15}peş peşe gelince iş değişiyor. {.45}Birikiyor, birikiyor, {.6}ve eşik aşılıyor! {.75}Karar kablodan yola çıktı bile. Çocuklar bunu iyi bilir: bir kez istersen olmaz, üç kez üst üste istersen dondurma alınır.
+4: Ama üç sinyal {.15}peş peşe gelince iş değişiyor. {.45}Birikiyor, birikiyor, {.6}ve eşik aşılıyor! {.75}Karar kablodan yola çıktı bile. Çocuklar bunu iyi bilir: bir kez istenince olmaz, üç kez üst üste istenince dondurma alınır.
 b: Girdi kesilince gerilim sönerek dinlenme hâline iner. Üç sinyal ancak peş peşe gelirse eşiği aşar ve hücre ateşler.
 
 @yapay-noron

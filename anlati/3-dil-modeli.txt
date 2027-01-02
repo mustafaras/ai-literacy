@@ -18,7 +18,7 @@ b: Her karakterin evrensel bir numarası vardır. Yumuşak ge'nin numarası tek 
 
 @zipf
 s: Her sözcük aynı sıklıkta mı geçiyor?
-1: Bu dersin sözcüklerini saydık. {.4}Dört bin beş yüz küsur sözcük, {.75}iki bin iki yüz kadar farklı çeşit.
+1: Bu dersin altmış iki sahnesinde geçen sözcükleri saydık. {.4}Dört bin beş yüz küsur sözcük, {.75}iki bin iki yüz kadar farklı çeşit.
 2: En sık geçen sözcük ne dersiniz? {.4}Bir. {.75}Yüz kırk küsur kez. {.9}Sonra kuleler hızla alçalıyor.
 3: Yalnız üç yüz küsur sözcük, {.45}metnin yarısını kuruyor. {.75}Bin beş yüzü ise tek bir kez geçiyor. Modelin en az örnek gördüğü yer orası. Yani konu nadirse, siz de kuşkunuzu biraz artırın.
 b: Sıklık, sırayla ters orantılı düşer: ikinci sözcük yaklaşık yarısı, üçüncü üçte biri kadar geçer. Az sayıda sözcük metnin yarısını kaplar.
@@ -54,7 +54,7 @@ b: Her dalga başka hızda döner, tıpkı saatin akrebi ve yelkovanı gibi. Bir
 @konum-benzerlik
 s: Bu imzalar, iki sözcüğün uzaklığını da söyleyebilir mi?
 1: Denedik. Altmış dört sıranın imzasını {.35}ikişer ikişer karşılaştırdık. {.7}Her kare bir çift.
-2: Köşegendeki sırt, {.4}sıranın kendisiyle buluşması: bir. {.75}On adım öteye gidince altmış altıya düşüyor.
+2: Köşegendeki sırt, {.4}sıranın kendisiyle buluşması: bir. {.75}On adım öteye gidince sıfır virgül altmış altıya düşüyor.
 3: Güzel olan şu: {.4}sırt her yerde aynı biçimde. {.8}Demek ki benzerlik adrese değil, yalnız aradaki mesafeye bağlı. On iki numarayla on dördün komşu olduğunu, haritaya bakmadan bilirsiniz.
 b: İki imzanın çarpımı, nerede olduklarına değil, aralarındaki uzaklığa bağlıdır. Sırtın her yerde aynı biçimde olması bundandır.
 
@@ -125,7 +125,7 @@ b: Herkese aynı puanı ekleseniz hiçbir pay değişmez. Önemli olan farktır;
 @secim
 s: Hep en yüksek puan mı kazanıyor?
 1: Her sözcüğün şeritte payı kadar yeri var. {.5}Model hep en genişini almıyor, {.85}çoğu zaman çekiliş yapıyor.
-2: Sıcaklık ayarını düşürürsek {.45}güçlü daha da genişliyor. {.85}İğne soğukta kaldı.
+2: Sıcaklık ayarını düşürürsek {.45}güçlü daha da genişliyor. {.85}İğne şimdi soğukta.
 3: Sıcaklığı yükseltirsek {.45}paylar birbirine yaklaşıyor. {.85}Aynı iğne bu kez güzeli buldu.
 4: Başka bir ayar: {.45}yalnız ilk iki aday kalsın. {.8}Ötekiler eleniyor, şerit ikisi arasında yeniden bölünüyor.
 5: Ya da şöyle diyelim: {.45}toplamı yüzde seksen beşi bulan en kısa liste kalsın. {.85}Üç aday kaldı. Dondurmacıda çoğu gün sade alırsınız. Keyfiniz yerindeyse, başka bir tat denersiniz.

@@ -110,7 +110,7 @@ Eine Reise durch achtzig Jahre, der Unterschied zwischen Regel und Lernen, die N
 
 ### II · Lernen
 
-Lernen heißt, in die Richtung zu gehen, die den Fehler verkleinert. Schrittweite, Auswendiglernen gegen Lernen, zu wenige Beispiele und warum ein zu 90 % genaues System bei den meisten Alarmen irren kann.
+Lernen heißt, in die Richtung zu gehen, die den Fehler verkleinert. Schrittweite, Auswendiglernen gegen Lernen, zu wenige Beispiele und warum ein System, das 90 % der Probleme findet, bei den meisten Alarmen irren kann.
 
 <sub>Szenen 15–38</sub>
 
@@ -219,7 +219,7 @@ z=\sum_j a_j v_j,\qquad a=\mathrm{softmax}\!\left(\frac{q\cdot k_j}{\sqrt{8}}\ri
 p_{k}=\frac{e^{s_k}}{\sum_j e^{s_j}}=\frac{1466}{3099}\approx 0.47
 ```
 
-**Fehlalarm.** Das System ist zu 90 % genau, doch nur 18 von 117 Alarmen sind echt. [Szene öffnen →](https://mustafaras.github.io/ai-literacy/?dil=de#33-1)
+**Fehlalarm.** Das System findet 90 % der Probleme, doch nur 18 von 117 Alarmen sind echt. [Szene öffnen →](https://mustafaras.github.io/ai-literacy/?dil=de#33-1)
 
 ```math
 P(S\mid A)=\frac{DP}{DP+YP}=\frac{18}{18+99}\approx 0.15
@@ -359,6 +359,25 @@ Jede Änderung auf `main` wird getestet, gebaut, im Browser geprüft und veröff
 | `tools/` | Werkzeuge für Ton, Karte, Prüfung, Veröffentlichung |
 | `kaynak/` | Quellen und Lizenzen Dritter |
 
+**Weitere Werkzeuge**
+
+| Befehl | Aufgabe |
+|---|---|
+| `node tools/belge.mjs` | `kaynak/MANIFEST.md`, das Inhaltsverzeichnis der Quellen und die Tabellen der Leitfäden |
+| `node tools/denetle.mjs` | überlappender Text in jedem Schritt, Offline-Betrieb und reduzierte Bewegung |
+| `node tools/cakisma.mjs` | überlappender Text in drei Sprachen; bricht ab, wenn Text aus einem Werkzeugbildschirm ragt |
+| `node tools/dil.mjs de` | nicht übersetzter Text (`en` oder `de`) |
+| `node tools/kadraj.mjs` | misst die Kamera neu; danach neu bauen |
+| `node tools/telefon.mjs` | Nähe der Szenen auf dem Telefon |
+| `node tools/gecis.mjs`, `node tools/olc.mjs` | Übergänge und Bildzeit |
+| `node tools/baglanti.mjs` | Quellenlinks |
+| `node tools/canli.mjs <Adresse>` | die veröffentlichte Seite: Stimmen, Sprachen, Downloads |
+| `python tools/egitim_izi.py` | trainiert das kleine Modell neu |
+| `python tools/anatomi.py` | baut die Anatomiedaten neu |
+| `python yayin/readme.py` | Zahlenstreifen und Trenner in der README |
+
+Browser-Werkzeuge nutzen unter Windows das installierte Chrome, sonst den Browser in der Variable `CHROMIUM`.
+
 </details>
 
 <p align="center"><img src="yayin/gorsel/ayrac.svg" alt="" width="100%"></p>
@@ -384,6 +403,7 @@ Eigener Code und Kursinhalt stehen unter der [MIT-Lizenz](LICENSE): nutzen, änd
 | Klavier, Cello, Harfe | Alexander Holm, Nicholaus Brosowsky | [CC BY 3.0](kaynak/lisans/ses-kaynaklari.txt) |
 | Erzählstimmen | Trendyol-TTS, EMA Lightning | [MIT, Apache 2.0; siehe Modellhinweise](kaynak/lisans/ses-kaynaklari.txt) |
 | Schriften | Instrument Serif, Instrument Sans, JetBrains Mono | [SIL OFL 1.1](kaynak/lisans/) |
+| Programmbibliotheken | Three.js, KaTeX | [MIT](kaynak/lisans/Three-MIT.txt) · [KaTeX](kaynak/lisans/KaTeX-MIT.txt) |
 
 > [!IMPORTANT]
 > Für ein kostenpflichtiges Produkt müssen Sie die Nervenzelldaten entfernen oder eine Genehmigung des Allen Institute einholen.

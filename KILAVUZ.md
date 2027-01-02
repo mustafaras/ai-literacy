@@ -149,7 +149,7 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 20 | Bir modeli gerçekten eğittik | Bunu yüzlerce kez yaparsak ne olur? |
 | 21 | Daha büyük mü, daha çok okumuş mu? | Daha iyisi için büyütmek yeter mi? |
 | 22 | Bir modeli eğitmek kaç işlem? | Bu kadar öğrenmenin hesabı ne kadar? |
-| 23 | Sınav sorusunu önceden gösterme | Öğrendiğini nasıl sınarız? |
+| 23 | Sınav sorusunu önceden göstermeyin | Öğrendiğini nasıl sınarız? |
 | 24 | Ezber başka, öğrenme başka | Eğitimde tam puan almak iyi mi? |
 | 25 | Fazla basit ile fazla karmaşık arasında | Ne kadar karmaşık bir model yeterli? |
 | 26 | Sadeliğe verilen ödül | Ezberi baştan önleyebilir miyiz? |
@@ -159,7 +159,7 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 30 | Aynı özet, dört ayrı hikâye | Özet sayılara güvenebilir miyiz? |
 | 31 | Kaç örnek yeter? | Ortalamaya ne zaman güvenilir? |
 | 32 | Kanıt geldikçe inanç değişir | Az veriyle ne kadar emin olabiliriz? |
-| 33 | %90 doğru, ama alarmların çoğu yanlış | %90 başarı gerçekte ne demek? |
+| 33 | Yakalama %90, ama alarmların çoğu yanlış | %90 yakalama gerçekte ne demek? |
 | 34 | Her yakalayışın bir yanlış alarmı var | Eşiği oynatınca ne kazanır, ne kaybederiz? |
 | 35 | Belirsizlik ölçülebilir | Belirsizliğin bir birimi var mı? |
 | 36 | İki dağılım ne kadar farklı? | Tahmin ile gerçek arasındaki fark nasıl ölçülür? |
@@ -171,8 +171,8 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 |---|---|---|
 | 39 | Metin parçalara ayrılır | Model bir cümleyi nasıl görür? |
 | 40 | Harf önce bayta döner | Harfler makinede nasıl saklanır? |
-| 41 | Birkaç sözcük metnin yarısıdır | Her sözcük aynı sıklıkta mı geçer? |
-| 42 | Yalnız son sözcüğe bakarsan | Sonraki sözcüğü saymakla bulabilir miyiz? |
+| 41 | Sözcüklerin yedide biri, metnin yarısı | Her sözcük aynı sıklıkta mı geçer? |
+| 42 | Yalnız son sözcüğe bakarsanız | Sonraki sözcüğü saymakla bulabilir miyiz? |
 | 43 | Her sözcüğün bir adresi var | Bir sözcüğün anlamı sayı olabilir mi? |
 | 44 | Yakınlık, aradaki açıdır | İki anlamın yakınlığı nasıl ölçülür? |
 | 45 | Sıranın da bir imzası var | Sözcüklerin sırası nereden belli olur? |
@@ -192,10 +192,10 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 59 | Beş cevap, bir oy | Aynı soruyu beş kez sormak işe yarar mı? |
 | 60 | Aynı sözcük, iki ayrı yol | Bağlam bir sözcüğü ne kadar değiştirir? |
 | 61 | Kara kutuyu deneyle sınamak | Kararın nedenini nasıl kanıtlarız? |
-| 62 | Aynı hesabı iki kez yapma | Uzun cevap neden daha pahalı? |
+| 62 | Aynı hesabı iki kez yapmamak | Uzun cevap neden daha pahalı? |
 | 63 | Herkes değil, gereken iki uzman | Modelin tamamı her soruda çalışır mı? |
 | 64 | Sayıları yuvarlayıp küçültmek | Büyük bir model küçük makineye sığar mı? |
-| 65 | Önce belgeyi bul, sonra cevapla | Model bizim belgemizi nasıl kullanır? |
+| 65 | Önce belgeyi bulmak, sonra cevaplamak | Model bizim belgemizi nasıl kullanır? |
 | 66 | Resim de sayıya dönüşür | Aynı makine resmi de okuyabilir mi? |
 | 67 | Resmi bilerek bozmak | Üretmeyi öğrenmek için neden bozuyoruz? |
 | 68 | Gürültüden görüntüye | Peki resmi nasıl üretir? |
@@ -216,7 +216,7 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 79 | Rüzgâr nereden eserse | Bize hoş geleni mi söylüyor? |
 | 80 | Belgenin içindeki emir | Okuduğu belge ona emir verebilir mi? |
 | 81 | Tanıdık ses kanıt değildir | Tanıdığım ses gerçekten o mu? |
-| 82 | İşe yaramayan veriyi hiç verme | Ona hangi bilgiyi vermeliyim? |
+| 82 | İşe yaramayan veriyi hiç vermeyin | Ona hangi bilgiyi vermeliyim? |
 | 83 | Üç bilgi, bir kişi | Adı silmek kişiyi gizler mi? |
 | 84 | Sayıyı biraz bulandırmak | Sayıyı yayımlayıp kişiyi koruyabilir miyiz? |
 | 85 | Her cevabın bir elektriği var | Bir cevabın çevreye bedeli var mı? |
@@ -228,11 +228,11 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 87 | Model motorsa, araba nerede? | Kullandığım şey model mi, araç mı? |
 | 88 | Aynı anda altmış dört el | Bu kadar hesap nasıl anında bitiyor? |
 | 89 | Bin işlemci neden bin kat hız etmez? | Daha çok işlemci hep daha hızlı mı? |
-| 90 | Önce işi tart, sonra modeli seç | Model seçmeye nereden başlanır? |
+| 90 | Önce işi tartın, sonra modeli seçin | Model seçmeye nereden başlanır? |
 | 91 | Üç ayrı düğme | Seçerken hangi ayarlar elimde? |
 | 92 | Aynı iş, 80 kat fark | Aynı işin bedeli ne kadar değişir? |
 | 93 | Önce ucuz, gerekirse pahalı | Hem ucuz hem iyi olabilir mi? |
-| 94 | Büyük işi parçala, her parçayı ehline ver | Tek bir işi modellere bölebilir miyiz? |
+| 94 | Büyük işi parçalayın, her parçayı ehline verin | Tek bir işi modellere bölebilir miyiz? |
 | 95 | Puan tablosu nasıl okunur? | Puan tablosu bana ne söyler? |
 | 96 | Aynı fiyata daha iyisi var mı? | Fiyatı ve puanı birlikte nasıl okurum? |
 | 97 | Yeni sürüm, eski sınav | Yeni sürüm bizim işte de daha mı iyi? |
@@ -274,9 +274,9 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 125 | Ekranı kullanmak son çaredir | Ajan ekranımı benim gibi kullanabilir mi? |
 | 126 | Bir klasör, bir işin hafızası | Ajan dosyalarımı nasıl bulur? |
 | 127 | “Dikkatli ol” bir kural değildir | Kurallarımı ona nasıl anlatırım? |
-| 128 | Dosyalarınla aynı ekranda | Belgeyi ve ajanı birlikte görebilir miyim? |
+| 128 | Dosyalarınızla aynı ekranda | Belgeyi ve ajanı birlikte görebilir miyim? |
 | 129 | Önce planı okuyun, sonra “başla” deyin | Başlamadan önce ne yapacağını görebilir miyim? |
-| 130 | “Şuraya bak” yerine satırı göster | Tam olarak nereyi kastettiğimi nasıl gösteririm? |
+| 130 | “Şuraya bak” yerine satırı gösterin | Tam olarak nereyi kastettiğimi nasıl gösteririm? |
 | 131 | Hatayı anlatmayın, gösterin | Çıkan hatayı ona nasıl anlatırım? |
 | 132 | Kimsenin dokunmadığı eski makro | Eski makroyu bozmadan nasıl devralırım? |
 | 133 | Kabul etmeden önce iki satırı okuyun | Neyi değiştirdiğini nasıl denetlerim? |
@@ -289,17 +289,17 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 140 | Ekran görüntüsünden tabloya | Elimde yalnız ekran görüntüsü varsa ne yaparım? |
 | 141 | Özetlemek başka, temizlemek başka | Oturum dolunca ne yapmalı? |
 | 142 | Hangi komuta “evet” dersiniz? | Hangi izne “evet” denir? |
-| 143 | Bir kez kur, her ay çalıştır | Her ay yinelenen işi nasıl kurarım? |
+| 143 | Bir kez kurun, her ay çalıştırın | Her ay yinelenen işi nasıl kurarım? |
 | 144 | Yazılı kural başka, kilit başka | Yazdığım kural onu gerçekten durdurur mu? |
 | 145 | Rica değil, kilit: kanca | Kuralı unutmasını nasıl önlerim? |
 | 146 | Soru sormadan çalışan kip | Başında durmadan çalışabilir mi? |
 | 147 | Kırk dosya, tek satır | Aynı işi kırk dosyaya nasıl yaptırırım? |
-| 148 | Üçüncü kez anlatıyorsan yaz | Aynı şeyi hep yeniden mi anlatacağım? |
+| 148 | Üçüncü kez anlatıyorsanız yazın | Aynı şeyi hep yeniden mi anlatacağım? |
 | 149 | Dört sözcük, dört ayrı iş | Araç, beceri, ajan: fark ne? |
 | 150 | Model istemez, form doldurur | Model bir aracı nasıl kullanır? |
 | 151 | Dene, bak, düzelt | İlk denemede olmazsa ne yapar? |
 | 152 | İşi bölmek ne zaman işe yarar? | Büyük iş yardımcılara bölünür mü? |
-| 153 | Takıldığında dört soru | Takıldığında nereye bakmalı? |
+| 153 | Takıldığınızda dört soru | Takıldığında nereye bakmalı? |
 | 154 | “Yaptım” bir kanıt değildir | “Yaptım” deyince inanmalı mıyım? |
 | 155 | Biri yazsın, öteki denetlesin | İki aracı birlikte nasıl kullanırım? |
 | 156 | Sohbet biter, iş kalır | Oturum kapanınca ne kalır? |
@@ -312,13 +312,13 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 |---|---|---|
 | 160 | Beş ekip, benzer işler | İş yerinde bu kimin işine yarar? |
 | 161 | İyi istek dört ayak üstünde durur | İyi bir istek nasıl yazılır? |
-| 162 | Açık talepleri süz, sırala, doğrula | İlk işimiz: açık talepler ne tutuyor? |
-| 163 | Tutmayan 270 lira nerede? | İki liste neden tutmuyor? |
+| 162 | Açık talepleri süzün, sıralayın, doğrulayın | İlk işimiz: açık talepler ne tutuyor? |
+| 163 | Tutmayan iki satır nerede? | İki liste neden tutmuyor? |
 | 164 | Altmış ödemeden hangisine bakmalı? | Hangi ödemeye önce bakmalıyım? |
 | 165 | Temizlemek, silmek değildir | Bozuk tabloyu silmeden nasıl düzeltirim? |
-| 166 | Cevabın hangi sayfada? | Cevabın yerini de gösterebilir mi? |
+| 166 | Cevap hangi sayfada? | Cevabın yerini de gösterebilir mi? |
 | 167 | Tek sözcük süreyi değiştirir | İki sürüm arasında ne değişti? |
-| 168 | Bir cümleyi üçe böl | Okuyan bu yazıyı anlar mı? |
+| 168 | Bir cümleyi üçe bölmek | Okuyan bu yazıyı anlar mı? |
 | 169 | Taslak modelden, imza sizden | Resmî yazıyı ona bırakabilir miyim? |
 | 170 | Mesaj doğru masaya | Mesajı doğru ekibe o yollasın mı? |
 | 171 | Gerçek veriden bilgi notu | Gerçek bütçeden ne okuyabilirim? |
@@ -326,10 +326,10 @@ Araç ekranları canlı değildir: internet, hesap ya da kurulum istemez. Her tu
 | 173 | Aynı duraklar, üçte bir yol | Aynı duraklar daha kısa gezilir mi? |
 | 174 | Kuyruk neden birden patlar? | Gişe neden birden tıkanır? |
 | 175 | Eşiği bedel belirler | Alarm eşiğini kim, neye göre koyar? |
-| 176 | Kazancı kontrolle birlikte hesapla | Gerçekten zaman kazandım mı? |
+| 176 | Kazancı kontrolle birlikte hesaplayın | Gerçekten zaman kazandım mı? |
 | 177 | Hangi işi tek tek kontrol etmeli? | Her çıktıyı tek tek okumalı mıyım? |
 | 178 | İstekten onaya altı durak | Bütün adımlar birlikte nasıl akar? |
-| 179 | On dakikada bir iş çöz | Şimdi siz yapabilir misiniz? |
+| 179 | On dakikada bir iş çözün | Şimdi siz yapabilir misiniz? |
 
 ### İleri kullanım
 | No | Sahne | Cevapladığı soru |

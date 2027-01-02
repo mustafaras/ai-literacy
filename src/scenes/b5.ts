@@ -34,6 +34,6 @@ export const gorev:Def={id:'gorev',beats:[6,7,7,6],camTime:4,poses:[[-2,9.4,14.6
 /** Açılıştaki şehir döner: son adımda kamera açılışın bittiği yerdedir, pencerelerin ışığı yanmıştır */
 const PENCERE:RGB=canli(()=>{const c=LIGHT.pos;return [Math.min(1,c.r*1.12+.10),c.g*1.10+.10,c.b*.9]});
 export const kapanis:Def={id:'kapanis',beats:[7,8,6],camTime:7,poses:[[7.0,6.7,13.0,.3,.15,0,27,.19,.03],[2.1,9.1,13.5,.3,.15,0,27,.19,.03],[-5.2,9.6,11.4,0,.1,-.1,27,.2,.045]],
- kur(S){(S as any).zem=zeminYap(S.group,1);['açık sor','araçla hesapla','kaynağından doğrula'].forEach((t,i)=>S.label(`<b${i===2?' class="pos"':''}>${t}</b>`,'c up',()=>[[-2.4,-.5,1.9][i],[1.2,1.35,1.05][i],[1.7,-.2,1.3][i]],()=>S.K(1,.15+.25*i,.4+.25*i)*(1-S.K(2,0,.2))))},
+ kur(S){(S as any).zem=zeminYap(S.group,1);['açık soru','araçla hesap','kaynaktan doğrulama'].forEach((t,i)=>S.label(`<b${i===2?' class="pos"':''}>${t}</b>`,'c up',()=>[[-2.4,-.5,1.9][i],[1.2,1.35,1.05][i],[1.7,-.2,1.3][i]],()=>S.K(1,.15+.25*i,.4+.25*i)*(1-S.K(2,0,.2))))},
  tiles(f,K,s){const g=K(0),e=K(2,.08,.9);kureSehir(f,()=>1,i=>span(g,hash(i)*.3,hash(i)*.3+.6),s.clock,{R:1.85,y:2.0,q:1});/* ışıklar merkezden dışa doğru yanar; beşte ikisi karanlık kalır */if(e>0){const a=f.to;for(let i=0;i<N;i++){if(hash(i+41)<.42)continue;const o=i*13,k=sm(clamp(e*1.7-Math.hypot(a[o],a[o+2])/5.6*.55-.15*hash(i+7)))*(.55+.45*hash(i+3));for(let j=0;j<3;j++)a[o+6+j]+=(lerp(PENCERE[j],[1,.80,.50][j],.55*hash(i+19))-a[o+6+j])*k}}},
  update(K,s,S){(S as any).zem(s.vis);AU.uVur.value.setX(Math.max(AU.uVur.value.x,K(2,.1,.9)*.9*s.vis))}};

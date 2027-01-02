@@ -64,7 +64,7 @@ export class KirmiziTakim extends Tasli{id='kirmizi-takim';beats=[7,8,7];camTime
 const TN=96,TB2=.118,TX=(i:number)=>(i-2)*1.18,BIC5:((i:number)=>[V3,number])[]=[
  /* burgu */i=>{const k=Math.floor(i/6),c=i%6,a=k*.20,x=(c%3-1)*TB2,z=(Math.floor(c/3)-.5)*TB2;return [[x*Math.cos(a)-z*Math.sin(a),(k+.5)*TB2,x*Math.sin(a)+z*Math.cos(a)],-a]},
  /* basamaklı höyük */i=>{let n=i,r=0;const S=[36,25,16,9,4,4,2];while(n>=S[r]){n-=S[r];r++}const m=[6,5,4,3,2,2,1][r];return [[(n%m-(m-1)/2)*TB2,(r+.5)*TB2,(Math.floor(n/m)-(m-1)/2)*TB2],0]},
- /* kemer */i=>{const k=Math.floor(i/6),c=i%6,a=Math.PI*(k+.5)/16,R=.52+(c%2)*TB2;return [[-Math.cos(a)*R,Math.sin(a)*R*1.75+.06,(Math.floor(c/2)-1)*TB2],0]},
+ /* kemer */i=>{const k=Math.floor(i/6),c=i%6,a=Math.PI*(k+.5)/16,R=.46+(c%2)*TB2;return [[-Math.cos(a)*R,Math.sin(a)*R*1.9-.02,(Math.floor(c/2)-1)*TB2],0]},
  /* sarmal merdiven */i=>{const k=Math.floor(i/4),c=i%4,a=k*.42,R=.10+c*TB2;return [[Math.cos(a)*R,(k+.5)*.062+.02,Math.sin(a)*R],-a]},
  /* iki kule */i=>{const w=i<56?-1:1,j=i<56?i:i-56;return [[w*.24+(j%2-.5)*TB2,(Math.floor(j/4)+.5)*TB2,(Math.floor(j/2)%2-.5)*TB2],0]}];
 export class Turnuva extends Tasli{id='turnuva';beats=[6,9,8];camTime=4;adet=500;orta:[number,number]=[.05,.1];private halka!:Gov;
@@ -75,7 +75,7 @@ export class Turnuva extends Tasli{id='turnuva';beats=[6,9,8];camTime=4;adet=500
   private in_(i:number){return i===U.BIRINCI?0:agir(this.H(2,.04+.05*i,.46+.05*i))}private on(){return agir(this.H(2,.22,.70))}
   ozel(s:State,v:number){super.ozel(s,v);const [x,y,g]=this.hakem();if(v>.5&&g>.02)koy(this.halka,[x,y+(1-g)*.8,0],kar(CELIK,BAKIR,.35),{metal:true,pr:.22})}
   taslar(s:State):Tas[]{this.s=s;const o:Tas[]=[],f=this.on();for(let w=0;w<5;w++){const d=this.in_(w),kz=w===U.BIRINCI,k0=kz?1+.38*f:1,t=kz?this.K(1,.92,1):0;for(let i=0;i<TN;i++){const e=sira(this.H(0,.06*w,.62+.06*w),i/TN);if(e<.01)continue;const [q,a]=BIC5[w](i),y=.10+q[1]*k0+(1-e)*(1-e)*.9-d*2.6;tek(o,[TX(w)+q[0]*k0,y,q[2]*k0+(kz?1.05*f:0)],[TB2/2*.98*e*k0,(w===3?.030:TB2/2*.98)*e*k0,TB2/2*.98*e*k0],kar(w%2?GRI():KIREC,BAKIR_C,t),t>.5?2:1,yon('y',a))}}return o}
-  parca(s:State):Par[]{this.s=s;const o:Par[]=[],f=this.on();for(let w=0;w<5;w++){const d=this.in_(w),kz=w===U.BIRINCI,e=1-d;if(e>.02)o.push({k:'t'+w,t:'tas',p:[TX(w),.05*e,kz?1.05*f:0],h:[(kz?.50+.20*f:.50)*e,.05*e,(.46+(kz?.16*f:0))*e],r:.012,c:BAZALT,pr:.34});if(e>.25&&w===2)for(const q of [-1,1]){const k=1+.38*f;/* kemerin yansıması iki ayaktır */o.push(govde('g'+w+q,[TX(w)+q*.54*k,.10+.34*k,1.05*f],[.10*k,.34*k,.16*k],BAKIR_C,w))}else if(e>.25)o.push(govde('g'+w,[TX(w),.10+.58-d*2,kz?1.05*f:0],[[.18,.24,.5,.34,.34][w]*(kz?1+.38*f:1),.58,.16],kz?BAKIR_C:KIREC,w))}return o}}
+  parca(s:State):Par[]{this.s=s;const o:Par[]=[],f=this.on();for(let w=0;w<5;w++){const d=this.in_(w),kz=w===U.BIRINCI,e=1-d;if(e>.02)o.push({k:'t'+w,t:'tas',p:[TX(w),.05*e,kz?1.05*f:0],h:[(kz?.66+.25*f:.50)*e,.05*e,(.46+(kz?.16*f:0))*e],r:.012,c:BAZALT,pr:.34});if(e>.25&&w===2)for(const q of [-1,1]){const k=1+.38*f;/* kemerin yansıması iki ayaktır */o.push(govde('g'+w+q,[TX(w)+q*.50*k,.10+.34*k,1.05*f],[.10*k,.34*k,.16*k],BAKIR_C,w))}else if(e>.25)o.push(govde('g'+w,[TX(w),.10+.58-d*2,kz?1.05*f:0],[[.18,.24,.5,.34,.34][w]*(kz?1+.38*f:1),.58,.16],kz?BAKIR_C:KIREC,w))}return o}}
 
 /* ---- 185 · ajan ekibi: dönen masa görev listesidir; üç rol çevresinde durur ---- */
 const ER=1.42,EDIS=1.86,EN=U.EKIP.gorev,RA=[Math.PI*.82,Math.PI*.09,-Math.PI*.42],EAC=(i:number)=>i/EN*Math.PI*2,TAU=Math.PI*2;

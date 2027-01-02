@@ -37,7 +37,7 @@
 - Günlük örnek: Alfabetik sıralama kuraldır. Bir komşunun ayak sesini tanımak ise öğrenmedir; kimse size kuralını yazmadı.
 - Benzetmenin sınırı: Siz birkaç kez duyunca tanırsınız. Bilgisayar çok daha fazla örnek ister ve tanıdığı şeyin ne olduğunu bilmez.
 - Bilimsel sınır: İki grup sentetik noktalardır; sınır lojistik sınıflandırıcıyla gerçekten hesaplanmıştır. Tarihe göre sıralama gibi kesin işlerde öğrenen sisteme gerek yoktur.
-- Çıkarım: Kural yazılabiliyorsa kural yaz. Yazılamıyorsa örnekten öğren, sonra sına.
+- Çıkarım: Kural yazılabiliyorsa kural yazın. Yazılamıyorsa örnekle öğretin, sonra sınayın.
 - Kaynak: Hesap: src/deney.ts. · [Samuel, 1959](https://doi.org/10.1147/rd.33.0210)
 
 ## 5. Anlamadan konuşan ilk program
@@ -84,7 +84,7 @@
 - Kaynak: src/yeni-hesap.ts. · [Rumelhart vd., 1986](https://doi.org/10.1038/323533a0)
 
 ## 9. Eğrisiz ağ, tek katmandır
-- Öğrenme hedefi: Eğrisiz ağ, tek katmandır konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Katmanların arasına eğri konmazsa derin ağın neden tek katmana indiğini gösterebilmek.
 - Ana kavram: Etkinleştirme işlevi.
 - Görsel mekanizma: Üç sırt, üç etkinleştirme eğrisidir; yükseklik eğrinin çıktısıdır.
 - Formül: `W_2(W_1x)=(W_2W_1)\,x\quad\text{ama}\quad W_2\,\varphi(W_1x)\neq Wx` · semboller: `W_1,W_2` iki katmanın ağırlıkları; `x` girdi; `\varphi` etkinleştirme eğrisi; `W` tek bir katman
@@ -156,7 +156,7 @@
 - Günlük örnek: Çorbanın tuzu eksik. Bir çimdik atar, tadar, bir çimdik daha atarsınız; bütün tuzluğu dökmezsiniz.
 - Benzetmenin sınırı: Dil damağınız tek ölçüdür. Modelde ise hangi ayarın ne kadar döneceğini eğim söyler, damak değil.
 - Bilimsel sınır: Tek örnek, tek ağırlık. Gerçek eğitimde milyonlarca örnek ve milyarlarca ağırlık birlikte güncellenir.
-- Çıkarım: Öğrenmek: yanıl, ne kadar yanıldığını ölç, ayarı biraz düzelt.
+- Çıkarım: Öğrenmek; yanılmak, yanılgıyı ölçmek ve ayarı biraz düzeltmektir.
 - Kaynak: Hesap: src/data/ogrenme.mjs.
 
 ## 16. Öğrenmek, yokuş aşağı yürümektir
@@ -171,7 +171,7 @@
 - Kaynak: Hesap: src/calc.ts; gradyan sonlu farkla sınanmıştır. · [Rumelhart, Hinton, Williams, 1986](https://doi.org/10.1038/323533a0)
 
 ## 17. Adım ne kadar büyük olmalı?
-- Öğrenme hedefi: Adım ne kadar büyük olmalı? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Öğrenme oranının küçük, uygun ve büyük değerlerinde ne olacağını söyleyebilmek.
 - Ana kavram: Öğrenme oranı.
 - Görsel mekanizma: Yüzeydeki her nokta, bir adım boyu ile bir adım sayısının sonunda kalan hatadır.
 - Formül: `e_t=(1-\eta\lambda)^t\,e_0,\qquad |1-\eta\lambda|<1\iff 0<\eta<\tfrac{2}{\lambda}` · semboller: `e_t` t. adımdaki hata; `\eta` adım boyu; `\lambda` yüzeyin eğriliği, burada 1; `t` adım sayısı
@@ -182,7 +182,7 @@
 - Kaynak: src/ileri-hesap.ts. · [Goodfellow vd., 8. bölüm](https://www.deeplearningbook.org/contents/optimization.html)
 
 ## 18. Dar vadide hız biriktirmek
-- Öğrenme hedefi: Dar vadide hız biriktirmek konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Geçmiş adımların ortalamasının dar vadide yolu neden kısalttığını açıklayabilmek.
 - Ana kavram: Momentum.
 - Görsel mekanizma: Bakır yol momentumsuz, mavi yol momentumlu iniştir; ikisi de gerçek hesaptır.
 - Formül: `v\leftarrow\beta v+\nabla L,\qquad \theta\leftarrow\theta-\eta v` · semboller: `v` biriken hız; `\beta` hafıza payı: 0,8; `\nabla L` o anki eğim; `\eta` adım boyu: 0,045; `\theta` ayarlar
@@ -226,7 +226,7 @@
 - Kaynak: [Hoffmann vd., 2022](https://arxiv.org/abs/2203.15556)
 
 ## 22. Bir modeli eğitmek kaç işlem?
-- Öğrenme hedefi: Bir modeli eğitmek kaç işlem? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Parametre ve parça sayısından bir eğitimin işlem sayısını kestirebilmek.
 - Ana kavram: Eğitim hesabı.
 - Görsel mekanizma: Yüzey 6ND çarpımıdır; iki top iki gerçek modeldir.
 - Formül: `C\approx 6\,N\,D` · semboller: `C` eğitimdeki toplam işlem; `N` parametre sayısı; `D` okunan parça sayısı; `6` ileri geçiş 2, geri geçiş 4 işlem
@@ -236,14 +236,14 @@
 - Çıkarım: Başarı yalnız büyüklükten değil, hesabın nasıl paylaştırıldığından gelir.
 - Kaynak: src/ileri-hesap.ts. · [Kaplan vd., 2020](https://arxiv.org/abs/2001.08361) · [Hoffmann vd., 2022](https://arxiv.org/abs/2203.15556)
 
-## 23. Sınav sorusunu önceden gösterme
+## 23. Sınav sorusunu önceden göstermeyin
 - Öğrenme hedefi: Eğitim, doğrulama ve sınav verisinin neden ayrıldığını açıklayabilmek.
 - Ana kavram: Veri bölme.
 - Görsel mekanizma: 5.338 taş üç bloğa ayrılır. Sınav bloğu cam altında kilitlidir; yalnız en sonda bir kez açılır.
 - Günlük örnek: Direksiyon sınavının güzergâhı önceden söylenmez. Söylenirse yol değil, ezber ölçülür.
 - Benzetmenin sınırı: Sürücü adayı yeni yolu tanımadığını söyler. Model, sınav sorusunu daha önce gördüyse size haber vermez.
 - Bilimsel sınır: Yüzde 80, 10, 10 yaygın bir seçimdir, kural değildir. Zamanla değişen veride ayırma tarihe göre yapılır.
-- Çıkarım: Notu soran da soruyu yazan da aynıysa not anlamsızdır.
+- Çıkarım: Notu veren de soruyu yazan da aynıysa not anlamsızdır.
 - Kaynak: src/yeni-hesap.ts. · [Goodfellow vd., 5. bölüm](https://www.deeplearningbook.org/contents/ml.html)
 
 ## 24. Ezber başka, öğrenme başka
@@ -254,11 +254,11 @@
 - Günlük örnek: Geçen yılın sorularını ezberleyen öğrenci, aynı sorularda tam puan alır; yeni soruda takılır.
 - Benzetmenin sınırı: Öğrenci ezberlediğini bilir. Model bilmez; aradaki farkı ancak ayrı bir sınavla siz görürsünüz.
 - Bilimsel sınır: İki küçük ağla yapılmış sentetik bir deney; etiketlerin %15’i kasıtlı bozuktur. Dil modeli değildir; büyük model her zaman ezberler sonucu çıkmaz.
-- Çıkarım: Başarıyı, modelin daha önce görmediği örneklerde ölç.
+- Çıkarım: Başarıyı, modelin daha önce görmediği örneklerde ölçün.
 - Kaynak: Bölme: 48 eğitim, 128 doğrulama, 192 sınama. · [Goodfellow vd., Deep Learning, 5. bölüm](https://www.deeplearningbook.org/contents/ml.html)
 
 ## 25. Fazla basit ile fazla karmaşık arasında
-- Öğrenme hedefi: Fazla basit ile fazla karmaşık arasında konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Yanlılık ile varyansı ayırıp toplam hatanın en düşük olduğu karmaşıklığı bulabilmek.
 - Ana kavram: Yanlılık ve varyans.
 - Görsel mekanizma: Her derece 200 ayrı veri kümesiyle yeniden eğitildi; sırtlar yanlılık, varyans, toplam ve eğitim hatasıdır.
 - Formül: `\mathbb{E}\big[(y-\hat f)^2\big]=\underbrace{(f-\mathbb{E}\hat f)^2}_{\text{yanlılık}^2}+\underbrace{\mathbb{V}[\hat f]}_{\text{varyans}}+\sigma^2` · semboller: `f` gerçek işlev; `\hat f` öğrenilen işlev; `\sigma^2` azaltılamaz gürültü: 0,09; `\mathbb{E}` yinelenen denemelerin ortalaması
@@ -269,7 +269,7 @@
 - Kaynak: src/ileri-hesap.ts. · [Belkin vd., 2019](https://arxiv.org/abs/1812.11118)
 
 ## 26. Sadeliğe verilen ödül
-- Öğrenme hedefi: Sadeliğe verilen ödül konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Ağırlık cezasının yeni örneklerdeki hatayı nasıl düşürdüğünü gösterebilmek.
 - Ana kavram: Düzenlileştirme.
 - Görsel mekanizma: Yüzey, hata ile cezanın toplamıdır; ceza arttıkça en düşük nokta kayar.
 - Formül: `\hat\theta=\arg\min_\theta\;L(\theta)+\tfrac{\lambda}{2}\lVert\theta\rVert^2` · semboller: `L` eğitim hatası; `\lambda` cezanın ağırlığı; `\lVert\theta\rVert` ağırlıkların büyüklüğü; `\hat\theta` seçilen ayarlar
@@ -298,7 +298,7 @@
 - Günlük örnek: Köpeğe otur demeyi ödül mamasıyla öğretirsiniz; mamayı yanlış anda verirseniz yanlış şeyi öğrenir.
 - Benzetmenin sınırı: Köpek sizi memnun etmek ister. Robot yalnız puanı büyütür; puan kötü tanımlandıysa kötü işi kusursuz yapar.
 - Bilimsel sınır: Yetmiş karelik kurgu depo. Gerçek robotta deneme pahalı ve tehlikeli olabilir.
-- Çıkarım: Neyi ödüllendirirsen onu alırsın, istediğini değil.
+- Çıkarım: Neyi ödüllendirirseniz onu alırsınız, istediğinizi değil.
 - Kaynak: src/yeni-hesap.ts. · [Sutton ve Barto, 2018](http://incompleteideas.net/book/the-book-2nd.html)
 
 ## 29. İki soruda karar
@@ -324,7 +324,7 @@
 - Kaynak: src/yeni-hesap.ts. · [Anscombe, 1973](https://doi.org/10.1080/00031305.1973.10478966)
 
 ## 31. Kaç örnek yeter?
-- Öğrenme hedefi: Kaç örnek yeter? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Örnek sayısı artınca belirsizliğin hangi hızla azaldığını hesaplayabilmek.
 - Ana kavram: Merkezî limit.
 - Görsel mekanizma: Derinlik örnek sayısı, yükseklik ortalamanın olasılık yoğunluğudur.
 - Formül: `\mathrm{se}(\bar x)=\frac{\sigma}{\sqrt n},\qquad \sqrt n\,\frac{\bar x-\mu}{\sigma}\to\mathcal N(0,1)` · semboller: `\bar x` örneklem ortalaması; `\sigma` tek ölçümün oynaklığı; `n` örnek sayısı; `\mu` gerçek ortalama
@@ -335,7 +335,7 @@
 - Kaynak: src/ileri-hesap.ts. · [NIST e-Handbook](https://www.itl.nist.gov/div898/handbook/)
 
 ## 32. Kanıt geldikçe inanç değişir
-- Öğrenme hedefi: Kanıt geldikçe inanç değişir konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Yeni kanıt geldikçe bir oran hakkındaki inancı güncelleyebilmek.
 - Ana kavram: Bayes güncellemesi.
 - Görsel mekanizma: Yatay eksen oran, derinlik deneme sayısı, yükseklik inancın yoğunluğudur.
 - Formül: `p(\theta\mid k,n)=\frac{\theta^{k}(1-\theta)^{n-k}}{B(k+1,\,n-k+1)}` · semboller: `\theta` bilinmeyen başarı oranı; `k` başarı sayısı; `n` deneme sayısı; `B` eğrinin altını 1 yapan sabit
@@ -345,7 +345,7 @@
 - Çıkarım: Oran kadar, o oranın kaç denemeden çıktığı da bilgidir.
 - Kaynak: src/ileri-hesap.ts. · [Goodfellow vd., 3. bölüm](https://www.deeplearningbook.org/contents/prob.html)
 
-## 33. %90 doğru, ama alarmların çoğu yanlış
+## 33. Yakalama %90, ama alarmların çoğu yanlış
 - Öğrenme hedefi: Az görülen bir olayda alarmın neden çoğunlukla yanlış çıktığını hesaplayabilmek.
 - Ana kavram: Taban oran.
 - Görsel mekanizma: Diskteki her nokta bir işlemdir; alarm verenler yükselip ayrılır.
@@ -353,11 +353,11 @@
 - Günlük örnek: Duman alarmı yılda yüz kez kızarmış ekmeğe öter, bir kez yangına.
 - Benzetmenin sınırı: Mutfağa bakıp ekmeği görürsünüz. Bir işlemin gerçekten sorunlu olup olmadığını anlamak ise saatler alabilir.
 - Bilimsel sınır: Oranlar kurgudur; hesap gerçektir. Her sistemde yakalama ve yanlış alarm payı ayrıca ölçülür.
-- Çıkarım: “%90 doğru” sözünü duyunca sorun: yüzde kaçı gerçekten sorunluydu?
+- Çıkarım: “%90’ını yakalıyor” sözünü duyunca sorun: alarmların kaçı gerçek?
 - Kaynak: src/yeni-hesap.ts. · [Gigerenzer vd., 2007](https://doi.org/10.1111/j.1539-6053.2008.00033.x)
 
 ## 34. Her yakalayışın bir yanlış alarmı var
-- Öğrenme hedefi: Her yakalayışın bir yanlış alarmı var konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Eşik değişince yakalama ile yanlış alarmın birlikte nasıl değiştiğini okuyabilmek.
 - Ana kavram: ROC eğrisi.
 - Görsel mekanizma: Yatay eksen yanlış alarm oranı, derinlik ayrım gücü, yükseklik yakalama oranıdır.
 - Formül: `\mathrm{AUC}=P(s_{+}>s_{-})=\Phi\!\left(\frac{d'}{\sqrt2}\right)` · semboller: `d'` iki grubun ayrımı; `s_+` sorunlu işlemin puanı; `s_-` sağlam işlemin puanı; `\Phi` çan eğrisinin birikimli işlevi
@@ -368,7 +368,7 @@
 - Kaynak: src/ileri-hesap.ts. · [Fawcett, 2006](https://doi.org/10.1016/j.patrec.2005.10.010)
 
 ## 35. Belirsizlik ölçülebilir
-- Öğrenme hedefi: Belirsizlik ölçülebilir konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Bir dağılımın belirsizliğini bit cinsinden hesaplayabilmek.
 - Ana kavram: Shannon entropisi.
 - Görsel mekanizma: Üçgenin üstündeki yükseklik, o dağılımın entropisidir.
 - Formül: `H(p)=-\sum_i p_i\log_2 p_i` · semboller: `H` entropi (bit); `p_i` i. adayın olasılığı; `\log_2` iki tabanında logaritma; `i` adayların sırası
@@ -379,7 +379,7 @@
 - Kaynak: src/ileri-hesap.ts. · [Shannon, 1948](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x)
 
 ## 36. İki dağılım ne kadar farklı?
-- Öğrenme hedefi: İki dağılım ne kadar farklı? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: İki dağılımın farkını ölçüp ölçünün yöne bağlı olduğunu gösterebilmek.
 - Ana kavram: KL sapması.
 - Görsel mekanizma: Yatay eksenler p ve q, yükseklik iki seçenekli durumda sapmadır; duvar kesilmiştir.
 - Formül: `D_{\mathrm{KL}}(p\Vert q)=\sum_i p_i\log_2\frac{p_i}{q_i}=H(p,q)-H(p)` · semboller: `p` gerçek dağılım; `q` modelin dağılımı; `H(p,q)` çapraz entropi; `H(p)` entropi
@@ -393,7 +393,7 @@
 - Öğrenme hedefi: Ön eğitim, ince ayar ve tercih eğitimini sırasıyla ayırt edebilmek.
 - Ana kavram: Aynı modelin davranışı, az sayıda ek örnekle kaydırılır.
 - Görsel mekanizma: Dört sırt dört sözcüktür; derinlik eğitim adımı, yükseklik olasılıktır.
-- Formül: `L=\ln\!\big(1+e^{-(s_a-s_b)}\big)` · semboller: `L` tercih kaybı; `s_a` beğenilen cevabın skoru; `s_b` beğenilmeyenin skoru; `e` sabit sayı, yaklaşık 2,718; `s_a-s_b` ara: −0,67’den 1,41’ye
+- Formül: `L=\ln\!\big(1+e^{-(s_a-s_b)}\big)` · semboller: `L` tercih kaybı; `s_a` beğenilen cevabın skoru; `s_b` beğenilmeyenin skoru; `e` sabit sayı, yaklaşık 2,718; `s_a-s_b` ara: −0,67’den 1,41’e
 - Günlük örnek: Ehliyet genel eğitimdir. Otobüs kullanmak ayrı bir eğitim, “yolcu sert fren sevmez” geri bildirimi ise üçüncüsü.
 - Benzetmenin sınırı: Sürücü neden sert fren yapılmayacağını anlar. Model yalnızca hangi cevabın beğenildiğini sayısal olarak görür.
 - Bilimsel sınır: Yalnızca çıktı kaydırmaları güncellenen küçük, gerçek bir gösterimdir. Büyük modellerde yöntemler farklı ve çok daha kapsamlıdır.
@@ -401,7 +401,7 @@
 - Kaynak: src/data/ogrenme.mjs. · [Ouyang vd., 2022](https://arxiv.org/abs/2203.02155)
 
 ## 38. Bütün modeli değiştirmeden uyarlamak
-- Öğrenme hedefi: Bütün modeli değiştirmeden uyarlamak konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Küçük bir ekle uyarlamanın kaç sayı eğittiğini tam eğitimle karşılaştırabilmek.
 - Ana kavram: LoRA uyarlaması.
 - Görsel mekanizma: Zemin donmuş tablodur; kenardaki iki şerit eğitilen sayılardır. Şerit kalınlığı görünsün diye büyütüldü.
 - Formül: `W'=W+BA,\qquad B\in\mathbb R^{d\times r},\;A\in\mathbb R^{r\times d}` · semboller: `W` donmuş ağırlıklar; `B,A` eğitilen iki ince tablo; `r` şerit genişliği: 8; `d` tablo kenarı: 4.096
@@ -432,7 +432,7 @@
 - Çıkarım: Dosya bozuk görünüyorsa önce kodlamaya bakın: UTF-8.
 - Kaynak: src/yeni-hesap.ts. · [UTF-8 belgesi, RFC 3629](https://www.rfc-editor.org/rfc/rfc3629)
 
-## 41. Birkaç sözcük metnin yarısıdır
+## 41. Sözcüklerin yedide biri, metnin yarısı
 - Öğrenme hedefi: Sözcük sıklığının dağılımını gerçek bir metinde gösterebilmek.
 - Ana kavram: Zipf yasası.
 - Görsel mekanizma: Merkezden uzaklık sıklık sırasının logaritması, yükseklik sözcüğün kaç kez geçtiğidir.
@@ -443,7 +443,7 @@
 - Çıkarım: Nadir konu, nadir sözcük demektir: orada modele daha az güvenin.
 - Kaynak: src/yeni-hesap.ts. · [Piantadosi, 2014](https://doi.org/10.3758/s13423-014-0585-6)
 
-## 42. Yalnız son sözcüğe bakarsan
+## 42. Yalnız son sözcüğe bakarsanız
 - Öğrenme hedefi: Sayarak tahmin ile bağlama bakarak tahmin arasındaki farkı gerçek sayımlarla gösterebilmek.
 - Ana kavram: N-gram ve bağlam.
 - Görsel mekanizma: Üç perde üç bakış biçimidir; tepelerin yüksekliği sözcüğün payıdır.
@@ -466,7 +466,7 @@
 - Kaynak: Tablo E, eğitilmiş gerçek değerler. · [Mikolov vd., 2013](https://arxiv.org/abs/1301.3781)
 
 ## 44. Yakınlık, aradaki açıdır
-- Öğrenme hedefi: Yakınlık, aradaki açıdır konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: İki sözcük vektörünün yakınlığını aradaki açıyla ölçebilmek.
 - Ana kavram: Kosinüs benzerliği.
 - Görsel mekanizma: Yükseklik, iki yönün kosinüs benzerliğidir.
 - Formül: `\cos\theta=\frac{a\cdot b}{\lVert a\rVert\,\lVert b\rVert}=\frac{\sum_i a_ib_i}{\sqrt{\sum_i a_i^2}\sqrt{\sum_i b_i^2}}` · semboller: `a,b` iki sözcüğün ya da belgenin sayıları; `a\cdot b` karşılıklı çarpımların toplamı; `\lVert a\rVert` vektörün uzunluğu; `\theta` aradaki açı
@@ -488,7 +488,7 @@
 - Kaynak: src/yeni-hesap.ts. · [Vaswani vd., 2017](https://arxiv.org/abs/1706.03762)
 
 ## 46. İmza, uzaklığı da söyler
-- Öğrenme hedefi: İmza, uzaklığı da söyler konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Konum imzalarının çarpımının yalnız uzaklığa bağlı olduğunu gösterebilmek.
 - Ana kavram: Konum benzerliği.
 - Görsel mekanizma: Yükseklik iki imzanın iç çarpımıdır, d/2 değerine bölünmüştür.
 - Formül: `PE_p\cdot PE_{p+k}=\sum_{i=0}^{d/2-1}\cos\!\big(k\,\omega_i\big),\qquad \omega_i=10000^{-2i/d}` · semboller: `p` sıra; `k` iki sıra arasındaki uzaklık; `\omega_i` i. dalganın hızı; `d` imza uzunluğu: 64
@@ -531,7 +531,7 @@
 - Kaynak: src/data/tiny-model.json. · [Clark vd., 2019](https://arxiv.org/abs/1906.04341)
 
 ## 50. Uzun metin neden pahalıdır?
-- Öğrenme hedefi: Uzun metin neden pahalıdır? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Metin uzadıkça dikkat hesabının karesel büyüdüğünü hesaplayabilmek.
 - Ana kavram: Karesel maliyet.
 - Görsel mekanizma: Yükseklik, uzunluğun karesiyle büyüyen hücre sayısıdır.
 - Formül: `\text{hücre}=h\,\ell\,n^2,\qquad \frac{(2n)^2}{n^2}=4` · semboller: `n` metindeki parça sayısı; `h` başlık sayısı; `\ell` kat sayısı; `n^2` bakış çifti
@@ -578,7 +578,7 @@
 - Kaynak: src/data/karar.mjs.
 
 ## 54. Puan nasıl paya dönüşür?
-- Öğrenme hedefi: Puan nasıl paya dönüşür? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Puan farkının olasılık farkına nasıl dönüştüğünü hesaplayabilmek.
 - Ana kavram: Softmax yüzeyi.
 - Görsel mekanizma: Yüzey, iki adaylı softmax işlevinin kendisidir.
 - Formül: `p_1=\frac{e^{s_1}}{e^{s_1}+e^{s_2}}=\sigma(s_1-s_2)` · semboller: `s_1,s_2` iki adayın ham puanı; `p_1` birinci adayın payı; `\sigma` S biçimli eğri; `e` sabit sayı, yaklaşık 2,718
@@ -600,7 +600,7 @@
 - Kaynak: Gerçek çıktı dağılımı. · [Holtzman vd., 2019](https://arxiv.org/abs/1904.09751)
 
 ## 56. Zayıf adayları masadan kaldırmak
-- Öğrenme hedefi: Zayıf adayları masadan kaldırmak konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Olasılık eşiğiyle aday listesini kısaltıp kalan payları yeniden bölüştürebilmek.
 - Ana kavram: Çekirdek örnekleme.
 - Görsel mekanizma: Basamaklar birikimli olasılıktır; çizgi eşiktir.
 - Formül: `S_\tau=\min\Big\{S:\sum_{i\in S}p_i\ge\tau\Big\},\qquad p'_i=\frac{p_i}{\sum_{j\in S}p_j}` · semboller: `p_i` i. adayın olasılığı; `\tau` eşik: 0,80; `S` kalan adaylar; `p'_i` yeniden paylaştırılmış olasılık
@@ -611,7 +611,7 @@
 - Kaynak: src/ileri-hesap.ts. · [Holtzman vd., 2019](https://arxiv.org/abs/1904.09751)
 
 ## 57. Model kaç seçenek arasında kaldı?
-- Öğrenme hedefi: Model kaç seçenek arasında kaldı? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Modelin kararsızlığını etkin seçenek sayısı olarak okuyabilmek.
 - Ana kavram: Şaşkınlık (perplexity).
 - Görsel mekanizma: Eğri, belirsizlik arttıkça etkin seçenek sayısının üstel büyümesidir; top modelin gerçek yeridir.
 - Formül: `\mathrm{PP}=2^{H(p)}=\prod_i p_i^{-p_i}` · semboller: `\mathrm{PP}` etkin seçenek sayısı; `H(p)` entropi (bit); `p_i` i. parçanın olasılığı; `\prod` çarpım
@@ -665,7 +665,7 @@
 - Çıkarım: Neden sorusunun cevabı bakmakla değil, değiştirip ölçmekle bulunur.
 - Kaynak: src/data/mudahale.mjs. · [Wiegreffe ve Pinter, 2019](https://arxiv.org/abs/1908.04626) · [Meng vd., 2022](https://arxiv.org/abs/2202.05262)
 
-## 62. Aynı hesabı iki kez yapma
+## 62. Aynı hesabı iki kez yapmamak
 - Öğrenme hedefi: Önbelleğin hesabı azaltıp belleği büyüttüğünü açıklayabilmek.
 - Ana kavram: Anahtar-değer önbelleği.
 - Görsel mekanizma: Yükselen her kare o adımda hesaplanan bir parçadır. Solda baştan, sağda saklayarak.
@@ -698,7 +698,7 @@
 - Çıkarım: Bir modelin dizüstü bilgisayara sığması çoğu zaman bu yuvarlama sayesindedir.
 - Kaynak: src/data/modern.mjs. · [Jacob vd., 2017](https://arxiv.org/abs/1712.05877)
 
-## 65. Önce belgeyi bul, sonra cevapla
+## 65. Önce belgeyi bulmak, sonra cevaplamak
 - Öğrenme hedefi: Belge getirmenin cevabı kaynağa bağladığını ve sınırını söyleyebilmek.
 - Ana kavram: Getirme destekli üretim.
 - Görsel mekanizma: Dört belge levhası, soruya benzerlikleri kadar yükselir. Eşiği geçen yoksa cevap verilmez.
@@ -721,7 +721,7 @@
 - Kaynak: src/data/modern.mjs. · [Dosovitskiy vd., 2020](https://arxiv.org/abs/2010.11929)
 
 ## 67. Resmi bilerek bozmak
-- Öğrenme hedefi: Resmi bilerek bozmak konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Bir görüntünün adım adım gürültüye nasıl karıştığını izleyip açıklayabilmek.
 - Ana kavram: İleri difüzyon.
 - Görsel mekanizma: Derinlik adım, yükseklik o adımda verinin olasılık yoğunluğudur.
 - Formül: `x_t=\sqrt{\bar\alpha_t}\,x_0+\sqrt{1-\bar\alpha_t}\,\varepsilon,\qquad \varepsilon\sim\mathcal N(0,I)` · semboller: `x_0` temiz veri; `x_t` t adım bozulmuş veri; `\bar\alpha_t` kalan sinyalin payı; `\varepsilon` çan eğrisinden gürültü
@@ -759,7 +759,7 @@
 - Günlük örnek: Yol tarif eden biri çok emin konuşabilir. Yine de tabelaya bakarsınız.
 - Benzetmenin sınırı: İnsan emin değilse sesinden anlaşılır. Modelin tonu, doğruyken de yanlışken de aynıdır.
 - Bilimsel sınır: Kılavuz ve cevaplar kurgudur (ornek-dosyalar/kurgu_kilavuz.pdf). Kaynak istemek hatayı azaltır; kaynağın gerçekten açılıp okunması gerekir.
-- Çıkarım: Akıcılık kanıt değildir. Kaynağı aç, satırı bul, sonra güven.
+- Çıkarım: Akıcılık kanıt değildir. Kaynağı açın, satırı bulun, sonra güvenin.
 - Kaynak: Kalai vd., 2025. · [Dil modelleri neden uydurur?](https://openai.com/index/why-language-models-hallucinate/)
 
 ## 71. Uzun işte küçük hata büyür
@@ -770,7 +770,7 @@
 - Günlük örnek: Kulaktan kulağa oyununda her çocuk cümleyi az bozar; sondaki bambaşka bir şey söyler.
 - Benzetmenin sınırı: Oyunda sonuç güldürür. Ödeme listesinde ara kontrol yoksa kimse gülmez.
 - Bilimsel sınır: Adımlar bağımsız ve hatalar kalıcı varsayıldı. Kendi hatasını yakalayan bir sistemde düşüş yavaşlar.
-- Çıkarım: Uzun işi böl, her parçanın sonuna bir kontrol koy.
+- Çıkarım: Uzun işi bölün, her parçanın sonuna bir kontrol koyun.
 - Kaynak: src/yeni-hesap.ts. · [Dziri vd., 2023](https://arxiv.org/abs/2305.18654)
 
 ## 72. Emin ses, doğru ses değildir
@@ -785,7 +785,7 @@
 - Kaynak: src/yeni-hesap.ts. · [Guo vd., 2017](https://arxiv.org/abs/1706.04599)
 
 ## 73. %75 başarı, ama kaç denemede?
-- Öğrenme hedefi: %75 başarı, ama kaç denemede? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Bir başarı yüzdesinin yanına deneme sayısından gelen güven aralığını yazabilmek.
 - Ana kavram: Güven aralığı.
 - Görsel mekanizma: Derinlik deneme sayısı, genişlik olası gerçek başarı aralığıdır.
 - Formül: `\frac{\hat p+\frac{z^2}{2n}\pm z\sqrt{\frac{\hat p(1-\hat p)}{n}+\frac{z^2}{4n^2}}}{1+\frac{z^2}{n}}` · semboller: `\hat p` gözlenen başarı oranı; `n` deneme sayısı; `z` %95 güven için 1,96; `\pm` aralığın iki ucu
@@ -817,7 +817,7 @@
 - Kaynak: src/yeni-hesap.ts. · [Cleveland ve McGill, 1984](https://doi.org/10.1080/01621459.1984.10478080)
 
 ## 76. Toplam doğru, sonuç ters
-- Öğrenme hedefi: Toplam doğru, sonuç ters konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Toplamdaki sıralamanın gruplar ayrılınca neden ters dönebildiğini gösterebilmek.
 - Ana kavram: Simpson paradoksu.
 - Görsel mekanizma: Her taş bir başvurudur; renkli olanlar aynı gün bitenlerdir.
 - Formül: `\frac{a_1}{n_1}>\frac{b_1}{m_1},\;\frac{a_2}{n_2}>\frac{b_2}{m_2}\;\not\Rightarrow\;\frac{a_1+a_2}{n_1+n_2}>\frac{b_1+b_2}{m_1+m_2}` · semboller: `a_i` A masasında biten iş; `n_i` A masasına gelen iş; `b_i` B masasında biten iş; `m_i` B masasına gelen iş
@@ -841,7 +841,7 @@
 ## 78. Kopyanın kopyası
 - Öğrenme hedefi: Yapay üretilmiş veriyle yeniden eğitmenin çeşitliliği neden azalttığını gösterebilmek.
 - Ana kavram: Model çöküşü.
-- Görsel mekanizma: Yirmi kuşak yan yana. Her tepe, yalnız önceki kuşağın on iki örneğinden öğrenilmiştir; tepeler gitgide daralır.
+- Görsel mekanizma: İlk veri ve yirmi kuşak yan yana. Her tepe, yalnız önceki kuşağın on iki örneğinden öğrenilmiştir; tepeler gitgide daralır.
 - Formül: `\sigma_{g+1}=\sqrt{\tfrac1n\sum_i(x_i-\bar x)^2}` · semboller: `\sigma` çeşitlilik: tepenin genişliği; `g` kuşak numarası; `n` görülen örnek: 12; `x_i` önceki kuşağın ürettiği örnek; `\bar x` o örneklerin ortalaması
 - Günlük örnek: Fotokopinin fotokopisi: önce ince çizgiler gider, sonra yazı.
 - Benzetmenin sınırı: Fotokopide bozulmayı gözünüzle görürsünüz. Metinde cümleler düzgün kalır, yalnız çeşit azalır.
@@ -855,8 +855,8 @@
 - Görsel mekanizma: Başak tarlası cevaptır, rüzgâr sorunun tonu. Eğilme açısı onay oranıdır.
 - Günlük örnek: “Yeni saçım yakışmış, değil mi?” sorusunun cevabı baştan bellidir.
 - Benzetmenin sınırı: Arkadaşınız sizi kırmamak için öyle der. Modelin niyeti yoktur; beğenilen cevaplarla eğitildiği için o yöne kayar.
-- Bilimsel sınır: Oranlar gösterim için seçilmiş 12’şer kurgu cevaptan hesaplanmıştır; belirli bir modelin ölçümü değildir. Eğilim araştırmalarda gösterilmiştir.
-- Çıkarım: Onay istersen onay alırsın. Değerlendirme istiyorsan tarafsız sor.
+- Bilimsel sınır: Oranlar gösterim için seçilmiş 12’şer kurgu cevabın payıdır (2/12 ve 10/12); belirli bir modelin ölçümü değildir. Eğilim araştırmalarda gösterilmiştir.
+- Çıkarım: Onay isterseniz onay alırsınız. Değerlendirme istiyorsanız soruyu tarafsız kurun.
 - Kaynak: Sharma vd., 2023. · [Araştırma](https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models)
 
 ## 80. Belgenin içindeki emir
@@ -879,14 +879,14 @@
 - Çıkarım: Acele ettiren ses ne kadar tanıdıksa, geri arama o kadar gereklidir.
 - Kaynak: src/yeni-hesap.ts. · [FTC uyarısı, 2023](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)
 
-## 82. İşe yaramayan veriyi hiç verme
+## 82. İşe yaramayan veriyi hiç vermeyin
 - Öğrenme hedefi: Bir iş için gerekmeyen kişisel alanları ayırabilmek.
 - Ana kavram: Veri minimizasyonu.
 - Görsel mekanizma: Tablonun altı satırı ve dört sütunu; gereksiz sütunlar yere iner.
 - Günlük örnek: Terziye pantolon boyunu kısaltması için kimliğinizi göstermezsiniz.
 - Benzetmenin sınırı: Terzi unutur. Dijital bir hizmette veri kayıtlarda kalabilir; geri almak her zaman mümkün olmaz.
 - Bilimsel sınır: Kayıtlar kurgudur. Adı silmek her zaman yetmez; az kişilik gruplarda kişi yine tanınabilir. Kurumunuzun veri politikası ve KVKK esastır.
-- Çıkarım: Önce sor: Bu bilgi olmadan iş yapılabiliyor mu? Evetse, verme.
+- Çıkarım: Önce şunu sorun: Bu bilgi olmadan iş yapılabiliyor mu? Evetse, vermeyin.
 - Kaynak: KVKK temel ilkeleri. · [6698 sayılı Kanun](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5) · [KVKK, Etken Yapay Zekâ](https://www.kvkk.gov.tr/Icerik/8683/etken-yapay-zeka-agentic-ai)
 
 ## 83. Üç bilgi, bir kişi
@@ -901,7 +901,7 @@
 - Kaynak: src/yeni-hesap.ts. · [Golle, 2006](https://crypto.stanford.edu/~pgolle/papers/census.html) · [Sweeney, 2000](https://dataprivacylab.org/projects/identifiability/paper1.pdf)
 
 ## 84. Sayıyı biraz bulandırmak
-- Öğrenme hedefi: Sayıyı biraz bulandırmak konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Eklenen gürültü ile gizlilik arasındaki dengeyi açıklayabilmek.
 - Ana kavram: Diferansiyel gizlilik.
 - Görsel mekanizma: Yatay eksen eklenen sapma, derinlik gizlilik ayarı, yükseklik olasılık yoğunluğudur.
 - Formül: `\frac{P[M(D)\in S]}{P[M(D')\in S]}\le e^{\varepsilon},\qquad \text{gürültü}\sim\mathrm{Lap}\!\left(\tfrac{1}{\varepsilon}\right)` · semboller: `D,D'` tek kişi farkı olan iki liste; `M` yayımlanan sonuç; `\varepsilon` gizlilik ayarı; `\mathrm{Lap}` sivri tepeli gürültü
@@ -955,7 +955,7 @@
 - Kaynak: src/yeni-hesap.ts. · [Amdahl, 1967](https://doi.org/10.1145/1465482.1465560)
 
 ## 89. Bin işlemci neden bin kat hız etmez?
-- Öğrenme hedefi: Bin işlemci neden bin kat hız etmez? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Bölünemeyen payın, işlemci sayısı ne olursa olsun hızı nasıl sınırladığını hesaplayabilmek.
 - Ana kavram: Amdahl yasası.
 - Görsel mekanizma: Yükseklik hızlanma katıdır.
 - Formül: `S(n)=\frac{1}{(1-p)+\dfrac{p}{n}},\qquad \lim_{n\to\infty}S=\frac{1}{1-p}` · semboller: `S` hızlanma katı; `p` bölünebilen pay; `n` işlemci sayısı; `1-p` sırayla yapılan pay
@@ -965,7 +965,7 @@
 - Çıkarım: Hızı, bölünemeyen parça belirler.
 - Kaynak: src/ileri-hesap.ts. · [Amdahl, 1967](https://doi.org/10.1145/1465482.1465560)
 
-## 90. Önce işi tart, sonra modeli seç
+## 90. Önce işi tartın, sonra modeli seçin
 - Öğrenme hedefi: Bir işi altı ölçüyle değerlendirip uygun model basamağını gerekçesiyle seçebilmek.
 - Ana kavram: Görev profili.
 - Görsel mekanizma: Üç iş, üç altıgen. Her köşe bir ölçüdür; sütun, o köşenin puanı kadar yükselir.
@@ -992,7 +992,7 @@
 - Formül: `C=\frac{T_g\,p_g+T_c\,p_c}{10^{6}}` · semboller: `C` işin bedeli (USD); `T_g` giriş tokenı, 10.000; `T_c` çıkış tokenı, 2.000; `p_g,\;p_c` milyon token başına giriş ve çıkış fiyatı; `10^{6}` bir milyon
 - Günlük örnek: Bir mektup için kargo uçağı kiralamazsınız; posta yeter.
 - Benzetmenin sınırı: Postanın ne taşıyabildiği bellidir. Modelin yetip yetmediği ancak kendi işinizde denenerek anlaşılır.
-- Bilimsel sınır: Resmî fiyat sayfaları, 27.12.2026. Standart API, kısa bağlam; vergi, araç, önbellek ve düşünme tokenı hariç. *Haiku 5.5 için başlangıç fiyatı. Aynı kuledeki modeller eşdeğer değildir.
+- Bilimsel sınır: Resmî fiyat sayfaları, 27.12.2026. Standart API, kısa bağlam; vergi, araç, önbellek ve düşünme tokenı hariç. *Haiku 5.5 için başlangıç fiyatı. Aynı basamaktaki modeller eşdeğer değildir.
 - Çıkarım: En iyi model, işi doğru yapan en ucuz modeldir.
 - Kaynak: [OpenAI](https://developers.openai.com/api/docs/pricing) · [Google](https://aistudio.google.com/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/models/overview)
 
@@ -1007,7 +1007,7 @@
 - Çıkarım: Büyük modeli varsayılan değil, istisna yapın.
 - Kaynak: src/yeni-hesap.ts. · [Chen vd., 2023](https://arxiv.org/abs/2305.05176)
 
-## 94. Büyük işi parçala, her parçayı ehline ver
+## 94. Büyük işi parçalayın, her parçayı ehline verin
 - Öğrenme hedefi: Bir işi parçalarına ayırıp her parçayı uygun araca, modele ya da insana verebilmek.
 - Ana kavram: İş ayrıştırma.
 - Görsel mekanizma: Tek büyük blok dört akışa bölünür. Yığınlar bedeldir: 1 taş 0,0001 dolar.
@@ -1015,7 +1015,7 @@
 - Günlük örnek: Düğün yemeğinde pilavı aşçı yapar, hesabı muhasebeci tutar, davetiyeyi siz imzalarsınız.
 - Benzetmenin sınırı: Aşçı ile muhasebeci konuşup anlaşır. Parçalar arasında bilgiyi siz taşımazsanız kimse taşımaz.
 - Bilimsel sınır: Parça büyüklükleri örnektir, fiyatlar 27.12.2026 tarihlidir. Çok küçük işlerde bölmenin zahmeti kazancı aşar.
-- Çıkarım: Hesabı betiğe, yorumu modele, kararı insana ver.
+- Çıkarım: Hesabı betiğe, yorumu modele, kararı insana verin.
 - Kaynak: src/arac-hesap.ts.
 
 ## 95. Puan tablosu nasıl okunur?
@@ -1025,7 +1025,7 @@
 - Günlük örnek: Otomobil testinde birinci gelen araç, sizin dar sokağınıza sığmayabilir.
 - Benzetmenin sınırı: Araba testinde ölçüler elle tutulur. Burada puan, birçok farklı sınavın birleşimidir.
 - Bilimsel sınır: Artificial Analysis Intelligence Index, yayımlanan en yüksek ayarlar, 27.12.2026. Düşünme düzeyleri farklı olduğu için birebir eşdeğer kıyas değildir. Liste seçkidir; sıralama hızla değişir.
-- Çıkarım: Sıralama bir başlangıçtır; seçimi kendi işinle sınayarak yap.
+- Çıkarım: Sıralama bir başlangıçtır; seçimi kendi işinizle sınayarak yapın.
 - Kaynak: [Güncel tablo](https://artificialanalysis.ai/models/releases) · [Yöntem](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
 
 ## 96. Aynı fiyata daha iyisi var mı?
@@ -1035,7 +1035,7 @@
 - Günlük örnek: Pazarda aynı domatesi biri otuza, biri kırka satıyorsa kırka alan pazarı dolaşmamıştır.
 - Benzetmenin sınırı: Domatesi elinize alıp bakarsınız. Puan, sizin işinize benzemeyen bir sınavdan gelir.
 - Bilimsel sınır: Fiyat ve puanlar 27.12.2026 tarihlidir; birkaç puanlık fark ölçüm hatası olabilir. Puan en yüksek ayarda ölçüldü, bedel ise standart örnek içindir. Haiku’da başlangıç fiyatı alındı.
-- Çıkarım: Önce geride kalanları ele, kalanları kendi işinle sına.
+- Çıkarım: Önce geride kalanları eleyin, kalanları kendi işinizle sınayın.
 - Kaynak: src/deney.ts.
 
 ## 97. Yeni sürüm, eski sınav
@@ -1056,7 +1056,7 @@
 - Günlük örnek: Dört atışta üç tura gelen para hileli sayılmaz.
 - Benzetmenin sınırı: Parayı bin kez atabilirsiniz. Sınav sorusunu siz yazarsınız; on iki yerine altmış soru gerçek bir emektir.
 - Bilimsel sınır: Kesin McNemar sınaması. “Fark kanıtlanmadı” demek “fark yok” demek değildir.
-- Çıkarım: Küçük sınavda büyük söz söyleme: soru sayısını artır.
+- Çıkarım: Küçük sınavda büyük söz söylemeyin: soru sayısını artırın.
 - Kaynak: src/arac-hesap.ts. · [McNemar, 1947](https://doi.org/10.1007/BF02295996)
 
 ## 99. İndirilebilir model ne demek?
@@ -1066,7 +1066,7 @@
 - Günlük örnek: Komşunuz börek tarifini verdi diye fırın, malzeme ve ustalık da gelmez.
 - Benzetmenin sınırı: Tarifi okuyunca ne yaptığını anlarsınız. Ağırlık dosyası ise milyarlarca sayıdır; okuyarak anlaşılmaz.
 - Bilimsel sınır: Ollama kütüphanesindeki indirme boyutları, 27.12.2026; çalıştırmak için ek bellek gerekir. Ollama bir model değil, model çalıştırma aracıdır.
-- Çıkarım: “Açık” sözcüğünü görünce üç şey sor: lisansı ne, donanımım yeter mi, kim bakacak?
+- Çıkarım: “Açık” sözcüğünü görünce üç soru sorun: lisansı ne, donanımım yeter mi, kim bakacak?
 - Kaynak: [Muse Glimmer 1.5](https://ollama.com/library/muse-glimmer-1.5) · [Qwen4](https://ollama.com/library/qwen4) · [Mistral 5 Nano](https://ollama.com/library/mistral-5-nano) · [DeepSeek V4.1](https://ollama.com/library/deepseek-v4.1-flash)
 
 ## 100. Verim nereye gidiyor?
@@ -1086,7 +1086,7 @@
 - Günlük örnek: Evde ampul değiştirmek için tabure, çatıya çıkmak için iskele gerekir. Tabureyle başlayın.
 - Benzetmenin sınırı: Çatının yüksekliği bellidir. İşin zorluğu ise çoğu zaman denemeden anlaşılmaz.
 - Bilimsel sınır: Örnek modeller pilot önerisidir, eşdeğerlik iddiası değildir. Veri hassassa basamaktan önce ortamın onaylı olup olmadığına bakılır.
-- Çıkarım: Aşağıdan başla. Yetmediğini gördüğünde bir basamak çık.
+- Çıkarım: Aşağıdan başlayın. Yetmediğini gördüğünüzde bir basamak çıkın.
 - Kaynak: Sağlayıcıların model seçme kılavuzları. · [OpenAI](https://developers.openai.com/api/docs/guides/model-selection) · [Google](https://aistudio.google.com/docs/choosing-a-model) · [Anthropic](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)
 
 ## 102. Kapıların gerçek adları
@@ -1097,7 +1097,7 @@
 - Benzetmenin sınırı: Numaranızı başka operatöre taşıyabilirsiniz. Sohbet geçmişi ise kendiliğinden taşınmaz.
 - Bilimsel sınır: Tablo en çok bilinen dört sağlayıcıyı gösterir; bir öneri sırası değildir. Kurumunuzun onayladığını kullanın.
 - Çıkarım: Bir sağlayıcı, bir kapı, bir iş.
-- Kaynak: [Claude indirme](https://claude.com/download) · [ChatGPT masaüstü](https://learn.chatgpt.com/docs/app) · [Copilot CLI](https://github.com/github/copilot-cli) · [Google araçları](https://github.com/google-gemini/gemini-cli)
+- Kaynak: [Claude indirme](https://claude.com/download) · [ChatGPT masaüstü](https://learn.chatgpt.com/docs/app) · [Copilot CLI](https://github.com/github/copilot-cli) · [Google araçları](https://antigravity.google/download)
 
 ## 103. İki sohbet ekranı, aynı üç düğme
 - Öğrenme hedefi: Claude ve ChatGPT ekranında dosya ekleme, model seçme ve veri ayarının yerini bulabilmek.
@@ -1166,7 +1166,7 @@
 - Günlük örnek: Kontağı çevirmeden önce doğru arabaya bindiğinize bakarsınız.
 - Benzetmenin sınırı: Yanlış araba çalışmaz. Komut ise yanlış klasörde de sessizce çalışır.
 - Bilimsel sınır: macOS ve Linux’ta komut farklıdır. API hesabıyla da girilebilir; o zaman kullandıkça ödenir.
-- Çıkarım: Kur, sürümü sor, klasöre geç, başla.
+- Çıkarım: Kurun, sürüme bakın, klasöre geçin, başlayın.
 - Kaynak: [Kurulum](https://code.claude.com/docs/en/setup) · [Başlangıç](https://code.claude.com/docs/en/quickstart)
 
 ## 110. Codex CLI: aynı yol, başka anahtar
@@ -1318,7 +1318,7 @@
 - Günlük örnek: Fırıncı hamuru geceden kurar, ama sabah fırını açacak birinin orada olması gerekir.
 - Benzetmenin sınırı: Fırın kapalıysa ekmek olmadığını görürsünüz. Çalışmayan görev ise sessizdir; “bugün çalıştı” satırı isteyin.
 - Bilimsel sınır: Yerel görev bilgisayar kapalıyken çalışmaz. Kapalıyken de sürmesi gereken iş bulut görevidir ve kurum izni ister.
-- Çıkarım: Önce elle çalıştır, sonra saate bağla.
+- Çıkarım: Önce elle çalıştırın, sonra saate bağlayın.
 - Kaynak: [Masaüstünde zamanlanmış görev](https://code.claude.com/docs/en/desktop-scheduled-tasks) · [Codex zamanlanmış görevler](https://learn.chatgpt.com/docs/automations)
 
 ## 125. Ekranı kullanmak son çaredir
@@ -1348,10 +1348,10 @@
 - Günlük örnek: Bakıcıya “iyi bak” demezsiniz; “saat birde bir kaşık şurup” dersiniz.
 - Benzetmenin sınırı: Bakıcı garip bir durumda sizi arar. Ajanın ne zaman duracağını da dosyaya yazmanız gerekir.
 - Bilimsel sınır: Örnek araç Claude Code; başka araçlarda adlar ve kısayollar değişir. Kural dosyası bir yönlendirmedir; engellemek için izin ve korumalı alan gerekir.
-- Çıkarım: Sınayamadığın kuralı yazma.
+- Çıkarım: Sınayamadığınız kuralı yazmayın.
 - Kaynak: ornek-dosyalar/proje/CLAUDE.md.
 
-## 128. Dosyalarınla aynı ekranda
+## 128. Dosyalarınızla aynı ekranda
 - Öğrenme hedefi: Bir IDE’nin dört bölümünü tanıyıp küçük bir işi beş adımda başlatabilmek.
 - Ana kavram: Çalışma ortamı (IDE).
 - Görsel mekanizma: Taşlardan bir ekran: dosyalar, editör, terminal ve ajan paneli. Değişen satır renk değiştirir.
@@ -1371,7 +1371,7 @@
 - Çıkarım: En ucuz düzeltme, işe başlamadan yapılandır.
 - Kaynak: [VS Code](https://code.claude.com/docs/en/vscode-extension) · [İzin kipleri](https://code.claude.com/docs/en/permission-modes)
 
-## 130. “Şuraya bak” yerine satırı göster
+## 130. “Şuraya bak” yerine satırı gösterin
 - Öğrenme hedefi: Bir soruyu dosya ve satır aralığıyla sınırlayarak sorabilmek.
 - Ana kavram: Kesin bağlam.
 - Görsel mekanizma: Üç satır seçilir, kısayola basılır; seçim soruya küçük bir adres olarak eklenir.
@@ -1388,7 +1388,7 @@
 - Günlük örnek: Ustaya “araba ses çıkarıyor” demekle sesi dinletmek aynı şey değildir.
 - Benzetmenin sınırı: Usta sesi duyar ve başka arızaları da sezer. Ajan yalnız terminalde yazanı okur.
 - Bilimsel sınır: Yazım VS Code eklentisi içindir. Terminalde parola ya da kişisel veri varsa etiketi kullanmayın.
-- Çıkarım: Önce nedeni iste, sonra düzeltmeyi.
+- Çıkarım: Önce nedeni isteyin, sonra düzeltmeyi.
 - Kaynak: [VS Code eklentisi: bağlam ekleme](https://code.claude.com/docs/en/vs-code-guide#add-context-to-a-prompt)
 
 ## 132. Kimsenin dokunmadığı eski makro
@@ -1398,7 +1398,7 @@
 - Günlük örnek: Eski bir evde duvar yıkmadan önce hangisinin taşıyıcı olduğuna bakılır.
 - Benzetmenin sınırı: Duvar yıkılınca ses çıkar. Bozulan makro ise aylarca yanlış toplam verebilir.
 - Bilimsel sınır: Üç örnek kurgudur ve her durumu kapsamaz. Asıl dosyanın kopyasında çalışın.
-- Çıkarım: Anlat, sına, değiştir, yeniden sına.
+- Çıkarım: Anlattırın, sınayın, değiştirin, yeniden sınayın.
 - Kaynak: [Eski kodu anlamak ve sınamak](https://code.claude.com/docs/en/common-workflows)
 
 ## 133. Kabul etmeden önce iki satırı okuyun
@@ -1408,7 +1408,7 @@
 - Günlük örnek: Noterde imzadan önce yalnız değişen maddeyi değil, silinen maddeyi de okursunuz.
 - Benzetmenin sınırı: Noter size sorar: “Okudunuz mu?” Ekrandaki kabul düğmesi sormaz.
 - Bilimsel sınır: Örnek araç Claude Code; başka araçlarda adlar ve kısayollar değişir. Tek tek kabul, dosya düzenleme önerilerinde bulunur; komutların etkisini göstermez.
-- Çıkarım: Yeşile basmak okumak değildir: silinen satıra da bak.
+- Çıkarım: Yeşile basmak okumak değildir: silinen satıra da bakın.
 - Kaynak: [VS Code](https://code.claude.com/docs/en/vscode-extension)
 
 ## 134. Düzeltmeyi satırın üstüne yazın
@@ -1418,7 +1418,7 @@
 - Günlük örnek: Öğretmen düzeltmeyi kâğıdın arkasına değil, yanlış sözcüğün üstüne yazar.
 - Benzetmenin sınırı: Öğrenci kırmızıyı görünce nedenini sorabilir. Ajan sormadan kabul eder; notunuz yanlışsa yanlış uygulanır.
 - Bilimsel sınır: Adlar masaüstü uygulamasındaki Code bölümüne aittir ve sürümle değişebilir.
-- Çıkarım: Üç not yazdıysan üç değişiklik say.
+- Çıkarım: Üç not yazdıysanız üç değişiklik sayın.
 - Kaynak: [Fark görünümünde yorum](https://code.claude.com/docs/en/desktop#review-changes-with-diff-view)
 
 ## 135. Aynı iş, dört ayrı serbestlik
@@ -1438,7 +1438,7 @@
 - Günlük örnek: Yazdığınız mektubu silebilirsiniz; postaya verdiğinizi silemezsiniz.
 - Benzetmenin sınırı: Postaya vermek ayrı bir harekettir. Ajanda yazmak ile göndermek aynı akışın içinde olabilir.
 - Bilimsel sınır: Örnek araç Claude Code; başka araçlarda adlar ve kısayollar değişir. Belgeye göre son 100 denetim noktası tutulur ve bu özellik sürüm denetiminin yerini tutmaz.
-- Çıkarım: Geri alınamayan adımdan önce dur.
+- Çıkarım: Geri alınamayan adımdan önce durun.
 - Kaynak: [Denetim noktaları](https://code.claude.com/docs/en/checkpointing)
 
 ## 137. Komut satırında ilk oturum
@@ -1468,7 +1468,7 @@
 - Günlük örnek: İyi bir aşçı bıçağı bırakmadan ocağın altını kısar.
 - Benzetmenin sınırı: Aşçının eli kısar kısmaz ateş azalır. Durdurulan ajanın yaptığı değişiklik ise dosyada kalmıştır.
 - Bilimsel sınır: Kısayollar Claude Code içindir. ! ile çalışan komut gerçekten çalışır; sormaz.
-- Çıkarım: Yanlış gittiğini görünce bitmesini bekleme: Esc.
+- Çıkarım: Yanlış gittiğini görünce bitmesini beklemeyin: Esc.
 - Kaynak: [Etkileşimli kip](https://code.claude.com/docs/en/interactive-mode) · [Komutlar](https://code.claude.com/docs/en/commands)
 
 ## 140. Ekran görüntüsünden tabloya
@@ -1488,7 +1488,7 @@
 - Günlük örnek: Toplantı uzayınca tahtayı özetleyip silersiniz; yeni toplantıda ise tahta baştan boştur.
 - Benzetmenin sınırı: Tahtadan silineni katılanlar hatırlar. Özetten düşen ayrıntıyı model hatırlamaz.
 - Bilimsel sınır: Örnek araç Claude Code; başka araçlarda adlar ve kısayollar değişir. Yüzdeler kurgudur.
-- Çıkarım: Aynı iş: özetle. Yeni iş: temizle.
+- Çıkarım: Aynı iş: özetleyin. Yeni iş: temizleyin.
 - Kaynak: [Komutlar](https://code.claude.com/docs/en/commands)
 
 ## 142. Hangi komuta “evet” dersiniz?
@@ -1498,17 +1498,17 @@
 - Günlük örnek: Çocuk “bakabilir miyim?” derse evet, “kesebilir miyim?” derse önce neyi diye sorarsınız.
 - Benzetmenin sınırı: Çocuğun elindeki makası görürsünüz. Komutun içindeki silme sözü uzun bir satırın ortasında saklı kalabilir.
 - Bilimsel sınır: Dört komut örnektir. Zararsız görünen bir komut başka bir komutu da çalıştırabilir.
-- Çıkarım: Oku, yaz, sil, gönder: hangisi olduğunu bilmiyorsan evet deme.
+- Çıkarım: Oku, yaz, sil, gönder: hangisi olduğunu bilmiyorsanız evet demeyin.
 - Kaynak: Kurgu istekler.
 
-## 143. Bir kez kur, her ay çalıştır
+## 143. Bir kez kurun, her ay çalıştırın
 - Öğrenme hedefi: Tekrarlanan bir işin kayıtlı komutla neden daha denetlenebilir olduğunu açıklayabilmek.
 - Ana kavram: Tekrarlanabilir betik.
 - Görsel mekanizma: Aynı cam çizgi iki ayın dosyasını işler. 1 taş 1 TL; her satır bir kayıttır.
 - Günlük örnek: Çamaşır makinesinin programı gibi: bir kez seçersiniz, her hafta aynı düğmeye basarsınız.
 - Benzetmenin sınırı: Makine yanlış programı da sadakatle uygular. Betik de öyle; önce ne yaptığını anlayın.
 - Bilimsel sınır: Betik ve kayıtlar kurgudur; çıktılar gerçekten çalıştırılmıştır. Yapay zekâ betiği yazıp açıklayabilir, hesabı Python yapar.
-- Çıkarım: Bir kez yapacaksan sohbet, her ay yapacaksan betik.
+- Çıkarım: Bir kez yapacaksanız sohbet, her ay yapacaksanız betik.
 - Kaynak: ornek-dosyalar/proje/rapor.py. · [Python csv](https://docs.python.org/3/library/csv.html) · [Claude Code başlangıç](https://code.claude.com/docs/en/quickstart)
 
 ## 144. Yazılı kural başka, kilit başka
@@ -1518,7 +1518,7 @@
 - Günlük örnek: “Lütfen dokunmayın” yazısı ile müze camı aynı şey değildir.
 - Benzetmenin sınırı: Camın yerini görürsünüz. Yazılımdaki sınır görünmez; ayarı açıp kontrol etmeniz gerekir.
 - Bilimsel sınır: Korumalı alanın kapsamı ürüne göre değişir ve tek başına tam güvenlik sağlamaz. “Tam erişim” bir kalite ayarı değildir.
-- Çıkarım: Kuralı dosyaya yaz, sınırı sisteme koydur, onayı elinde tut.
+- Çıkarım: Kuralı dosyaya yazın, sınırı sisteme koydurun, onayı elinizde tutun.
 - Kaynak: [Codex korumalı alan](https://learn.chatgpt.com/docs/sandboxing) · [Claude Code korumalı alan](https://code.claude.com/docs/en/sandboxing)
 
 ## 145. Rica değil, kilit: kanca
@@ -1538,7 +1538,7 @@
 - Günlük örnek: Zamanlayıcılı fırın siz uyurken pişirir; ama yanında otomatik kapanan bir sigorta ister.
 - Benzetmenin sınırı: Fırının sigortası hazır gelir. Buradaki sigortayı, yani kontrol betiğini siz yazarsınız.
 - Bilimsel sınır: Örnek araç Claude Code; başka araçlarda adlar ve kısayollar değişir. Windows PowerShell’de cat, Get-Content’in kısa adıdır.
-- Çıkarım: İnsan aradan çıkıyorsa yerine bir kontrol koy.
+- Çıkarım: İnsan aradan çıkıyorsa yerine bir kontrol koyun.
 - Kaynak: [Etkileşimsiz kullanım](https://code.claude.com/docs/en/headless)
 
 ## 147. Kırk dosya, tek satır
@@ -1548,17 +1548,17 @@
 - Günlük örnek: Boyacı bütün duvara başlamadan önce köşede küçük bir kare dener.
 - Benzetmenin sınırı: Boya her yerde aynı kurur. Model ise dördüncü dosyada ilk üçünde görmediğiniz bir şeyle karşılaşabilir.
 - Bilimsel sınır: Sayılar kurgudur. Gerçek mesajlarda kişisel veri vardır; önce kimlik gizleme ve kurum izni gerekir.
-- Çıkarım: Üç dosyada okumadan kırk dosyada çalıştırma.
+- Çıkarım: Üç dosyada okumadan kırk dosyada çalıştırmayın.
 - Kaynak: [Etkileşimsiz çalıştırma](https://code.claude.com/docs/en/headless) · [Codex: codex exec](https://learn.chatgpt.com/docs/non-interactive-mode)
 
-## 148. Üçüncü kez anlatıyorsan yaz
+## 148. Üçüncü kez anlatıyorsanız yazın
 - Öğrenme hedefi: Tekrarlanan bir işi beceri dosyasına dönüştürebilmek.
 - Ana kavram: Beceri (skill) yazımı.
 - Görsel mekanizma: Başlık satırı ne zaman kullanılacağını, altındaki maddeler nasıl yapılacağını söyler; komut tek sözcüğe iner.
 - Günlük örnek: Büyükannenin tarifi deftere geçince börek herkesin elinden aynı çıkar.
 - Benzetmenin sınırı: Tarif “göz kararı” diyebilir. Beceri dosyasında göz kararı diye bir ölçü yoktur.
 - Bilimsel sınır: Örnek araç Claude Code; başka araçlarda adlar ve kısayollar değişir. Beceri yetki vermez; dosyaya yazılan yasak da tek başına engel değildir.
-- Çıkarım: Yöntemi sohbette değil, dosyada sakla.
+- Çıkarım: Yöntemi sohbette değil, dosyada saklayın.
 - Kaynak: [Beceriler](https://code.claude.com/docs/en/skills)
 
 ## 149. Dört sözcük, dört ayrı iş
@@ -1599,10 +1599,10 @@
 - Günlük örnek: Üç arşiv odasını üç kişi tarar; ama tek bir mektubu üç kişi yazarsa ortaya yamalı bohça çıkar.
 - Benzetmenin sınırı: Üç kişi koridorda karşılaşıp konuşur. Yardımcı ajanların buluştuğu tek yer ana konuşmadır.
 - Bilimsel sınır: Özetin atladığı ayrıntı ana konuşmaya hiç ulaşmaz; önemli iddiada kaynağa dönülür.
-- Çıkarım: Bağımsız işi böl, bağlı işi bölme.
+- Çıkarım: Bağımsız işi bölün, bağlı işi bölmeyin.
 - Kaynak: [Alt ajanlar](https://code.claude.com/docs/en/sub-agents)
 
-## 153. Takıldığında dört soru
+## 153. Takıldığınızda dört soru
 - Öğrenme hedefi: Sık görülen dört takılmayı belirtisinden tanıyıp doğru çareyi uygulayabilmek.
 - Ana kavram: Sorun giderme.
 - Görsel mekanizma: Dört belirti, dört neden, dört çare satır satır eşleşir.
@@ -1619,7 +1619,7 @@
 - Günlük örnek: Tamirci “hallettim” deyince değişen parçayı görmek istersiniz.
 - Benzetmenin sınırı: Parça elinize gelir. Dosyada değişen bir rakam ise yan yana koymadan göze çarpmaz.
 - Bilimsel sınır: Örnek kurgudur. Commit yerel kayıttır; push dışarı aktarımdır ve ayrı izin ister. Hassas belgeler uzak depoya konmaz.
-- Çıkarım: Söz yerine fark iste: ne silindi, ne eklendi, kaynak aynı mı?
+- Çıkarım: Söz yerine fark isteyin: ne silindi, ne eklendi, kaynak aynı mı?
 - Kaynak: [git diff](https://git-scm.com/docs/git-diff) · [git status](https://git-scm.com/docs/git-status)
 
 ## 155. Biri yazsın, öteki denetlesin
@@ -1649,7 +1649,7 @@
 - Günlük örnek: İyi bir yemek defteri malzemenin yanına “piştiğini nasıl anlarsınız?” notunu da yazar.
 - Benzetmenin sınırı: Yemeğin piştiğini tadınca anlarsınız. Birleştirilmiş tablonun doğruluğu ancak sayınca belli olur.
 - Bilimsel sınır: İstekler örnektir; dosya adlarını ve sınırları kendi işinize göre değiştirin. Kişisel veri girmeden önce kurum kuralına bakın.
-- Çıkarım: İsteği yazarken denetimini de yaz.
+- Çıkarım: İsteği yazarken denetimini de yazın.
 - Kaynak: ornek-dosyalar/hazir-istekler.md. · [Masaüstü uygulaması](https://code.claude.com/docs/en/desktop)
 
 ## 158. IDE için altı hazır iş
@@ -1659,7 +1659,7 @@
 - Günlük örnek: Terzi provada iğneyle tutturur; dikişi siz aynaya baktıktan sonra atar.
 - Benzetmenin sınırı: Aynada eğri dikişi görürsünüz. Yönergede kayan bir sözcük ise ancak farkı okuyunca ortaya çıkar.
 - Bilimsel sınır: İstekler örnektir. Duyuru sayfası yayına ancak kurumun kendi sürecinden geçerek çıkar.
-- Çıkarım: Okuyan işle başla, değiştiren işe sonra geç.
+- Çıkarım: Okuyan işle başlayın, değiştiren işe sonra geçin.
 - Kaynak: ornek-dosyalar/hazir-istekler.md. · [VS Code eklentisi](https://code.claude.com/docs/en/vs-code-guide) · [Codex IDE eklentisi](https://learn.chatgpt.com/docs/codex/ide)
 
 ## 159. Komut satırı için altı hazır iş
@@ -1679,7 +1679,7 @@
 - Günlük örnek: Terzi de marangoz da metre kullanır. İş farklı, alet aynıdır.
 - Benzetmenin sınırı: Metre herkes için aynı ölçer. Yapay zekâ ise her ekibin kendi örneğiyle ayrıca sınanmalıdır.
 - Bilimsel sınır: Beş ekip örnektir; her iş yerinin yapısı başkadır. Aynı tür iş, sizde başka bir ekipte olabilir.
-- Çıkarım: “Yapay zekâ bizim ekibe uyar mı?” deme. “Şu iş uyar mı?” de.
+- Çıkarım: “Yapay zekâ bizim ekibe uyar mı?” demeyin. “Şu iş uyar mı?” deyin.
 - Kaynak: Kurgu örnekler.
 
 ## 161. İyi istek dört ayak üstünde durur
@@ -1689,10 +1689,10 @@
 - Günlük örnek: Taksiye binip “beni götür” demezsiniz: nereye, hangi yoldan, saat kaça kadar söylersiniz.
 - Benzetmenin sınırı: Şoför anlamazsa sorar. Model çoğu zaman sormaz, tahmin edip devam eder.
 - Bilimsel sınır: Dört bileşen bir hatırlatma çerçevesidir. İyi istek hatayı azaltır, sonucu kontrol etme gereğini kaldırmaz.
-- Çıkarım: Amaç, bağlam, sınır, çıktı: biri eksikse tahmine bırakmışsın demektir.
+- Çıkarım: Amaç, bağlam, sınır, çıktı: biri eksikse işi tahmine bırakmışsınız demektir.
 - Kaynak: İstem yazma kılavuzları. · [OpenAI kılavuzu](https://developers.openai.com/api/docs/guides/prompt-engineering)
 
-## 162. Açık talepleri süz, sırala, doğrula
+## 162. Açık talepleri süzün, sıralayın, doğrulayın
 - Öğrenme hedefi: Bir tabloda süzme, sıralama ve toplamı yapıp eksik kaydı ayırabilmek.
 - Ana kavram: Denetlenebilir tablo işlemi.
 - Görsel mekanizma: Her taş 1 TL. Tablo ile taş yığınları aynı kayıttan beslenir.
@@ -1703,7 +1703,7 @@
 - Çıkarım: Yapay zekâ işlemi hızlandırır. Sonucu onaylayan kişi sizsiniz.
 - Kaynak: ornek-dosyalar/talepler.csv ve kalite_hatasi.csv (kurgu).
 
-## 163. Tutmayan 270 lira nerede?
+## 163. Tutmayan iki satır nerede?
 - Öğrenme hedefi: İki listeyi eşleştirip farkları türüne göre ayırabilmek.
 - Ana kavram: Mutabakat.
 - Görsel mekanizma: Makbuzlar banka kayıtlarıyla satır satır eşleşir; tutmayan satırlar işaretlenir.
@@ -1711,7 +1711,7 @@
 - Günlük örnek: Çorapları eşleştirince sorun hepsinde değil, tek kalan iki çoraptadır.
 - Benzetmenin sınırı: Tek çorabı atarsınız. Tek kalan kaydı ise atamaz, kapatamaz, yalnız ilgilisine sorarsınız.
 - Bilimsel sınır: Kayıtlar kurgudur. Dokuza bölünme bir ipucudur, kanıt değildir.
-- Çıkarım: Toplama değil, tutmayan satıra bak.
+- Çıkarım: Toplama değil, tutmayan satıra bakın.
 - Kaynak: Kurgu kayıtlar.
 
 ## 164. Altmış ödemeden hangisine bakmalı?
@@ -1735,14 +1735,14 @@
 - Çıkarım: İyi bir sistem hatayı örtmez; işi durdurup size gösterir.
 - Kaynak: NIST AI 600-1. · [NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
 
-## 166. Cevabın hangi sayfada?
+## 166. Cevap hangi sayfada?
 - Öğrenme hedefi: Genel kural ile istisnayı sayfa numarasıyla ayırıp olmayan bilgiyi “yok” diye bırakabilmek.
 - Ana kavram: Dayanağıyla cevap.
 - Görsel mekanizma: 12 sayfalık kurgu belge. Dayanak olan sayfalar öne çıkar.
 - Günlük örnek: İlaç kutusunda günde iki yazar; prospektüsün içinde “böbrek hastaları hariç” yazar.
 - Benzetmenin sınırı: Prospektüste uyarılar kalın yazılır. Uzun bir belgede istisna sıradan bir satır gibi durabilir.
 - Bilimsel sınır: Belge kurgudur, gerçek bir başvuru takvimi değildir. Sayfa numarası tek başına yetmez; sayfayı açıp okuyun.
-- Çıkarım: Sor: genel kural ne, istisnası ne, hangi sayfada, ne eksik?
+- Çıkarım: Şunları sorun: genel kural ne, istisnası ne, hangi sayfada, ne eksik?
 - Kaynak: ornek-dosyalar/kurgu_basvuru_12s.pdf. · [Liu vd., 2024](https://aclanthology.org/2024.tacl-1.9/)
 
 ## 167. Tek sözcük süreyi değiştirir
@@ -1752,17 +1752,17 @@
 - Günlük örnek: “Perşembeye kadar” ile “perşembe dâhil” arasında bir gün vardır.
 - Benzetmenin sınırı: Arkadaşınıza sorup düzeltirsiniz. Kaçırılmış itiraz süresi çoğu zaman geri gelmez.
 - Bilimsel sınır: Metinler kurgudur; gerçek süre hesabında resmî metne ve hukuk birimine bakılır.
-- Çıkarım: Özet isteme; madde madde fark iste.
+- Çıkarım: Özet istemeyin; madde madde fark isteyin.
 - Kaynak: Kurgu metin.
 
-## 168. Bir cümleyi üçe böl
+## 168. Bir cümleyi üçe bölmek
 - Öğrenme hedefi: Resmî bir metni anlamını bozmadan sadeleştirip sonucu ölçebilmek.
 - Ana kavram: Okunabilirlik.
 - Görsel mekanizma: Her küre bir sözcük, her yay bir cümledir.
 - Günlük örnek: Büyükanneye telefonda yol tarif eder gibi: önce sola, sonra düz, sonra fırının yanı.
 - Benzetmenin sınırı: Büyükanne anlamazsa sorar. Müşteri çoğu kez sormaz, yanlış belgeyle gelir.
 - Bilimsel sınır: Metinler kurgudur. Sözcük sayısı kolay okunmanın yalnız bir ölçüsüdür; hukuki karşılığı olan sözler değiştirilmeden önce birime sorulur.
-- Çıkarım: Sadeleştir, sonra eksik söz var mı diye iki metni yan yana oku.
+- Çıkarım: Sadeleştirin, sonra eksik söz var mı diye iki metni yan yana okuyun.
 - Kaynak: src/yeni-hesap.ts. · [Flesch, 1948](https://doi.org/10.1037/h0057532)
 
 ## 169. Taslak modelden, imza sizden
@@ -1772,7 +1772,7 @@
 - Günlük örnek: Davetiye taslağında tarihi bilmiyorsanız “…/…/…” bırakırsınız; aklınıza gelen günü yazmazsınız.
 - Benzetmenin sınırı: Davetiyede boşluk hemen görülür. Model boşluğu inandırıcı bir metinle doldurabilir; “uydurma, işaretle” demek gerekir.
 - Bilimsel sınır: Kurgu bir yazıdır; resmî işlem ya da mevzuat görüşü değildir. Biçim, dayanak ve yetki kurumca denetlenir.
-- Çıkarım: İste: “Bilmediğini uydurma, köşeli ayraçla işaretle.”
+- Çıkarım: Şöyle isteyin: “Bilmediğini uydurma, köşeli ayraçla işaretle.”
 - Kaynak: ornek-dosyalar/resmi_yazi_taslak.md.
 
 ## 170. Mesaj doğru masaya
@@ -1793,7 +1793,7 @@
 - Günlük örnek: Aile bütçesinde maaşın payını hesaplamak kolaydır; bu, ayın iyi geçip geçmediğini söylemez.
 - Benzetmenin sınırı: Evde nedeni bilirsiniz. Rapordaki iki sayıya bakan model bilmez; sorarsanız inandırıcı bir neden uydurabilir.
 - Bilimsel sınır: Tutarlar rapordan, paylar bu iki tutardan hesaplanmıştır. Finansman bileşimini gösterir; performans veya neden göstermez.
-- Çıkarım: Ölçüleni yaz, hesabı göster, yorumu ayır.
+- Çıkarım: Ölçüleni yazın, hesabı gösterin, yorumu ayırın.
 - Kaynak: Rapor §2.3, PDF s. 59. · [Altındağ Belediyesi 2025 Faaliyet Raporu](https://www.altindag.bel.tr/upload/raporlardosyalar/4c2d8IISpAHxo0f.pdf#page=59)
 
 ## 172. Gelecek ay kaç talep gelir?
@@ -1830,7 +1830,7 @@
 - Kaynak: src/yeni-hesap.ts. · [Little, 1961](https://doi.org/10.1287/opre.9.3.383)
 
 ## 175. Eşiği bedel belirler
-- Öğrenme hedefi: Eşiği bedel belirler konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: İki hatanın bedelinden en uygun eşiği hesaplayabilmek.
 - Ana kavram: Karar eşiği.
 - Görsel mekanizma: Yatay eksen eşik, derinlik kaçırma bedeli, yükseklik beklenen bedeldir; iz en iyi eşiktir.
 - Formül: `C(e)=\pi\,C_k\,\Phi(e-d')+(1-\pi)\,C_y\,\big(1-\Phi(e)\big)` · semboller: `e` eşik; `C_k` kaçırılan sorunun bedeli; `C_y` yanlış alarmın bedeli; `\pi` sorunlu işlem oranı: 0,10; `d'` ayrım gücü: 1,5
@@ -1840,7 +1840,7 @@
 - Çıkarım: Doğru eşik teknik değil, değer yargısı içeren bir karardır.
 - Kaynak: src/ileri-hesap.ts. · [Fawcett, 2006](https://doi.org/10.1016/j.patrec.2005.10.010)
 
-## 176. Kazancı kontrolle birlikte hesapla
+## 176. Kazancı kontrolle birlikte hesaplayın
 - Öğrenme hedefi: Zaman kazancını kontrol ve hata bedeliyle birlikte hesaplayabilmek.
 - Ana kavram: Net kazanç.
 - Görsel mekanizma: Her kadran altmış dakikadır; renkli yaylar işin bölümleridir.
@@ -1852,7 +1852,7 @@
 - Kaynak: src/yeni-hesap.ts. · [Noy ve Zhang, 2023](https://doi.org/10.1126/science.adh2586)
 
 ## 177. Hangi işi tek tek kontrol etmeli?
-- Öğrenme hedefi: Hangi işi tek tek kontrol etmeli? konusunu sayıyla açıklayabilmek.
+- Öğrenme hedefi: Hata olasılığı ve bedelinden hangi işin tek tek kontrol edileceğine karar verebilmek.
 - Ana kavram: Kontrol eşiği.
 - Görsel mekanizma: Yatay eksen hata olasılığı, derinlik hatanın bedeli; tepe kesilince düzlük, kontrol etmenin sabit bedelidir.
 - Formül: `\text{kontrol et}\iff q\,B>K\iff q>\frac{K}{B}` · semboller: `q` çıktının hatalı olma olasılığı; `B` hatanın bedeli: 90 dk; `K` kontrolün bedeli: 5 dk; `K/B` eşik
@@ -1872,14 +1872,14 @@
 - Çıkarım: Ajan hazırlar, araç hesaplar, insan onaylar.
 - Kaynak: KVKK, 12 Mart 2026. · [Etken Yapay Zekâ](https://www.kvkk.gov.tr/Icerik/8683/etken-yapay-zeka-agentic-ai)
 
-## 179. On dakikada bir iş çöz
+## 179. On dakikada bir iş çözün
 - Öğrenme hedefi: İstem yazma, araçla hesaplama ve doğrulamayı tek işte uygulayabilmek.
 - Ana kavram: İste, hesapla, doğrula.
 - Görsel mekanizma: Kadranın on dilimi on dakikadır; her adım kendi diliminde yükselir.
 - Günlük örnek: İlk kez pilav yaparken ölçüyü yazar, saate bakar, sonunda tadarsınız.
 - Benzetmenin sınırı: Pilavda damak tadı değişir. Burada doğru cevap tektir: 750.
 - Bilimsel sınır: Kayıtlar kurgudur. Gerçek ya da kişisel veri kullanmayın. Süre öneridir.
-- Çıkarım: Bugün buradan bir alışkanlıkla çık: iste, hesapla, doğrula.
+- Çıkarım: Bugün buradan bir alışkanlıkla çıkın: isteyin, hesaplayın, doğrulayın.
 - Kaynak: ornek-dosyalar klasörü. · [ETOPLA](https://support.microsoft.com/tr-tr/excel/functions/sumif-function)
 
 ## 180. Tek cümleden çalışan araç
@@ -2065,9 +2065,9 @@
 - Formül: `\omega=\log_4 r,\qquad \text{iş}\propto N^{\omega}` · semboller: `r` 4 × 4 için gereken çarpma: 64, 49, 48; `\omega` büyüme üssü: 3; 2,81; 2,79; `N` büyük tablonun kenarı; `\propto` ile orantılı: yöntem iç içe uygulanınca
 - Günlük örnek: Her gün yürüdüğümüz yolda, yıllar sonra bir kestirme buluruz.
 - Benzetmenin sınırı: Kestirmeyi yürüyüp görürüz. Bu kestirmenin doğruluğu ise yürüyerek değil, her terimi hesaplayarak gösterilir.
-- Bilimsel sınır: 48, karmaşık sayılı 4 × 4 tablolar içindir; her sayı türünde geçerli diye okunmamalıdır. Tek çarpmanın eksilmesi günlük bilgisayarı duyulur biçimde hızlandırmaz. Bu yol, yalnız sonucu kendiliğinden sınanabilen sorularda işler.
+- Bilimsel sınır: 48, önce karmaşık sayılı 4 × 4 tablolar için bulundu; aynı yıl kesirli katsayılarla da gösterildi. Yalnız 0 ve 1 ile hesapta 47 yol 2022’den beri biliniyor. Tek çarpmanın eksilmesi günlük bilgisayarı duyulur biçimde hızlandırmaz. Bu yol, yalnız sonucu kendiliğinden sınanabilen sorularda işler.
 - Çıkarım: Model öneriyor, hesap karar veriyor.
-- Kaynak: [AlphaEvolve makalesi](https://huggingface.co/papers/2506.13131) · [Sonuçlar ve doğrulama kodu](https://raw.githubusercontent.com/google-deepmind/alphaevolve_results/main/README.md)
+- Kaynak: [AlphaEvolve makalesi](https://huggingface.co/papers/2506.13131) · [Kesirli katsayılarla 48 çarpma](https://arxiv.org/abs/2506.13242) · [Sonuçlar ve doğrulama kodu](https://raw.githubusercontent.com/google-deepmind/alphaevolve_results/main/README.md)
 
 ## 197. Kanıtı adım adım denetleyen makine
 - Öğrenme hedefi: Çok örnek ile kanıt arasındaki farkı ve biçimsel denetimin neyi güvenceye aldığını söyleyebilmek.
@@ -2078,7 +2078,7 @@
 - Benzetmenin sınırı: Halka elde kopar. Denetleyici ise yalnız yazılan önermeye bakar; önerme soruyu yanlış anlatıyorsa kanıt doğru, cevap yanlış olur.
 - Bilimsel sınır: Denetlenen şey kanıttır, sorunun doğru yazıldığı değil. Yol hâlâ dar: 2025’te DeepSeek-Prover-V2, üniversite düzeyindeki 658 yarışma sorusunun 47’sini kanıtlayabildi.
 - Çıkarım: Kırk örnek umut verir, kanıt söz verir.
-- Kaynak: [DeepSeek-Prover-V2](https://huggingface.co/papers/2504.21801) · [Lean 4 kanıt denetleyicisi](https://raw.githubusercontent.com/leanprover/lean4/master/README.md)
+- Kaynak: [DeepSeek-Prover-V2, 2. sürüm](https://arxiv.org/abs/2504.21801v2) · [Lean 4 kanıt denetleyicisi](https://raw.githubusercontent.com/leanprover/lean4/master/README.md)
 
 ## 198. Bu ders böyle yapıldı
 - Öğrenme hedefi: Bölümdeki yolların bu derste nasıl kullanıldığını ve neyin insanda kaldığını söyleyebilmek.
@@ -2107,6 +2107,6 @@
 - Görsel mekanizma: Dersin başındaki 5.338 sayı yeniden şehir olur. Bu kez ne olduklarını biliyorsunuz.
 - Günlük örnek: Haritayı öğrenen yolunu kendi seçer; harita onun yerine yürümez.
 - Benzetmenin sınırı: Haritadaki yol pek değişmez. Yapay zekâ araçları hızla değişir; bu dersin tarihini aklınızda tutun.
-- Bilimsel sınır: Modeller, fiyatlar ve özellikler 27.12.2026 tarihinde doğrulanmıştır. Kaynakların tamamı sunumla birlikte verilen kaynak listesindedir.
-- Çıkarım: Açık sor, araçla hesapla, kaynağından doğrula.
+- Bilimsel sınır: Modeller, fiyatlar ve özellikler 27.12.2026 ile 01.01.2027 arasında doğrulanmıştır. Kaynakların tamamı sunumla birlikte verilen kaynak listesindedir.
+- Çıkarım: Soruyu açık kurun, araçla hesaplayın, kaynağından doğrulayın.
 - Kaynak: Dr. Mustafa Raşit Şahin. · [mustafaras.github.io](https://mustafaras.github.io/)

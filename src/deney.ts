@@ -20,7 +20,7 @@ export const nicem=(v:Float32Array,bits:number)=>quantize([Array.from(v)],bits) 
 /** Sözcük tablosunun ilk üç ana bileşeni (kuvvet yinelemesi) */
 export const GOMME=(()=>{const E=model.weights.E as number[][],n=E.length,d=16,mu=Array.from({length:d},(_,j)=>E.reduce((a,r)=>a+r[j],0)/n),X=E.map(r=>r.map((v,j)=>v-mu[j]));const B:number[][]=[],lam:number[]=[];for(let k=0;k<3;k++){let v=Array.from({length:d},(_,j)=>Math.sin(j*1.7+k+1));for(let t=0;t<400;t++){for(const b of B){const c=b.reduce((a,x,i)=>a+x*v[i],0);v=v.map((x,i)=>x-c*b[i])}const p=X.map(r=>r.reduce((a,x,i)=>a+x*v[i],0));v=v.map((_,j)=>X.reduce((a,r,i)=>a+r[j]*p[i],0));const m=Math.hypot(...v);lam[k]=m;v=v.map(x=>x/m)}B.push(v)}
   const tot=X.flat().reduce((a,x)=>a+x*x,0);return {xyz:X.map(r=>B.map(b=>b.reduce((a,x,i)=>a+x*r[i],0))),oran:lam.reduce((a,x)=>a+x,0)/tot}})();
-/* ---- Riskler: kurgu sayımlar; olasılık (k+1)/(n+2) ile hesaplanır ---- */
+/* ---- Riskler: kurgu sayımlar. Önyargı sahnesinde modelin tahmini (k+1)/(n+2); dalkavuklukta ham pay k/n ---- */
 export const kestir=(k:number,n:number)=>(k+1)/(n+2);
 export const ONYARGI={n:20,egri:[16,4],denk:[10,10]};export const YAG={n:12,k:[2,10,1]};
 /* ---- Modeller: 27.12.2026'da resmî fiyat sayfalarından okundu (USD / 1 milyon token, standart, kısa bağlam) ---- */

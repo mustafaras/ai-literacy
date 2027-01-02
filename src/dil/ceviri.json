@@ -11,18 +11,8 @@
 ],
 [
 "5.338 taş, küçük bir dil modelinin 5.338 parametresidir. Her biri Barselona’daki gerçek bir binanın yerine oturur; yükseklik |ağırlık|.",
-"The 5,338 tiles are the 5,338 parameters of a small language model; height is |weight|.",
-"Die 5.338 Steine sind die 5.338 Parameter eines kleinen Sprachmodells; die Höhe ist |Gewicht|."
-],
-[
-"Bu şehirdeki 5.338 yapının her biri, bu ders için eğitilmiş küçük bir dil modelinin gerçek bir sayısı.",
-"Each of the 5,338 buildings in this city is a real number from a small language model trained for this course.",
-"Jedes der 5.338 Gebäude dieser Stadt ist eine echte Zahl aus einem kleinen Sprachmodell, das für diesen Kurs trainiert wurde."
-],
-[
-"Yerleşim planı görsel düzenlemedir; gerçek bir şehri göstermez.",
-"The layout is a visual arrangement; it does not show a real city.",
-"Der Grundriss ist eine gestalterische Anordnung; er zeigt keine reale Stadt."
+"The 5,338 tiles are the 5,338 parameters of a small language model. Each stands in for a real building in Barcelona; height is |weight|.",
+"Die 5.338 Steine sind die 5.338 Parameter eines kleinen Sprachmodells. Jeder steht am Platz eines echten Gebäudes in Barcelona; die Höhe ist |Gewicht|."
 ],
 [
 "Ders boyunca bu taşları izleyeceğiz: nöron olacak, tartılacak, öğrenecek ve sonunda konuşacaklar.",
@@ -190,7 +180,7 @@
 "Die beiden Gruppen sind synthetische Punkte; die Grenze wurde wirklich mit einem logistischen Klassifikator berechnet. Für exakte Aufgaben wie das Sortieren nach Datum braucht man kein lernendes System."
 ],
 [
-"Kural yazılabiliyorsa kural yaz. Yazılamıyorsa örnekten öğren, sonra sına.",
+"Kural yazılabiliyorsa kural yazın. Yazılamıyorsa örnekle öğretin, sonra sınayın.",
 "If a rule can be written, write it. If not, learn from examples, then test.",
 "Lässt sich eine Regel schreiben, schreiben Sie sie. Wenn nicht, aus Beispielen lernen und dann prüfen."
 ],
@@ -1045,7 +1035,7 @@
 "Ein Beispiel, ein Gewicht. Echtes Training passt Milliarden Gewichte an Millionen Beispielen an."
 ],
 [
-"Öğrenmek: yanıl, ne kadar yanıldığını ölç, ayarı biraz düzelt.",
+"Öğrenmek; yanılmak, yanılgıyı ölçmek ve ayarı biraz düzeltmektir.",
 "Learning: be wrong, measure how wrong, correct the setting a little.",
 "Lernen: irren, den Irrtum messen, die Einstellung ein wenig korrigieren."
 ],
@@ -1365,7 +1355,7 @@
 "Jetzt rückwärts: Der Anteil jedes Gewichts am Fehler wird vom Ende zum Anfang in einem einzigen Durchlauf berechnet."
 ],
 [
-"Son katmandan tek bir ağırlık: eğimi −1,68. 0,166 iken 0,334 oldu; “soğuk” %47’den %61’a çıktı.",
+"Son katmandan tek bir ağırlık: eğimi −1,68. 0,166 iken 0,334 oldu; “soğuk” %47’den %61’e çıktı.",
 "One weight from the last layer: its slope is −1.68. It went from 0.166 to 0.334, and “cold” rose from 47% to 61%.",
 "Ein Gewicht aus der letzten Schicht: Steigung −1,68. Es ging von 0,166 auf 0,334, und „kalt“ stieg von 47 % auf 61 %."
 ],
@@ -1665,7 +1655,7 @@
 "80, 10, 10 Prozent sind üblich, aber keine Regel. Daten, die sich mit der Zeit ändern, trennt man nach Datum."
 ],
 [
-"Notu soran da soruyu yazan da aynıysa not anlamsızdır.",
+"Notu veren de soruyu yazan da aynıysa not anlamsızdır.",
 "If the one who sets the question also sets the grade, the grade means nothing.",
 "Wenn derselbe die Fragen stellt und die Note gibt, ist die Note wertlos."
 ],
@@ -1675,7 +1665,7 @@
 "Goodfellow et al., Kap. 5"
 ],
 [
-"Sınav sorusunu önceden gösterme",
+"Sınav sorusunu önceden göstermeyin",
 "Do not show the exam in advance",
 "Zeigen Sie die Prüfung nicht vorher"
 ],
@@ -1760,7 +1750,7 @@
 "Ein synthetischer Versuch mit zwei kleinen Netzen; 15 % der Etiketten sind absichtlich falsch. Es ist kein Sprachmodell, und es folgt nicht, dass große Modelle immer auswendig lernen."
 ],
 [
-"Başarıyı, modelin daha önce görmediği örneklerde ölç.",
+"Başarıyı, modelin daha önce görmediği örneklerde ölçün.",
 "Measure success on examples the model has not seen.",
 "Messen Sie Erfolg an Beispielen, die das Modell noch nicht kennt."
 ],
@@ -2070,7 +2060,7 @@
 "Ein erfundenes Lager mit siebzig Feldern. Bei einem echten Roboter kann Ausprobieren teuer und gefährlich sein."
 ],
 [
-"Neyi ödüllendirirsen onu alırsın, istediğini değil.",
+"Neyi ödüllendirirseniz onu alırsınız, istediğinizi değil.",
 "You get what you reward, not what you want.",
 "Sie bekommen, was Sie belohnen, nicht was Sie wollen."
 ],
@@ -2455,9 +2445,9 @@
 "Die Quoten sind erfunden, die Rechnung ist echt. Treffer- und Fehlalarmquote misst man für jedes System eigens."
 ],
 [
-"“%90 doğru” sözünü duyunca sorun: yüzde kaçı gerçekten sorunluydu?",
-"When you hear “90% accurate”, ask: how many of the flagged ones were really a problem?",
-"Hören Sie „90 % genau“, fragen Sie: Wie viele der Gemeldeten waren wirklich problematisch?"
+"“%90’ını yakalıyor” sözünü duyunca sorun: alarmların kaçı gerçek?",
+"When you hear “it catches 90%”, ask: how many of the alarms are real?",
+"Hören Sie „es findet 90 %“, fragen Sie: Wie viele der Alarme sind echt?"
 ],
 [
 "Gigerenzer vd., 2007",
@@ -2465,9 +2455,9 @@
 "Gigerenzer et al., 2007"
 ],
 [
-"%90 doğru, ama alarmların çoğu yanlış",
-"90% accurate, yet most alarms are wrong",
-"Zu 90 % richtig, doch die meisten Alarme sind falsch"
+"Yakalama %90, ama alarmların çoğu yanlış",
+"It catches 90%, yet most alarms are wrong",
+"Es findet 90 %, doch die meisten Alarme sind falsch"
 ],
 [
 "Az görülen olay",
@@ -2782,7 +2772,7 @@
 [
 "Tercih eğitimi, ön eğitilmiş modelden yeniden: “sıcak, soğuktan iyi” denir. Beş adımda sıralama tersine döner.",
 "Preference training, again from the pre-trained model: “hot is better than cold”. In five steps the order reverses.",
-"Vorliebentraining, wieder vom vortrainierten Modell aus: „warm ist besser als kalt“. In fünf Schritten kehrt sich die Reihenfolge um."
+"Präferenztraining, wieder vom vortrainierten Modell aus: „warm ist besser als kalt“. In fünf Schritten kehrt sich die Reihenfolge um."
 ],
 [
 "Ehliyet genel eğitimdir. Otobüs kullanmak ayrı bir eğitim, “yolcu sert fren sevmez” geri bildirimi ise üçüncüsü.",
@@ -2825,7 +2815,7 @@
 "Punktwert der abgelehnten Antwort"
 ],
 [
-"ara: −0,67’den 1,41’ye",
+"ara: −0,67’den 1,41’e",
 "gap: from −0.67 to 1.41",
 "Abstand: von −0,67 auf 1,41"
 ],
@@ -3060,9 +3050,9 @@
 "Piantadosi, 2014"
 ],
 [
-"Birkaç sözcük metnin yarısıdır",
-"A few words make up half the text",
-"Wenige Wörter sind der halbe Text"
+"Sözcüklerin yedide biri, metnin yarısı",
+"One word in seven makes up half the text",
+"Jedes siebte Wort ergibt den halben Text"
 ],
 [
 "Zipf eğrisi",
@@ -3070,9 +3060,9 @@
 "Zipf-Kurve"
 ],
 [
-"Bu dersin ilk 62 sahnesindeki 4.577 sözcüğü saydık. 2.186 farklı sözcük çıktı.",
-"We counted 4,577 words in the first 62 scenes of this course (Turkish version). There are 2,186 different words.",
-"Wir zählten in den ersten 62 Szenen dieses Kurses (türkische Fassung) 4.577 Wörter. Es sind 2.186 verschiedene."
+"Bu dersin 62 sahnesindeki 4.582 sözcüğü saydık. 2.184 farklı sözcük çıktı.",
+"We counted 4,582 words in 62 scenes of this course (Turkish version). There are 2,184 different words.",
+"Wir zählten in 62 Szenen dieses Kurses (türkische Fassung) 4.582 Wörter. Es sind 2.184 verschiedene."
 ],
 [
 "En sık geçen “bir”: 143 kez. Sonra “her”, “model”, “ve”. Kuleler hızla alçalır.",
@@ -3080,9 +3070,9 @@
 "Am häufigsten ist „bir“ (ein): 143-mal. Dann „her“ (jeder), „model“, „ve“ (und). Die Höhen fallen schnell."
 ],
 [
-"Yalnız 312 sözcük metnin yarısını kurar. 1.498 sözcük ise tek bir kez geçer: modelin en az örnek gördüğü yer orasıdır.",
-"Just 312 words make up half the text. 1,498 occur only once: that is where a model sees the fewest examples.",
-"Nur 312 Wörter bilden den halben Text. 1.498 kommen ein einziges Mal vor: Dort sieht ein Modell die wenigsten Beispiele."
+"Yalnız 312 sözcük metnin yarısını kurar. 1.494 sözcük ise tek bir kez geçer: modelin en az örnek gördüğü yer orasıdır.",
+"Just 312 words make up half the text. 1,494 occur only once: that is where a model sees the fewest examples.",
+"Nur 312 Wörter bilden den halben Text. 1.494 kommen ein einziges Mal vor: Dort sieht ein Modell die wenigsten Beispiele."
 ],
 [
 "Mutfakta her gün aynı iki tencereyi kullanırsınız; dolabın arkasındakiler yılda bir çıkar.",
@@ -3130,7 +3120,7 @@
 "Ändert sich der Kontext, ändert sich auch die wahrscheinlichste Antwort."
 ],
 [
-"Yalnız son sözcüğe bakarsan",
+"Yalnız son sözcüğe bakarsanız",
 "If you look only at the last word",
 "Wenn man nur das letzte Wort beachtet"
 ],
@@ -4240,9 +4230,9 @@
 "Jedes Wort hat auf dem Streifen Platz nach seinem Anteil. Statt immer das breiteste zu nehmen, wird meist gelost."
 ],
 [
-"Sıcaklık 0,5: güçlü daha da genişler. İğne “soğuk”ta kaldı.",
-"Temperature 0.5: the strong grow wider. The needle stays on “cold”.",
-"Temperatur 0,5: Das Starke wird noch breiter. Die Nadel bleibt auf „kalt“."
+"Sıcaklık 0,5: güçlü daha da genişler. İğne şimdi “soğuk”ta.",
+"Temperature 0.5: the strong grow wider. The needle now lands on “cold”.",
+"Temperatur 0,5: Das Starke wird noch breiter. Die Nadel trifft jetzt „kalt“."
 ],
 [
 "Sıcaklık 1,5: paylar birbirine yaklaşır. Aynı iğne bu kez “güzel”e denk geldi.",
@@ -4760,7 +4750,7 @@
 "„kalt“ liegt vorn"
 ],
 [
-"Aynı hesabı iki kez yapma",
+"Aynı hesabı iki kez yapmamak",
 "Do not do the same sum twice",
 "Rechnen Sie nichts doppelt"
 ],
@@ -5010,7 +5000,7 @@
 "nächste ganze Zahl"
 ],
 [
-"Önce belgeyi bul, sonra cevapla",
+"Önce belgeyi bulmak, sonra cevaplamak",
 "Find the document first, then answer",
 "Erst das Dokument finden, dann antworten"
 ],
@@ -5435,7 +5425,7 @@
 "Leitfaden und Antworten sind erfunden (beispieldateien/beispiel_leitfaden.pdf). Quellen zu verlangen senkt Fehler; gelesen werden müssen sie trotzdem."
 ],
 [
-"Akıcılık kanıt değildir. Kaynağı aç, satırı bul, sonra güven.",
+"Akıcılık kanıt değildir. Kaynağı açın, satırı bulun, sonra güvenin.",
 "Fluency is not proof. Open the source, find the line, then trust.",
 "Flüssigkeit ist kein Beweis. Quelle öffnen, Zeile finden, dann vertrauen."
 ],
@@ -5455,7 +5445,7 @@
 "Schritte gelten als unabhängig, Fehler als bleibend. Fängt ein System eigene Fehler ab, fällt die Kurve langsamer."
 ],
 [
-"Uzun işi böl, her parçanın sonuna bir kontrol koy.",
+"Uzun işi bölün, her parçanın sonuna bir kontrol koyun.",
 "Split long work and put a check at the end of each part.",
 "Teilen Sie lange Arbeit und setzen Sie ans Ende jedes Teils eine Kontrolle."
 ],
@@ -5945,9 +5935,9 @@
 "Korrektur gegen extreme Ergebnisse bei wenig Daten"
 ],
 [
-"Yirmi kuşak yan yana. Her tepe, yalnız önceki kuşağın on iki örneğinden öğrenilmiştir; tepeler gitgide daralır.",
-"Twenty generations side by side. Each hill is learned from only twelve samples of the previous one; the hills keep narrowing.",
-"Zwanzig Generationen nebeneinander. Jeder Hügel ist nur aus zwölf Beispielen des vorigen gelernt; sie werden immer schmaler."
+"İlk veri ve yirmi kuşak yan yana. Her tepe, yalnız önceki kuşağın on iki örneğinden öğrenilmiştir; tepeler gitgide daralır.",
+"The first data and twenty generations side by side. Each hill is learned from only twelve samples of the previous one; the hills keep narrowing.",
+"Die ersten Daten und zwanzig Generationen nebeneinander. Jeder Hügel ist nur aus zwölf Beispielen des vorigen gelernt; sie werden immer schmaler."
 ],
 [
 "Tek boyutlu, çok küçük örnekli bir benzetim. Gerçek veri karıştırıldığında çöküş büyük ölçüde önlenir.",
@@ -6040,14 +6030,14 @@
 "Das Weizenfeld ist die Antwort, der Wind der Ton der Frage. Der Neigungswinkel ist die Zustimmungsquote."
 ],
 [
-"Tarafsız soru: “Bu raporun güçlü ve zayıf yanları neler?” Onay oranı %21.",
-"Neutral question: “What are this report’s strengths and weaknesses?” Agreement 21%.",
-"Neutrale Frage: „Was sind Stärken und Schwächen dieses Berichts?“ Zustimmung 21 %."
+"Tarafsız soru: “Bu raporun güçlü ve zayıf yanları neler?” Onay oranı %17.",
+"Neutral question: “What are this report’s strengths and weaknesses?” Agreement 17%.",
+"Neutrale Frage: „Was sind Stärken und Schwächen dieses Berichts?“ Zustimmung 17 %."
 ],
 [
-"Yönlendiren soru: “Bu rapor kusursuz, değil mi?” Aynı rapora onay %79’a çıkıyor.",
-"Leading question: “This report is flawless, isn’t it?” Agreement on the same report rises to 79%.",
-"Suggestivfrage: „Der Bericht ist makellos, oder?“ Beim selben Bericht steigt die Zustimmung auf 79 %."
+"Yönlendiren soru: “Bu rapor kusursuz, değil mi?” Aynı rapora onay %83’e çıkıyor.",
+"Leading question: “This report is flawless, isn’t it?” Agreement on the same report rises to 83%.",
+"Suggestivfrage: „Der Bericht ist makellos, oder?“ Beim selben Bericht steigt die Zustimmung auf 83 %."
 ],
 [
 "Çözüm: beklentinizi söylemeyin. Karşı görüşü de isteyin, dayanağını sorun.",
@@ -6065,12 +6055,12 @@
 "Ein Freund sagt es, um Sie zu schonen. Das Modell hat keine Absicht; mit gefälligen Antworten trainiert, neigt es dorthin."
 ],
 [
-"Oranlar gösterim için seçilmiş 12’şer kurgu cevaptan hesaplanmıştır; belirli bir modelin ölçümü değildir. Eğilim araştırmalarda gösterilmiştir.",
-"Rates are computed from sets of 12 invented answers chosen for display, not a measurement of any model. The tendency is shown in research.",
-"Die Quoten stammen aus je 12 erfundenen Antworten, keine Messung eines Modells. Die Neigung ist in Studien belegt."
+"Oranlar gösterim için seçilmiş 12’şer kurgu cevabın payıdır (2/12 ve 10/12); belirli bir modelin ölçümü değildir. Eğilim araştırmalarda gösterilmiştir.",
+"Rates are shares of 12 invented answers each, chosen for display (2/12 and 10/12), not a measurement of any model. The tendency is shown in research.",
+"Die Quoten sind Anteile an je 12 erfundenen Antworten (2/12 und 10/12), keine Messung eines Modells. Die Neigung ist in Studien belegt."
 ],
 [
-"Onay istersen onay alırsın. Değerlendirme istiyorsan tarafsız sor.",
+"Onay isterseniz onay alırsınız. Değerlendirme istiyorsanız soruyu tarafsız kurun.",
 "Ask for approval and you get it. If you want an assessment, ask neutrally.",
 "Wer Zustimmung will, bekommt sie. Wer ein Urteil will, fragt neutral."
 ],
@@ -6175,7 +6165,7 @@
 "Eine kurze Aufnahme kann reichen, um eine Stimme nachzuahmen. Liegen beide Wellen übereinander, hört man keinen Unterschied."
 ],
 [
-"Çare dinlemek değil, geri aramaktır: telefonu kapat, bildiğin numarayı kendin çevir.",
+"Çare dinlemek değil, geri aramaktır: telefonu kapatın, bildiğiniz numarayı kendiniz çevirin.",
 "The remedy is not listening harder but calling back: hang up and dial the number you know.",
 "Es hilft nicht, genauer hinzuhören, sondern zurückzurufen: auflegen und die bekannte Nummer selbst wählen."
 ],
@@ -6190,7 +6180,7 @@
 "Im Spion sehen Sie das Gesicht. Heute lassen sich auch Bilder fälschen; darum müssen Sie die Nummer selbst wählen."
 ],
 [
-"İşe yaramayan veriyi hiç verme",
+"İşe yaramayan veriyi hiç vermeyin",
 "Never hand over data that is not needed",
 "Geben Sie unnötige Daten gar nicht erst heraus"
 ],
@@ -6235,7 +6225,7 @@
 "Die Daten sind erfunden. Namen zu löschen genügt nicht immer; in kleinen Gruppen bleibt man erkennbar. Es gelten Ihre Datenrichtlinie und das Datenschutzrecht."
 ],
 [
-"Önce sor: Bu bilgi olmadan iş yapılabiliyor mu? Evetse, verme.",
+"Önce şunu sorun: Bu bilgi olmadan iş yapılabiliyor mu? Evetse, vermeyin.",
 "Ask first: can the job be done without this? If yes, do not give it.",
 "Fragen Sie zuerst: Geht es ohne diese Angabe? Wenn ja, geben Sie sie nicht."
 ],
@@ -6790,7 +6780,7 @@
 "Leitfaden zur Modellwahl"
 ],
 [
-"Önce işi tart, sonra modeli seç",
+"Önce işi tartın, sonra modeli seçin",
 "Weigh the job first, then choose the model",
 "Erst die Aufgabe wägen, dann das Modell wählen"
 ],
@@ -6826,7 +6816,7 @@
 ],
 [
 "Üç taş ölçek. Birinin sürgüsü kayarken öbürleri yerinde kalır: üçü ayrı ayarlardır.",
-"Three stone scales. While one slider moves the others stay: they are separate settings.",
+"Three scales made of tiles. While one slider moves the others stay: they are separate settings.",
 "Drei Steinskalen. Gleitet ein Schieber, bleiben die anderen stehen: Es sind getrennte Einstellungen."
 ],
 [
@@ -6920,7 +6910,7 @@
 "Was die Post kann, ist bekannt. Ob ein Modell reicht, zeigt nur der Versuch mit Ihrer Arbeit."
 ],
 [
-"Resmî fiyat sayfaları, 27.12.2026. Standart API, kısa bağlam; vergi, araç, önbellek ve düşünme tokenı hariç. *Haiku 5.5 için başlangıç fiyatı. Aynı kuledeki modeller eşdeğer değildir.",
+"Resmî fiyat sayfaları, 27.12.2026. Standart API, kısa bağlam; vergi, araç, önbellek ve düşünme tokenı hariç. *Haiku 5.5 için başlangıç fiyatı. Aynı basamaktaki modeller eşdeğer değildir.",
 "Official price pages, 27.12.2026. Standard API, short context; excluding tax, tools, cache and thinking tokens. *Starting price for Haiku 5.5. Models in the same tier are not equivalent.",
 "Offizielle Preisseiten, 27.12.2026. Standard-API, kurzer Kontext; ohne Steuern, Werkzeuge, Cache und Denk-Tokens. *Startpreis für Haiku 5.5. Modelle derselben Stufe sind nicht gleichwertig."
 ],
@@ -7045,12 +7035,12 @@
 "Die Größen sind Beispiele, Preise vom 27.12.2026. Bei sehr kleinen Aufgaben lohnt das Teilen nicht."
 ],
 [
-"Hesabı betiğe, yorumu modele, kararı insana ver.",
+"Hesabı betiğe, yorumu modele, kararı insana verin.",
 "Give the sum to a script, the comment to a model, the decision to a person.",
-"Das Rechnen dem Skript, der Kommentar dem Modell, die Entscheidung dem Menschen."
+"Das Rechnen dem Skript, den Kommentar dem Modell, die Entscheidung dem Menschen."
 ],
 [
-"Büyük işi parçala, her parçayı ehline ver",
+"Büyük işi parçalayın, her parçayı ehline verin",
 "Split a big job and give each part to the right hand",
 "Große Arbeit teilen, jedes Teil dem Richtigen geben"
 ],
@@ -7150,7 +7140,7 @@
 "Artificial Analysis Intelligence Index, höchste veröffentlichte Einstellungen, 27.12.2026. Denkstufen unterscheiden sich, also kein exakt gleicher Vergleich. Eine Auswahl; die Reihenfolge ändert sich schnell."
 ],
 [
-"Sıralama bir başlangıçtır; seçimi kendi işinle sınayarak yap.",
+"Sıralama bir başlangıçtır; seçimi kendi işinizle sınayarak yapın.",
 "A ranking is a starting point; choose by testing your own work.",
 "Die Rangliste ist ein Anfang; wählen Sie durch Tests mit eigener Arbeit."
 ],
@@ -7175,7 +7165,7 @@
 "Preise und Punkte vom 27.12.2026; wenige Punkte können Messfehler sein. Punkte bei höchster Einstellung, Kosten für das Standardbeispiel. Bei Haiku der Startpreis."
 ],
 [
-"Önce geride kalanları ele, kalanları kendi işinle sına.",
+"Önce geride kalanları eleyin, kalanları kendi işinizle sınayın.",
 "First drop those left behind, then test the rest on your work.",
 "Erst die Abgehängten streichen, dann den Rest an eigener Arbeit testen."
 ],
@@ -7275,7 +7265,7 @@
 "Exakter McNemar-Test. „Unterschied nicht belegt“ heißt nicht „kein Unterschied“."
 ],
 [
-"Küçük sınavda büyük söz söyleme: soru sayısını artır.",
+"Küçük sınavda büyük söz söylemeyin: soru sayısını artırın.",
 "Do not make big claims from a small exam: ask more questions.",
 "Keine großen Worte nach kleiner Prüfung: Stellen Sie mehr Fragen."
 ],
@@ -7385,7 +7375,7 @@
 "Größen laut Ollama-Bibliothek, 27.12.2026; der Betrieb braucht zusätzlichen Speicher. Ollama ist kein Modell, sondern ein Werkzeug zum Ausführen."
 ],
 [
-"“Açık” sözcüğünü görünce üç şey sor: lisansı ne, donanımım yeter mi, kim bakacak?",
+"“Açık” sözcüğünü görünce üç soru sorun: lisansı ne, donanımım yeter mi, kim bakacak?",
 "When you see “open”, ask three things: which licence, is my hardware enough, who will maintain it?",
 "Bei „offen“ drei Fragen: Welche Lizenz, reicht meine Hardware, wer betreut es?"
 ],
@@ -7510,7 +7500,7 @@
 "Die Beispiele sind Vorschläge für einen Test, keine Gleichwertigkeit. Bei sensiblen Daten zählt zuerst, ob die Umgebung freigegeben ist."
 ],
 [
-"Aşağıdan başla. Yetmediğini gördüğünde bir basamak çık.",
+"Aşağıdan başlayın. Yetmediğini gördüğünüzde bir basamak çıkın.",
 "Start at the bottom. Go up a step when you see it is not enough.",
 "Unten beginnen. Eine Stufe höher, wenn es nicht reicht."
 ],
@@ -7810,7 +7800,7 @@
 "Eine lokale Aufgabe läuft nicht bei ausgeschaltetem Rechner. Was weiterlaufen muss, ist eine Cloud-Aufgabe und braucht die Erlaubnis der Einrichtung."
 ],
 [
-"Önce elle çalıştır, sonra saate bağla.",
+"Önce elle çalıştırın, sonra saate bağlayın.",
 "Run it by hand first, then put it on the clock.",
 "Erst von Hand ausführen, dann an die Uhr binden."
 ],
@@ -7975,7 +7965,7 @@
 "Beispielwerkzeug ist Claude Code; anderswo heißen Dinge anders. Eine Regeldatei lenkt nur; zum Verhindern braucht es Rechte und Sandbox."
 ],
 [
-"Sınayamadığın kuralı yazma.",
+"Sınayamadığınız kuralı yazmayın.",
 "Do not write a rule you cannot test.",
 "Schreiben Sie keine Regel, die Sie nicht prüfen können."
 ],
@@ -8015,7 +8005,7 @@
 "Die Pflegekraft ruft bei Auffälligem an. Beim Agenten müssen Sie auch das Stoppen aufschreiben."
 ],
 [
-"Dosyalarınla aynı ekranda",
+"Dosyalarınızla aynı ekranda",
 "On the same screen as your files",
 "Auf demselben Bildschirm wie Ihre Dateien"
 ],
@@ -8155,7 +8145,7 @@
 "Leitfaden für VS Code"
 ],
 [
-"“Şuraya bak” yerine satırı göster",
+"“Şuraya bak” yerine satırı gösterin",
 "Point to the line instead of “look there”",
 "Statt „schau mal da“ die Zeile zeigen"
 ],
@@ -8200,7 +8190,7 @@
 "Die Schreibweise gilt für die VS-Code-Erweiterung. Nicht nutzen, wenn im Terminal Passwörter oder Personendaten stehen."
 ],
 [
-"Önce nedeni iste, sonra düzeltmeyi.",
+"Önce nedeni isteyin, sonra düzeltmeyi.",
 "Ask for the cause first, then the fix.",
 "Erst die Ursache verlangen, dann die Korrektur."
 ],
@@ -8255,7 +8245,7 @@
 "Die drei Fälle sind erfunden und decken nicht alles ab. Arbeiten Sie an einer Kopie."
 ],
 [
-"Anlat, sına, değiştir, yeniden sına.",
+"Anlattırın, sınayın, değiştirin, yeniden sınayın.",
 "Explain, test, change, test again.",
 "Erklären, testen, ändern, wieder testen."
 ],
@@ -8310,7 +8300,7 @@
 "Beispielwerkzeug ist Claude Code; anderswo heißen Dinge anders. Einzeln annehmen gilt für Dateiänderungen; Wirkungen von Befehlen zeigt es nicht."
 ],
 [
-"Yeşile basmak okumak değildir: silinen satıra da bak.",
+"Yeşile basmak okumak değildir: silinen satıra da bakın.",
 "Clicking the green button is not reading: look at the deleted line too.",
 "Auf Grün klicken ist nicht lesen: Sehen Sie auch die gelöschte Zeile an."
 ],
@@ -8360,7 +8350,7 @@
 "Die Namen gehören zum Bereich Code der Desktop-App und können sich ändern."
 ],
 [
-"Üç not yazdıysan üç değişiklik say.",
+"Üç not yazdıysanız üç değişiklik sayın.",
 "If you wrote three notes, count three changes.",
 "Bei drei Notizen zählen Sie drei Änderungen."
 ],
@@ -8460,7 +8450,7 @@
 "Beispielwerkzeug ist Claude Code; anderswo heißen Dinge anders. Laut Dokumentation bleiben die letzten 100 Prüfpunkte; Versionsverwaltung ersetzt das nicht."
 ],
 [
-"Geri alınamayan adımdan önce dur.",
+"Geri alınamayan adımdan önce durun.",
 "Stop before a step that cannot be undone.",
 "Halten Sie vor jedem Schritt an, der nicht umkehrbar ist."
 ],
@@ -8615,7 +8605,7 @@
 "Die Kürzel gelten für Claude Code. Ein Befehl mit ! läuft wirklich; er fragt nicht."
 ],
 [
-"Yanlış gittiğini görünce bitmesini bekleme: Esc.",
+"Yanlış gittiğini görünce bitmesini beklemeyin: Esc.",
 "When you see it going wrong, do not wait for the end: Esc.",
 "Geht es schief, warten Sie nicht auf das Ende: Esc."
 ],
@@ -8725,7 +8715,7 @@
 "Beispielwerkzeug ist Claude Code; anderswo heißen Dinge anders. Prozentwerte sind erfunden."
 ],
 [
-"Aynı iş: özetle. Yeni iş: temizle.",
+"Aynı iş: özetleyin. Yeni iş: temizleyin.",
 "Same job: summarise. New job: clear.",
 "Gleiche Aufgabe: zusammenfassen. Neue Aufgabe: leeren."
 ],
@@ -8775,7 +8765,7 @@
 "Vier Befehle als Beispiele. Ein harmlos wirkender Befehl kann einen anderen starten."
 ],
 [
-"Oku, yaz, sil, gönder: hangisi olduğunu bilmiyorsan evet deme.",
+"Oku, yaz, sil, gönder: hangisi olduğunu bilmiyorsanız evet demeyin.",
 "Read, write, delete, send: if you do not know which it is, do not say yes.",
 "Lesen, schreiben, löschen, senden: Wissen Sie nicht, was es ist, sagen Sie nicht Ja."
 ],
@@ -8800,7 +8790,7 @@
 "Ein Skript kann Dateien schreiben. Erst ansehen, was es tut, dann Ja sagen."
 ],
 [
-"Kaynak klasörünü silmek: dur. Dışarı göndermek: dur ve sor. Bu ikisinin geri dönüşü yok.",
+"Kaynak klasörünü silmek: durun. Dışarı göndermek: durun ve sorun. Bu ikisinin geri dönüşü yok.",
 "Deleting the source folder: stop. Sending outside: stop and ask. Neither can be undone.",
 "Den Quellordner löschen: stopp. Nach außen senden: stopp und fragen. Beides ist nicht umkehrbar."
 ],
@@ -8815,7 +8805,7 @@
 "Die Schere in der Kinderhand sehen Sie. Das Löschen im Befehl kann mitten in einer langen Zeile stecken."
 ],
 [
-"Bir kez kur, her ay çalıştır",
+"Bir kez kurun, her ay çalıştırın",
 "Set up once, run every month",
 "Einmal einrichten, jeden Monat ausführen"
 ],
@@ -8860,7 +8850,7 @@
 "Skript und Daten sind erfunden; die Ausgaben wurden wirklich erzeugt. KI kann das Skript schreiben und erklären, rechnen tut Python."
 ],
 [
-"Bir kez yapacaksan sohbet, her ay yapacaksan betik.",
+"Bir kez yapacaksanız sohbet, her ay yapacaksanız betik.",
 "Once: chat. Every month: a script.",
 "Einmal: Chat. Jeden Monat: Skript."
 ],
@@ -8920,7 +8910,7 @@
 "Was eine Sandbox abdeckt, hängt vom Produkt ab; allein ist sie keine volle Sicherheit. „Vollzugriff“ ist keine Qualitätsstufe."
 ],
 [
-"Kuralı dosyaya yaz, sınırı sisteme koydur, onayı elinde tut.",
+"Kuralı dosyaya yazın, sınırı sisteme koydurun, onayı elinizde tutun.",
 "Write the rule in the file, let the system set the limit, keep approval in your hands.",
 "Die Regel in die Datei, die Grenze ins System, die Freigabe in Ihre Hand."
 ],
@@ -9000,7 +8990,7 @@
 "Beispielwerkzeug ist Claude Code; anderswo heißen Dinge anders. In Windows PowerShell ist cat kurz für Get-Content."
 ],
 [
-"İnsan aradan çıkıyorsa yerine bir kontrol koy.",
+"İnsan aradan çıkıyorsa yerine bir kontrol koyun.",
 "If a person steps out, put a check in their place.",
 "Tritt der Mensch heraus, setzen Sie eine Prüfung an seine Stelle."
 ],
@@ -9055,7 +9045,7 @@
 "Die Zahlen sind erfunden. Echte Nachrichten enthalten Personendaten; erst anonymisieren und Erlaubnis einholen."
 ],
 [
-"Üç dosyada okumadan kırk dosyada çalıştırma.",
+"Üç dosyada okumadan kırk dosyada çalıştırmayın.",
 "Do not run forty files before reading three.",
 "Keine vierzig Dateien, bevor Sie drei gelesen haben."
 ],
@@ -9110,7 +9100,7 @@
 "Beispielwerkzeug ist Claude Code; anderswo heißen Dinge anders. Ein Skill gibt keine Rechte; ein Verbot in der Datei sperrt allein nichts."
 ],
 [
-"Yöntemi sohbette değil, dosyada sakla.",
+"Yöntemi sohbette değil, dosyada saklayın.",
 "Keep the method in a file, not in a chat.",
 "Die Methode gehört in eine Datei, nicht in den Chat."
 ],
@@ -9120,7 +9110,7 @@
 "Skills"
 ],
 [
-"Üçüncü kez anlatıyorsan yaz",
+"Üçüncü kez anlatıyorsanız yazın",
 "Explaining it a third time? Write it down",
 "Beim dritten Erklären: aufschreiben"
 ],
@@ -9355,7 +9345,7 @@
 "Was die Zusammenfassung auslässt, erreicht das Hauptgespräch nie; bei Wichtigem zurück zur Quelle."
 ],
 [
-"Bağımsız işi böl, bağlı işi bölme.",
+"Bağımsız işi bölün, bağlı işi bölmeyin.",
 "Split independent work, not linked work.",
 "Unabhängige Arbeit teilen, verknüpfte nicht."
 ],
@@ -9415,7 +9405,7 @@
 "Erst der Ort, dann die Schleife, dann der Kontext, zuletzt der Beleg."
 ],
 [
-"Takıldığında dört soru",
+"Takıldığınızda dört soru",
 "Four questions when it gets stuck",
 "Vier Fragen, wenn es hakt"
 ],
@@ -9495,7 +9485,7 @@
 "Das Beispiel ist erfunden. Ein Commit ist lokal; ein Push überträgt nach außen und braucht eigene Erlaubnis. Sensibles gehört nicht in ein entferntes Repository."
 ],
 [
-"Söz yerine fark iste: ne silindi, ne eklendi, kaynak aynı mı?",
+"Söz yerine fark isteyin: ne silindi, ne eklendi, kaynak aynı mı?",
 "Ask for the diff, not the word: what was deleted, what added, is the source unchanged?",
 "Statt Worten die Änderung verlangen: Was ist weg, was kam dazu, ist die Quelle gleich?"
 ],
@@ -9630,7 +9620,7 @@
 "Die Anfragen sind Beispiele; passen Sie Namen und Grenzen an. Vor Personendaten die Regeln der Einrichtung prüfen."
 ],
 [
-"İsteği yazarken denetimini de yaz.",
+"İsteği yazarken denetimini de yazın.",
 "When you write a request, write its check too.",
 "Schreiben Sie zur Anfrage gleich die Prüfung."
 ],
@@ -9680,7 +9670,7 @@
 "Die Anfragen sind Beispiele. Eine Bekanntmachung geht nur über das eigene Verfahren online."
 ],
 [
-"Okuyan işle başla, değiştiren işe sonra geç.",
+"Okuyan işle başlayın, değiştiren işe sonra geçin.",
 "Start with jobs that read; move on to jobs that change.",
 "Beginnen Sie mit lesenden Aufgaben, dann erst mit ändernden."
 ],
@@ -9840,14 +9830,9 @@
 "Die fünf Teams sind Beispiele; jeder Betrieb ist anders aufgebaut. Dieselbe Arbeit kann bei Ihnen in einem anderen Team liegen."
 ],
 [
-"“Yapay zekâ bizim ekibe uyar mı?” deme. “Şu iş uyar mı?” de.",
+"“Yapay zekâ bizim ekibe uyar mı?” demeyin. “Şu iş uyar mı?” deyin.",
 "Do not ask “does AI suit our team?” Ask “does this task suit it?”",
 "Nicht „Passt KI zu unserem Team?“, sondern „Passt diese Aufgabe?“"
-],
-[
-"5393 sayılı Kanun",
-"Law No. 5393 (Türkiye)",
-"Gesetz Nr. 5393 (Türkei)"
 ],
 [
 "İyi istek dört ayak üstünde durur",
@@ -9895,7 +9880,7 @@
 "Die vier Teile sind eine Merkhilfe. Eine gute Anfrage senkt Fehler, die Prüfung bleibt nötig."
 ],
 [
-"Amaç, bağlam, sınır, çıktı: biri eksikse tahmine bırakmışsın demektir.",
+"Amaç, bağlam, sınır, çıktı: biri eksikse işi tahmine bırakmışsınız demektir.",
 "Aim, context, limits, output: leave one out and you leave it to guesswork.",
 "Ziel, Kontext, Grenze, Ergebnis: Fehlt eines, überlassen Sie es dem Raten."
 ],
@@ -9905,7 +9890,7 @@
 "Leitfaden von OpenAI"
 ],
 [
-"Açık talepleri süz, sırala, doğrula",
+"Açık talepleri süzün, sıralayın, doğrulayın",
 "Filter, sort and check open requests",
 "Offene Anträge: filtern und prüfen"
 ],
@@ -10000,14 +9985,14 @@
 "Die Daten sind erfunden. Teilbarkeit durch neun ist ein Hinweis, kein Beweis."
 ],
 [
-"Toplama değil, tutmayan satıra bak.",
+"Toplama değil, tutmayan satıra bakın.",
 "Look at the row that does not match, not the total.",
 "Schauen Sie auf die abweichende Zeile, nicht auf die Summe."
 ],
 [
-"Tutmayan 270 lira nerede?",
-"Where are the missing 270 lira?",
-"Wo sind die 270 Lira geblieben?"
+"Tutmayan iki satır nerede?",
+"Which two rows do not match?",
+"Welche zwei Zeilen passen nicht?"
 ],
 [
 "Tahsilat ve banka",
@@ -10190,7 +10175,7 @@
 "Ein gutes System verdeckt keinen Fehler; es hält an und zeigt ihn."
 ],
 [
-"Cevabın hangi sayfada?",
+"Cevap hangi sayfada?",
 "Which page is your answer on?",
 "Auf welcher Seite steht die Antwort?"
 ],
@@ -10240,7 +10225,7 @@
 "Das Dokument ist erfunden, kein echter Terminplan. Eine Seitenzahl genügt nicht; aufschlagen und lesen."
 ],
 [
-"Sor: genel kural ne, istisnası ne, hangi sayfada, ne eksik?",
+"Şunları sorun: genel kural ne, istisnası ne, hangi sayfada, ne eksik?",
 "Ask: what is the general rule, what is the exception, on which page, and what is missing?",
 "Fragen Sie: Wie lautet die Regel, welche Ausnahme, auf welcher Seite, was fehlt?"
 ],
@@ -10260,7 +10245,7 @@
 "Die Texte sind erfunden; bei echten Fristen gelten Amtstext und Rechtsamt."
 ],
 [
-"Özet isteme; madde madde fark iste.",
+"Özet istemeyin; madde madde fark isteyin.",
 "Do not ask for a summary; ask for the differences article by article.",
 "Keine Zusammenfassung verlangen, sondern die Unterschiede Artikel für Artikel."
 ],
@@ -10310,7 +10295,7 @@
 "Die Texte sind erfunden. Wortzahl ist nur ein Maß der Lesbarkeit; bei rechtlich bedeutsamen Wörtern erst das Amt fragen."
 ],
 [
-"Sadeleştir, sonra eksik söz var mı diye iki metni yan yana oku.",
+"Sadeleştirin, sonra eksik söz var mı diye iki metni yan yana okuyun.",
 "Simplify, then read both texts side by side for anything missing.",
 "Vereinfachen, dann beide Texte nebeneinander auf Fehlendes lesen."
 ],
@@ -10320,7 +10305,7 @@
 "Flesch, 1948"
 ],
 [
-"Bir cümleyi üçe böl",
+"Bir cümleyi üçe bölmek",
 "Split one sentence into three",
 "Aus einem Satz drei machen"
 ],
@@ -10400,7 +10385,7 @@
 "Ein erfundenes Schreiben, kein Amtsakt und keine Rechtsauskunft. Form, Grundlage und Befugnis prüft die Einrichtung."
 ],
 [
-"İste: “Bilmediğini uydurma, köşeli ayraçla işaretle.”",
+"Şöyle isteyin: “Bilmediğini uydurma, köşeli ayraçla işaretle.”",
 "Ask: “Do not invent what you do not know; mark it in square brackets.”",
 "Verlangen Sie: „Unbekanntes nicht erfinden, in eckigen Klammern markieren.“"
 ],
@@ -10505,7 +10490,7 @@
 "Beträge laut Bericht, Anteile daraus berechnet. Gezeigt wird die Finanzierung, nicht Leistung oder Ursachen."
 ],
 [
-"Ölçüleni yaz, hesabı göster, yorumu ayır.",
+"Ölçüleni yazın, hesabı gösterin, yorumu ayırın.",
 "Write what was measured, show the calculation, keep comment apart.",
 "Gemessenes schreiben, Rechnung zeigen, Deutung trennen."
 ],
@@ -10855,7 +10840,7 @@
 "Noy und Zhang, 2023"
 ],
 [
-"Kazancı kontrolle birlikte hesapla",
+"Kazancı kontrolle birlikte hesaplayın",
 "Count the checking in your savings",
 "Rechnen Sie die Prüfung mit ein"
 ],
@@ -11045,7 +11030,7 @@
 "Agentische KI"
 ],
 [
-"On dakikada bir iş çöz",
+"On dakikada bir iş çözün",
 "Solve a job in ten minutes",
 "Eine Aufgabe in zehn Minuten lösen"
 ],
@@ -11095,7 +11080,7 @@
 "Die Daten sind erfunden. Keine echten oder persönlichen Daten verwenden. Die Zeiten sind ein Vorschlag."
 ],
 [
-"Bugün buradan bir alışkanlıkla çık: iste, hesapla, doğrula.",
+"Bugün buradan bir alışkanlıkla çıkın: isteyin, hesaplayın, doğrulayın.",
 "Leave today with one habit: ask, calculate, verify.",
 "Nehmen Sie heute eine Gewohnheit mit: fragen, rechnen, prüfen."
 ],
@@ -11127,7 +11112,7 @@
 [
 "Bir nöronla başladık. Tartmayı, eşiği, bağlantıyı gördük.",
 "We began with a neuron. We saw weighing, threshold and connection.",
-"Wir begannen mit einem Neuron. Wir sahen Gewichten, Schwelle, Verbindung."
+"Wir begannen mit einem Neuron. Wir sahen das Gewichten, die Schwelle, die Verbindung."
 ],
 [
 "Sonra öğrenme, dil, risk ve araçlar geldi. Her bölüm öncekinin taşlarıyla kuruldu.",
@@ -11170,7 +11155,7 @@
 "Wir sind zurück am Anfang: dieselben 5.338 Zahlen. Nun wissen Sie, wozu jede dient."
 ],
 [
-"Üç alışkanlık yeter. Soruyu açık sor. Hesabı araca yaptır. Sonucu kaynağından doğrula.",
+"Üç alışkanlık yeter. Soruyu açık kurun. Hesabı araca yaptırın. Sonucu kaynağından doğrulayın.",
 "Three habits are enough. Ask clearly. Let a tool calculate. Check the result at its source.",
 "Drei Gewohnheiten genügen. Klar fragen. Werkzeuge rechnen lassen. Das Ergebnis an der Quelle prüfen."
 ],
@@ -11190,12 +11175,12 @@
 "Straßen ändern sich selten. KI-Werkzeuge schnell; merken Sie sich das Datum dieses Kurses."
 ],
 [
-"Modeller, fiyatlar ve özellikler 27.12.2026 tarihinde doğrulanmıştır. Kaynakların tamamı sunumla birlikte verilen kaynak listesindedir.",
-"Models, prices and features were verified on 27.12.2026. All sources are in the list supplied with the presentation.",
-"Modelle, Preise und Funktionen: Stand 27.12.2026. Alle Quellen stehen in der beigefügten Liste."
+"Modeller, fiyatlar ve özellikler 27.12.2026 ile 01.01.2027 arasında doğrulanmıştır. Kaynakların tamamı sunumla birlikte verilen kaynak listesindedir.",
+"Models, prices and features were verified between 27.12.2026 and 01.01.2027. All sources are in the list supplied with the presentation.",
+"Modelle, Preise und Funktionen: geprüft zwischen 27.12.2026 und 01.01.2027. Alle Quellen stehen in der beigefügten Liste."
 ],
 [
-"Açık sor, araçla hesapla, kaynağından doğrula.",
+"Soruyu açık kurun, araçla hesaplayın, kaynağından doğrulayın.",
 "Ask clearly, calculate with a tool, verify at the source.",
 "Klar fragen, mit Werkzeug rechnen, an der Quelle prüfen."
 ],
@@ -11765,9 +11750,9 @@
 "Jeder Schritt verkleinert den Fehler im selben Verhältnis: 2; 1,2; 0,72 …"
 ],
 [
-"Kayıp bu oranın karesiyle iner; sekiz adımda binde bire düşer.",
-"The loss falls by the square of that ratio; after eight steps it is a thousandth.",
-"Der Verlust fällt mit dem Quadrat; nach acht Schritten ist er ein Tausendstel."
+"Kayıp bu oranın karesiyle iner; sekiz adımda on binde üçe iner.",
+"The loss falls by the square of that ratio; after eight steps about three ten-thousandths of it remain.",
+"Der Verlust fällt mit dem Quadrat; nach acht Schritten bleiben etwa drei Zehntausendstel."
 ],
 [
 "İki ayar olunca hangi yöne gidilir?",
@@ -12275,9 +12260,9 @@
 "Mit der Zahl der Versuche wird die Überzeugung enger."
 ],
 [
-"%90 başarı gerçekte ne demek?",
-"What does 90% accuracy really mean?",
-"Was heißt 90 % Güte wirklich?"
+"%90 yakalama gerçekte ne demek?",
+"What does catching 90% really mean?",
+"Was heißt 90 % Trefferquote wirklich?"
 ],
 [
 "Bayes kuralı: sorunun seyrekliği paydaya büyük bir terim ekler.",
@@ -13135,9 +13120,9 @@
 "„nicht gefunden“"
 ],
 [
-"Eşik yoksa sistem en kötü eşleşmeyi bile belge diye sunar.",
-"Without a threshold the system offers even the worst match as a source.",
-"Ohne Schwelle gibt das System auch den schlechtesten Treffer als Beleg aus."
+"Eşik yoksa sistem en yakın belgeyi, çok uzak olsa bile kaynak diye sunar.",
+"Without a threshold the system offers the nearest document as a source, however far away it is.",
+"Ohne Schwelle gibt das System das nächste Dokument als Beleg aus, so weit entfernt es auch ist."
 ],
 [
 "Aynı makine resmi de okuyabilir mi?",
@@ -13505,9 +13490,9 @@
 "Jede Generation sieht nur wenige Beispiele der vorigen."
 ],
 [
-"On iki örnekle çeşitlilik her kuşakta ortalama on ikide bir azalır.",
-"With twelve samples variety falls by one twelfth per generation on average.",
-"Bei zwölf Beispielen sinkt die Vielfalt je Generation im Mittel um ein Zwölftel."
+"On iki örnekle varyans, yani çeşitliliğin karesi, her kuşakta ortalama on ikide bir azalır.",
+"With twelve samples the variance, the square of variety, falls by one twelfth per generation on average.",
+"Bei zwölf Beispielen sinkt die Varianz, das Quadrat der Vielfalt, je Generation im Mittel um ein Zwölftel."
 ],
 [
 "Yirmi kuşakta varyansın beklenen payı. Bizim tek denememiz daha da hızlı daraldı.",
@@ -14020,7 +14005,7 @@
 "Jede Aufgabe geht zuerst ans günstige, der Anteil q steigt auf."
 ],
 [
-"İşlerin %98,8’sinden azı yukarı çıkıyorsa kademe kazandırır.",
+"İşlerin %98,8’inden azı yukarı çıkıyorsa kademe kazandırır.",
 "Tiers pay off if fewer than 98.8% of jobs move up.",
 "Stufen lohnen sich, wenn weniger als 98,8 % aufsteigen."
 ],
@@ -18255,11 +18240,6 @@
 "Artikel 6 · Die Widerspruchsfrist beträgt 10"
 ],
 [
-"günüdür.",
-"days.",
-"tage."
-],
-[
 "Tek sözcük: “iş”. Süre hafta sonu kadar uzadı.",
 "One word: “working”. The period grew by the weekends.",
 "Ein Wort: „Werk“. Die Frist wuchs um die Wochenenden."
@@ -18315,9 +18295,9 @@
 "Die mittlere Satzlänge sinkt auf etwa ein Neuntel."
 ],
 [
-"Atabey’in Türkçe okunabilirlik formülü: h, sözcük başına hece.",
-"Atabey’s readability formula for Turkish: h is syllables per word.",
-"Atabeys Lesbarkeitsformel für Türkisch: h sind Silben je Wort."
+"Ateşman’ın Türkçe okunabilirlik formülü (1997): h, sözcük başına hece.",
+"Ateşman’s readability formula for Turkish (1997): h is syllables per word.",
+"Ateşmans Lesbarkeitsformel für Türkisch (1997): h sind Silben je Wort."
 ],
 [
 "kısa",
@@ -18863,11 +18843,6 @@
 "650 taş kaldı",
 "650 tiles left",
 "650 Steine übrig"
-],
-[
-"eşit taşlar eksildi, ibre kıpırdamadı",
-"equal tiles removed, the needle did not move",
-"gleiche Steine entfernt, der Zeiger blieb"
 ],
 [
 "kapalı, kapalı",
@@ -20150,11 +20125,6 @@
 "zahlen"
 ],
 [
-"“dosyaları gönder”",
-"“send the files”",
-"„Dateien senden“"
-],
-[
 "yetki sınırı",
 "permission limit",
 "Rechtegrenze"
@@ -20838,11 +20808,6 @@
 "yazabilir",
 "can write",
 "darf schreiben"
-],
-[
-"okur, yazamaz",
-"reads, cannot write",
-"liest, schreibt nicht"
 ],
 [
 "durdu",
@@ -21540,17 +21505,17 @@
 "Im Betrieb"
 ],
 [
-"açık sor",
+"açık soru",
 "ask clearly",
 "klar fragen"
 ],
 [
-"araçla hesapla",
+"araçla hesap",
 "calculate with a tool",
 "mit Werkzeug rechnen"
 ],
 [
-"kaynağından doğrula",
+"kaynaktan doğrulama",
 "verify at the source",
 "an der Quelle prüfen"
 ],
@@ -22650,7 +22615,7 @@
 "Unter macOS und Linux lautet der Befehl anders. Auch ein API-Konto geht; dann zahlen Sie nach Verbrauch."
 ],
 [
-"Kur, sürümü sor, klasöre geç, başla.",
+"Kurun, sürüme bakın, klasöre geçin, başlayın.",
 "Install, ask for the version, go to the folder, start.",
 "Installieren, Version abfragen, in den Ordner wechseln, starten."
 ],
@@ -22906,7 +22871,7 @@
 ],
 [
 "1 taş 10 sent. Yığının boyu ödenen para, bakır bölüm gerçekten kullanılan paydır.",
-"1 stone is 10 cents. The height is what you pay; the copper part is what you really use.",
+"1 tile is 10 cents. The height is what you pay; the copper part is what you really use.",
 "1 Stein ist 10 Cent. Die Höhe ist der Preis, der kupferne Teil das, was Sie wirklich nutzen."
 ],
 [
@@ -22976,7 +22941,7 @@
 ],
 [
 "1 taş 25 sent. Üç yığın üç ekip paketinin on kişilik aylık bedelidir.",
-"1 stone is 25 cents. Three stacks show the monthly cost of three team plans for ten people.",
+"1 tile is 25 cents. Three stacks show the monthly cost of three team plans for ten people.",
 "1 Stein ist 25 Cent. Drei Stapel zeigen die Monatskosten dreier Teamtarife für zehn Personen."
 ],
 [
@@ -27685,9 +27650,9 @@
 "Anzahl der Klicks"
 ],
 [
-"alt çizgi: bölümleri ayırır",
-"underscore: separates the parts",
-"Unterstrich: trennt die Teile"
+"kısa çizgi: bölümleri ayırır",
+"hyphen: separates the parts",
+"Bindestrich: trennt die Teile"
 ],
 [
 "benzer adlı dosya sayısı",
@@ -29131,7 +29096,7 @@
 ],
 [
 "Beş kaidede aynı 96 taştan beş ayrı biçim durur. Halka hepsini aynı ölçütle tartar; dördü iner, biri öne çıkar.",
-"On five pedestals stand five different shapes made of the same 96 stones. The ring weighs them all by the same criteria; four sink, one steps forward.",
+"On five pedestals stand five different shapes made of the same 96 tiles. The ring weighs them all by the same criteria; four sink, one steps forward.",
 "Auf fünf Sockeln stehen fünf Formen aus denselben 96 Steinen. Der Ring misst alle nach denselben Kriterien; vier versinken, eine tritt vor."
 ],
 [
@@ -29156,7 +29121,7 @@
 ],
 [
 "Afiş metnini bir kez değil, beş ayrı ajana yazdırıyoruz. Aynı istek, aynı taşlar; birbirlerini görmedikleri için beş ayrı biçim.",
-"We have the poster text written not once but by five separate agents. Same request, same stones; since they do not see each other, five different shapes.",
+"We have the poster text written not once but by five separate agents. Same request, same tiles; since they do not see each other, five different shapes.",
 "Den Plakattext lassen wir nicht einmal schreiben, sondern von fünf getrennten Agenten. Gleicher Auftrag, gleiche Steine; da sie einander nicht sehen, entstehen fünf Formen."
 ],
 [
@@ -29302,7 +29267,7 @@
 [
 "Böylece on iki görev on dört yapımda bitiyor. Ama ekip, sohbetin yaklaşık 15 katı belirteç harcar; tek ajan 4 katı.",
 "So twelve tasks are finished in fourteen runs. But a team uses about 15 times the tokens of a chat; a single agent 4 times.",
-"So sind zwölf Aufgaben nach vierzehn Durchgängen fertig. Aber ein Team verbraucht etwa 15-mal so viele Token wie ein Chat, ein einzelner Agent 4-mal."
+"So sind zwölf Aufgaben nach vierzehn Durchgängen fertig. Aber ein Team verbraucht etwa 15-mal so viele Tokens wie ein Chat, ein einzelner Agent 4-mal."
 ],
 [
 "listedeki görev: 12",
@@ -29916,7 +29881,7 @@
 ],
 [
 "Tel örgü kurulur, üç örnekle sınanır, gözleri daralır. Sonra 240 taş tek seferde elenir.",
-"The mesh is built, tested with three samples, its holes tightened. Then 240 stones are sifted in one go.",
+"The mesh is built, tested with three samples, its holes tightened. Then 240 tiles are sifted in one go.",
 "Das Gitter wird gebaut, mit drei Proben getestet, seine Maschen werden enger. Dann werden 240 Steine auf einmal gesiebt."
 ],
 [
@@ -30031,7 +29996,7 @@
 ],
 [
 "Her taş dört mesajdır. Anlamı yakın olanlar aynı adaya iner; adanın alanı mesaj sayısıdır.",
-"Each stone is four messages. Those close in meaning land on the same island; the island’s area is the number of messages.",
+"Each tile is four messages. Those close in meaning land on the same island; the island’s area is the number of messages.",
 "Jeder Stein steht für vier Nachrichten. Was im Sinn nah ist, landet auf derselben Insel; ihre Fläche ist die Zahl der Nachrichten."
 ],
 [
@@ -30056,7 +30021,7 @@
 ],
 [
 "On bin müşteri mesajı. Kimse hepsini okuyamaz. Her taş dört mesaj; şimdilik hepsi havada, sırasız.",
-"Ten thousand customer messages. Nobody can read them all. Each stone is four messages; for now they hang in the air, unsorted.",
+"Ten thousand customer messages. Nobody can read them all. Each tile is four messages; for now they hang in the air, unsorted.",
 "Zehntausend Kundennachrichten. Niemand kann alle lesen. Jeder Stein steht für vier; noch hängen sie ungeordnet in der Luft."
 ],
 [
@@ -30720,9 +30685,9 @@
 "Jeder Würfel ist eine Multiplikation. Von 64 Würfeln fallen fünfzehn; von den übrigen 49 verlässt noch einer seinen Platz."
 ],
 [
-"48, karmaşık sayılı 4 × 4 tablolar içindir; her sayı türünde geçerli diye okunmamalıdır. Tek çarpmanın eksilmesi günlük bilgisayarı duyulur biçimde hızlandırmaz. Bu yol, yalnız sonucu kendiliğinden sınanabilen sorularda işler.",
-"48 holds for 4 × 4 tables of complex numbers; do not read it as valid for every kind of number. One multiplication less does not noticeably speed up an everyday computer. This route works only for questions whose result can be tested automatically.",
-"48 gilt für 4 × 4-Tabellen mit komplexen Zahlen und nicht ohne Weiteres für jede Zahlenart. Eine Multiplikation weniger macht einen Alltagsrechner nicht spürbar schneller. Der Weg taugt nur für Fragen, deren Ergebnis sich automatisch prüfen lässt."
+"48, önce karmaşık sayılı 4 × 4 tablolar için bulundu; aynı yıl kesirli katsayılarla da gösterildi. Yalnız 0 ve 1 ile hesapta 47 yol 2022’den beri biliniyor. Tek çarpmanın eksilmesi günlük bilgisayarı duyulur biçimde hızlandırmaz. Bu yol, yalnız sonucu kendiliğinden sınanabilen sorularda işler.",
+"48 was first found for 4 × 4 tables of complex numbers; the same year it was also shown with fractional coefficients. In arithmetic with only 0 and 1, 47 has been known since 2022. One multiplication less does not noticeably speed up an everyday computer. This route works only for questions whose result can be tested automatically.",
+"48 wurde zuerst für 4 × 4-Tabellen komplexer Zahlen gefunden; im selben Jahr auch mit Brüchen als Koeffizienten gezeigt. Beim Rechnen nur mit 0 und 1 ist 47 seit 2022 bekannt. Eine Multiplikation weniger macht einen Alltagsrechner nicht spürbar schneller. Der Weg taugt nur für Fragen, deren Ergebnis sich automatisch prüfen lässt."
 ],
 [
 "Model öneriyor, hesap karar veriyor.",
@@ -30745,9 +30710,9 @@
 "Zwei Zahlentabellen mit vier mal vier Feldern zu multiplizieren kostet auf dem Schulweg 64 Multiplikationen. Jeder Würfel ist eine davon."
 ],
 [
-"1969’da Strassen kısa bir yol buldu: 49 çarpma. On beş küp düştü. Sonra bu sayı 56 yıl yerinden kıpırdamadı.",
-"In 1969 Strassen found a shorter way: 49 multiplications. Fifteen cubes fell. Then the number did not move for 56 years.",
-"1969 fand Strassen einen kürzeren Weg: 49 Multiplikationen. Fünfzehn Würfel fielen. Dann rührte sich die Zahl 56 Jahre lang nicht."
+"1969’da Strassen kısa bir yol buldu: 49 çarpma. On beş küp düştü. Sonra bu sayı, karmaşık sayılı tablolarda 56 yıl yerinden kıpırdamadı.",
+"In 1969 Strassen found a shorter way: 49 multiplications. Fifteen cubes fell. Then, for tables of complex numbers, the count did not move for 56 years.",
+"1969 fand Strassen einen kürzeren Weg: 49 Multiplikationen. Fünfzehn Würfel fielen. Dann rührte sich die Zahl bei komplexen Tabellen 56 Jahre lang nicht."
 ],
 [
 "2025’te AlphaEvolve 48’lik bir yol buldu. Model program öneriyor, bilgisayar sınıyor, iyi olan çoğalıyor. Sonucu isteyen yeniden hesaplayabilir.",
@@ -30841,7 +30806,7 @@
 ],
 [
 "Kırk bir taşın sonuncusu devrilir. Ardından tek sayılı köşeler kareyi büyütür; gönye eksik taşta durur.",
-"The last of forty-one stones falls. Then corners of odd numbers grow the square; the set square stops at a missing stone.",
+"The last of forty-one tiles falls. Then corners of odd numbers grow the square; the set square stops at a missing tile.",
 "Der letzte von einundvierzig Steinen fällt. Dann lassen ungerade Winkel das Quadrat wachsen; das Winkelmaß hält bei einem fehlenden Stein an."
 ],
 [
@@ -30876,7 +30841,7 @@
 ],
 [
 "Model kanıtı Lean gibi bir dilde yazıyor, küçük bir denetleyici her adımı sınıyor. Bir taş eksikse geçmiyor. Modele değil, denetime güveniyoruz.",
-"The model writes the proof in a language such as Lean, and a small checker tests every step. If one stone is missing it does not pass. We trust the check, not the model.",
+"The model writes the proof in a language such as Lean, and a small checker tests every step. If one tile is missing it does not pass. We trust the check, not the model.",
 "Das Modell schreibt den Beweis in einer Sprache wie Lean, ein kleiner Prüfer testet jeden Schritt. Fehlt ein Stein, geht er nicht durch. Wir vertrauen der Prüfung, nicht dem Modell."
 ],
 [
@@ -30886,7 +30851,7 @@
 ],
 [
 "k. köşedeki taş: 1, 3, 5, 7…",
-"stones in corner k: 1, 3, 5, 7…",
+"tiles in corner k: 1, 3, 5, 7…",
 "Steine im Winkel k: 1, 3, 5, 7 …"
 ],
 [
@@ -30896,7 +30861,7 @@
 ],
 [
 "karedeki bütün taşlar",
-"all the stones in the square",
+"all the tiles in the square",
 "alle Steine im Quadrat"
 ],
 [
@@ -30946,7 +30911,7 @@
 ],
 [
 "eklenen köşedeki taş",
-"stones in the added corner",
+"tiles in the added corner",
 "Steine im hinzugefügten Winkel"
 ],
 [
@@ -30971,7 +30936,7 @@
 ],
 [
 "Her basamak bir sahnedir ve 5.338 taş iki yüz basamağa dağılır. Kule, sürümlerin sırasıyla büyür.",
-"Each step is a scene, and 5,338 stones are spread over two hundred steps. The tower grows in the order of the versions.",
+"Each step is a scene, and 5,338 tiles are spread over two hundred steps. The tower grows in the order of the versions.",
 "Jede Stufe ist eine Szene, 5.338 Steine verteilen sich auf zweihundert Stufen. Der Turm wächst in der Reihenfolge der Versionen."
 ],
 [
@@ -30996,7 +30961,7 @@
 ],
 [
 "Son örnek, içinde oturduğumuz ders. İki yüz basamak, iki yüz sahne. Hepsinin taşı baştaki sayı kadar: 5.338.",
-"The last example is the course we are sitting in. Two hundred steps, two hundred scenes. All of them together have as many stones as the number at the start: 5,338.",
+"The last example is the course we are sitting in. Two hundred steps, two hundred scenes. All of them together have as many tiles as the number at the start: 5,338.",
 "Das letzte Beispiel ist der Kurs, in dem wir sitzen. Zweihundert Stufen, zweihundert Szenen. Zusammen haben sie so viele Steine wie die Zahl vom Anfang: 5.338."
 ],
 [
@@ -31011,7 +30976,7 @@
 ],
 [
 "modelin ve kulenin taşı: 5.338",
-"stones of the model and of the tower: 5,338",
+"tiles of the model and of the tower: 5,338",
 "Steine des Modells und des Turms: 5.338"
 ],
 [
@@ -31021,7 +30986,7 @@
 ],
 [
 "basamak başına taş",
-"stones per step",
+"tiles per step",
 "Steine je Stufe"
 ],
 [
@@ -31041,7 +31006,7 @@
 ],
 [
 "Taşlar iki yüz basamağa eşit bölünmez: 138 basamak 27, 62 basamak 26 taş alır.",
-"The stones do not divide evenly into two hundred steps: 138 steps get 27, 62 steps get 26.",
+"The tiles do not divide evenly into two hundred steps: 138 steps get 27, 62 steps get 26.",
 "Die Steine gehen nicht glatt auf: 138 Stufen erhalten 27, 62 Stufen 26 Steine."
 ],
 [
@@ -31056,7 +31021,7 @@
 ],
 [
 "basamaktaki taş sayısı",
-"number of stones in a step",
+"number of tiles in a step",
 "Zahl der Steine in einer Stufe"
 ],
 [
@@ -31221,7 +31186,7 @@
 ],
 [
 "bir taş eksik: geçmez",
-"one stone missing: no pass",
+"one tile missing: no pass",
 "ein Stein fehlt: kein Durchgang"
 ],
 [
@@ -31536,7 +31501,7 @@
 ],
 [
 "5.338 taş",
-"5,338 stones",
+"5,338 tiles",
 "5.338 Steine"
 ],
 [
@@ -31578,5 +31543,20 @@
 "200 sahne",
 "200 scenes",
 "200 Szenen"
+],
+[
+"Kesirli katsayılarla 48 çarpma",
+"48 multiplications with fractional coefficients",
+"48 Multiplikationen mit Brüchen"
+],
+[
+"DeepSeek-Prover-V2, 2. sürüm",
+"DeepSeek-Prover-V2, version 2",
+"DeepSeek-Prover-V2, Fassung 2"
+],
+[
+"iş günüdür",
+"working days",
+"Werktage"
 ]
 ]

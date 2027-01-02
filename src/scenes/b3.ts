@@ -1,5 +1,5 @@
 import {sayi} from '../dil.ts';import {Bars,N} from '../tiles.ts';import {canli,LIGHT,mix,ramp,hash,sm,lerp,clamp,tr,type RGB} from '../theme.ts';import {FL,TAS,kar,zemin,tug,type Def,type Basit} from './ortak.ts';
-import {YAG,kestir,FIYAT,bedel,ENDEKS,BOYUT} from '../deney.ts';
+import {YAG,FIYAT,bedel,ENDEKS,BOYUT} from '../deney.ts';
 const bars=(S:Basit,n:number,g=0)=>{const b=(S as any).b=new Bars(n,g);S.group.add(b.mesh);return b};const B=(S:Basit)=>(S as any).b as Bars;const INK:RGB=canli(()=>mix(LIGHT.ink,LIGHT.tile,.12)),KOYU=(i:number):RGB=>mix(LIGHT.ink,LIGHT.tile,.15+.022*hash(i));const SAK=(f:any,i:number)=>f.set(i,0,-.08,0,.001,.001,.001,FL);
 /* ---- köprü ---- */
 const HX=[-4.95,-1.65,1.65,4.95];const ID=['Genel başvuru: 20 Ocak','Erişilebilirlik: 25 Ocak','Başvuru ücreti: 150 TL','Madde 7: üç gün'],DU=['belge: 20 Ocak, s. 1','belge 27 Ocak diyor, s. 2','belgede yok','belgede yok'];
@@ -9,7 +9,7 @@ export const halusinasyon:Def={id:'halusinasyon',beats:[5,6,7],poses:[[-3,4.2,18
   for(let p=0;p<2;p++)for(let i=0;i<640;i++,n++){const q=tug(i,6,12,.12,.215),a=sm(K(1,.1,.75)*1.6-q[1]/2*.6);f.set(n,HX[0]+(p?1.1:-1.1)+q[0],lerp(-.1,q[1]*1.0+.02,a),q[2],.113*Math.max(a,.02),.2*Math.max(a,.02),.113*Math.max(a,.02),kar(ramp(.7+.044*hash(n)),INK,.15))}zemin(f,n,{w:9})}};
 /* ---- önyargı ---- */
 /* ---- rüzgâr ---- */
-const YP=YAG.k.map(k=>kestir(k,YAG.n));
+const YP=YAG.k.map(k=>k/YAG.n);
 export const dalkavuk:Def={id:'dalkavuk',beats:[5,7,7],poses:[[-3,3.6,18.5,0,.6,0,29,0,.175],[-1,3.4,18.5,0,.6,0,29,0,.175],[2.4,3.6,18.5,0,.6,0,29,0,.175]],
  kur(S){S.label('<b>onay %<span data-y></span></b>','c up',()=>[4.6,2.35,0],()=>S.K(0,.4,.8))},
  tiles(f,K,s){const C=121,p=lerp(lerp(YP[0]*K(0,.1,.9),YP[1],K(1,.1,.8)),YP[0],K(2,.2,.9));for(let i=0;i<N;i++){const c=i%C,r=Math.floor(i/C),x=(c-C/2+.5)*.115+(hash(i)-.5)*.07,z=(r-22)*.115+(hash(i+5)-.5)*.07,g=sm(K(0)*1.6-c/C*.5),w=.07*Math.sin(s.clock*1.6-x*.9+z*.4)*(1+K(1)*(1-K(2))*1.2),th=-(p*1.35+w)*g,h=(.7+.55*hash(i+9))*g+.03;f.set(i,x-Math.sin(th)*h/2,Math.cos(th)*h/2,z,.032,h,.032,kar(kar(mix(LIGHT.tile,LIGHT.ink,.12),ramp(.5),.5*hash(i)),ramp(.95),clamp(p*1.25-.15)*g*(.7+.3*hash(i+2))),0,0,Math.sin(th/2),Math.cos(th/2))}},

@@ -118,7 +118,7 @@ b: Model görüntü değil, ölçüsü değişebilen bir tarif yazar. Yük taş�
 @algoritma-kesfi
 s: Yapay zekâ yeni bir şey bulabilir mi?
 1: Dörde dört iki sayı tablosunu çarpmak, okulda öğrenilen yolla {.55}altmış dört çarpma ister. Her küp bir çarpma.
-2: Bin dokuz yüz altmış dokuzda Ştrassen kısa bir yol buldu: {.35}kırk dokuz çarpma. On beş küp düştü. {.85}Sonra bu sayı elli altı yıl yerinden kıpırdamadı.
+2: Bin dokuz yüz altmış dokuzda Ştrassen kısa bir yol buldu: {.35}kırk dokuz çarpma. On beş küp düştü. {.85}Sonra bu sayı, karmaşık sayılı tablolarda, elli altı yıl yerinden kıpırdamadı.
 3: İki bin yirmi beşte {.15}bir yapay zekâ sistemi {.45}kırk sekizlik bir yol buldu. |2.4| {.9}Model program öneriyor, bilgisayar sınıyor, iyi olan çoğalıyor. Sonucu isteyen yeniden hesaplayabilir.
 b: Dörde dörtteki küçük fark, yöntem iç içe uygulanınca büyük tabloda büyür. Bulunan yol, iki yanı hesaplanarak doğrulanır.
 
@@ -146,7 +146,7 @@ b: Bütün dersten üç formül kalsa yeter: nasıl öğrenir, neye bakar, ne za
 @kapanis
 s: Peki son söz kimin?
 1: Başladığımız yere döndük. {.4}Aynı sokaklar, aynı kuleler, aynı beş bin üç yüz otuz sekiz sayı. |2.8| {.9}Ama siz aynı değilsiniz. Artık her birinin ne iş yaptığını biliyorsunuz.
-2: Bugünden üç alışkanlık kalsın yeter. {.3}Açık sorun. {.55}Hesabı araca yaptırın. {.8}Sonucu kaynağından doğrulayın.
+2: Bugünden üç alışkanlık kalsın yeter. {.3}Soruyu açık kurun. {.55}Hesabı araca yaptırın. {.8}Sonucu kaynağından doğrulayın.
 3: Yapay zekâ iyi bir yardımcı. {.4}Ama sorumluluk ona devredilmiyor. {.75}Haritayı öğrenen, yolunu kendi seçer.
 b: Karar üç şeyin toplamıdır: hesap, bağlam ve sorumluluk. İlkini makine üstlenir, son ikisi bizde kalır.
 

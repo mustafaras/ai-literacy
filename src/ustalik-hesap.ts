@@ -82,5 +82,5 @@ export const asal=(n:number)=>{for(let i=2;i*i<=n;i++)if(n%i===0)return false;re
 export const KARE=8,tekTop=(n:number)=>topla(Array.from({length:n},(_,k)=>2*k+1));
 
 /** 198 · bu dersin yapılışı. Kaynak: git geçmişi, 27.12.2026 – 01.01.2027. sahne: src/sira.ts'nin her uzunluğu; kayit: v2.6.0'a kadar git rev-list --count; sinama: tests/ içindeki sınama; denetim: yayin.yml'deki tarayıcı denetimi */
-export const DERSIN={tas:5338,sahne:[7,62,100,125,150,164,181,200],kayit:124,gun:6,sinama:110,denetim:8};
+export const DERSIN={tas:5338,sahne:[7,62,100,125,150,164,181,200],kayit:124,gun:6,sinama:114,denetim:9};
 /** her basamağın taşı: 5.338 taş 200 basamağa dağılır */export const BASAMAK=(i:number)=>Math.floor((i+1)*DERSIN.tas/200)-Math.floor(i*DERSIN.tas/200);

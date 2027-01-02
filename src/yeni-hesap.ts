@@ -25,7 +25,7 @@ export const ANSCOMBE=(()=>{const x=[10,8,13,9,11,14,6,4,12,7,5],V=[[x,[8.04,6.9
 export const ALARM=(()=>{const N=2000,g=20,tp=18,fp=Math.round((N-g)*.05);return {N,g,tp,fn:g-tp,fp,tn:N-g-fp,ppv:tp/(tp+fp)}})();
 /* Bayt: gerçek UTF-8 */
 export const SOZCUK='çağrı';export const BAYT=(()=>{const e=new TextEncoder();return [...SOZCUK].map(c=>({c,b:[...e.encode(c)]}))})();
-/* Zipf: bu dersin ilk 62 sahnesinin anlatım, benzetme ve çıkarım metni */
+/* Zipf: bu dersin 62 sahnesinin (temel bölümlerin çekirdeği; numaraları ardışık değildir) anlatım, benzetme ve çıkarım metni */
 export const ZIPF=(()=>{const m=new Map<string,number>();let n=0;for(const l of [...TEMEL,...B1,...B2,...B3,...B4,...B5])for(const w of [...l.say,l.life??'',l.limit??'',l.take].join(' ').toLocaleLowerCase('tr').match(/[a-zçğıöşüâîû]{2,}/g)??[]){m.set(w,(m.get(w)??0)+1);n++}const s=[...m].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'tr'));let t=0,k=0;while(t<n/2)t+=s[k++][1];return {s,n,tur:s.length,yari:k,tek:s.filter(q=>q[1]===1).length}})();
 /* İkili sayım: Genesis eğitim kümesindeki 326 kurgu cümlenin sayımı (kaynak/training-audit.json) */
 export const IKILI=(()=>{const a=['soğuk','sıcak','güzel','rüzgarlı'],b=[45,30,15,10],y=[20,44,26,10],t=a.map((_,i)=>b[i]+y[i]),T=top(t);return {a,b,y,t,T,tek:t.map(v=>v/T),bugun:b.map(v=>v/top(b)),model:a.map(k=>BUGUN.dist.find((d:any)=>d.token===k).p as number)}})();

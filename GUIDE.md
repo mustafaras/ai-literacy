@@ -52,6 +52,22 @@ The **TR · EN · DE** buttons at the top right change the language; the page re
 - The small sample model was trained on Turkish sentences. In the other languages its words appear in translation; the numbers are the same.
 - The sample files exist in three languages: `ornek-dosyalar`, `sample-files`, `beispieldateien`. The records and totals are the same.
 
+## Narrator
+The narrator reads the lesson in Turkish: 200 scenes, about 118 minutes. The button and the `S` key appear only in the Turkish version, where `V` switches between two AI-generated voices. In English you speak yourself; the notes in the presenter view help.
+
+## Presenter view
+Press `W`, or the “Presenter view” button in the `N` screen, to open a second window. Keep it on your own screen and put the presentation on the projector.
+
+- It shows the talking note, the step you are on, and the next scene with its question.
+- With a route chosen it also shows the time left and your pace. Pausing stops the clock too.
+- The arrows and `P` work there as well. If the window does not open, allow pop-ups in the browser.
+
+## Music and effects
+The **Music** button or the `M` key turns a very light background score and the transition effects on and off. It works in all three languages.
+
+- The music is not a loop: it is composed on the spot from piano, string and cello recordings. The numbers of the small model in the course choose the notes.
+- Each section has its own key. If it distracts while you speak, turn it off with `M`.
+
 ## On a phone
 - **Holding it sideways works best:** you see the same layout as on a computer.
 - **Held upright,** the object is at the top and the text below; the text scrolls down.
@@ -128,7 +144,7 @@ The tool screens are not live: they need no internet, account or installation. E
 | 30 | Same summary, four different stories | Can we trust summary numbers? |
 | 31 | How many samples are enough? | When can you trust an average? |
 | 32 | As evidence arrives, belief changes | How sure can we be with little data? |
-| 33 | 90% accurate, yet most alarms are wrong | What does 90% accuracy really mean? |
+| 33 | It catches 90%, yet most alarms are wrong | What does catching 90% really mean? |
 | 34 | Every catch costs a false alarm | What do we win and lose by moving the threshold? |
 | 35 | Uncertainty can be measured | Does uncertainty have a unit? |
 | 36 | How different are two distributions? | How is the gap between guess and truth measured? |
@@ -140,7 +156,7 @@ The tool screens are not live: they need no internet, account or installation. E
 |---|---|---|
 | 39 | Text is split into pieces | How does a model see a sentence? |
 | 40 | Letters become bytes first | How are letters stored in a machine? |
-| 41 | A few words make up half the text | Does every word occur equally often? |
+| 41 | One word in seven makes up half the text | Does every word occur equally often? |
 | 42 | If you look only at the last word | Can we find the next word by counting? |
 | 43 | Every word has an address | Can the meaning of a word be numbers? |
 | 44 | Closeness is the angle between | How do you measure how close two meanings are? |
@@ -282,7 +298,7 @@ The tool screens are not live: they need no internet, account or installation. E
 | 160 | Five teams, similar work | Whose work does this help at work? |
 | 161 | A good request stands on four legs | How do you write a good request? |
 | 162 | Filter, sort and check open requests | First job: what do open requests add up to? |
-| 163 | Where are the missing 270 lira? | Why don’t the two lists match? |
+| 163 | Which two rows do not match? | Why don’t the two lists match? |
 | 164 | Which of sixty payments should you look at? | Which payment should I look at first? |
 | 165 | Cleaning is not deleting | How do I fix a faulty table without deleting? |
 | 166 | Which page is your answer on? | Can it also show where the answer is? |

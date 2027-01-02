@@ -25,10 +25,10 @@ s: İlk işimiz: açık talepler toplam ne tutuyor?
 b: Bir tutar bilinmiyorsa toplam kesin değildir. Raporda doğru ifade şudur: en az yedi yüz elli lira.
 
 @mutabakat
-s: İki liste tutmuyor. İki yüz yetmiş lira nereye gitti?
+s: İki liste tutmuyor. Sorun hangi satırlarda?
 1: Altı makbuzumuz var, bir de bankadan gelen liste. Toplamlar tutmuyor. Satır satır bakacağız.
 2: Numaralarına göre eşleştiriyoruz. Dördü tam oturdu. Geriye iki satır kalıyor.
-3: Bin iki yüz elli ile bin beş yüz yirmi. Fark iki yüz yetmiş, dokuza da tam bölünüyor. Bu, iki rakamın yer değiştirdiğinin eski ve güvenilir izidir. Para kaybolmamış, parmak kaymış. Son satırın ise bankada karşılığı hiç yok, onu ayrıca soracağız.
+3: Bin iki yüz elli ile bin beş yüz yirmi. Fark iki yüz yetmiş, dokuza da tam bölünüyor. Bu, iki rakamın yer değiştirdiğinin eski ve güvenilir izidir. Büyük olasılıkla para kaybolmamış, parmak kaymış. Beşinci satırın ise bankada karşılığı hiç yok, onu ayrıca soracağız.
 b: Yan yana iki rakam yer değiştirince fark hep dokuzun katıdır. Bu güçlü bir ipucudur, kanıt değildir; makbuza bakılır.
 
 @aykiri
@@ -57,7 +57,7 @@ b: Sayfası olmayan cevap denetlenemez. İki soru sorarız: gösterdiği yerler 
 s: İki sürüm arasında ne değişmiş?
 1: Bir iç yönergenin eski ve yeni hâli. Modele soruyoruz: ne değişti?
 2: Beşinci madde hemen bulundu: başvuru artık internetten de yapılabiliyor. Güzel haber.
-3: Asıl tuzak altıncı maddede. On gün, on iş günü olmuş. Tek bir sözcük, ama takvimde neredeyse bir hafta. Özet bunu atlayabilir. Onun için özet istemeyin, madde madde fark isteyin.
+3: Asıl tuzak altıncı maddede. On gün, on iş günü olmuş. Tek bir sözcük, ama takvimde yaklaşık dört gün fark ediyor. Özet bunu atlayabilir. Onun için özet istemeyin, madde madde fark isteyin.
 b: On gün ile on iş günü arasında yaklaşık dört gün vardır. Metinde tek sözcük değişir, sonuç çok değişir.
 
 @sade-dil
